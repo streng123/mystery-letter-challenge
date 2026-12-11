@@ -3340,6 +3340,176 @@
       "URGENCY",
       1,
       "What U-word names the need to act quickly that a ticking clock can add to a scene?"
+    ],
+    [
+      "NET",
+      1,
+      "A rectangular box is unfolded into six connected rectangles on a sheet of paper. What three-letter math word names that flat pattern?"
+    ],
+    [
+      "NEGATIVE",
+      1,
+      "A thermometer reading of five degrees below zero is written with a minus sign. What word describes that number?"
+    ],
+    [
+      "OUTFIELD",
+      1,
+      "A baseball flies well beyond the dirt around the bases. What is the grassy playing area where the left, center, and right fielders wait?"
+    ],
+    [
+      "BACKSPIN",
+      1,
+      "A table-tennis ball moves forward through the air, but its top spins back toward the player who hit it. What two-part word names that spin?"
+    ],
+    [
+      "BIRDBAND",
+      1,
+      "A scientist clips a numbered ring around a wild bird's leg before letting it go. What two-word name does that tracking ring have?"
+    ],
+    [
+      "BOOKSPINE",
+      1,
+      "Books on a shelf show their titles on the narrow part that covers the joined edges of the pages. What two-word name is given to that part?"
+    ],
+    [
+      "CROSSSECTION",
+      1,
+      "A tree trunk is cut straight across to show its rings. What two-word term names the shape shown by a slice through an object?"
+    ],
+    [
+      "DUPLICATE",
+      1,
+      "A teacher prints a second copy that matches the first one exactly. What nine-letter word means the extra copy?"
+    ],
+    [
+      "ELAPSED",
+      1,
+      "A timer starts at 2:10 and stops at 2:25. What adjective describes the fifteen minutes that passed?"
+    ],
+    [
+      "FIGURINE",
+      1,
+      "What eight-letter word names a small model of a person or animal made to sit on a shelf, typically without moving parts?"
+    ],
+    [
+      "GUTTER",
+      1,
+      "Rain lands on a roof and flows into a narrow channel along the edge before going down a pipe. What is that channel called?"
+    ],
+    [
+      "INCISOR",
+      1,
+      "What kind of flat-edged front tooth cuts into an apple before the back teeth grind it?"
+    ],
+    [
+      "LANDMARK",
+      1,
+      "A tall clock tower makes it easy to know where you are on a walk. What word names a recognizable feature used to find your way?"
+    ],
+    [
+      "MIDDLEINITIAL",
+      1,
+      "A form prints Rosa E. Diaz. What two words describe the E. between her first and last names?"
+    ],
+    [
+      "PAGESPREAD",
+      1,
+      "When you open an atlas, one map may fill the left and right pages that face each other. What two-word term describes those pages viewed together?"
+    ],
+    [
+      "REMAINDER",
+      1,
+      "If 17 beads are shared equally among five people and two are left over, what is the math name for that leftover two?"
+    ],
+    [
+      "SOUNDTRACK",
+      1,
+      "What word names the recorded music that goes with a film, such as the songs or orchestral score you can listen to without the pictures?"
+    ],
+    [
+      "TREMOLO",
+      1,
+      "A player repeats a note quickly on a string instrument with tiny back-and-forth strokes. What seven-letter music term names that trembling effect?"
+    ],
+    [
+      "ACOUSTICS",
+      2,
+      "A choir sounds clear in one hall but its notes echo muddily in another. What nine-letter term describes how each room affects the sound?"
+    ],
+    [
+      "CIRCUMFERENCE",
+      2,
+      "If you unroll the curved edge of a circular lid into a straight piece, which measurement of the lid does that length give?"
+    ],
+    [
+      "DIPTYCH",
+      2,
+      "An artist makes two painted panels intended to be displayed together as one work. What term for the paired work contrasts with a three-panel triptych?"
+    ],
+    [
+      "DISCRIMINANT",
+      2,
+      "For a quadratic, the expression b squared minus four ac tells you how many real roots there are. What is that expression called?"
+    ],
+    [
+      "ECCENTRICITY",
+      2,
+      "Which quantity is zero for a circle and increases toward one as an ellipse becomes more stretched out?"
+    ],
+    [
+      "ENDOTHERMIC",
+      2,
+      "A process draws heat from the air around it instead of giving heat off. What eleven-letter adjective describes the process?"
+    ],
+    [
+      "HEXAHEDRON",
+      2,
+      "What term for a solid with six faces includes cubes as well as solids whose six faces are not all squares?"
+    ],
+    [
+      "HYDROSTATIC",
+      2,
+      "Which adjective describes the pressure in still water that increases with depth, even when there is no current?"
+    ],
+    [
+      "ISOBAR",
+      2,
+      "Which contour on a weather chart connects places with the same atmospheric pressure?"
+    ],
+    [
+      "INDUCTANCE",
+      2,
+      "When the current in a coil changes, the coil develops a voltage that opposes that change. Which property of the coil is measured in henries?"
+    ],
+    [
+      "LITHOSPHERE",
+      2,
+      "Which rigid outer layer of Earth includes its crust and the solid uppermost part of its mantle?"
+    ],
+    [
+      "MODULUS",
+      2,
+      "In arithmetic modulo 7, numbers wrap back to zero after six. What term names the 7 that sets the size of the cycle?"
+    ],
+    [
+      "ORTHOCENTER",
+      2,
+      "Draw one line from each vertex of a triangle perpendicular to the opposite side. What is the point called where the three lines meet?"
+    ],
+    [
+      "OXIDATION",
+      2,
+      "An ion changes charge from plus two to plus three after losing one electron. What process has it undergone?"
+    ],
+    [
+      "TOTALITY",
+      2,
+      "During a total solar eclipse, what one-word term names the brief interval when the Moon completely hides the bright face of the Sun?"
+    ],
+    [
+      "VOLTMETER",
+      2,
+      "An electrician connects a meter across two terminals to measure the difference in electric potential without measuring the current through the circuit. What kind of meter is it?"
     ]
   ],
   "review_notes": "Reviewed all 43 overflow candidates for age, factual wording, ambiguity, answer form and overlap. Replaced the overlapping dry-plant and quasar definition prompts. Additional rows are original."
