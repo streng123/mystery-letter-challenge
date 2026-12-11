@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Mystery Letter Challenge",
-  "short_name": "Mystery Letters",
+  "name": "Mystery Letter Challenge DEV",
+  "short_name": "Mystery DEV",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -9,7 +9,7 @@
   "theme_color": "#6845b5",
   "icons": [
     {
-      "src": "icon.svg",
+      "src": "icon-teal.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
