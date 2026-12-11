@@ -4190,6 +4190,196 @@
       "VAPORPRESSURE",
       2,
       "What two-word term names the pressure exerted by a vapor in equilibrium with its liquid in a sealed container?"
+    ],
+    [
+      "ABDICATE",
+      1,
+      "What eight-letter verb means for a king or queen to give up the throne while still alive?"
+    ],
+    [
+      "BARLINE",
+      1,
+      "What seven-letter music term names the upright mark that separates one measure on a staff from the next?"
+    ],
+    [
+      "CABOOSE",
+      1,
+      "What seven-letter name was given to the small crew car that once often rode at the very back of a freight train?"
+    ],
+    [
+      "DARTBOARD",
+      1,
+      "What nine-letter object has numbered sections that players aim for when they throw small pointed darts?"
+    ],
+    [
+      "ECHOLOCATION",
+      1,
+      "What twelve-letter process lets a bat find objects using sounds it sends out and the echoes that return?"
+    ],
+    [
+      "FAIRWAY",
+      1,
+      "What seven-letter word names the closely cut strip of grass between the tee and the green on many golf holes?"
+    ],
+    [
+      "GASKET",
+      1,
+      "What six-letter part is squeezed between two flat surfaces to keep liquid or gas from leaking through the joint?"
+    ],
+    [
+      "HANDLEBAR",
+      1,
+      "What nine-letter word names the bar a cyclist grips and turns to steer?"
+    ],
+    [
+      "ICEBREAKER",
+      1,
+      "What ten-letter type of ship is built to clear a route by breaking through floating sea ice?"
+    ],
+    [
+      "JOURNEY",
+      1,
+      "What seven-letter word means the trip from one place to another, often over a long distance?"
+    ],
+    [
+      "LAGOON",
+      1,
+      "What six-letter word names a shallow body of water separated from a larger one by a reef or narrow strip of land?"
+    ],
+    [
+      "ACHIEVEMENT",
+      1,
+      "What eleven-letter word names something you accomplish through work or skill, like finishing your first long race?"
+    ],
+    [
+      "BELLTOWER",
+      1,
+      "What two-word structure holds a large bell high enough for its sound to carry across a town?"
+    ],
+    [
+      "CARRIAGE",
+      1,
+      "What eight-letter word names a passenger vehicle that might be pulled by a horse and also a passenger car on a British train?"
+    ],
+    [
+      "DAYBREAK",
+      1,
+      "What eight-letter word describes the time when the sky first begins to get light in the morning?"
+    ],
+    [
+      "EDITING",
+      1,
+      "Which seven-letter word names the work of cutting and arranging video clips until they tell a story in the right order?"
+    ],
+    [
+      "FAMINE",
+      1,
+      "What six-letter word means an extreme shortage of food that causes widespread hunger?"
+    ],
+    [
+      "GEARBOX",
+      1,
+      "What seven-letter case contains the gears that change the speed or turning force of a machine?"
+    ],
+    [
+      "HARNESS",
+      1,
+      "What seven-letter word names a set of straps that can hold a climber safely to a rope?"
+    ],
+    [
+      "IMPRINT",
+      1,
+      "What seven-letter word means a mark pressed into a surface, like the pattern a shoe leaves in wet sand?"
+    ],
+    [
+      "JUBILEE",
+      1,
+      "What seven-letter word is used for a celebration of a special anniversary, such as fifty years of a school's history?"
+    ],
+    [
+      "LANDING",
+      1,
+      "What seven-letter word names the flat space at the top of a staircase or between two flights of stairs?"
+    ],
+    [
+      "ABRASION",
+      2,
+      "What eight-letter geology term describes a rock surface wearing down as ice or running water drags grit across it?"
+    ],
+    [
+      "BINOMIAL",
+      2,
+      "Which eight-letter algebra word describes a polynomial such as x plus 3, which has two terms?"
+    ],
+    [
+      "CALIBRATION",
+      2,
+      "What eleven-letter process compares an instrument with a known standard to check or adjust its readings?"
+    ],
+    [
+      "DECANT",
+      2,
+      "What six-letter verb means to pour liquid off a settled solid without stirring up the solid again?"
+    ],
+    [
+      "EFFICIENCY",
+      2,
+      "What ten-letter quantity is useful energy output divided by total energy input?"
+    ],
+    [
+      "FOLIATION",
+      2,
+      "What nine-letter geology term names the repeated layering or alignment visible in many metamorphic rocks, like the parallel bands in gneiss?"
+    ],
+    [
+      "GEOCENTRIC",
+      2,
+      "What ten-letter adjective describes a model that puts Earth at the center?"
+    ],
+    [
+      "HELIOSPHERE",
+      2,
+      "Which eleven-letter word names the vast bubble carved out by the Sun's wind in the surrounding space?"
+    ],
+    [
+      "JUDICIARY",
+      2,
+      "What nine-letter word names the branch of government made up of courts?"
+    ],
+    [
+      "LATERAL",
+      2,
+      "What seven-letter adjective means toward or on the side, rather than toward the middle?"
+    ],
+    [
+      "MICROCLIMATE",
+      2,
+      "What twelve-letter word means the local climate of a small spot, like a sunny courtyard that stays warmer than the surrounding neighborhood?"
+    ],
+    [
+      "PARABOLOID",
+      2,
+      "Which ten-letter word names the three-dimensional surface made by spinning a parabola around its axis, the shape often used for a dish reflector?"
+    ],
+    [
+      "QUADRUPLE",
+      2,
+      "What nine-letter verb means to make a quantity four times as large?"
+    ],
+    [
+      "REFLECTANCE",
+      2,
+      "What eleven-letter quantity describes the fraction of light striking a surface that is reflected?"
+    ],
+    [
+      "TOPOGRAPHY",
+      2,
+      "Which ten-letter word describes the arrangement of natural and human-made features on the surface of land?"
+    ],
+    [
+      "UVULA",
+      2,
+      "What five-letter word names the small soft piece that hangs down at the back of the roof of the mouth?"
     ]
   ],
   "review_notes": "Reviewed all 43 overflow candidates for age, factual wording, ambiguity, answer form and overlap. Replaced the overlapping dry-plant and quasar definition prompts. Additional rows are original."
