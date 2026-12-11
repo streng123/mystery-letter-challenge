@@ -1,0 +1,1255 @@
+{
+  "target": [
+    400,
+    400,
+    200
+  ],
+  "status": "partial; authored and exact-text screened; factual review pending",
+  "rows": [
+    [
+      "AIRPLANE",
+      0,
+      "What flying vehicle carries passengers in the sky?"
+    ],
+    [
+      "APRON",
+      0,
+      "What garment keeps your clothes clean while you cook?"
+    ],
+    [
+      "ANT",
+      0,
+      "What tiny insect often marches in a line to food?"
+    ],
+    [
+      "ARM",
+      0,
+      "What body part connects your shoulder to your hand?"
+    ],
+    [
+      "BASKET",
+      0,
+      "What woven container might hold Easter eggs?"
+    ],
+    [
+      "BEARD",
+      0,
+      "What hair grows on a man's chin?"
+    ],
+    [
+      "BELT",
+      0,
+      "What strap keeps loose pants from falling down?"
+    ],
+    [
+      "BELL",
+      0,
+      "What metal object rings when struck?"
+    ],
+    [
+      "BENCH",
+      0,
+      "What long seat can several people sit on in a park?"
+    ],
+    [
+      "BIB",
+      0,
+      "What does a baby wear to keep food off its shirt?"
+    ],
+    [
+      "BINOCULARS",
+      0,
+      "What do you look through with both eyes to see distant birds?"
+    ],
+    [
+      "BLANKET",
+      0,
+      "What warm covering goes over you in bed?"
+    ],
+    [
+      "BOW",
+      0,
+      "What decoration has two loops and is tied on a present?"
+    ],
+    [
+      "BREAD",
+      0,
+      "What baked food is sliced to make toast?"
+    ],
+    [
+      "BRIDGE",
+      0,
+      "What structure lets cars cross over a river?"
+    ],
+    [
+      "BUCKET",
+      0,
+      "What container with a handle can carry water?"
+    ],
+    [
+      "CABIN",
+      0,
+      "What small wooden house might you stay in at camp?"
+    ],
+    [
+      "CAKE",
+      0,
+      "What sweet baked dessert often holds birthday candles?"
+    ],
+    [
+      "CAMERA",
+      0,
+      "What device takes photographs?"
+    ],
+    [
+      "CAPE",
+      0,
+      "What cloth hangs from a superhero's shoulders?"
+    ],
+    [
+      "CARPET",
+      0,
+      "What soft floor covering can stretch across a whole room?"
+    ],
+    [
+      "CASTLE",
+      0,
+      "What large stone building might a fairy-tale king live in?"
+    ],
+    [
+      "CHAIN",
+      0,
+      "What is made of metal links joined together?"
+    ],
+    [
+      "CHALK",
+      0,
+      "What do teachers use to write on a blackboard?"
+    ],
+    [
+      "CHEEK",
+      0,
+      "What part of your face puffs out when you fill your mouth with air?"
+    ],
+    [
+      "CHIMNEY",
+      0,
+      "What tall passage lets fireplace smoke leave a house?"
+    ],
+    [
+      "CHIN",
+      0,
+      "What part of your face is directly below your mouth?"
+    ],
+    [
+      "CLOCK",
+      0,
+      "What object on a wall tells the time?"
+    ],
+    [
+      "CLOUD",
+      0,
+      "What fluffy-looking thing in the sky can produce rain?"
+    ],
+    [
+      "COAT",
+      0,
+      "What warm outer garment do you wear over a sweater?"
+    ],
+    [
+      "COMB",
+      0,
+      "What toothed tool helps untangle hair?"
+    ],
+    [
+      "CONE",
+      0,
+      "What shape is an ice cream wafer with a pointed bottom?"
+    ],
+    [
+      "COUCH",
+      0,
+      "What soft seat in a living room fits several people?"
+    ],
+    [
+      "CUP",
+      0,
+      "What small drinking container often has a handle?"
+    ],
+    [
+      "CURTAIN",
+      0,
+      "What hanging cloth can cover a window?"
+    ],
+    [
+      "DESK",
+      0,
+      "What piece of furniture holds your schoolwork while you sit?"
+    ],
+    [
+      "DICE",
+      0,
+      "What numbered cubes do you roll in board games?"
+    ],
+    [
+      "DISH",
+      0,
+      "What shallow container can hold food at dinner?"
+    ],
+    [
+      "DOOR",
+      0,
+      "What swings open to let you enter a room?"
+    ],
+    [
+      "DRAWER",
+      0,
+      "What part of a dresser slides out to hold socks?"
+    ],
+    [
+      "EAR",
+      0,
+      "What body part lets you hear music?"
+    ],
+    [
+      "ELBOW",
+      0,
+      "What joint bends in the middle of your arm?"
+    ],
+    [
+      "ENVELOPE",
+      0,
+      "What paper pocket holds a letter for mailing?"
+    ],
+    [
+      "EYE",
+      0,
+      "What body part lets you see colors?"
+    ],
+    [
+      "FAN",
+      0,
+      "What machine spins blades to blow air?"
+    ],
+    [
+      "FLAG",
+      0,
+      "What colored cloth flies from a pole?"
+    ],
+    [
+      "FLASHLIGHT",
+      0,
+      "What handheld light helps you see in the dark?"
+    ],
+    [
+      "FLOOR",
+      0,
+      "What flat surface do you walk on inside a room?"
+    ],
+    [
+      "FORK",
+      0,
+      "What eating utensil has several pointed prongs?"
+    ],
+    [
+      "FRAME",
+      0,
+      "What border holds a picture on the wall?"
+    ],
+    [
+      "GARAGE",
+      0,
+      "What room or building shelters a parked car?"
+    ],
+    [
+      "GATE",
+      0,
+      "What movable part of a fence lets you walk through?"
+    ],
+    [
+      "GIFT",
+      0,
+      "What do you call a present given to someone?"
+    ],
+    [
+      "GLASSES",
+      0,
+      "What do you wear over your eyes to help you see clearly?"
+    ],
+    [
+      "GRASS",
+      0,
+      "What green plant covers most lawns?"
+    ],
+    [
+      "HANDLE",
+      0,
+      "What part of a suitcase do you grab to carry it?"
+    ],
+    [
+      "HAT",
+      0,
+      "What clothing item covers the top of your head?"
+    ],
+    [
+      "HEEL",
+      0,
+      "What is the back part of your foot called?"
+    ],
+    [
+      "HOSE",
+      0,
+      "What long flexible tube carries water to a garden?"
+    ],
+    [
+      "ICE",
+      0,
+      "What does water become when it freezes solid?"
+    ],
+    [
+      "INSECT",
+      0,
+      "What kind of animal has six legs and includes ants?"
+    ],
+    [
+      "JAR",
+      0,
+      "What glass container with a screw-on lid can hold jam?"
+    ],
+    [
+      "JEANS",
+      0,
+      "What pants are usually made of blue denim?"
+    ],
+    [
+      "JUICE",
+      0,
+      "What drink is squeezed from oranges?"
+    ],
+    [
+      "KEY",
+      0,
+      "What small metal object can unlock a door?"
+    ],
+    [
+      "LACE",
+      0,
+      "What string do you tie to keep a sneaker on?"
+    ],
+    [
+      "LEAF",
+      0,
+      "What flat green part grows from a tree branch?"
+    ],
+    [
+      "LID",
+      0,
+      "What removable top covers a pot?"
+    ],
+    [
+      "LIP",
+      0,
+      "What soft edge of your mouth helps you whistle?"
+    ],
+    [
+      "LOCK",
+      0,
+      "What device keeps a door shut until you use a key?"
+    ],
+    [
+      "MAP",
+      0,
+      "What drawing shows where roads and towns are?"
+    ],
+    [
+      "MASK",
+      0,
+      "What covering can hide your face at a costume party?"
+    ],
+    [
+      "MIRROR",
+      0,
+      "What object shows your reflection?"
+    ],
+    [
+      "MOP",
+      0,
+      "What tool with a wet cloth head cleans a floor?"
+    ],
+    [
+      "MUG",
+      0,
+      "What sturdy handled cup is often used for hot chocolate?"
+    ],
+    [
+      "NAPKIN",
+      0,
+      "What piece of paper or cloth wipes your mouth at dinner?"
+    ],
+    [
+      "NOSE",
+      0,
+      "What body part lets you smell flowers?"
+    ],
+    [
+      "OVEN",
+      0,
+      "What kitchen appliance bakes cookies?"
+    ],
+    [
+      "PAPER",
+      0,
+      "What thin material are most notebook pages made from?"
+    ],
+    [
+      "PENCIL",
+      0,
+      "What writing tool has an erasable graphite tip?"
+    ],
+    [
+      "PIANO",
+      0,
+      "What large musical instrument has black and white keys?"
+    ],
+    [
+      "PLATE",
+      0,
+      "What flat round dish holds your dinner?"
+    ],
+    [
+      "POCKET",
+      0,
+      "What small sewn pouch in your pants holds coins?"
+    ],
+    [
+      "PUDDLE",
+      0,
+      "What shallow pool forms on a sidewalk after rain?"
+    ],
+    [
+      "QUILT",
+      0,
+      "What blanket is made by stitching layers of fabric together?"
+    ],
+    [
+      "RAMP",
+      0,
+      "What sloping surface lets a wheelchair reach a higher doorway?"
+    ],
+    [
+      "RIBBON",
+      0,
+      "What narrow decorative strip is tied around a gift?"
+    ],
+    [
+      "RING",
+      0,
+      "What circular jewelry is worn on a finger?"
+    ],
+    [
+      "ROOF",
+      0,
+      "What part of a house keeps rain from falling inside?"
+    ],
+    [
+      "RULER",
+      0,
+      "What straight tool measures inches or centimeters?"
+    ],
+    [
+      "SCARF",
+      0,
+      "What long piece of cloth wraps around your neck in winter?"
+    ],
+    [
+      "SHELF",
+      0,
+      "What flat board on a wall holds books?"
+    ],
+    [
+      "SHIRT",
+      0,
+      "What clothing item covers your upper body and has sleeves?"
+    ],
+    [
+      "SHOE",
+      0,
+      "What do you wear over a sock to protect your foot outside?"
+    ],
+    [
+      "SINK",
+      0,
+      "What basin with a faucet is used to wash your hands?"
+    ],
+    [
+      "SOAP",
+      0,
+      "What slippery cleaning product makes bubbles when you wash?"
+    ],
+    [
+      "SOCK",
+      0,
+      "What soft clothing item goes on your foot before your shoe?"
+    ],
+    [
+      "SPOON",
+      0,
+      "What eating utensil has a rounded bowl for scooping soup?"
+    ],
+    [
+      "STAIRS",
+      0,
+      "What series of steps connects two floors of a building?"
+    ],
+    [
+      "TABLE",
+      0,
+      "What furniture has a flat top where a family eats dinner?"
+    ],
+    [
+      "TENT",
+      0,
+      "What portable fabric shelter do campers sleep in?"
+    ],
+    [
+      "THUMB",
+      0,
+      "What short thick digit helps your hand grip objects?"
+    ],
+    [
+      "TOOTH",
+      0,
+      "What hard white part in your mouth helps you chew?"
+    ],
+    [
+      "UMBRELLA",
+      0,
+      "What folding cover do you hold above your head in rain?"
+    ],
+    [
+      "VACUUM",
+      0,
+      "What machine sucks dust out of carpets?"
+    ],
+    [
+      "WALL",
+      0,
+      "What upright part of a room separates it from another room?"
+    ],
+    [
+      "WHEEL",
+      0,
+      "What round part of a bicycle rolls along the ground?"
+    ],
+    [
+      "WINDOW",
+      0,
+      "What glass opening lets you see outside a house?"
+    ],
+    [
+      "WING",
+      0,
+      "What body part does a bird flap to fly?"
+    ],
+    [
+      "ABACUS",
+      1,
+      "What counting tool uses beads that slide along rods?"
+    ],
+    [
+      "ACRE",
+      1,
+      "What unit of land area equals 43,560 square feet?"
+    ],
+    [
+      "ALPHABET",
+      1,
+      "What ordered set of letters is used to write a language?"
+    ],
+    [
+      "ATLAS",
+      1,
+      "What book contains a collection of maps?"
+    ],
+    [
+      "AXLE",
+      1,
+      "What rod connects or supports rotating wheels?"
+    ],
+    [
+      "BACTERIA",
+      1,
+      "What microscopic single-celled organisms can turn milk into yogurt?"
+    ],
+    [
+      "BAROMETER",
+      1,
+      "What instrument measures atmospheric pressure?"
+    ],
+    [
+      "BASALT",
+      1,
+      "What dark volcanic rock makes up much of the ocean floor?"
+    ],
+    [
+      "BICEPS",
+      1,
+      "What muscle on the front of the upper arm helps bend the elbow?"
+    ],
+    [
+      "BLIZZARD",
+      1,
+      "What severe snowstorm has strong winds and very poor visibility?"
+    ],
+    [
+      "BUOY",
+      1,
+      "What floating marker warns boats about shallow water?"
+    ],
+    [
+      "CANAL",
+      1,
+      "What artificial waterway allows boats to travel between bodies of water?"
+    ],
+    [
+      "CANYON",
+      1,
+      "What deep valley has steep sides carved by erosion?"
+    ],
+    [
+      "CAPILLARY",
+      1,
+      "What tiny blood vessel connects arteries and veins through networks?"
+    ],
+    [
+      "CARBON",
+      1,
+      "What element forms both diamonds and graphite?"
+    ],
+    [
+      "CARNIVORE",
+      1,
+      "What term describes an animal that primarily eats other animals?"
+    ],
+    [
+      "CELSIUS",
+      1,
+      "What temperature scale places water's freezing point at zero degrees?"
+    ],
+    [
+      "CIRCUIT",
+      1,
+      "What closed path allows electric current to flow?"
+    ],
+    [
+      "COMPASS",
+      1,
+      "What instrument uses a magnetic needle to indicate direction?"
+    ],
+    [
+      "CONSONANT",
+      1,
+      "What type of letter is B rather than A?"
+    ],
+    [
+      "CRATER",
+      1,
+      "What bowl-shaped depression can form when a meteorite hits the ground?"
+    ],
+    [
+      "CUBIC",
+      1,
+      "What word describes a unit of volume such as a meter multiplied by itself three times?"
+    ],
+    [
+      "DECIMAL",
+      1,
+      "What number notation uses a point to separate whole numbers from fractional parts?"
+    ],
+    [
+      "DELTA",
+      1,
+      "What landform can develop where a river deposits sediment at its mouth?"
+    ],
+    [
+      "DIAMETER",
+      1,
+      "What straight distance across a circle passes through its center?"
+    ],
+    [
+      "DROUGHT",
+      1,
+      "What long period of unusually low rainfall can dry up crops?"
+    ],
+    [
+      "ECLIPSE",
+      1,
+      "What event occurs when one celestial body blocks light from another?"
+    ],
+    [
+      "EQUATOR",
+      1,
+      "What imaginary line divides Earth into northern and southern hemispheres?"
+    ],
+    [
+      "EROSION",
+      1,
+      "What process moves weathered rock and soil by water or wind?"
+    ],
+    [
+      "FOSSIL",
+      1,
+      "What preserved evidence of ancient life might be found in sedimentary rock?"
+    ],
+    [
+      "FRACTION",
+      1,
+      "What type of number can be written with a numerator above a denominator?"
+    ],
+    [
+      "FRICTION",
+      1,
+      "What force resists sliding between two surfaces?"
+    ],
+    [
+      "FUNGUS",
+      1,
+      "What kind of organism is a mushroom?"
+    ],
+    [
+      "GALAXY",
+      1,
+      "What enormous collection of stars includes the Milky Way?"
+    ],
+    [
+      "GLACIER",
+      1,
+      "What slowly moving mass of ice forms from accumulated snow?"
+    ],
+    [
+      "GRAMMAR",
+      1,
+      "What system of rules governs how words form sentences?"
+    ],
+    [
+      "GRAVITY",
+      1,
+      "What force pulls objects toward Earth's center?"
+    ],
+    [
+      "HABITAT",
+      1,
+      "What term means the natural home of an organism?"
+    ],
+    [
+      "HEMISPHERE",
+      1,
+      "What term means half of a sphere?"
+    ],
+    [
+      "HERBIVORE",
+      1,
+      "What term describes an animal that primarily eats plants?"
+    ],
+    [
+      "HORIZON",
+      1,
+      "What apparent line separates the sky from the land or sea?"
+    ],
+    [
+      "HYDROGEN",
+      1,
+      "What lightest chemical element has the symbol H?"
+    ],
+    [
+      "INERTIA",
+      1,
+      "What property makes an object resist changes in its motion?"
+    ],
+    [
+      "ISOTOPE",
+      1,
+      "What term describes atoms of an element with different neutron counts?"
+    ],
+    [
+      "JUPITER",
+      1,
+      "What planet is the largest in our solar system?"
+    ],
+    [
+      "KILOGRAM",
+      1,
+      "What metric unit of mass equals one thousand grams?"
+    ],
+    [
+      "LATITUDE",
+      1,
+      "What geographic coordinate measures distance north or south of the equator in degrees?"
+    ],
+    [
+      "LAVA",
+      1,
+      "What is molten rock called after it reaches Earth's surface?"
+    ],
+    [
+      "LIGAMENT",
+      1,
+      "What tough tissue connects one bone to another at a joint?"
+    ],
+    [
+      "LONGITUDE",
+      1,
+      "What geographic coordinate measures degrees east or west of the prime meridian?"
+    ],
+    [
+      "MAGMA",
+      1,
+      "What is molten rock called while it remains underground?"
+    ],
+    [
+      "MAMMAL",
+      1,
+      "What class of animals feeds its young with milk?"
+    ],
+    [
+      "MANTLE",
+      1,
+      "What thick layer of Earth lies between the crust and core?"
+    ],
+    [
+      "MIGRATION",
+      1,
+      "What seasonal movement takes animals from one region to another?"
+    ],
+    [
+      "MILLENNIUM",
+      1,
+      "What period lasts one thousand years?"
+    ],
+    [
+      "MOLECULE",
+      1,
+      "What group of bonded atoms can make up a substance such as water?"
+    ],
+    [
+      "MONSOON",
+      1,
+      "What seasonal wind system brings heavy rains to parts of Asia?"
+    ],
+    [
+      "NEBULA",
+      1,
+      "What cloud of gas and dust in space may form stars?"
+    ],
+    [
+      "NEURON",
+      1,
+      "What specialized cell transmits signals in the nervous system?"
+    ],
+    [
+      "NITROGEN",
+      1,
+      "What gas makes up approximately 78 percent of Earth's atmosphere?"
+    ],
+    [
+      "NUMERATOR",
+      1,
+      "What is the top number of a written fraction called?"
+    ],
+    [
+      "ORBIT",
+      1,
+      "What curved path does a planet follow around the Sun?"
+    ],
+    [
+      "ORGAN",
+      1,
+      "What body structure such as the heart performs a particular function?"
+    ],
+    [
+      "OXYGEN",
+      1,
+      "What element with symbol O is required for human respiration?"
+    ],
+    [
+      "PARALLEL",
+      1,
+      "What term describes straight lines in a plane that never intersect?"
+    ],
+    [
+      "PERIMETER",
+      1,
+      "What measurement gives the total distance around a polygon?"
+    ],
+    [
+      "POLLEN",
+      1,
+      "What tiny grains carry the male reproductive cells of seed plants?"
+    ],
+    [
+      "PRISM",
+      1,
+      "What transparent optical object can separate white light into colors?"
+    ],
+    [
+      "PULLEY",
+      1,
+      "What simple machine uses a grooved wheel and rope?"
+    ],
+    [
+      "QUADRILATERAL",
+      1,
+      "What polygon has exactly four sides?"
+    ],
+    [
+      "RADIUS",
+      1,
+      "What distance runs from a circle's center to its edge?"
+    ],
+    [
+      "REFLECTION",
+      1,
+      "What process occurs when light bounces off a mirror?"
+    ],
+    [
+      "REPTILE",
+      1,
+      "What animal class includes snakes and lizards?"
+    ],
+    [
+      "SATELLITE",
+      1,
+      "What object travels in orbit around a planet?"
+    ],
+    [
+      "SEDIMENT",
+      1,
+      "What loose material settles at the bottom of a river or lake?"
+    ],
+    [
+      "SKELETON",
+      1,
+      "What framework of bones supports the human body?"
+    ],
+    [
+      "SOLSTICE",
+      1,
+      "What event marks the longest or shortest daylight period of the year?"
+    ],
+    [
+      "STOMACH",
+      1,
+      "What muscular organ mixes swallowed food with digestive juices?"
+    ],
+    [
+      "TENDON",
+      1,
+      "What tough tissue attaches muscle to bone?"
+    ],
+    [
+      "THERMOMETER",
+      1,
+      "What instrument measures temperature?"
+    ],
+    [
+      "TIDE",
+      1,
+      "What regular rise and fall of sea level is caused mainly by the Moon's gravity?"
+    ],
+    [
+      "TRIANGLE",
+      1,
+      "What polygon has three sides?"
+    ],
+    [
+      "TSUNAMI",
+      1,
+      "What series of large ocean waves can result from an underwater earthquake?"
+    ],
+    [
+      "ULTRASOUND",
+      1,
+      "What imaging technique uses sound waves above human hearing?"
+    ],
+    [
+      "VELOCITY",
+      1,
+      "What quantity describes speed together with direction?"
+    ],
+    [
+      "VERTEBRATE",
+      1,
+      "What term describes an animal with a backbone?"
+    ],
+    [
+      "VOLUME",
+      1,
+      "What measurement describes how much three-dimensional space an object occupies?"
+    ],
+    [
+      "WATERSHED",
+      1,
+      "What area of land drains into a common body of water?"
+    ],
+    [
+      "WAVELENGTH",
+      1,
+      "What distance separates two successive crests of a wave?"
+    ],
+    [
+      "XYLEM",
+      1,
+      "What plant tissue transports water from roots toward leaves?"
+    ],
+    [
+      "YEAST",
+      1,
+      "What single-celled fungus makes bread dough rise?"
+    ],
+    [
+      "ZINC",
+      1,
+      "What metallic element has the chemical symbol Zn?"
+    ],
+    [
+      "ALLELE",
+      2,
+      "What term describes an alternative version of a gene?"
+    ],
+    [
+      "AMPERE",
+      2,
+      "What SI unit measures electric current?"
+    ],
+    [
+      "ANODE",
+      2,
+      "At which electrode does oxidation occur in an electrochemical cell?"
+    ],
+    [
+      "APHELION",
+      2,
+      "What point in a planet's orbit is farthest from the Sun?"
+    ],
+    [
+      "ARCHIPELAGO",
+      2,
+      "What geographic term describes a group or chain of islands?"
+    ],
+    [
+      "BIOME",
+      2,
+      "What broad ecological region is defined by characteristic climate and vegetation?"
+    ],
+    [
+      "CATALYST",
+      2,
+      "What substance speeds up a chemical reaction without being consumed overall?"
+    ],
+    [
+      "CATHODE",
+      2,
+      "At which electrode does reduction occur in an electrochemical cell?"
+    ],
+    [
+      "CENTROMERE",
+      2,
+      "What chromosome region joins sister chromatids before separation?"
+    ],
+    [
+      "CHLOROPHYLL",
+      2,
+      "What green pigment absorbs light for photosynthesis?"
+    ],
+    [
+      "CONVECTION",
+      2,
+      "What heat transfer mechanism involves bulk movement of a fluid?"
+    ],
+    [
+      "DENSITY",
+      2,
+      "What physical quantity equals mass divided by volume?"
+    ],
+    [
+      "DIFFUSION",
+      2,
+      "What process spreads particles from higher to lower concentration through random motion?"
+    ],
+    [
+      "ELECTRON",
+      2,
+      "What negatively charged subatomic particle surrounds an atomic nucleus?"
+    ],
+    [
+      "ENTROPY",
+      2,
+      "What thermodynamic quantity measures the dispersal of energy and relates to possible microscopic arrangements?"
+    ],
+    [
+      "EPIDERMIS",
+      2,
+      "What is the outermost layer of human skin?"
+    ],
+    [
+      "EUKARYOTE",
+      2,
+      "What term describes an organism whose cells contain a membrane-bound nucleus?"
+    ],
+    [
+      "FREQUENCY",
+      2,
+      "What wave property counts cycles per unit time?"
+    ],
+    [
+      "GENOTYPE",
+      2,
+      "What term describes an organism's genetic makeup?"
+    ],
+    [
+      "GOLGI",
+      2,
+      "What cellular apparatus modifies and packages proteins for transport?"
+    ],
+    [
+      "HAPLOID",
+      2,
+      "What term describes a cell containing one complete set of chromosomes?"
+    ],
+    [
+      "HOMEOSTASIS",
+      2,
+      "What process maintains relatively stable internal conditions in an organism?"
+    ],
+    [
+      "IGNEOUS",
+      2,
+      "What category of rock forms from cooled molten material?"
+    ],
+    [
+      "INSULIN",
+      2,
+      "What hormone produced by pancreatic beta cells helps lower blood glucose?"
+    ],
+    [
+      "JOULE",
+      2,
+      "What SI unit measures energy and work?"
+    ],
+    [
+      "KELVIN",
+      2,
+      "What SI base unit measures thermodynamic temperature?"
+    ],
+    [
+      "LARYNX",
+      2,
+      "What organ contains the vocal folds?"
+    ],
+    [
+      "LYSOSOME",
+      2,
+      "What membrane-bound organelle contains enzymes that digest cellular material?"
+    ],
+    [
+      "MEIOSIS",
+      2,
+      "What type of cell division produces haploid cells from a diploid cell?"
+    ],
+    [
+      "MITOSIS",
+      2,
+      "What process divides a cell's nucleus into two genetically similar nuclei?"
+    ],
+    [
+      "NEUTRON",
+      2,
+      "What electrically neutral particle is found in most atomic nuclei?"
+    ],
+    [
+      "NUCLEOTIDE",
+      2,
+      "What molecular building block contains a sugar, phosphate and nitrogenous base?"
+    ],
+    [
+      "OSMOSIS",
+      2,
+      "What process moves water across a selectively permeable membrane toward higher solute concentration?"
+    ],
+    [
+      "PERIHELION",
+      2,
+      "What point in a planet's orbit is closest to the Sun?"
+    ],
+    [
+      "PHENOTYPE",
+      2,
+      "What term describes observable traits resulting from genes and environment?"
+    ],
+    [
+      "PROTON",
+      2,
+      "What positively charged particle determines an element's atomic number?"
+    ],
+    [
+      "QUARK",
+      2,
+      "What elementary particle combines with others to form protons and neutrons?"
+    ],
+    [
+      "REFRACTION",
+      2,
+      "What bending of light occurs when it enters a medium at an angle and changes speed?"
+    ],
+    [
+      "RIBOSOME",
+      2,
+      "What cellular structure assembles proteins from amino acids?"
+    ],
+    [
+      "SUBLIMATION",
+      2,
+      "What phase change converts a solid directly into a gas?"
+    ],
+    [
+      "SYNAPSE",
+      2,
+      "What junction allows one neuron to communicate with another cell?"
+    ],
+    [
+      "TELOMERE",
+      2,
+      "What protective DNA region occurs at the end of a linear chromosome?"
+    ],
+    [
+      "TRANSPIRATION",
+      2,
+      "What process releases water vapor from plant leaves?"
+    ],
+    [
+      "URACIL",
+      2,
+      "What RNA base replaces thymine?"
+    ],
+    [
+      "VISCOSITY",
+      2,
+      "What fluid property measures resistance to flow?"
+    ],
+    [
+      "WATT",
+      2,
+      "What SI unit of power equals one joule per second?"
+    ],
+    [
+      "XENOLITH",
+      2,
+      "What rock fragment becomes enclosed in a different rock as magma solidifies?"
+    ],
+    [
+      "ZYGOTE",
+      2,
+      "What single cell forms when two gametes fuse?"
+    ]
+  ]
+}
