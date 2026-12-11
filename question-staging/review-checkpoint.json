@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 400,
-    "medium": 400,
-    "hard": 200
+    "easy": 465,
+    "medium": 430,
+    "hard": 218
   },
   "reviewed": {
-    "easy": 400,
-    "medium": 400,
-    "hard": 200
+    "easy": 465,
+    "medium": 430,
+    "hard": 218
   },
-  "totalReviewed": 1000,
+  "totalReviewed": 1113,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -43,5 +43,16 @@
       "ZOOPLANKTON": "https://oceanservice.noaa.gov/facts/plankton.html"
     },
     "notes": "Checked the original 1,000 row by row for clarity, factual wording and age fit, prioritizing the audit findings. Compared new coverage answers with existing-bank wording so new prompts use different angles when sharing an answer. Validator checks exact normalized collisions, not all semantic matches. No Dev or production release."
+  },
+  "nextClues": {
+    "baseCommit": "42c853dc5534afc233f22864fa32e27f5fa4b043",
+    "reviewedInBatch002": 113,
+    "batch002Counts": [
+      65,
+      30,
+      18
+    ],
+    "complete": false,
+    "validationCommand": "node scripts/validate-staging.cjs"
   }
 }

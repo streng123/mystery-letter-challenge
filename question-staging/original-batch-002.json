@@ -4,12 +4,12 @@
     400,
     200
   ],
-  "status": "review_pending",
+  "status": "partial_reviewed",
   "rows": [
     [
       "ANKLE",
       0,
-      "What joint connects your foot to your lower leg?"
+      "What joint bends when you point your toes while keeping your knee still?"
     ],
     [
       "BACKPACK",
@@ -24,12 +24,12 @@
     [
       "BATHMAT",
       0,
-      "What small mat lies beside a tub to catch water from wet feet?"
+      "You step out of the tub onto a small rug that keeps the floor dry. What is the rug called?"
     ],
     [
       "BEACHBALL",
       0,
-      "What inflatable ball with colorful panels is often tossed around at the beach?"
+      "What light toy ball could you blow up for a game by the sea, then flatten to pack in your bag?"
     ],
     [
       "BOOTS",
@@ -54,12 +54,12 @@
     [
       "CLOVER",
       0,
-      "What plant commonly has three leaflets and is lucky when found with four?"
+      "Which plant usually has three little leaflets but sometimes grows a fourth that people look for as a lucky charm?"
     ],
     [
       "COTTONBALL",
       0,
-      "What little fluffy white ball made of cotton can be used to dab lotion?"
+      "What soft white puff from the bathroom cabinet could stand in for a tiny snowball in a craft project?"
     ],
     [
       "CUFF",
@@ -99,7 +99,7 @@
     [
       "JACKINABOX",
       0,
-      "What toy has a crank and a surprise figure that springs out of a box?"
+      "You turn a crank until a lid pops open and a toy clown jumps out. What is this toy called?"
     ],
     [
       "KICKBALL",
@@ -114,7 +114,7 @@
     [
       "MOUSETRAP",
       0,
-      "What device is designed to catch a mouse in a building?"
+      "In a cartoon, a mouse spots cheese on a wooden base with a spring and a metal bar. What device is the mouse looking at?"
     ],
     [
       "MUFFIN",
@@ -154,7 +154,7 @@
     [
       "SHOELACE",
       0,
-      "What cord passes through holes in a sneaker and is tied in a bow?"
+      "Your sneaker has a loose bow. What long cord do you pull to tie it again?"
     ],
     [
       "SNOWMAN",
@@ -174,7 +174,7 @@
     [
       "TOOTHBRUSH",
       0,
-      "What small brush do you use with toothpaste?"
+      "What bathroom tool has a little row of bristles small enough to reach your back teeth?"
     ],
     [
       "WATERINGCAN",
@@ -204,7 +204,7 @@
     [
       "XEROPHYTE",
       2,
-      "What term describes a plant adapted to survive in very dry conditions?"
+      "A pond lily is a hydrophyte. Which nine-letter term with the opposite moisture preference fits a desert succulent?"
     ],
     [
       "ZIRCON",
@@ -219,8 +219,358 @@
     [
       "QUASAR",
       2,
-      "What extremely luminous active galactic nucleus is powered by matter accreting onto a supermassive black hole?"
+      "Astronomers shortened the phrase “quasi-stellar radio source” to make which six-letter word?"
+    ],
+    [
+      "EMPTY",
+      0,
+      "You drink every drop from a cup. What word describes the cup now?"
+    ],
+    [
+      "SHORTER",
+      0,
+      "Ben stands beside his taller sister. What word ending in -er describes his height compared with hers?"
+    ],
+    [
+      "LOUDEST",
+      0,
+      "One child whispers, one talks, and one shouts. Which word ending in -est describes the shouting voice?"
+    ],
+    [
+      "OWN",
+      0,
+      "When you say “That is my very ___ hat,” what three-letter word tells us the hat belongs to you?"
+    ],
+    [
+      "US",
+      0,
+      "What two-letter word fits when two children call to their friend, “Come play with ___”?"
+    ],
+    [
+      "WE",
+      0,
+      "If Ana and I say “Ana and I made this,” what two-letter word could replace “Ana and I”?"
+    ],
+    [
+      "ME",
+      0,
+      "In the sentence “Please pass the ball to ___,” which two-letter word means the person who is speaking?"
+    ],
+    [
+      "OURS",
+      0,
+      "Two children made a kite together. What word fills in “This kite belongs to us. It is ___”?"
+    ],
+    [
+      "MYSELF",
+      0,
+      "If I tied my shoes with no help, what six-letter word finishes “I did it all by ___”?"
+    ],
+    [
+      "WON",
+      0,
+      "Yesterday we played a game and got the most points. Which word sounds like “one” and means we came first?"
+    ],
+    [
+      "X",
+      0,
+      "In a game of tic-tac-toe, one player makes O marks. What letter does the other player draw?"
+    ],
+    [
+      "YUCK",
+      0,
+      "Which four-letter word starts with Y and might you say when food tastes awful?"
+    ],
+    [
+      "ZIPPED",
+      0,
+      "I pulled the slider on my coat all the way up. What word beginning with Z tells what I did to my coat?"
+    ],
+    [
+      "FIRST",
+      0,
+      "You reach the finish line before every other runner. In what place did you finish?"
+    ],
+    [
+      "SECOND",
+      0,
+      "In a line for lunch, only one child is ahead of you. What place are you in?"
+    ],
+    [
+      "LAST",
+      0,
+      "All the children except Lia have already gone down the slide. Which turn does Lia have?"
+    ],
+    [
+      "TOGETHER",
+      0,
+      "If two children sing at the same time, what word finishes “They sang the song ___”?"
+    ],
+    [
+      "LEFT",
+      0,
+      "You put your right mitten on. Which hand still needs a mitten?"
+    ],
+    [
+      "SIX",
+      0,
+      "There are two red shoes, two blue shoes and two green shoes. How many shoes are there altogether?"
+    ],
+    [
+      "TWELVE",
+      0,
+      "What number is both the number of eggs in a dozen and the number at the top of an ordinary clock face?"
+    ],
+    [
+      "SEVEN",
+      0,
+      "A week starts on Sunday on your calendar. How many sleeps until the next Sunday?"
+    ],
+    [
+      "THIRD",
+      0,
+      "You take the bronze step on the winners' stand. What place did you finish in?"
+    ],
+    [
+      "THICK",
+      0,
+      "What word rhymes with “brick” and means the opposite of thin?"
+    ],
+    [
+      "STILL",
+      0,
+      "What five-letter word finishes “Stand ___ like a statue” when someone asks you to stop moving?"
+    ],
+    [
+      "TWICE",
+      0,
+      "If you take two turns at ringing a bell, what word beginning with T means you rang it two times?"
+    ],
+    [
+      "UNDO",
+      0,
+      "What four-letter word beginning with U means to reverse what you just did, like untying a knot you just tied?"
+    ],
+    [
+      "TRUE",
+      0,
+      "In a guessing game, T stands for a statement that is correct. What word does T stand for?"
+    ],
+    [
+      "FALSE",
+      0,
+      "A friend guesses that February always has thirty days. What F-word describes that guess?"
+    ],
+    [
+      "YOUNGEST",
+      0,
+      "Kim is five, Mo is six, and Lee is seven. What word ending in -est describes Kim's age in this group?"
+    ],
+    [
+      "BOOKEND",
+      1,
+      "What upright support keeps a row of books from falling sideways at the end of a shelf?"
+    ],
+    [
+      "CATALOG",
+      1,
+      "Which C-word names a library's searchable list of the books it owns?"
+    ],
+    [
+      "SPINE",
+      1,
+      "Which part of a closed book faces out from the shelf and often shows its title?"
+    ],
+    [
+      "DUE",
+      1,
+      "If a library slip says “Return by May 8,” what three-letter word describes the date May 8 on that slip?"
+    ],
+    [
+      "RENEW",
+      1,
+      "What five-letter verb beginning with R means to borrow the same library book for another loan period?"
+    ],
+    [
+      "DEDICATION",
+      1,
+      "Which short note near the front of a book tells whom the author is honoring with the book?"
+    ],
+    [
+      "APPENDIX",
+      1,
+      "A book's last chapter ends the story, but an extra section gives tables and maps. Which eight-letter word starting with A names that extra section?"
+    ],
+    [
+      "BIBLIOGRAPHY",
+      1,
+      "What list at the end of a report names the books and other sources its writer used?"
+    ],
+    [
+      "EDITION",
+      1,
+      "A publisher corrects mistakes and adds new chapters before printing a textbook again. Which E-word labels this new version?"
+    ],
+    [
+      "ISBN",
+      1,
+      "Which four initials identify the book number that distinguishes a paperback edition from the hardcover edition of the same title?"
+    ],
+    [
+      "VOLUME",
+      1,
+      "An encyclopedia comes in several separately bound books. What V-word describes each individual book in the set?"
+    ],
+    [
+      "BYLINE",
+      1,
+      "Which newspaper feature might say “By Rosa Lee” just below a headline?"
+    ],
+    [
+      "DEADLINE",
+      1,
+      "Which word describes the latest time a reporter can turn in a story for the next issue?"
+    ],
+    [
+      "PROOFREAD",
+      1,
+      "What verb means to look through a finished piece of writing specifically for typing, spelling and punctuation errors?"
+    ],
+    [
+      "BALLOT",
+      1,
+      "A student council election gives each pupil a sheet on which to mark one candidate. What is that voting sheet called?"
+    ],
+    [
+      "TALLY",
+      1,
+      "Which counting method lets an election helper group votes using four straight marks crossed by a fifth?"
+    ],
+    [
+      "TIE",
+      1,
+      "In a class vote, each of two choices gets eleven votes. What three-letter word describes the result?"
+    ],
+    [
+      "MAJORITY",
+      1,
+      "A motion needs more than half of all the votes to pass. Which M-word names that share?"
+    ],
+    [
+      "UNANIMOUS",
+      1,
+      "Which adjective describes a decision when every single person voting agrees?"
+    ],
+    [
+      "AGENDA",
+      1,
+      "The class meeting starts with a list of items to discuss in order. What is the name of that list?"
+    ],
+    [
+      "MINUTES",
+      1,
+      "What plural word names the written record of decisions made at a meeting?"
+    ],
+    [
+      "CHAIRPERSON",
+      1,
+      "Which eleven-letter word names the person who leads a committee meeting and calls on speakers?"
+    ],
+    [
+      "TREASURER",
+      1,
+      "Which officer of a school club keeps track of the money it receives and spends?"
+    ],
+    [
+      "SECRETARY",
+      1,
+      "Which club officer usually takes notes and keeps its official meeting records?"
+    ],
+    [
+      "VOLUNTEER",
+      1,
+      "Which word means someone who chooses to help at an event without being paid?"
+    ],
+    [
+      "QUORUM",
+      1,
+      "Which Q-word names the minimum number of members who must attend for a club to conduct official business?"
+    ],
+    [
+      "YARDSTICK",
+      1,
+      "Which measuring stick spans exactly three feet from one end to the other?"
+    ],
+    [
+      "ZONING",
+      1,
+      "What Z-word describes rules that say which parts of a town may have homes, shops or factories?"
+    ],
+    [
+      "CANTON",
+      2,
+      "On the United States flag, which heraldic term names the blue rectangular area containing the stars?"
+    ],
+    [
+      "VEXILLOLOGY",
+      2,
+      "What field studies flags, including the meanings of their colors and designs?"
+    ],
+    [
+      "FLY",
+      2,
+      "The hoist edge of a flag attaches to the pole. What three-letter word names the free end opposite it?"
+    ],
+    [
+      "SALTIRE",
+      2,
+      "Which heraldic term names a diagonal cross such as the white cross on the flag of Scotland?"
+    ],
+    [
+      "HEMIOLA",
+      2,
+      "Which musical term names the rhythmic effect of hearing three groups of two beats where two groups of three are expected?"
+    ],
+    [
+      "PEDALPOINT",
+      2,
+      "What two-word musical term beginning with P describes a note held in the bass while the harmonies above it change?"
+    ],
+    [
+      "AUGMENTATION",
+      2,
+      "A composer doubles every note value of a theme while preserving its pitches. What rhythmic transformation has been applied?"
+    ],
+    [
+      "DIMINUTION",
+      2,
+      "A musical answer keeps the pitches of a subject but halves all its note values. What rhythmic transformation is that?"
+    ],
+    [
+      "RETROGRADE",
+      2,
+      "A composer uses the pitches of a theme in precisely the opposite order. What is this treatment called?"
+    ],
+    [
+      "ANTIPHONAL",
+      2,
+      "Which adjective describes singing in which two groups answer each other from opposite sides of a space?"
+    ],
+    [
+      "CANTUSFIRMUS",
+      2,
+      "Which Latin phrase meaning “fixed song” denotes an existing melody used as a basis for a polyphonic composition?"
+    ],
+    [
+      "MELISMA",
+      2,
+      "What term describes singing several different pitches while sustaining one syllable of text?"
+    ],
+    [
+      "SYLLABIC",
+      2,
+      "Which adjective describes a musical setting that gives each syllable of a text just one note?"
     ]
   ],
-  "review_notes": "The 43 overflow rows from the original staging file, preserved without edits. Not part of the completed first batch."
+  "review_notes": "Reviewed all 43 overflow candidates for age, factual wording, ambiguity, answer form and overlap. Replaced the overlapping dry-plant and quasar definition prompts. Additional rows are original."
 }
