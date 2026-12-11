@@ -570,6 +570,751 @@
       "SYLLABIC",
       2,
       "Which adjective describes a musical setting that gives each syllable of a text just one note?"
+    ],
+    [
+      "WARP",
+      2,
+      "On a loom, which threads are held under tension while the shuttle carries the crossing threads back and forth?"
+    ],
+    [
+      "WHORL",
+      2,
+      "On a fingerprint chart, which pattern has ridges circling a center, unlike an arch or a loop?"
+    ],
+    [
+      "JACQUARD",
+      2,
+      "Which inventor's surname names a loom mechanism that used punched cards to control woven patterns?"
+    ],
+    [
+      "JOIST",
+      2,
+      "Which horizontal framing member is one of a parallel set that supports a building's floor?"
+    ],
+    [
+      "KARST",
+      2,
+      "Sinkholes and caves form as water dissolves limestone. What landscape type is characterized by such features?"
+    ],
+    [
+      "KANA",
+      2,
+      "Which Japanese term collectively names the hiragana and katakana writing systems?"
+    ],
+    [
+      "KATABATIC",
+      2,
+      "Which adjective describes a downslope wind driven by cold, dense air sinking under gravity?"
+    ],
+    [
+      "KNAPPING",
+      2,
+      "What craft shapes flint by striking or pressing off flakes, as in making a prehistoric scraper?"
+    ],
+    [
+      "UNCONFORMITY",
+      2,
+      "A geologist finds young sediment resting on tilted, eroded older beds. What general term names this gap in the rock record?"
+    ],
+    [
+      "UPWELLING",
+      2,
+      "Winds move surface seawater away from a coast and cold, nutrient-rich water rises to replace it. What ocean process is this?"
+    ],
+    [
+      "UNVOICED",
+      2,
+      "Place your fingers on your throat and switch from the z sound to s. Which U-word describes the s sound because the vocal folds do not vibrate?"
+    ],
+    [
+      "UPBEAT",
+      2,
+      "Which conducting gesture rises just before the downbeat and lends its name to a preparatory beat?"
+    ],
+    [
+      "YEOMAN",
+      2,
+      "In historical English usage, what Y-word could describe a freeholder who farmed his own land?"
+    ],
+    [
+      "XEROGRAPHY",
+      2,
+      "Which dry copying process uses an electrostatic image to attract toner onto selected areas?"
+    ],
+    [
+      "XANTHOPHYLL",
+      2,
+      "Which yellow plant pigment belongs to the oxygen-containing carotenoids and can become more visible in autumn leaves?"
+    ],
+    [
+      "QUIRE",
+      2,
+      "In bookbinding, which Q-word names a group of folded sheets nested together for sewing into a book?"
+    ],
+    [
+      "QUOIN",
+      2,
+      "What Q-word do architects use for a dressed stone that emphasizes the outer corner of a building?"
+    ],
+    [
+      "ZEPHYR",
+      2,
+      "Which English word, derived from the Greek name for the west wind, now describes a gentle breeze?"
+    ],
+    [
+      "WELT",
+      2,
+      "On a traditionally made shoe, what W-word names the strip stitched around the edge to join the upper to the sole?"
+    ],
+    [
+      "JAMBALAYA",
+      2,
+      "Which Louisiana rice dish cooks its grains together with a seasoned mixture that can include sausage, chicken or shrimp?"
+    ],
+    [
+      "BARYCENTER",
+      2,
+      "A planet and its moon both orbit one point representing their shared center of mass. What do astronomers call that point?"
+    ],
+    [
+      "BLUESHIFT",
+      2,
+      "A laboratory spectral line appears at a shorter wavelength in light from an approaching star. What shift has taken place?"
+    ],
+    [
+      "BOLOMETER",
+      2,
+      "Which radiation detector measures incoming energy by sensing how much a tiny absorber warms?"
+    ],
+    [
+      "FLUX",
+      2,
+      "What word follows “magnetic” for the field passing through a surface, measured in webers?"
+    ],
+    [
+      "GALVANOMETER",
+      2,
+      "In a traditional analog instrument, a coil turns a needle to register a tiny current. Which sensitive detector is this?"
+    ],
+    [
+      "GEOSTATIONARY",
+      2,
+      "Which adjective describes a satellite whose circular equatorial orbit keeps it over the same spot on Earth?"
+    ],
+    [
+      "JANSKY",
+      2,
+      "What unit of spectral flux density used in radio astronomy is abbreviated Jy?"
+    ],
+    [
+      "KEPLER",
+      2,
+      "A line from a planet to the Sun sweeps out equal areas in equal times. Whose surname labels that law?"
+    ],
+    [
+      "KINEMATICS",
+      2,
+      "Which branch of mechanics describes how position and velocity change without asking which forces cause the motion?"
+    ],
+    [
+      "LIBRATION",
+      2,
+      "Which apparent rocking motion lets an Earth observer see a little beyond the usual edge of the Moon over time?"
+    ],
+    [
+      "NEUTRINO",
+      2,
+      "Which nearly massless, electrically neutral lepton can travel from the Sun's core to Earth with little chance of interacting?"
+    ],
+    [
+      "NODE",
+      2,
+      "What name is given to a point on a standing wave that stays at rest while neighboring points oscillate?"
+    ],
+    [
+      "NOVA",
+      2,
+      "Which temporary stellar outburst can occur when hydrogen collected on a white dwarf undergoes runaway fusion at its surface?"
+    ],
+    [
+      "OBLIQUITY",
+      2,
+      "What orbital term names the tilt between a planet's spin axis and the direction perpendicular to its orbital plane?"
+    ],
+    [
+      "PARALLAX",
+      2,
+      "A nearby star shifts slightly against more distant stars in observations taken six months apart. What apparent shift do astronomers measure?"
+    ],
+    [
+      "PRECESSION",
+      2,
+      "A spinning top's tilted axis slowly traces a cone. What name does this motion of the axis have?"
+    ],
+    [
+      "RADIANT",
+      2,
+      "During a meteor shower, what point in the sky do the meteor trails seem to come from when traced backward?"
+    ],
+    [
+      "VORTEX",
+      2,
+      "In a fluid, what is a region of circulation around a central axis, such as the core of a whirlpool, called?"
+    ],
+    [
+      "WEBER",
+      2,
+      "Which SI unit for magnetic flux has the symbol Wb?"
+    ],
+    [
+      "YOUNG",
+      2,
+      "Which scientist's surname identifies both the double-slit experiment and an elastic modulus for stretching a solid?"
+    ],
+    [
+      "ZEEMAN",
+      2,
+      "Whose surname identifies the splitting of spectral lines when atoms are placed in a magnetic field?"
+    ],
+    [
+      "AUNT",
+      0,
+      "Your mom has a sister. What family word can you use for that sister?"
+    ],
+    [
+      "BABYSITTER",
+      0,
+      "Your parents hire someone to look after you while they go out for dinner. What is that person's job?"
+    ],
+    [
+      "CLASSMATE",
+      0,
+      "What do you call another child who is in the same class as you?"
+    ],
+    [
+      "COUSIN",
+      0,
+      "Your aunt has a child. How is that child related to you?"
+    ],
+    [
+      "DIMPLE",
+      0,
+      "When your brother smiles, a tiny hollow appears in his cheek. What is that little hollow called?"
+    ],
+    [
+      "EARLOBE",
+      0,
+      "What soft part at the bottom of your ear might hold an earring?"
+    ],
+    [
+      "EARRING",
+      0,
+      "What little piece of jewelry might hang from your earlobe?"
+    ],
+    [
+      "EQUAL",
+      0,
+      "One pile has five buttons and another pile also has five. What word says their numbers match?"
+    ],
+    [
+      "FIELDTRIP",
+      0,
+      "What do you call a trip your class takes away from school to learn, perhaps at a farm?"
+    ],
+    [
+      "GRANDPARENTS",
+      0,
+      "What one word means your grandma and grandpa together?"
+    ],
+    [
+      "GRANDDAUGHTER",
+      0,
+      "A girl named Lily has a grandpa named Gus. What family word can Gus use for Lily?"
+    ],
+    [
+      "GRANDSON",
+      0,
+      "A boy named Max visits his grandma. What family word means Max is her child's son?"
+    ],
+    [
+      "HALF",
+      0,
+      "You fold a square into two matching rectangles. What fraction of the square is one rectangle?"
+    ],
+    [
+      "INSOLE",
+      0,
+      "What soft part inside a sneaker sits right under the bottom of your foot?"
+    ],
+    [
+      "INVITATION",
+      0,
+      "What card tells friends when and where to come to your party?"
+    ],
+    [
+      "ITCHY",
+      0,
+      "What word describes a wool sweater that makes you want to scratch your arms?"
+    ],
+    [
+      "INDEXFINGER",
+      0,
+      "Which finger, right next to your thumb, do you often use to point to a word?"
+    ],
+    [
+      "JESTER",
+      0,
+      "What funny character at a king's court might wear a floppy hat with bells for a class play?"
+    ],
+    [
+      "JINGLE",
+      0,
+      "What sound might a row of tiny bells make on a dancer's shoes?"
+    ],
+    [
+      "JOURNAL",
+      0,
+      "In what kind of notebook could you write a little about each day and date every page?"
+    ],
+    [
+      "JUNE",
+      0,
+      "Which month comes right after May on your classroom calendar?"
+    ],
+    [
+      "KINDERGARTEN",
+      0,
+      "What school year often comes between preschool and first grade in the United States?"
+    ],
+    [
+      "KILT",
+      0,
+      "What skirt often made of plaid cloth is part of traditional Scottish dress?"
+    ],
+    [
+      "LABEL",
+      0,
+      "What small tag with your name on it helps show which lunch bag is yours?"
+    ],
+    [
+      "LINING",
+      0,
+      "What smooth layer sewn inside a coat hides the rough seams?"
+    ],
+    [
+      "LOCKER",
+      0,
+      "What little school cupboard has its own door and may need a code to open?"
+    ],
+    [
+      "NAME",
+      0,
+      "When your teacher says “What should I call you?” what do you tell her?"
+    ],
+    [
+      "NEWBORN",
+      0,
+      "What word describes a baby who was born just a few days ago?"
+    ],
+    [
+      "NEPHEW",
+      0,
+      "If your sister has a baby boy, what family word can you use for her son?"
+    ],
+    [
+      "NIECE",
+      0,
+      "What do you call your brother's daughter when you tell a friend how you are related?"
+    ],
+    [
+      "OCTOBER",
+      0,
+      "In which month does a class calendar show Halloween on the 31st?"
+    ],
+    [
+      "ODD",
+      0,
+      "Seven beads make three pairs with one bead left over. What word describes a number that pairs up this way?"
+    ],
+    [
+      "ONCE",
+      0,
+      "If the bell rings exactly one time, how many times has it rung?"
+    ],
+    [
+      "OUTLINE",
+      0,
+      "What line do you make around the outside of your hand when you trace it on paper?"
+    ],
+    [
+      "PARENT",
+      0,
+      "What family word can mean either someone's mother or someone's father?"
+    ],
+    [
+      "PATTERN",
+      0,
+      "Red bead, blue bead, red bead, blue bead. What do you call this repeating order?"
+    ],
+    [
+      "QUESTIONMARK",
+      0,
+      "What curved mark with a dot underneath belongs at the end of “Where is my pencil”?"
+    ],
+    [
+      "QUEUE",
+      0,
+      "What word that sounds like the letter Q means a line of people waiting their turn?"
+    ],
+    [
+      "RAINDROP",
+      0,
+      "One little bead of water falls from a cloud onto your raincoat. What just landed on you?"
+    ],
+    [
+      "RECESS",
+      0,
+      "What school break between lessons gives children time to play?"
+    ],
+    [
+      "REPORTCARD",
+      0,
+      "What paper or online note tells a family how a child is doing in school subjects?"
+    ],
+    [
+      "SANDAL",
+      0,
+      "What open shoe often has straps that let your toes peek through?"
+    ],
+    [
+      "SIBLING",
+      0,
+      "What single family word can mean either your brother or your sister?"
+    ],
+    [
+      "SLEEVE",
+      0,
+      "What part of a shirt is shaped like a tube for your arm?"
+    ],
+    [
+      "SNEAKER",
+      0,
+      "What kind of shoe with a rubber sole might you lace up for gym class?"
+    ],
+    [
+      "TWIN",
+      0,
+      "If two babies share the same mother and are born in the same birth, what is each one called?"
+    ],
+    [
+      "UNDERSHIRT",
+      0,
+      "What shirt is made to go next to your skin beneath another shirt?"
+    ],
+    [
+      "UNTIE",
+      0,
+      "What do you do to your shoelace when you undo its bow before taking off the shoe?"
+    ],
+    [
+      "UNPACK",
+      0,
+      "You arrive at school and take everything out of your bag. What did you just do to the bag?"
+    ],
+    [
+      "UPPERCASE",
+      0,
+      "A teacher asks you to write A instead of a. What kind of letter does she want?"
+    ],
+    [
+      "VELVET",
+      0,
+      "What fabric with a soft, short pile gives its name to the dessert called red ___ cake?"
+    ],
+    [
+      "VALENTINE",
+      0,
+      "What card with a heart might a friend give you on February 14?"
+    ],
+    [
+      "WAISTBAND",
+      0,
+      "What strip around the top of pants hugs your middle and sometimes stretches?"
+    ],
+    [
+      "YOURS",
+      0,
+      "You point to a friend's hat and say, “This one belongs to you. It's ___.” What word fits?"
+    ],
+    [
+      "YEAR",
+      0,
+      "Your class calendar has twelve months. What length of time do all twelve months make together?"
+    ],
+    [
+      "YIPPEE",
+      0,
+      "What happy shout rhymes with “hippie” and might greet the start of vacation?"
+    ],
+    [
+      "ZEBRACROSSING",
+      0,
+      "In Britain, what striped place to walk across a road gets its name from a black-and-white animal?"
+    ],
+    [
+      "XIAN",
+      1,
+      "Which city in China would you visit to see the Terracotta Army near the tomb of the first emperor?"
+    ],
+    [
+      "YELLOWSTONE",
+      1,
+      "Which US national park, largely in Wyoming, has a geyser nicknamed Old Faithful?"
+    ],
+    [
+      "YUCATAN",
+      1,
+      "What peninsula in southeastern Mexico gives its name to the channel between Mexico and Cuba?"
+    ],
+    [
+      "ZAMBIA",
+      1,
+      "Which African country on the northern side of Victoria Falls begins with the first three letters of the river that flows over the falls?"
+    ],
+    [
+      "JAMAICA",
+      1,
+      "Which Caribbean island country has Kingston as its capital and is the birthplace of reggae?"
+    ],
+    [
+      "JAPAN",
+      1,
+      "Hokkaido, Honshu, Shikoku and Kyushu are the four main islands of which country?"
+    ],
+    [
+      "JAVA",
+      1,
+      "On which Indonesian island are both Jakarta and the huge Borobudur temple?"
+    ],
+    [
+      "JORDAN",
+      1,
+      "Which country is home to the ancient city of Petra, famous for buildings carved into rock?"
+    ],
+    [
+      "JERUSALEM",
+      1,
+      "In which city could visitors see both the Western Wall and the gold-covered Dome of the Rock?"
+    ],
+    [
+      "KENYA",
+      1,
+      "Nairobi and the Maasai Mara reserve are in which African country?"
+    ],
+    [
+      "KILIMANJARO",
+      1,
+      "Which mountain in Tanzania rises higher above sea level than any other mountain in Africa?"
+    ],
+    [
+      "KATHMANDU",
+      1,
+      "Which capital city in Nepal is a common starting point for travelers headed toward the Himalayas?"
+    ],
+    [
+      "QATAR",
+      1,
+      "Which country has Doha as its capital and occupies a peninsula jutting from eastern Arabia?"
+    ],
+    [
+      "QUEBEC",
+      1,
+      "Which Canadian province includes the city of Montréal and has French as its official language?"
+    ],
+    [
+      "QUITO",
+      1,
+      "What capital city high in the Andes of Ecuador lies very close to the equator?"
+    ],
+    [
+      "URUGUAY",
+      1,
+      "Which South American country sits between Brazil and Argentina and has Montevideo as its capital?"
+    ],
+    [
+      "UKRAINE",
+      1,
+      "Which European country has Kyiv as its capital and Odesa as a port on the Black Sea?"
+    ],
+    [
+      "UTAH",
+      1,
+      "Which US state is named on maps containing both Great Salt Lake and Arches National Park?"
+    ],
+    [
+      "WALES",
+      1,
+      "A trip from Cardiff to Swansea takes you between two cities in which part of the United Kingdom?"
+    ],
+    [
+      "VIENNA",
+      1,
+      "In which Austrian city on the Danube could you explore Schönbrunn Palace and ride the giant wheel in the Prater?"
+    ],
+    [
+      "YUKON",
+      1,
+      "Which Canadian territory borders Alaska and shares its name with a river famous from the Klondike Gold Rush?"
+    ],
+    [
+      "XIII",
+      1,
+      "What Roman numeral would appear after Chapter XII in a book that numbers its chapters the Roman way?"
+    ],
+    [
+      "YEMEN",
+      1,
+      "Which country at the southern end of the Arabian Peninsula has the port of Aden?"
+    ],
+    [
+      "YODEL",
+      1,
+      "What singing technique jumps quickly between a lower voice and a very high voice, as in some Alpine songs?"
+    ],
+    [
+      "YONDER",
+      1,
+      "Which old-fashioned Y-word meaning \"over there\" completes the fairy-tale direction \"Look at the castle over ___\"?"
+    ],
+    [
+      "YELLOWISH",
+      1,
+      "Which word made by adding three letters to \"yellow\" describes a color that is somewhat yellow?"
+    ],
+    [
+      "YEARN",
+      1,
+      "What five-letter verb beginning with Y means to long for something, as a homesick sailor might long for home?"
+    ],
+    [
+      "YANKEE",
+      1,
+      "Which Y-word comes before \"Doodle\" in the title of the song about a rider who sticks a feather in his cap?"
+    ],
+    [
+      "YIDDISH",
+      1,
+      "Which language gives English the word \"bagel\" and has a name beginning with the sound at the start of \"yellow\"?"
+    ],
+    [
+      "ZITHER",
+      1,
+      "Which Z-named string instrument has strings stretched along a flat body that a player can lay on a table to pluck?"
+    ],
+    [
+      "ZESTY",
+      1,
+      "What adjective beginning with Z describes both a lively performance and a sauce with a pleasantly strong flavor?"
+    ],
+    [
+      "ZIPCODE",
+      1,
+      "What five-digit number after the state abbreviation helps the US Postal Service sort a letter?"
+    ],
+    [
+      "ZANY",
+      1,
+      "Which four-letter adjective beginning with Z could describe a comedy full of wildly silly mix-ups?"
+    ],
+    [
+      "ZINE",
+      1,
+      "What four-letter name, taken from the end of \"magazine,\" means a small publication people often make and distribute themselves?"
+    ],
+    [
+      "ZONES",
+      1,
+      "What word completes the map label \"time ___\" for regions where clocks follow the same standard time?"
+    ],
+    [
+      "JAZZ",
+      1,
+      "Which style of music grew in New Orleans and is known for players inventing parts of their solos as they play?"
+    ],
+    [
+      "JUGGLER",
+      1,
+      "Which circus artist might keep three colored clubs moving from hand to hand through the air?"
+    ],
+    [
+      "JERSEY",
+      1,
+      "Which word names both the shirt a team player wears and an island in the English Channel?"
+    ],
+    [
+      "JUNCTION",
+      1,
+      "Which J-word for a meeting place fits a road sign where two roads join?"
+    ],
+    [
+      "JUNIOR",
+      1,
+      "Which word is shortened to \"Jr.\" when added to the end of a child's name?"
+    ],
+    [
+      "KNACK",
+      1,
+      "Which silent-k word means a natural skill, as in \"Luca has a ___ for drawing faces\"?"
+    ],
+    [
+      "KEYBOARD",
+      1,
+      "What K-word names the set of black and white keys that a pianist plays?"
+    ],
+    [
+      "KNIGHTHOOD",
+      1,
+      "In a legend, what honor ending in \"-hood\" might a ruler grant when making a brave squire a knight?"
+    ],
+    [
+      "KOREAN",
+      1,
+      "What language would you be learning if you began by studying its alphabet, Hangul?"
+    ],
+    [
+      "KEEPSAKE",
+      1,
+      "Which K-word names a small thing someone saves to remember a special day, like a ticket from a first concert?"
+    ],
+    [
+      "QUINTET",
+      1,
+      "If a string quartet adds another violin player, what name describes the new five-person group?"
+    ],
+    [
+      "QUILLING",
+      1,
+      "What Q-named paper craft makes designs by rolling thin strips into coils and arranging them on a surface?"
+    ],
+    [
+      "QUICKSILVER",
+      1,
+      "What older compound name for mercury joins a word meaning \"fast\" to the name of a shiny precious metal?"
+    ],
+    [
+      "UNISON",
+      1,
+      "In what manner are choir members singing if everyone sings the same melody at the same pitch together?"
+    ],
+    [
+      "UNABRIDGED",
+      1,
+      "What U-word on an audiobook tells you that the story is read in full, with none of its text shortened?"
+    ],
+    [
+      "UNSCRAMBLE",
+      1,
+      "What does a word puzzle ask you to do when you turn the mixed-up letters RTA into the word ART?"
     ]
   ],
   "review_notes": "Reviewed all 43 overflow candidates for age, factual wording, ambiguity, answer form and overlap. Replaced the overlapping dry-plant and quasar definition prompts. Additional rows are original."
