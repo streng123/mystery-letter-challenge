@@ -1,0 +1,12 @@
+{
+  "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
+  "staged": { "easy": 147, "medium": 135, "hard": 67 },
+  "reviewed": { "easy": 0, "medium": 0, "hard": 0 },
+  "validation": {
+    "command": "node scripts/validate-staging.cjs",
+    "schemaErrors": 0,
+    "normalizedExactClueCollisions": 0,
+    "missingInitialsByDifficulty": ["XYZ", "", ""],
+    "semanticReview": "Pending"
+  }
+}
