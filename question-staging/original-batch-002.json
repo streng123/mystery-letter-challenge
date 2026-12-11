@@ -4,7 +4,7 @@
     400,
     200
   ],
-  "status": "partial_reviewed",
+  "status": "editorial_reviewed",
   "rows": [
     [
       "ANKLE",
@@ -4380,7 +4380,632 @@
       "UVULA",
       2,
       "What five-letter word names the small soft piece that hangs down at the back of the roof of the mouth?"
+    ],
+    [
+      "ADMISSION",
+      1,
+      "What nine-letter word names permission to enter a place, as when your museum ticket includes entry to one special exhibit?"
+    ],
+    [
+      "BELLOWS",
+      1,
+      "What seven-letter tool with folding sides can you squeeze to blow air onto the coals of a fire?"
+    ],
+    [
+      "CASHIER",
+      1,
+      "What seven-letter job title names the worker who checks the prices and takes your payment at a checkout?"
+    ],
+    [
+      "EGGBEATER",
+      1,
+      "What nine-letter kitchen tool uses rotating whisks to mix eggs or whip cream?"
+    ],
+    [
+      "FASTENER",
+      1,
+      "What eight-letter word means a device that holds things together, such as a bolt, clip, or clasp?"
+    ],
+    [
+      "GEARSHIFT",
+      1,
+      "What nine-letter control lets a driver select a different gear, such as moving from first to second?"
+    ],
+    [
+      "HEADLAMP",
+      1,
+      "What eight-letter light can you wear on a strap around your forehead so both hands stay free?"
+    ],
+    [
+      "INCLINE",
+      1,
+      "What seven-letter word names a slope, such as the rising section of a road or railway?"
+    ],
+    [
+      "AFLOAT",
+      1,
+      "Which six-letter word means a boat is still on the surface of the water rather than resting on the bottom?"
+    ],
+    [
+      "BRAKEPEDAL",
+      1,
+      "What two-word control does a driver press with a foot to slow a car down?"
+    ],
+    [
+      "CHORE",
+      1,
+      "What five-letter word means a regular task around the house, like taking out the recycling?"
+    ],
+    [
+      "DECODE",
+      1,
+      "What six-letter verb means to turn a secret coded message back into words you can read?"
+    ],
+    [
+      "EMBANKMENT",
+      1,
+      "What ten-letter word names a raised bank of earth built to carry a road or help stop water from flooding?"
+    ],
+    [
+      "FIREBREAK",
+      1,
+      "What nine-letter cleared strip slows a wildfire by leaving a gap with less grass, brush, or wood to burn?"
+    ],
+    [
+      "GENERATOR",
+      1,
+      "What nine-letter machine converts motion, such as the turning of a turbine, into electrical energy?"
+    ],
+    [
+      "HEADREST",
+      1,
+      "What eight-letter padded part at the top of a car seat helps support your head?"
+    ],
+    [
+      "INLET",
+      1,
+      "What five-letter word names a narrow arm of water reaching into the land from a lake or sea?"
+    ],
+    [
+      "ALCOVE",
+      1,
+      "What six-letter word names a small recess in a room that might hold a reading chair or a built-in shelf?"
+    ],
+    [
+      "CHESSBOARD",
+      1,
+      "What ten-letter object has sixty-four light and dark squares and is used for a game with kings and pawns?"
+    ],
+    [
+      "EMBLEM",
+      1,
+      "What six-letter word names a symbol that stands for a group, such as an eagle on a school's badge?"
+    ],
+    [
+      "FIXTURE",
+      1,
+      "What seven-letter word names an object fixed in place, such as a light attached to a ceiling?"
+    ],
+    [
+      "GEOGRAPHY",
+      1,
+      "What nine-letter subject studies Earth's places and features and how people live in relation to them?"
+    ],
+    [
+      "INVOICE",
+      1,
+      "What seven-letter document lists what a customer bought and the amount the customer is being asked to pay?"
+    ],
+    [
+      "ALLEY",
+      1,
+      "A delivery truck stops in a narrow lane behind a row of shops. What five-letter word names that lane?"
+    ],
+    [
+      "BRIM",
+      1,
+      "What four-letter word names the outer edge around the crown of a hat, as well as the top edge of a cup?"
+    ],
+    [
+      "CHUTE",
+      1,
+      "What five-letter word names a steep channel that lets bags or parcels slide from one level to another?"
+    ],
+    [
+      "DEPARTURE",
+      1,
+      "What nine-letter word is used on a station board to show the time a train leaves, rather than when it arrives?"
+    ],
+    [
+      "ENERGY",
+      1,
+      "What six-letter word names what a moving skateboard has because it can do work, such as pushing a ball when it bumps into it?"
+    ],
+    [
+      "GEOMETRY",
+      1,
+      "What eight-letter branch of math studies shapes, sizes, positions, and angles?"
+    ],
+    [
+      "IRRIGATION",
+      1,
+      "What ten-letter process brings water to crops through channels, pipes, or sprinklers?"
+    ],
+    [
+      "ALTERNATE",
+      1,
+      "What verb means to switch back and forth between two things, taking one turn with each in a repeating order?"
+    ],
+    [
+      "BUNKER",
+      1,
+      "In golf, what six-letter word names a hollow filled with sand that a player may have to hit a ball out of?"
+    ],
+    [
+      "CIDER",
+      1,
+      "What five-letter word names a drink made from pressed apples that can be served hot with cinnamon?"
+    ],
+    [
+      "DEPOSIT",
+      1,
+      "What seven-letter word names money you put into a bank account, rather than money you take out?"
+    ],
+    [
+      "ENGRAVE",
+      1,
+      "What seven-letter verb means to cut letters or a design into a hard surface, such as writing a name on a metal trophy?"
+    ],
+    [
+      "HIGHLANDS",
+      1,
+      "What nine-letter plural word names a region with higher land than the plains around it?"
+    ],
+    [
+      "ARENA",
+      1,
+      "What five-letter word names a central space for sports or shows with seats for an audience around it?"
+    ],
+    [
+      "CLAUSE",
+      1,
+      "What six-letter grammar term names a group of words with its own subject and verb?"
+    ],
+    [
+      "DESIGNER",
+      1,
+      "What eight-letter job title belongs to someone who plans how an object or room will look and work before it is built?"
+    ],
+    [
+      "EPISODE",
+      1,
+      "What seven-letter word means one part of a TV or podcast series that follows the same cast or story?"
+    ],
+    [
+      "FORECAST",
+      1,
+      "What eight-letter word names a prediction about the weather, rather than a report of conditions already measured?"
+    ],
+    [
+      "GOALPOST",
+      1,
+      "What eight-letter word names one of the upright supports that mark the sides of a soccer goal?"
+    ],
+    [
+      "HILLSIDE",
+      1,
+      "What eight-letter word names the sloping side of a hill, rather than the flat land below it?"
+    ],
+    [
+      "ASSEMBLY",
+      1,
+      "Which eight-letter word names a gathering of the whole school in the gym to hear an announcement?"
+    ],
+    [
+      "CLEARING",
+      1,
+      "What eight-letter word names an open space where the trees stop, even though it is surrounded by forest?"
+    ],
+    [
+      "DIGESTION",
+      1,
+      "What nine-letter process breaks food down into substances the body can take in and use?"
+    ],
+    [
+      "EQUIPMENT",
+      1,
+      "What nine-letter word names the tools and supplies you need to do a particular job, sport, or activity?"
+    ],
+    [
+      "FOREFINGER",
+      1,
+      "What ten-letter word names the finger next to the thumb that you usually point with?"
+    ],
+    [
+      "GONDOLA",
+      1,
+      "What seven-letter word can name a Venetian rowing boat or the enclosed cabin hanging from a ski lift?"
+    ],
+    [
+      "HITCH",
+      1,
+      "What five-letter fitting on the back of a vehicle gives you a place to attach a trailer?"
+    ],
+    [
+      "CLIMAX",
+      1,
+      "What six-letter story term names the most important turning point, when the main conflict reaches its peak?"
+    ],
+    [
+      "DISCOUNT",
+      1,
+      "What eight-letter word means an amount taken off the usual price of something in a store?"
+    ],
+    [
+      "ESCALATOR",
+      1,
+      "What nine-letter machine carries people up or down on moving stairs in a station or shopping center?"
+    ],
+    [
+      "FOULBALL",
+      1,
+      "In baseball, what two-word call describes a ball that lands and stays to the wrong side of a line marking fair territory before passing first or third base?"
+    ],
+    [
+      "GRAFT",
+      1,
+      "What five-letter verb means to join a twig from one fruit tree to another so their living tissues grow together?"
+    ],
+    [
+      "HOIST",
+      1,
+      "What five-letter verb means to raise something by hauling on a rope, such as lifting a flag to the top of a pole?"
+    ],
+    [
+      "COBBLESTONE",
+      1,
+      "What eleven-letter word names one rounded paving stone you might find in an old street?"
+    ],
+    [
+      "DIVIDEND",
+      1,
+      "In the problem 24 divided by 6, what eight-letter math word names the 24?"
+    ],
+    [
+      "EXCERPT",
+      1,
+      "What seven-letter word names a short passage taken from a longer book or speech?"
+    ],
+    [
+      "COLUMNS",
+      1,
+      "What seven-letter word names vertical groups of cells in a table, the opposite of horizontal rows?"
+    ],
+    [
+      "EXHALE",
+      1,
+      "What six-letter verb means to breathe air out of your lungs rather than drawing it in?"
+    ],
+    [
+      "HOOK",
+      1,
+      "What four-letter word can name a curved piece that catches things or a catchy line in a song?"
+    ],
+    [
+      "COMMITTEE",
+      1,
+      "What nine-letter word names a group chosen to make decisions or handle a job for a larger organization?"
+    ],
+    [
+      "EYESTALK",
+      1,
+      "What eight-letter name describes the little stem that holds an eye above the head of some snails and crabs?"
+    ],
+    [
+      "FRESHWATER",
+      1,
+      "What ten-letter word describes water with very little dissolved salt, like water in most rivers and lakes?"
+    ],
+    [
+      "GUTTERBALL",
+      1,
+      "In bowling, what two-word term describes a throw that rolls into the side channel and hits no pins?"
+    ],
+    [
+      "HORSEPOWER",
+      1,
+      "What ten-letter unit rates the power of an engine, not the number of animals pulling it?"
+    ],
+    [
+      "HYDRANT",
+      1,
+      "What seven-letter fixture on a street gives firefighters a place to connect a hose to the public water supply?"
+    ],
+    [
+      "COURIER",
+      1,
+      "What seven-letter word names a person paid to carry messages or packages directly to their destination?"
+    ],
+    [
+      "DRAWBRIDGE",
+      1,
+      "What ten-letter bridge moves out of the way so boats can pass through the water below it?"
+    ],
+    [
+      "CUBBYHOLE",
+      1,
+      "What nine-letter word names one of the small open spaces in a classroom where someone can put their backpack?"
+    ],
+    [
+      "CURRENCY",
+      1,
+      "What eight-letter word names the money a country uses, such as pesos or euros?"
+    ],
+    [
+      "LIFELINE",
+      1,
+      "What eight-letter word names a rope thrown to someone in the water, and can also mean something that saves a person in need?"
+    ],
+    [
+      "MASCOT",
+      1,
+      "What six-letter word names the character or animal that represents a school or team and appears at games?"
+    ],
+    [
+      "MEMENTO",
+      1,
+      "What seven-letter word names a small item kept to remind you of a person, place, or event?"
+    ],
+    [
+      "MONORAIL",
+      1,
+      "What eight-letter kind of railway uses one raised track or beam instead of a pair of rails?"
+    ],
+    [
+      "NOMINEE",
+      1,
+      "What seven-letter word names a person put forward as a candidate for an award or a job?"
+    ],
+    [
+      "NOTATION",
+      1,
+      "What eight-letter word means a system of written symbols, such as the signs musicians use to record their notes?"
+    ],
+    [
+      "OFFSHORE",
+      1,
+      "What eight-letter word describes something out at sea away from the shore, such as a wind farm in shallow ocean water?"
+    ],
+    [
+      "ONLOOKER",
+      1,
+      "What eight-letter word means someone who watches what is happening without joining in?"
+    ],
+    [
+      "PAVILION",
+      1,
+      "What eight-letter word names a roofed structure in a park that often has open sides and shelters picnic tables?"
+    ],
+    [
+      "PENPAL",
+      1,
+      "What six-letter name is given to a friend you mainly get to know by exchanging letters?"
+    ],
+    [
+      "RECITAL",
+      1,
+      "What seven-letter word names a small concert where students perform pieces they have practiced for an audience?"
+    ],
+    [
+      "REHEARSE",
+      1,
+      "What eight-letter verb means to practice a play or performance before doing it in front of an audience?"
+    ],
+    [
+      "SCOPE",
+      1,
+      "What five-letter word describes how much a project includes, such as whether a school survey covers one class or the whole school?"
+    ],
+    [
+      "SPATULA",
+      1,
+      "What seven-letter tool has a flat blade that slides under a pancake so you can turn it over?"
+    ],
+    [
+      "STANDBY",
+      1,
+      "What seven-letter word describes a system kept ready in case it is needed, for example a spare generator that waits until power goes out?"
+    ],
+    [
+      "TERMITE",
+      1,
+      "What seven-letter insect lives in colonies and can eat the wood in a building?"
+    ],
+    [
+      "TILEWORK",
+      1,
+      "What eight-letter word describes a wall or floor decoration made by arranging many small flat pieces in a pattern?"
+    ],
+    [
+      "VOTE",
+      1,
+      "What four-letter word means the choice you record to help decide an election or a group decision?"
+    ],
+    [
+      "WATERLINE",
+      1,
+      "What nine-letter term names the line along a boat's hull where the surface of the water touches it?"
+    ],
+    [
+      "WEIR",
+      2,
+      "What four-letter word names a low barrier across a stream that raises its water level and lets water spill over the top?"
+    ],
+    [
+      "ABSORPTION",
+      2,
+      "What process describes a black surface taking in light energy rather than reflecting it?"
+    ],
+    [
+      "BIOLUMINESCENCE",
+      2,
+      "What fifteen-letter term names light produced by a living organism, such as the glow of some deep-sea animals?"
+    ],
+    [
+      "CANDELA",
+      2,
+      "What seven-letter SI unit measures luminous intensity in a specified direction?"
+    ],
+    [
+      "DEPOSITION",
+      2,
+      "What ten-letter phase change occurs when a gas becomes solid directly, as water vapor can when it forms frost?"
+    ],
+    [
+      "EVAPOTRANSPIRATION",
+      2,
+      "What term combines water leaving land as vapor with water vapor released by plants?"
+    ],
+    [
+      "HIERARCHY",
+      2,
+      "What nine-letter word means an arrangement of levels ranked above and below one another?"
+    ],
+    [
+      "PHONEME",
+      2,
+      "What seven-letter linguistics term names the smallest sound unit that can distinguish one word from another?"
+    ],
+    [
+      "ACCLIMATION",
+      2,
+      "What eleven-letter word names a gradual adjustment to a new condition, such as getting used to the thinner air at a higher elevation?"
+    ],
+    [
+      "BOTTLENECK",
+      2,
+      "What ten-letter word means the part of a process that limits how fast everything else can move, like a single doorway at a crowded exit?"
+    ],
+    [
+      "CAPILLARITY",
+      2,
+      "What eleven-letter term describes the tendency for liquid to rise or fall in a very narrow tube due to interactions with the liquid and the tube walls?"
+    ],
+    [
+      "DERIVATIVE",
+      2,
+      "What ten-letter word names a function that gives the instantaneous rate of change of another function?"
+    ],
+    [
+      "ACTIVATIONENERGY",
+      2,
+      "What two-word term names the energy barrier that must be overcome before a chemical reaction can start?"
+    ],
+    [
+      "BRACKET",
+      2,
+      "Which seven-letter word names the support that holds a shelf from below or either of the paired square signs around some written text?"
+    ],
+    [
+      "CARTOGRAPHY",
+      2,
+      "Which eleven-letter field involves making and designing maps?"
+    ],
+    [
+      "DIATONIC",
+      2,
+      "What eight-letter adjective describes a scale like a major scale, where the seven notes follow a pattern of whole and half steps rather than using all twelve pitches?"
+    ],
+    [
+      "ADHESION",
+      2,
+      "What eight-letter force-related property explains why drops cling to clean glass rather than only sticking to one another?"
+    ],
+    [
+      "BRECCIA",
+      2,
+      "What seven-letter geologic term names rock made of sharp-edged fragments cemented together?"
+    ],
+    [
+      "CENTRIFUGE",
+      2,
+      "What ten-letter machine spins mixtures quickly so components with different densities separate at different rates?"
+    ],
+    [
+      "DILATION",
+      2,
+      "What eight-letter transformation makes a geometric figure bigger or smaller without changing its shape?"
+    ],
+    [
+      "ADSORPTION",
+      2,
+      "Some materials trap molecules on their surfaces without taking them into their interiors. What process describes that surface effect?"
+    ],
+    [
+      "CHAMFER",
+      2,
+      "What seven-letter term names a flat beveled edge made by cutting away a sharp corner?"
+    ],
+    [
+      "DIORAMA",
+      2,
+      "What seven-letter model shows a three-dimensional scene, often with a painted background?"
+    ],
+    [
+      "AERODYNAMICS",
+      2,
+      "Which branch of science studies how air flowing around a moving object affects it?"
+    ],
+    [
+      "CHITIN",
+      2,
+      "What six-letter substance helps form the hard outer covering of insects and the cell walls of fungi?"
+    ],
+    [
+      "DISCRETE",
+      2,
+      "What eight-letter adjective describes values such as the count of people in a room, which do not vary smoothly through fractional amounts?"
+    ],
+    [
+      "AGGREGATE",
+      2,
+      "What nine-letter construction term names the loose sand, gravel, and crushed rock mixed with cement and water to make concrete?"
+    ],
+    [
+      "CHROMATOGRAPHY",
+      2,
+      "Which laboratory technique separates a mixture because its parts move through or cling to a material at different rates?"
+    ],
+    [
+      "ALKALI",
+      2,
+      "What six-letter word names a base that dissolves in water, such as sodium hydroxide?"
+    ],
+    [
+      "CLADOGRAM",
+      2,
+      "What nine-letter branching diagram represents proposed evolutionary relationships based on shared traits?"
+    ],
+    [
+      "ALLOY",
+      2,
+      "What five-letter term names a metallic material made by combining a metal with one or more other elements?"
+    ],
+    [
+      "COHESION",
+      2,
+      "What eight-letter property describes attraction between molecules of the same substance, as when water gathers into droplets?"
+    ],
+    [
+      "ALLUVIUM",
+      2,
+      "What eight-letter geology word names loose sediment laid down by a stream or river?"
+    ],
+    [
+      "COINCIDENCE",
+      2,
+      "What eleven-letter word describes two events happening together by chance rather than because one caused the other?"
     ]
   ],
-  "review_notes": "Reviewed all 43 overflow candidates for age, factual wording, ambiguity, answer form and overlap. Replaced the overlapping dry-plant and quasar definition prompts. Additional rows are original."
+  "review_notes": "Completed 400 Easy, 400 Medium and 200 Hard in staging. Each initial has at least three answers per tier. Newly added rows were editorially screened; run the repository validator and integration tests again before release. Not deployed."
 }
