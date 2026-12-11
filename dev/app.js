@@ -11,3 +11,29 @@ function render(){ $('setup').hidden=true;$('history').hidden=true;document.body
 $('paper').insertAdjacentHTML('beforeend','<article class="sheet"><h2>Mystery Letter Challenge — Puzzle '+(i+1)+'</h2><p>Name: ____________________ Date: __________</p>'+(g.hint?'<p>Category: '+esc(g.cat)+'</p>':'')+'<div class="tiles">'+tiles(g)+'</div><p>Solve each clue. Put the first letter of its answer in the matching box.</p>'+g.clues.map((c,j)=>'<div class="clue">'+(j+1)+'. '+esc(c.text)+'<div class="line"></div></div>').join('')+'</article>');if(g.key||g.cutouts)$('paper').insertAdjacentHTML('beforeend','<article class="sheet"><h2>Puzzle '+(i+1)+' — Parent sheet</h2>'+(g.key?'<h3>'+esc(g.word)+'</h3>'+g.clues.map((c,j)=>'<p>'+(j+1)+'. '+c.answer+'</p>').join(''):'')+(g.cutouts?'<h3>Cut out and hide these letters</h3>'+[...norm(g.word)].map(l=>'<span class="cut">'+l+'</span>').join(''):'')+'</article>')});window.scrollTo(0,0)}
 function saved(){ $('saved').innerHTML='';history.forEach(batch=>{let b=document.createElement('button');b.textContent=batch[0].cat+' — '+batch.length+' puzzle(s)';b.onclick=()=>{games=batch;render()};$('saved').append(b)})}
 function setAudience(value){audience=value;document.body.classList.toggle('adult',value==='adult');storage=value==='adult'?'mysteryHistory-adult-dev':'mysteryHistory-dev';try{history=JSON.parse(localStorage.getItem(storage)||'[]');localStorage.setItem('mysteryAudience-dev',value)}catch{history=[]}$('category').innerHTML='';Object.keys(value==='adult'?adultCategories:kidsCategories).forEach(c=>$('category').add(new Option(c,c)));$('error').textContent='';saved()}$('audience').onchange=()=>setAudience($('audience').value);try{$('audience').value=localStorage.getItem('mysteryAudience-dev')==='adult'?'adult':'kids'}catch{}setAudience($('audience').value);$('mode').onchange=()=>{$('random').hidden=$('mode').value!=='random';$('custom').hidden=!$('random').hidden};$('generate').onclick=()=>{let cat=$('category').value,words;if($('mode').value==='custom'){cat='Mystery word';words=$('words').value.toUpperCase().split('\n').map(s=>s.trim()).filter(Boolean)}else{let used=new Set(history.flat().map(g=>g.word));let pool=shuffle((audience==='adult'?adultCategories:kidsCategories)[cat].split(' ').filter(w=>!used.has(w)&&norm(w).length<=14));words=pool.slice(0,+$('count').value);if(words.length<+$('count').value){$('error').textContent='Not enough unused words. Choose fewer puzzles or clear history.';return}}if(!words.length||words.some(w=>!/^[A-Z ]+$/.test(w)||norm(w).length>14||!norm(w).length)){$('error').textContent='Enter words or phrases using letters and spaces, up to 14 letters each.';return}let d=$('difficulty').selectedIndex;games=words.map(w=>({...make(w,cat,d),hint:$('hint').checked,key:$('key').checked,cutouts:$('cutouts').checked}));history.unshift(games);try{localStorage.setItem(storage,JSON.stringify(history))}catch{}saved();$('error').textContent='';$('words').value='';render()};$('new').onclick=()=>{$('setup').hidden=false;$('history').hidden=false;document.body.classList.remove('playing');$('actions').hidden=true;$('play').innerHTML='';$('paper').innerHTML=''};$('print').onclick=()=>window.print();$('clear').onclick=()=>{if(confirm('Clear saved games and word history?')){history=[];localStorage.removeItem(storage);saved()}};saved();
+
+/* Keep the active puzzle's letters inside the visual viewport on mobile keyboards. */
+const floating=document.createElement('div');floating.id='keyboardLetters';floating.hidden=true;document.body.append(floating);
+let activePuzzle=null;
+function syncKeyboardLetters(){
+ const vv=window.visualViewport;
+ const keyboard=vv&&window.innerHeight-vv.height>100&&document.body.classList.contains('playing');
+ const focused=document.activeElement;
+ const article=focused?.closest('#play article');
+ if(article)activePuzzle=article;
+ if(!keyboard||!activePuzzle?.isConnected){floating.hidden=true;return}
+ const source=activePuzzle.querySelector('.tiles');
+ if(!source){floating.hidden=true;return}
+ if(floating.innerHTML!==source.innerHTML)floating.innerHTML=source.innerHTML;
+ floating.hidden=false;
+ floating.style.top=vv.offsetTop+'px';
+ floating.style.left=vv.offsetLeft+'px';
+ floating.style.width=vv.width+'px';
+}
+document.addEventListener('focusin',syncKeyboardLetters);
+document.addEventListener('focusout',()=>requestAnimationFrame(syncKeyboardLetters));
+document.addEventListener('input',syncKeyboardLetters);
+window.visualViewport?.addEventListener('resize',syncKeyboardLetters);
+window.visualViewport?.addEventListener('scroll',syncKeyboardLetters);
+window.addEventListener('resize',syncKeyboardLetters);
+new MutationObserver(syncKeyboardLetters).observe($('play'),{subtree:true,childList:true});
