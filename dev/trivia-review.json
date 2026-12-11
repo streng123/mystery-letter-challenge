@@ -1,0 +1,16 @@
+{
+  "input": 14138,
+  "shortlisted": 1977,
+  "held": 12161,
+  "criteria": "Conservative lexical triage for standalone, stable, short-answer educational questions. Not factual validation or age certification.",
+  "byCategory": {
+    "animals": 136,
+    "geography": 153,
+    "science-technology": 227,
+    "general": 310,
+    "hobbies": 179,
+    "humanities": 167,
+    "history": 92,
+    "world": 713
+  }
+}
