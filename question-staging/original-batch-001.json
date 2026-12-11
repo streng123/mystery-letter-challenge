@@ -1250,6 +1250,506 @@
       "ZYGOTE",
       2,
       "What single cell forms when two gametes fuse?"
+    ],
+    [
+      "DOORBELL",
+      0,
+      "What button beside a front door makes a sound to tell someone a visitor is there?"
+    ],
+    [
+      "DOORMAT",
+      0,
+      "What sits outside a door for wiping dirt off your shoes?"
+    ],
+    [
+      "CHALKBOARD",
+      0,
+      "What classroom board can you write on with a stick of chalk?"
+    ],
+    [
+      "LUNCHBOX",
+      0,
+      "What container can you pack a sandwich in and carry to school?"
+    ],
+    [
+      "SCARECROW",
+      0,
+      "What straw figure might a farmer put in a field to frighten birds?"
+    ],
+    [
+      "CLOTHESPIN",
+      0,
+      "What small spring clip, also called a clothes peg, holds a shirt to a washing line?"
+    ],
+    [
+      "BIRDBATH",
+      0,
+      "What shallow bowl in a yard gives wild birds a place to splash and wash?"
+    ],
+    [
+      "HOURGLASS",
+      0,
+      "What timer has sand that falls from one glass bulb into another?"
+    ],
+    [
+      "BOOKMARK",
+      0,
+      "What thin strip do you tuck into a book to save your page?"
+    ],
+    [
+      "SNOWPLOW",
+      0,
+      "What truck or blade pushes snow off a road so cars can use it?"
+    ],
+    [
+      "SIDEWALK",
+      0,
+      "What paved path beside the road is meant for people walking?"
+    ],
+    [
+      "TEACUP",
+      0,
+      "What small cup with a handle is made for sipping tea?"
+    ],
+    [
+      "RAINBOOT",
+      0,
+      "What is the common name for a tall waterproof boot worn to splash through puddles?"
+    ],
+    [
+      "EARMUFFS",
+      0,
+      "What two soft pads on a band keep your ears warm without covering your head?"
+    ],
+    [
+      "CUPCAKE",
+      0,
+      "What little cake is usually baked in a paper cup and topped with frosting?"
+    ],
+    [
+      "SLEEPINGBAG",
+      0,
+      "What padded sack can you zip around yourself to sleep while camping?"
+    ],
+    [
+      "PENCILCASE",
+      0,
+      "What small pouch keeps your pencils and eraser together in your schoolbag?"
+    ],
+    [
+      "HAYSTACK",
+      0,
+      "What big pile of dried grass might you see on a farm?"
+    ],
+    [
+      "PANCAKE",
+      0,
+      "What round, flat breakfast food is made from batter in a pan and often topped with syrup?"
+    ],
+    [
+      "HULAHOOP",
+      0,
+      "What big plastic ring can you spin around your waist for fun?"
+    ],
+    [
+      "SANDCASTLE",
+      0,
+      "What make-believe fort can you build on a beach with a bucket of wet sand?"
+    ],
+    [
+      "HORSESHOE",
+      0,
+      "What curved metal piece is fitted to a horse's hoof?"
+    ],
+    [
+      "SLEIGH",
+      0,
+      "What kind of carriage slides on runners across snow instead of rolling on wheels?"
+    ],
+    [
+      "LIFEVEST",
+      0,
+      "What sleeveless safety jacket helps you float if you fall into the water?"
+    ],
+    [
+      "HOOD",
+      0,
+      "What part of a jacket can you pull over your head when it rains?"
+    ],
+    [
+      "JUMPROPE",
+      0,
+      "What do you swing under your feet and over your head while hopping in place?"
+    ],
+    [
+      "SPINNINGTOP",
+      0,
+      "What pointed toy can twirl on the floor after you twist and let go?"
+    ],
+    [
+      "BUTTERFLYNET",
+      0,
+      "What long-handled mesh basket is made for gently catching flying insects?"
+    ],
+    [
+      "POMPOM",
+      0,
+      "What fluffy ball of yarn is sometimes attached to the top of a winter hat?"
+    ],
+    [
+      "SEESAW",
+      0,
+      "What long playground board goes up at one end as the other end goes down?"
+    ],
+    [
+      "MAILBOX",
+      0,
+      "What kind of box at a home receives letters from the mail carrier?"
+    ],
+    [
+      "DUSTPAN",
+      0,
+      "What flat scoop holds the dirt you sweep up with a broom?"
+    ],
+    [
+      "PENTAGON",
+      1,
+      "What is the name of a polygon with five sides?"
+    ],
+    [
+      "QUOTIENT",
+      1,
+      "What is the result called when one number is divided by another?"
+    ],
+    [
+      "PERPENDICULAR",
+      1,
+      "What word describes two lines that intersect to form a right angle?"
+    ],
+    [
+      "OBTUSE",
+      1,
+      "What type of angle is bigger than 90 degrees but smaller than 180 degrees?"
+    ],
+    [
+      "BISECT",
+      1,
+      "What verb means to divide an angle or a line segment into two equal parts?"
+    ],
+    [
+      "PARALLELOGRAM",
+      1,
+      "What quadrilateral has two pairs of opposite sides that are parallel?"
+    ],
+    [
+      "EQUILATERAL",
+      1,
+      "What kind of triangle has three sides of exactly the same length?"
+    ],
+    [
+      "PERENNIAL",
+      1,
+      "What do gardeners call a plant that lives for more than two years?"
+    ],
+    [
+      "ESTUARY",
+      1,
+      "What coastal area is partly enclosed and contains a mixture of river water and seawater?"
+    ],
+    [
+      "HUMUS",
+      1,
+      "What dark material in soil forms as dead plants and other organic matter decompose?"
+    ],
+    [
+      "WINDWARD",
+      1,
+      "What word describes the side of an island that directly faces the oncoming wind?"
+    ],
+    [
+      "ANEMOMETER",
+      1,
+      "What instrument measures wind speed?"
+    ],
+    [
+      "GILL",
+      1,
+      "What organ takes dissolved oxygen from water in most fish?"
+    ],
+    [
+      "NOMAD",
+      1,
+      "What do you call a person who moves from place to place rather than living in one permanent home?"
+    ],
+    [
+      "MARIMBA",
+      1,
+      "What percussion instrument has wooden bars and resonator tubes and is played by striking the bars with mallets?"
+    ],
+    [
+      "ANAGRAM",
+      1,
+      "What do you call a word made by rearranging every letter of another word, as in LISTEN and SILENT?"
+    ],
+    [
+      "SUFFIX",
+      1,
+      "What do you call a group of letters added to the end of a word, like -less in fearless?"
+    ],
+    [
+      "HOMOPHONE",
+      1,
+      "What do you call a word that sounds like another word but has a different meaning, like pair and pear?"
+    ],
+    [
+      "METAPHOR",
+      1,
+      "What figure of speech calls one thing another without using like or as, such as saying the classroom was a zoo?"
+    ],
+    [
+      "PSEUDONYM",
+      1,
+      "What is a made-up name that someone uses instead of their real name, such as an author's pen name?"
+    ],
+    [
+      "ONOMATOPOEIA",
+      1,
+      "What term describes a word whose sound imitates the noise it means, as buzz imitates a bee?"
+    ],
+    [
+      "GLISSANDO",
+      1,
+      "What musical term means a glide from one pitch to another?"
+    ],
+    [
+      "CLEF",
+      1,
+      "What sign at the beginning of a musical staff tells you which pitches go on its lines?"
+    ],
+    [
+      "BARITONE",
+      1,
+      "What singing voice is usually between tenor and bass?"
+    ],
+    [
+      "ARPEGGIO",
+      1,
+      "What musical term means playing the notes of a chord one after another instead of all at once?"
+    ],
+    [
+      "DOWNBEAT",
+      1,
+      "What do musicians call the first beat of a measure?"
+    ],
+    [
+      "PREFACE",
+      1,
+      "What introductory section often lets an author explain why a book was written before the main text starts?"
+    ],
+    [
+      "ANTHOLOGY",
+      1,
+      "What do you call a book that collects selected poems or stories, often by several writers?"
+    ],
+    [
+      "DIACRITIC",
+      1,
+      "What is a sign added to a letter, such as the mark over the e in café, to show its pronunciation or distinguish it?"
+    ],
+    [
+      "ELLIPSIS",
+      1,
+      "What is the punctuation mark made of three dots that can show omitted words?"
+    ],
+    [
+      "ACRONYM",
+      1,
+      "What do we call an abbreviation formed from initial letters and pronounced as a word, like NASA?"
+    ],
+    [
+      "AFTERSHOCK",
+      1,
+      "What do we call an earthquake that follows a larger one in the same area?"
+    ],
+    [
+      "UPDRAFT",
+      1,
+      "What is a current of rising air called in a thunderstorm?"
+    ],
+    [
+      "ADVECTION",
+      2,
+      "What term means transport of heat or another property by the bulk movement of a fluid, such as wind carrying warmer air?"
+    ],
+    [
+      "THERMOCLINE",
+      2,
+      "What layer in a lake or ocean has temperature changing especially rapidly with depth?"
+    ],
+    [
+      "ALBEDO",
+      2,
+      "What property is the fraction of incoming light that a surface reflects?"
+    ],
+    [
+      "MOLALITY",
+      2,
+      "What concentration is expressed as moles of solute per kilogram of solvent?"
+    ],
+    [
+      "HYDROLYSIS",
+      2,
+      "What kind of chemical reaction breaks a bond through reaction with water?"
+    ],
+    [
+      "SPECTROGRAM",
+      2,
+      "What graph shows how the frequency content of a sound changes over time, often using color for strength?"
+    ],
+    [
+      "APOGEE",
+      2,
+      "What is the point at which a satellite in an Earth orbit is farthest from Earth?"
+    ],
+    [
+      "MASER",
+      2,
+      "What device amplifies microwaves by stimulated emission rather than amplifying visible light like a laser?"
+    ],
+    [
+      "JUXTAPOSITION",
+      2,
+      "What term describes placing contrasting characters or images side by side so that their differences stand out?"
+    ],
+    [
+      "VILLANELLE",
+      2,
+      "What kind of 19-line poem uses two repeating lines and consists of five tercets followed by a quatrain?"
+    ],
+    [
+      "SCANSION",
+      2,
+      "What is the process of marking a poem's stressed and unstressed syllables to analyze its meter?"
+    ],
+    [
+      "TROCHEE",
+      2,
+      "What two-syllable metrical foot begins with a stressed syllable and ends with an unstressed one?"
+    ],
+    [
+      "SYNCOPATION",
+      2,
+      "What is the use of accents on unexpected or normally weak beats called in music?"
+    ],
+    [
+      "OSTINATO",
+      2,
+      "What musical term means a short rhythmic or melodic pattern that repeats persistently under other parts?"
+    ],
+    [
+      "SUBDUCTION",
+      2,
+      "What process occurs when one tectonic plate descends beneath another and sinks into the mantle?"
+    ],
+    [
+      "KEEL",
+      2,
+      "What long structural member runs along the underside of a conventional ship's hull from front to back?"
+    ],
+    [
+      "FISHBOWL",
+      0,
+      "What clear, round container is often shown holding a pet goldfish in cartoons?"
+    ],
+    [
+      "SOAPDISH",
+      0,
+      "What small tray holds a bar of soap beside a sink?"
+    ],
+    [
+      "DOGHOUSE",
+      0,
+      "What small shelter in a yard is built for a dog?"
+    ],
+    [
+      "BUNKBED",
+      0,
+      "What kind of bed has one sleeping place directly above another?"
+    ],
+    [
+      "KAZOO",
+      0,
+      "What small toy instrument makes a buzzing sound when you hum into it?"
+    ],
+    [
+      "FLOUR",
+      0,
+      "What powder made by grinding wheat is used to make bread and cakes?"
+    ],
+    [
+      "SUBTITLE",
+      1,
+      "What do you call the words at the bottom of a movie that show what the people are saying?"
+    ],
+    [
+      "SEISMOMETER",
+      1,
+      "What instrument measures how the ground moves during an earthquake?"
+    ],
+    [
+      "STETHOSCOPE",
+      1,
+      "What instrument lets a doctor listen to a patient's heartbeat through a small chest piece and earpieces?"
+    ],
+    [
+      "LULLABY",
+      1,
+      "What kind of gentle song is meant to help a baby fall asleep?"
+    ],
+    [
+      "UPSTREAM",
+      1,
+      "What direction are you traveling if you move against a river's flow toward its source?"
+    ],
+    [
+      "IMPERMEABLE",
+      1,
+      "What word describes a material that water cannot pass through?"
+    ],
+    [
+      "CHRONOLOGY",
+      1,
+      "What do you call the arrangement of events in the order they happened?"
+    ],
+    [
+      "FORESHADOWING",
+      2,
+      "What storytelling technique gives an early hint of an event that will happen later?"
+    ],
+    [
+      "XINTERCEPT",
+      2,
+      "What is the point where a graph crosses the horizontal axis and its y-coordinate is zero called?"
+    ],
+    [
+      "YAW",
+      2,
+      "What aircraft rotation moves the nose left or right around the vertical axis?"
+    ],
+    [
+      "ZEST",
+      1,
+      "What do cooks call the thin, colored outer layer of citrus peel used to flavor food?"
+    ],
+    [
+      "YURT",
+      1,
+      "What round, portable dwelling traditionally used in Central Asia is built over a folding lattice frame?"
+    ],
+    [
+      "YOKE",
+      1,
+      "What wooden crosspiece joins two oxen so they can pull a load as a team?"
     ]
   ]
 }
