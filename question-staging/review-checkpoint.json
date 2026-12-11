@@ -3,14 +3,14 @@
   "staged": {
     "easy": 400,
     "medium": 400,
-    "hard": 76
+    "hard": 200
   },
   "reviewed": {
     "easy": 400,
     "medium": 400,
-    "hard": 76
+    "hard": 200
   },
-  "totalReviewed": 876,
+  "totalReviewed": 1000,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,

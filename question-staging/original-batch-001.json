@@ -4,7 +4,7 @@
     400,
     200
   ],
-  "status": "partially filled; all included rows reviewed",
+  "status": "reviewed",
   "rows": [
     [
       "AIRPLANE",
@@ -4385,6 +4385,626 @@
       "VOLLEYBALL",
       1,
       "Which team sport uses a bump, a set and a spike to send the ball across a high net?"
+    ],
+    [
+      "ABSCISSA",
+      2,
+      "In the ordered pair (7, 3), what formal name does a mathematician give the first coordinate?"
+    ],
+    [
+      "ORDINATE",
+      2,
+      "A graph marks the point (5, 9). Its abscissa is 5. What is the corresponding mathematical term for the 9?"
+    ],
+    [
+      "ASYMPTOTE",
+      2,
+      "The curve y = 1/x approaches the horizontal axis ever more closely as x increases. What is that axis called in relation to the curve?"
+    ],
+    [
+      "BISECTOR",
+      2,
+      "A ray starts at a vertex and divides a 74-degree angle into two equal parts. What word completes the ray’s name, “angle ___”?"
+    ],
+    [
+      "CENTROID",
+      2,
+      "What point would you mark at the crossing of a triangle's three medians?"
+    ],
+    [
+      "CHORD",
+      2,
+      "A ruler joins two points on the edge of a circle without passing through its center. What is the segment called?"
+    ],
+    [
+      "COEFFICIENT",
+      2,
+      "In the expression 7p, what mathematical role does the 7 play?"
+    ],
+    [
+      "CONGRUENT",
+      2,
+      "What adjective describes two triangles when one can be moved, turned or flipped to fit the other exactly?"
+    ],
+    [
+      "COPRIME",
+      2,
+      "What adjective describes 8 and 15 because their only common positive factor is 1?"
+    ],
+    [
+      "COTANGENT",
+      2,
+      "For an acute angle in a right triangle, which trigonometric function equals the adjacent leg divided by the opposite leg?"
+    ],
+    [
+      "DECAGON",
+      2,
+      "Ten dancers mark the vertices of a regular polygon. Each dancer holds a straight ribbon to each neighbor. Which shape do the ribbons outline?"
+    ],
+    [
+      "DIAGONAL",
+      2,
+      "Which segment of a square measures longer than a side and connects opposite corners?"
+    ],
+    [
+      "DODECAHEDRON",
+      2,
+      "Which regular solid could you fold from a net of twelve identical pentagons?"
+    ],
+    [
+      "DOMAIN",
+      2,
+      "In function notation, what name does the entire set of permitted input values have?"
+    ],
+    [
+      "EXPONENT",
+      2,
+      "In 3⁵, the raised 5 tells you to use five factors of 3. What is the mathematical name of the raised number?"
+    ],
+    [
+      "FACTORIAL",
+      2,
+      "Which operation written with an exclamation mark turns 5 into the product 5 × 4 × 3 × 2 × 1?"
+    ],
+    [
+      "HEPTAGON",
+      2,
+      "A regular polygon has seven lines of symmetry. What is the usual H-name for that shape?"
+    ],
+    [
+      "HISTOGRAM",
+      2,
+      "Which statistical plot uses adjoining bars to show counts of measurements grouped into intervals?"
+    ],
+    [
+      "HYPOTENUSE",
+      2,
+      "On a right triangle with side lengths 5, 12 and 13, what special name does the side of length 13 have?"
+    ],
+    [
+      "ICOSAHEDRON",
+      2,
+      "What regular solid has twenty equilateral triangular faces and is often used for a twenty-sided die?"
+    ],
+    [
+      "INEQUALITY",
+      2,
+      "What kind of mathematical statement is 3x < 12?"
+    ],
+    [
+      "INVERSE",
+      2,
+      "One function triples a number and another undoes that change by dividing by three. The second function is the first function’s what?"
+    ],
+    [
+      "LOGARITHM",
+      2,
+      "“To what power must I raise 2 to get 32?” Which nine-letter name describes the base-2 operation that answers this question?"
+    ],
+    [
+      "MATRIX",
+      2,
+      "What mathematical object with three rows and two columns could hold the six entries of a system of coefficients?"
+    ],
+    [
+      "MEDIAN",
+      2,
+      "A runner's five times in seconds are 12, 13, 14, 15 and 28. Which measure of center picks 14 by its position in the ordered list?"
+    ],
+    [
+      "MIDPOINT",
+      2,
+      "What do geometers call the point (4, 5) on the segment from (2, 3) to (6, 7)?"
+    ],
+    [
+      "MONOMIAL",
+      2,
+      "An algebra student sorts expressions by their number of terms. What is 7x squared called in that system?"
+    ],
+    [
+      "NONAGON",
+      2,
+      "What polygon has three more sides than a hexagon and one fewer than a decagon?"
+    ],
+    [
+      "OCTAHEDRON",
+      2,
+      "Which regular solid can you make by joining two congruent square pyramids base to base, if every exposed face is an equilateral triangle?"
+    ],
+    [
+      "ORDINAL",
+      2,
+      "First and twenty-third give positions in a race. What adjective describes numbers used this way?"
+    ],
+    [
+      "PERMUTATION",
+      2,
+      "Choosing three different runners for gold, silver and bronze gives what kind of arrangement in which order matters?"
+    ],
+    [
+      "QUADRANT",
+      2,
+      "What is each of the four regions between the horizontal and vertical coordinate axes called?"
+    ],
+    [
+      "QUADRATIC",
+      2,
+      "After you collect terms, the highest power of x in an equation is two. What adjective names that kind of polynomial equation?"
+    ],
+    [
+      "RADIAN",
+      2,
+      "An arc is exactly as long as the radius of its circle. The angle it spans at the center measures one what?"
+    ],
+    [
+      "RECIPROCAL",
+      2,
+      "What is three quarters in relation to four thirds, given that their product is 1?"
+    ],
+    [
+      "RHOMBUS",
+      2,
+      "A four-sided figure has four equal sides and angles of 60 and 120 degrees. Which kind of parallelogram is it?"
+    ],
+    [
+      "SECTOR",
+      2,
+      "What region of a circle has a boundary consisting of two radii and the arc between them?"
+    ],
+    [
+      "SECANT",
+      2,
+      "What name does an entire straight line have in relation to a circle when it cuts through the circle at two points?"
+    ],
+    [
+      "SLOPE",
+      2,
+      "A line rises six units as it travels three units right. Which property of the line equals two?"
+    ],
+    [
+      "SPHERE",
+      2,
+      "What surface consists of all points in three-dimensional space exactly five units from a fixed point?"
+    ],
+    [
+      "TANGENT",
+      2,
+      "If a line touches a circle at just one point, what is that line called?"
+    ],
+    [
+      "TESSELLATION",
+      2,
+      "What mathematical arrangement covers an entire plane with tiles meeting without gaps or overlaps?"
+    ],
+    [
+      "TETRAHEDRON",
+      2,
+      "Which solid has four triangular faces and just four vertices?"
+    ],
+    [
+      "TRANSVERSAL",
+      2,
+      "A third line cuts across two parallel lines at different points. What role does that third line play in geometry?"
+    ],
+    [
+      "TRINOMIAL",
+      2,
+      "After like terms have been combined, what name tells you that an algebraic expression has exactly three terms?"
+    ],
+    [
+      "VERTEX",
+      2,
+      "On the graph of y = x squared + 4, what special name does the turning point (0, 4) have?"
+    ],
+    [
+      "AMPLITUDE",
+      2,
+      "A vibrating ruler tip moves 2 cm on either side of its resting position. What wave measurement is the 2 cm?"
+    ],
+    [
+      "BUOYANCY",
+      2,
+      "What upward effect of a fluid helps a submerged cork rise when you release it?"
+    ],
+    [
+      "CAPACITOR",
+      2,
+      "Which two-plate circuit component stores separated electric charge across an insulating gap?"
+    ],
+    [
+      "CONDUCTION",
+      2,
+      "When one end of a metal rod is warmed, energy travels through the solid to the other end. Which mode of heat transfer is this?"
+    ],
+    [
+      "DECIBEL",
+      2,
+      "What logarithmic unit abbreviated dB can describe a sound level?"
+    ],
+    [
+      "DISPLACEMENT",
+      2,
+      "A walker ends up three meters east of where she started after a long winding walk. What quantity does “three meters east” describe?"
+    ],
+    [
+      "DRAG",
+      2,
+      "Which force from the air opposes a cyclist's motion through still air?"
+    ],
+    [
+      "EQUILIBRIUM",
+      2,
+      "When both the net force and net torque on a rigid object are zero, what mechanical condition is it in?"
+    ],
+    [
+      "FULCRUM",
+      2,
+      "Which part of a lever would you move if you shifted only the point about which it turns?"
+    ],
+    [
+      "HERTZ",
+      2,
+      "A tuning fork makes 440 full vibrations each second. In which unit is its frequency 440?"
+    ],
+    [
+      "IMPULSE",
+      2,
+      "What quantity equals a constant net force multiplied by the time it acts and measures the change in momentum?"
+    ],
+    [
+      "INTERFERENCE",
+      2,
+      "When two water waves overlap and produce a taller crest together, which wave phenomenon is constructive in that spot?"
+    ],
+    [
+      "LATENT",
+      2,
+      "What adjective describes the heat absorbed while pure ice melts at its melting point without changing temperature?"
+    ],
+    [
+      "LUMEN",
+      2,
+      "What unit, abbreviated lm on a lamp package, measures total luminous flux?"
+    ],
+    [
+      "NADIR",
+      2,
+      "What point on the celestial sphere lies directly opposite an observer's zenith?"
+    ],
+    [
+      "OHM",
+      2,
+      "If one volt drives one ampere through a resistor, which unit gives its resistance a value of one?"
+    ],
+    [
+      "PASCAL",
+      2,
+      "One newton of force spread evenly across one square meter creates a pressure of one of which SI unit?"
+    ],
+    [
+      "PERIOD",
+      2,
+      "A pendulum takes two seconds to complete one swing out and back. What physics term names the time taken for one full cycle?"
+    ],
+    [
+      "POWER",
+      2,
+      "Two motors lift the same load the same height. Which physical quantity is larger for the motor that finishes sooner, based on useful work per second?"
+    ],
+    [
+      "PRESSURE",
+      2,
+      "Two identical bricks rest separately on a floor. One rests on its smallest face. Which physical quantity is greater beneath that brick because its weight acts on a smaller area?"
+    ],
+    [
+      "RADIATION",
+      2,
+      "Which mode of heat transfer carries energy from the Sun across the vacuum of space?"
+    ],
+    [
+      "RESONANCE",
+      2,
+      "Small pushes timed to a swing's natural rhythm can build up large motions. Which physical effect does this demonstrate?"
+    ],
+    [
+      "SCALAR",
+      2,
+      "What kind of quantity is speed, since stating it requires a magnitude alone?"
+    ],
+    [
+      "ALLITERATION",
+      2,
+      "Which sound device links the opening consonants in “mice mend mittens”?"
+    ],
+    [
+      "ANAPHORA",
+      2,
+      "A speaker begins three successive sentences with “We remember.” What rhetorical device repeats words at the start of successive clauses?"
+    ],
+    [
+      "ANTAGONIST",
+      2,
+      "In a novel about a violinist saving a theater, which character role belongs to the rival who deliberately thwarts her plans?"
+    ],
+    [
+      "ASSONANCE",
+      2,
+      "Which poetic sound device repeats the long vowel sound in “deep green leaves”?"
+    ],
+    [
+      "CAESURA",
+      2,
+      "Which poetry term names a pronounced pause inside a line of verse, often marked in print by a dash?"
+    ],
+    [
+      "DICTION",
+      2,
+      "A poet chooses “stroll” over “trudge” for its gentler feel. Which term refers to the poet's choice of words?"
+    ],
+    [
+      "ELEGY",
+      2,
+      "A poet mourns a friend who has died in a serious, reflective poem. What is this kind of poem called?"
+    ],
+    [
+      "ENJAMBMENT",
+      2,
+      "A thought runs straight from one line of a poem into the next without a syntactic pause. What is this technique called?"
+    ],
+    [
+      "EPILOGUE",
+      2,
+      "After a novel's final chapter, a short section shows its characters ten years later. What name goes on that closing section?"
+    ],
+    [
+      "FLASHBACK",
+      2,
+      "In the middle of a present-day story, a chapter transports the reader to the hero's first day of school. What is this backward shift called?"
+    ],
+    [
+      "HYPERBOLE",
+      2,
+      "A hungry character claims, “I could eat a whole mountain of rice!” Which figure of speech deliberately exaggerates?"
+    ],
+    [
+      "IAMB",
+      2,
+      "Which two-syllable poetic foot has the stress pattern you hear in “again,” with the second syllable stronger?"
+    ],
+    [
+      "IDIOM",
+      2,
+      "“Spill the beans” means to reveal a secret. What term describes a set expression whose overall meaning differs from its literal words?"
+    ],
+    [
+      "LIMERICK",
+      2,
+      "Which comic five-line verse form typically rhymes AABBA and has shorter third and fourth lines?"
+    ],
+    [
+      "MONOLOGUE",
+      2,
+      "During a play, one character gives a long uninterrupted speech to a crowd. What is this kind of speech called?"
+    ],
+    [
+      "NOVELLA",
+      2,
+      "Which seven-letter literary form describes both Kafka’s The Metamorphosis and Steinbeck’s Of Mice and Men?"
+    ],
+    [
+      "ODE",
+      2,
+      "A poet writes a sustained lyric poem in praise of a beloved bridge. What traditional three-letter name fits the form?"
+    ],
+    [
+      "OXYMORON",
+      2,
+      "Which figure of speech puts seemingly contradictory words together, as in “deafening silence”?"
+    ],
+    [
+      "PARODY",
+      2,
+      "A comic writer imitates a detective author's distinctive style for humorous effect. What is the resulting imitation called?"
+    ],
+    [
+      "PERSONIFICATION",
+      2,
+      "Which device is at work when a poet writes that a lonely streetlamp begged the sun to stay?"
+    ],
+    [
+      "PROLOGUE",
+      2,
+      "Before Act One begins, an actor steps out to explain the feud that sets up the play. What opening section is this?"
+    ],
+    [
+      "QUATRAIN",
+      2,
+      "A poet divides a sixteen-line poem into four equal stanzas. What is each four-line stanza called?"
+    ],
+    [
+      "REFRAIN",
+      2,
+      "At the end of each stanza a singer returns to the exact line “Meet me where the willows bend.” What is the recurring line called?"
+    ],
+    [
+      "SOLILOQUY",
+      2,
+      "Alone onstage, a character speaks private thoughts aloud so the audience can hear them. Which dramatic device is this?"
+    ],
+    [
+      "SONNET",
+      2,
+      "Which fourteen-line poetic form includes both a Shakespearean variety and a Petrarchan variety?"
+    ],
+    [
+      "TRILOGY",
+      2,
+      "What word would a publisher use for three connected novels conceived as one series?"
+    ],
+    [
+      "VIGNETTE",
+      2,
+      "Which French-derived term describes a brief literary sketch that captures a moment or character in a few vivid details?"
+    ],
+    [
+      "CADENZA",
+      2,
+      "Which Italian term describes a soloist's showpiece passage in a concerto, often played with the orchestra silent?"
+    ],
+    [
+      "FERMATA",
+      2,
+      "Which musical marking looks like an arch over a dot and asks players to hold a note beyond its written length?"
+    ],
+    [
+      "LEGATO",
+      2,
+      "Which Italian instruction tells a flutist to join successive notes smoothly?"
+    ],
+    [
+      "PERSPECTIVE",
+      2,
+      "In a drawing, the parallel rails of a track appear to meet at a vanishing point. Which technique for showing depth uses that construction?"
+    ],
+    [
+      "PIZZICATO",
+      2,
+      "Which Italian instruction tells an orchestral violinist to put the bow aside and pluck the strings?"
+    ],
+    [
+      "RELIEF",
+      2,
+      "What kind of sculpture has figures that project outward while remaining attached to a flat background?"
+    ],
+    [
+      "STACCATO",
+      2,
+      "Which musical direction calls for short, detached notes and is often shown by dots above or below noteheads?"
+    ],
+    [
+      "TRIPTYCH",
+      2,
+      "An artist paints a single work on three panels designed to hang side by side. What is the complete work called?"
+    ],
+    [
+      "JAMB",
+      2,
+      "On a door frame, what four-letter term names either vertical side piece, one of which can carry the hinges?"
+    ],
+    [
+      "KEYSTONE",
+      2,
+      "Which wedge-shaped stone occupies the central top position in a traditional masonry arch?"
+    ],
+    [
+      "PILASTER",
+      2,
+      "Which architectural feature looks like a flattened column projecting only slightly from a wall?"
+    ],
+    [
+      "OCULUS",
+      2,
+      "Which Latin word for “eye” is used by architects for a round opening such as the one at the top of the Pantheon's dome?"
+    ],
+    [
+      "TRANSEPT",
+      2,
+      "In a church with a cross-shaped floor plan, what name is given to the part that crosses the long nave?"
+    ],
+    [
+      "APSE",
+      2,
+      "What architectural term names the often semicircular recess at the end of a church beyond the choir?"
+    ],
+    [
+      "FINIAL",
+      2,
+      "On a decorative fence, which word names the ornament that finishes the very top of a post?"
+    ],
+    [
+      "VOLUTE",
+      2,
+      "What is each spiral scroll on the capital of an Ionic column called?"
+    ],
+    [
+      "XYLOGRAPHY",
+      2,
+      "What word beginning with X names the technique of printing from carved wooden blocks?"
+    ],
+    [
+      "YINTERCEPT",
+      2,
+      "For the line y = 3x + 8, what feature of its graph is located at (0, 8)?"
+    ],
+    [
+      "CHROMATIC",
+      2,
+      "What adjective describes a musical scale that moves entirely in half steps?"
+    ],
+    [
+      "COUNTERPOINT",
+      2,
+      "Which twelve-letter musical term names the craft of writing parts that fit harmonically while moving as independent melodies?"
+    ],
+    [
+      "INVERSION",
+      2,
+      "A C-major chord has E in the bass while C and G sound above it. Which term follows “first” to name that arrangement?"
+    ],
+    [
+      "LIBRETTO",
+      2,
+      "What is the written text of an opera, including the words the characters sing, called?"
+    ],
+    [
+      "OVERTURE",
+      2,
+      "Which musical term traditionally names the orchestral piece played before the curtain rises on an opera?"
+    ],
+    [
+      "TUTTI",
+      2,
+      "After the soloist finishes, which Italian instruction meaning “all” tells the full ensemble to join in?"
+    ],
+    [
+      "VIBRATO",
+      2,
+      "A violinist rocks a fingertip back and forth to make a sustained pitch waver slightly. What is the resulting effect called?"
+    ],
+    [
+      "TRIPLET",
+      2,
+      "In a beat normally divided into two equal eighth notes, what group lets a musician fit three equal notes instead?"
+    ],
+    [
+      "UNION",
+      2,
+      "In set notation, which operation combines {1, 2} and {2, 3} to give {1, 2, 3}?"
+    ],
+    [
+      "GESSO",
+      2,
+      "What traditional white artist's ground is used to prepare a panel before painting?"
     ]
   ]
 }
