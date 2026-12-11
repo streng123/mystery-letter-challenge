@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 812,
-    "medium": 815,
-    "hard": 414
+    "easy": 827,
+    "medium": 828,
+    "hard": 429
   },
   "reviewed": {
-    "easy": 812,
-    "medium": 815,
-    "hard": 414
+    "easy": 827,
+    "medium": 828,
+    "hard": 429
   },
-  "totalReviewed": 2041,
+  "totalReviewed": 2084,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -65,20 +65,23 @@
   },
   "nextCluesBatch003": {
     "currentBatch": 3,
-    "reviewedInBatch003": 41,
+    "reviewedInBatch003": 84,
     "batch003Counts": [
-      12,
-      15,
-      14
+      27,
+      28,
+      29
     ],
     "complete": false,
-    "mostRecentIncrement": 41,
-    "mostRecentBaseline": "80cc6f2fae6800bc2b34b824d7783a924a93546d",
+    "mostRecentIncrement": 43,
+    "mostRecentBaseline": "20903b91fec7eef86a031873cca362d6581714a6",
     "editorialProcess": "Checked wording and age fit, and excluded candidate answers found in the existing app and earlier staged batches.",
     "validationCommand": "node scripts/validate-staging.cjs",
     "sourceNotes": {
       "XEROSIS": "https://medlineplus.gov/ency/article/000835.htm",
-      "ZUGZWANG": "https://www.chess.com/article/view/what-is-zugzwang-chess-terms"
+      "ZUGZWANG": "https://www.chess.com/article/view/what-is-zugzwang-chess-terms",
+      "KETTLELAKE": "https://www.nps.gov/articles/kettles.htm",
+      "ZEBRAMUSSEL": "https://www.fws.gov/species/zebra-mussel-dreissena-polymorpha",
+      "XYLOGRAPH": "https://www.collinsdictionary.com/dictionary/english/xylograph"
     }
   }
 }
