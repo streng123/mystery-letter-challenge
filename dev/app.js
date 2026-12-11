@@ -17,19 +17,19 @@ function setAudience(value){audience=value;document.body.classList.toggle('adult
 const floating=document.createElement('div');floating.id='keyboardLetters';floating.hidden=true;document.body.append(floating);
 let activePuzzle=null;
 function syncKeyboardLetters(){
- const vv=window.visualViewport;
- const keyboard=vv&&window.innerHeight-vv.height>100&&document.body.classList.contains('playing');
- const focused=document.activeElement;
- const article=focused?.closest('#play article');
- if(article)activePuzzle=article;
- if(!keyboard||!activePuzzle?.isConnected){floating.hidden=true;return}
- const source=activePuzzle.querySelector('.tiles');
- if(!source){floating.hidden=true;return}
+ const vv=window.visualViewport, top=vv?.offsetTop||0;
+ if(!document.body.classList.contains('playing')){floating.hidden=true;return}
+ const articles=[...document.querySelectorAll('#play article')];
+ const focused=document.activeElement?.closest('#play article');
+ const keyboard=vv&&window.innerHeight-vv.height>100;
+ activePuzzle=(keyboard&&focused)||articles.filter(a=>a.getBoundingClientRect().top<=top+140).pop()||articles[0];
+ const source=activePuzzle?.querySelector('.tiles');
+ if(!source||(!keyboard&&source.getBoundingClientRect().top>top+60)){floating.hidden=true;return}
  if(floating.innerHTML!==source.innerHTML)floating.innerHTML=source.innerHTML;
  floating.hidden=false;
- floating.style.top=vv.offsetTop+'px';
- floating.style.left=vv.offsetLeft+'px';
- floating.style.width=vv.width+'px';
+ floating.style.top=top+'px';
+ floating.style.left=(vv?.offsetLeft||0)+'px';
+ floating.style.width=(vv?.width||document.documentElement.clientWidth)+'px';
 }
 document.addEventListener('focusin',syncKeyboardLetters);
 document.addEventListener('focusout',()=>requestAnimationFrame(syncKeyboardLetters));
@@ -37,8 +37,9 @@ document.addEventListener('input',syncKeyboardLetters);
 window.visualViewport?.addEventListener('resize',syncKeyboardLetters);
 window.visualViewport?.addEventListener('scroll',syncKeyboardLetters);
 window.addEventListener('resize',syncKeyboardLetters);
+window.addEventListener('scroll',syncKeyboardLetters,{passive:true});
 new MutationObserver(syncKeyboardLetters).observe($('play'),{subtree:true,childList:true});
-
+new MutationObserver(syncKeyboardLetters).observe(document.body,{attributes:true,attributeFilter:['class']});
 const prefKey='mysteryPrefs-dev';let prefs={theme:'auto',sound:false,motion:true};try{Object.assign(prefs,JSON.parse(localStorage.getItem(prefKey)||'{}'))}catch{}
 const media=matchMedia('(prefers-color-scheme: dark)');
 function applyPrefs(){document.body.classList.toggle('dark',prefs.theme==='dark'||prefs.theme==='auto'&&media.matches);document.body.classList.toggle('no-motion',!prefs.motion);$('theme').value=prefs.theme;$('sound').checked=prefs.sound;$('motion').checked=prefs.motion;try{localStorage.setItem(prefKey,JSON.stringify(prefs))}catch{}}
