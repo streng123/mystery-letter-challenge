@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 827,
-    "medium": 828,
-    "hard": 429
+    "easy": 846,
+    "medium": 846,
+    "hard": 434
   },
   "reviewed": {
-    "easy": 827,
-    "medium": 828,
-    "hard": 429
+    "easy": 846,
+    "medium": 846,
+    "hard": 434
   },
-  "totalReviewed": 2084,
+  "totalReviewed": 2126,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -65,15 +65,15 @@
   },
   "nextCluesBatch003": {
     "currentBatch": 3,
-    "reviewedInBatch003": 84,
+    "reviewedInBatch003": 126,
     "batch003Counts": [
-      27,
-      28,
-      29
+      46,
+      46,
+      34
     ],
     "complete": false,
-    "mostRecentIncrement": 43,
-    "mostRecentBaseline": "20903b91fec7eef86a031873cca362d6581714a6",
+    "mostRecentIncrement": 42,
+    "mostRecentBaseline": "6fbbab955b5847ce20b4e7e1686e3e6c2dab1b64",
     "editorialProcess": "Checked wording and age fit, and excluded candidate answers found in the existing app and earlier staged batches.",
     "validationCommand": "node scripts/validate-staging.cjs",
     "sourceNotes": {
@@ -81,7 +81,10 @@
       "ZUGZWANG": "https://www.chess.com/article/view/what-is-zugzwang-chess-terms",
       "KETTLELAKE": "https://www.nps.gov/articles/kettles.htm",
       "ZEBRAMUSSEL": "https://www.fws.gov/species/zebra-mussel-dreissena-polymorpha",
-      "XYLOGRAPH": "https://www.collinsdictionary.com/dictionary/english/xylograph"
+      "XYLOGRAPH": "https://www.collinsdictionary.com/dictionary/english/xylograph",
+      "FOMITE": "https://www.cdc.gov/infection-control/hcp/environmental-control/glossary.html",
+      "TESSERA": "https://www.metmuseum.org/art/collection/search/708072",
+      "YARROW": "https://www.fs.usda.gov/pnw/pubs/pnw_gtr513.pdf#page=27"
     }
   }
 }
