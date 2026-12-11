@@ -3510,6 +3510,196 @@
       "VOLTMETER",
       2,
       "An electrician connects a meter across two terminals to measure the difference in electric potential without measuring the current through the circuit. What kind of meter is it?"
+    ],
+    [
+      "AISLE",
+      1,
+      "On a bus or airplane, what five-letter word names the path you walk along between the rows of seats?"
+    ],
+    [
+      "BEAM",
+      1,
+      "What four-letter word names both a long piece of wood that holds up a ceiling and a narrow ray of light?"
+    ],
+    [
+      "CANTEEN",
+      1,
+      "A hiker carries water in a flat bottle that hangs from a strap. What seven-letter word names this kind of bottle?"
+    ],
+    [
+      "COLLAR",
+      1,
+      "What six-letter part of a shirt wraps around the back and sides of your neck?"
+    ],
+    [
+      "CORRAL",
+      1,
+      "Riders put horses in a fenced pen near the barn. What six-letter word, which sounds like “kuh-RAL,” names that pen?"
+    ],
+    [
+      "DOWEL",
+      1,
+      "A carpenter joins two pieces of wood by inserting a smooth, round peg in matching holes. What five-letter word names that wooden peg?"
+    ],
+    [
+      "ELEVATION",
+      1,
+      "The sign at a trailhead says it is 2,500 feet above sea level. What nine-letter word names that height?"
+    ],
+    [
+      "EXCHANGE",
+      1,
+      "What eight-letter verb means to trade one item for another, as when a shop lets you bring back a shirt for a different size?"
+    ],
+    [
+      "FINALE",
+      1,
+      "The last number in a show brings the performers back on stage together. What six-letter word names that big ending?"
+    ],
+    [
+      "FOYER",
+      1,
+      "What five-letter word, often said “FOY-er,” names the entrance hall just inside a theater or house?"
+    ],
+    [
+      "GABLE",
+      1,
+      "At the end of a house, the two slopes of the roof meet above a triangle of wall. What five-letter word names that triangle?"
+    ],
+    [
+      "HULL",
+      1,
+      "What four-letter word names the outer body of a boat that keeps water out, rather than the deck you walk on?"
+    ],
+    [
+      "HUSK",
+      1,
+      "Before cooking corn on the cob, you peel away a leafy covering. What four-letter word names that covering?"
+    ],
+    [
+      "LATCH",
+      1,
+      "A gate has a little bar that drops into a catch but does not need a key. What five-letter word names the fastener?"
+    ],
+    [
+      "MARQUEE",
+      1,
+      "The name of a movie appears in bright letters on a sign above an old theater entrance. What seven-letter word names that sign?"
+    ],
+    [
+      "MORTAR",
+      1,
+      "What six-letter material is spread between bricks and hardens to hold them together?"
+    ],
+    [
+      "NIB",
+      1,
+      "What three-letter word names the pointed metal tip where ink comes out of a fountain pen?"
+    ],
+    [
+      "NOTCH",
+      1,
+      "A carpenter cuts a small V-shaped indentation into the edge of a board. What five-letter word names that little cut?"
+    ],
+    [
+      "OARLOCK",
+      1,
+      "On a rowboat, what seven-letter fitting holds the oar at the side and lets it pivot as you pull?"
+    ],
+    [
+      "OCTAVE",
+      1,
+      "On a keyboard, what six-letter musical interval stretches from one middle C to the next C above it?"
+    ],
+    [
+      "PADDLEWHEEL",
+      1,
+      "What two-part name does the big rotating wheel with flat boards have on a riverboat that moves by pushing water backward?"
+    ],
+    [
+      "PANTRY",
+      1,
+      "What six-letter word names the cupboard or small room where a family stores dry food such as rice and flour?"
+    ],
+    [
+      "APERTURE",
+      2,
+      "A photographer opens the adjustable hole in a lens to let more light reach the sensor. What is that opening called?"
+    ],
+    [
+      "ASTIGMATISM",
+      2,
+      "A lens with uneven curvature focuses vertical and horizontal lines differently. Which vision condition can have this cause?"
+    ],
+    [
+      "CANTILEVER",
+      2,
+      "A balcony projects from a building with no posts under its far edge. What term describes a beam supported at only one end?"
+    ],
+    [
+      "CATENARY",
+      2,
+      "A uniform chain hangs loosely between two hooks. What is the name of the curve it takes under its own weight?"
+    ],
+    [
+      "CONCAVE",
+      2,
+      "What adjective describes the reflecting inner face of a spoon that can bring parallel light rays toward a focus?"
+    ],
+    [
+      "DENDRITE",
+      2,
+      "What term names one branch-like extension of a neuron that typically receives signals from other cells?"
+    ],
+    [
+      "DISSONANCE",
+      2,
+      "Two musical notes together create tension that seems to call for a resolution. What is that quality of sound called?"
+    ],
+    [
+      "ELASTICITY",
+      2,
+      "A material can stretch under a load and recover its original shape afterward. What property describes this ability?"
+    ],
+    [
+      "ELECTROLYTE",
+      2,
+      "What word describes a substance that forms mobile ions in water, allowing the solution to carry current?"
+    ],
+    [
+      "GEODESIC",
+      2,
+      "What word describes a locally shortest path on a curved surface, such as a short route along a great circle of a globe?"
+    ],
+    [
+      "HARMONIC",
+      2,
+      "A violin string can vibrate in two equal sections at twice its fundamental frequency. That frequency is its second what?"
+    ],
+    [
+      "INCANDESCENCE",
+      2,
+      "A filament is heated until it glows. Which term names light produced by a high temperature rather than by a chemical reaction?"
+    ],
+    [
+      "INTERFEROMETER",
+      2,
+      "What instrument compares overlapping waves to detect very small differences in the path each wave traveled?"
+    ],
+    [
+      "KILOWATT",
+      2,
+      "Which eight-letter power unit, not a unit of energy, is equal to 1,000 watts?"
+    ],
+    [
+      "LEACHING",
+      2,
+      "Rainwater carries dissolved minerals downward through soil. What process describes the removal of those materials by passing water?"
+    ],
+    [
+      "MENISCUS",
+      2,
+      "What term names the curve at the surface of water inside a narrow glass measuring tube?"
     ]
   ],
   "review_notes": "Reviewed all 43 overflow candidates for age, factual wording, ambiguity, answer form and overlap. Replaced the overlapping dry-plant and quasar definition prompts. Additional rows are original."
