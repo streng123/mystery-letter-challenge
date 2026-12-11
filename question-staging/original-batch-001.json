@@ -4,22 +4,22 @@
     400,
     200
   ],
-  "status": "partial; rows 1–349 pending editorial review; rows 350–476 reviewed",
+  "status": "partially filled; all included rows reviewed",
   "rows": [
     [
       "AIRPLANE",
       0,
-      "What flying vehicle carries passengers in the sky?"
+      "What eight-letter flying machine has wings, carries people, and lands on a runway?"
     ],
     [
       "APRON",
       0,
-      "What garment keeps your clothes clean while you cook?"
+      "Before finger-painting, I tie strings behind my back to keep the paint off my shirt. What five-letter garment did I put on?"
     ],
     [
       "ANT",
       0,
-      "What tiny insect often marches in a line to food?"
+      "What three-letter bug might follow a trail of crumbs under your picnic blanket?"
     ],
     [
       "ARM",
@@ -34,7 +34,7 @@
     [
       "BEARD",
       0,
-      "What hair grows on a man's chin?"
+      "What grows on a grown-up's chin and rhymes with “weird”?"
     ],
     [
       "BELT",
@@ -84,7 +84,7 @@
     [
       "BUCKET",
       0,
-      "What container with a handle can carry water?"
+      "I turn my sand-filled pail upside down to make a castle tower. What six-letter word also means pail?"
     ],
     [
       "CABIN",
@@ -149,7 +149,7 @@
     [
       "CLOUD",
       0,
-      "What fluffy-looking thing in the sky can produce rain?"
+      "On a sunny day I can watch one drift in front of the sun and cast a shadow on the playground. What white or gray shape is it?"
     ],
     [
       "COAT",
@@ -189,17 +189,17 @@
     [
       "DICE",
       0,
-      "What numbered cubes do you roll in board games?"
+      "In a game I toss two dotted cubes. One cube is a die. What do I call the pair?"
     ],
     [
       "DISH",
       0,
-      "What shallow container can hold food at dinner?"
+      "In the nursery rhyme, what ran away with the spoon?"
     ],
     [
       "DOOR",
       0,
-      "What swings open to let you enter a room?"
+      "What four-letter thing might you knock on before visiting a neighbor?"
     ],
     [
       "DRAWER",
@@ -209,17 +209,17 @@
     [
       "EAR",
       0,
-      "What body part lets you hear music?"
+      "What three-letter part of your body has a soft lobe where some people wear jewelry?"
     ],
     [
       "ELBOW",
       0,
-      "What joint bends in the middle of your arm?"
+      "What part of your arm might poke through a hole halfway down a long sleeve?"
     ],
     [
       "ENVELOPE",
       0,
-      "What paper pocket holds a letter for mailing?"
+      "I have written a card and want to send it. What paper item gets the stamp and the address on its front?"
     ],
     [
       "EYE",
@@ -249,7 +249,7 @@
     [
       "FORK",
       0,
-      "What eating utensil has several pointed prongs?"
+      "At dinner I can twirl noodles around its tips. Which four-letter tool am I holding?"
     ],
     [
       "FRAME",
@@ -264,7 +264,7 @@
     [
       "GATE",
       0,
-      "What movable part of a fence lets you walk through?"
+      "At a farm, I lift the latch to walk into the chicken pen. Which four-letter part of the pen did I open?"
     ],
     [
       "GIFT",
@@ -279,7 +279,7 @@
     [
       "GRASS",
       0,
-      "What green plant covers most lawns?"
+      "What grows back after a lawn mower cuts it and can leave green stains on your knees?"
     ],
     [
       "HANDLE",
@@ -289,7 +289,7 @@
     [
       "HAT",
       0,
-      "What clothing item covers the top of your head?"
+      "A cowboy's is wide, a wizard's can be pointy, and a chef's can be tall and white. What three-letter word fits all three?"
     ],
     [
       "HEEL",
@@ -304,17 +304,17 @@
     [
       "ICE",
       0,
-      "What does water become when it freezes solid?"
+      "When a puddle turns hard and slippery on a cold night, what three-letter thing can you find on top?"
     ],
     [
       "INSECT",
       0,
-      "What kind of animal has six legs and includes ants?"
+      "Which six-letter animal group do beetles, ants, and bees all belong to? Give the singular word."
     ],
     [
       "JAR",
       0,
-      "What glass container with a screw-on lid can hold jam?"
+      "What three-letter container might you rinse out after the last pickle is gone?"
     ],
     [
       "JEANS",
@@ -324,22 +324,22 @@
     [
       "JUICE",
       0,
-      "What drink is squeezed from oranges?"
+      "At breakfast, what five-letter drink might you pour from a carton marked “100% apple”?"
     ],
     [
       "KEY",
       0,
-      "What small metal object can unlock a door?"
+      "What three-letter word can mean both a button on a piano and something you turn to start an older car?"
     ],
     [
       "LACE",
       0,
-      "What string do you tie to keep a sneaker on?"
+      "What four-letter word names one string threaded through the holes in a shoe?"
     ],
     [
       "LEAF",
       0,
-      "What flat green part grows from a tree branch?"
+      "I press one between book pages in autumn. It has veins and a stem and came from a branch. What is it?"
     ],
     [
       "LID",
@@ -349,17 +349,17 @@
     [
       "LIP",
       0,
-      "What soft edge of your mouth helps you whistle?"
+      "Which three-letter word rhymes with “tip” and names either soft edge of your mouth?"
     ],
     [
       "LOCK",
       0,
-      "What device keeps a door shut until you use a key?"
+      "What four-letter word means to fasten a bike to a rack so someone else cannot ride off on it?"
     ],
     [
       "MAP",
       0,
-      "What drawing shows where roads and towns are?"
+      "A pirate follows a dotted trail to an X on what three-letter drawing?"
     ],
     [
       "MASK",
@@ -369,7 +369,7 @@
     [
       "MIRROR",
       0,
-      "What object shows your reflection?"
+      "Which six-letter object do dancers face to check whether their feet move together?"
     ],
     [
       "MOP",
@@ -379,22 +379,22 @@
     [
       "MUG",
       0,
-      "What sturdy handled cup is often used for hot chocolate?"
+      "What three-letter word names a thick cup with a handle, just right for hot chocolate?"
     ],
     [
       "NAPKIN",
       0,
-      "What piece of paper or cloth wipes your mouth at dinner?"
+      "What six-letter item might you unfold and put across your lap before a meal?"
     ],
     [
       "NOSE",
       0,
-      "What body part lets you smell flowers?"
+      "Which part of a snowman is often made from a carrot?"
     ],
     [
       "OVEN",
       0,
-      "What kitchen appliance bakes cookies?"
+      "I wear mitts to slide a tray of muffins onto a rack behind its hot door. Which four-letter appliance is it?"
     ],
     [
       "PAPER",
@@ -404,7 +404,7 @@
     [
       "PENCIL",
       0,
-      "What writing tool has an erasable graphite tip?"
+      "In a classroom, what wooden writing tool gets shorter each time you sharpen it?"
     ],
     [
       "PIANO",
@@ -429,7 +429,7 @@
     [
       "QUILT",
       0,
-      "What blanket is made by stitching layers of fabric together?"
+      "Grandma joined colorful squares, added a soft middle, and sewed through all the layers. What five-letter bedcover did she make?"
     ],
     [
       "RAMP",
@@ -444,7 +444,7 @@
     [
       "RING",
       0,
-      "What circular jewelry is worn on a finger?"
+      "What four-letter word means both the sound of a telephone and a piece of jewelry?"
     ],
     [
       "ROOF",
@@ -454,7 +454,7 @@
     [
       "RULER",
       0,
-      "What straight tool measures inches or centimeters?"
+      "Which five-letter school tool could you lay along a page to draw a perfectly straight margin?"
     ],
     [
       "SCARF",
@@ -469,12 +469,12 @@
     [
       "SHIRT",
       0,
-      "What clothing item covers your upper body and has sleeves?"
+      "Which five-letter piece of clothing can have a collar, buttons down the front, and a pocket on the chest?"
     ],
     [
       "SHOE",
       0,
-      "What do you wear over a sock to protect your foot outside?"
+      "A cobbler fixes this. Cinderella loses one made of glass. What four-letter word names it?"
     ],
     [
       "SINK",
@@ -489,12 +489,12 @@
     [
       "SOCK",
       0,
-      "What soft clothing item goes on your foot before your shoe?"
+      "What four-letter piece of clothing can turn into a puppet when you slip it onto your hand?"
     ],
     [
       "SPOON",
       0,
-      "What eating utensil has a rounded bowl for scooping soup?"
+      "Which five-letter utensil would you choose to stir honey into a mug of tea?"
     ],
     [
       "STAIRS",
@@ -504,27 +504,27 @@
     [
       "TABLE",
       0,
-      "What furniture has a flat top where a family eats dinner?"
+      "What five-letter word names both a place to set a board game and a chart with rows and columns?"
     ],
     [
       "TENT",
       0,
-      "What portable fabric shelter do campers sleep in?"
+      "What four-letter shelter might a camper pack away after pulling its pegs out of the ground?"
     ],
     [
       "THUMB",
       0,
-      "What short thick digit helps your hand grip objects?"
+      "What part of your hand do you stick up to show that you like something?"
     ],
     [
       "TOOTH",
       0,
-      "What hard white part in your mouth helps you chew?"
+      "A child might leave one under a pillow for a fairy after it comes loose. What is it?"
     ],
     [
       "UMBRELLA",
       0,
-      "What folding cover do you hold above your head in rain?"
+      "What eight-letter object opens above a beach chair to make a patch of shade?"
     ],
     [
       "VACUUM",
@@ -539,12 +539,12 @@
     [
       "WHEEL",
       0,
-      "What round part of a bicycle rolls along the ground?"
+      "What five-letter word completes the name of the tall ride that carries seats in a circle, a Ferris ___?"
     ],
     [
       "WINDOW",
       0,
-      "What glass opening lets you see outside a house?"
+      "A shopkeeper puts toys just behind this pane so people on the sidewalk can see them. What six-letter part of the shop is it?"
     ],
     [
       "WING",
@@ -554,7 +554,7 @@
     [
       "ABACUS",
       1,
-      "What counting tool uses beads that slide along rods?"
+      "Before electronic calculators, shopkeepers could move rows of counters in a frame to add up a bill. What six-letter tool did they use?"
     ],
     [
       "ACRE",
@@ -584,7 +584,7 @@
     [
       "BAROMETER",
       1,
-      "What instrument measures atmospheric pressure?"
+      "A weather watcher taps the dial on a wall and sees the needle point toward “stormy.” Which air-pressure instrument is she reading?"
     ],
     [
       "BASALT",
@@ -614,17 +614,17 @@
     [
       "CANYON",
       1,
-      "What deep valley has steep sides carved by erosion?"
+      "What six-letter landform is a deep, steep-sided valley like the one the Colorado River carved in Arizona?"
     ],
     [
       "CAPILLARY",
       1,
-      "What tiny blood vessel connects arteries and veins through networks?"
+      "What tiny blood vessel has a wall just one cell thick, so oxygen can pass into nearby tissues?"
     ],
     [
       "CARBON",
       1,
-      "What element forms both diamonds and graphite?"
+      "Plants take in CO₂ from the air. Which element does the first letter in that formula represent?"
     ],
     [
       "CARNIVORE",
@@ -644,12 +644,12 @@
     [
       "COMPASS",
       1,
-      "What instrument uses a magnetic needle to indicate direction?"
+      "For math class, you put the sharp point of this tool on a page and swing its pencil around to draw a circle. What is the tool?"
     ],
     [
       "CONSONANT",
       1,
-      "What type of letter is B rather than A?"
+      "The word “cat” starts and ends with one. What kind of letter is each of those two letters?"
     ],
     [
       "CRATER",
@@ -659,12 +659,12 @@
     [
       "CUBIC",
       1,
-      "What word describes a unit of volume such as a meter multiplied by itself three times?"
+      "If a box is a meter long, a meter wide, and a meter tall, its volume is one what kind of meter?"
     ],
     [
       "DECIMAL",
       1,
-      "What number notation uses a point to separate whole numbers from fractional parts?"
+      "A runner's time is written as 9.8 seconds. Which seven-letter word describes the kind of point between those two digits?"
     ],
     [
       "DELTA",
@@ -674,7 +674,7 @@
     [
       "DIAMETER",
       1,
-      "What straight distance across a circle passes through its center?"
+      "A round cake is ten inches wide through the center. What name do mathematicians give that full width?"
     ],
     [
       "DROUGHT",
@@ -689,27 +689,27 @@
     [
       "EQUATOR",
       1,
-      "What imaginary line divides Earth into northern and southern hemispheres?"
+      "A sailor traveling due south from 1 degree north to 1 degree south must cross which imaginary line?"
     ],
     [
       "EROSION",
       1,
-      "What process moves weathered rock and soil by water or wind?"
+      "Rain carries soil from a hillside into a stream. What is the name for the wearing away and movement of that soil?"
     ],
     [
       "FOSSIL",
       1,
-      "What preserved evidence of ancient life might be found in sedimentary rock?"
+      "Long after a dinosaur vanished, its footprint hardened in rock. What six-letter word names the trace it left for scientists?"
     ],
     [
       "FRACTION",
       1,
-      "What type of number can be written with a numerator above a denominator?"
+      "When you write three out of four as ¾, what kind of number have you written?"
     ],
     [
       "FRICTION",
       1,
-      "What force resists sliding between two surfaces?"
+      "What force between a bicycle's brake pads and its wheel rim lets the rider slow down?"
     ],
     [
       "FUNGUS",
@@ -719,12 +719,12 @@
     [
       "GALAXY",
       1,
-      "What enormous collection of stars includes the Milky Way?"
+      "The Milky Way and Andromeda are each one of what kind of star system?"
     ],
     [
       "GLACIER",
       1,
-      "What slowly moving mass of ice forms from accumulated snow?"
+      "What slow-moving body of land ice can carve a U-shaped valley as it travels downhill?"
     ],
     [
       "GRAMMAR",
@@ -734,7 +734,7 @@
     [
       "GRAVITY",
       1,
-      "What force pulls objects toward Earth's center?"
+      "Even without a string attaching it to Earth, the Moon stays in orbit. Which force keeps pulling it toward our planet?"
     ],
     [
       "HABITAT",
@@ -749,7 +749,7 @@
     [
       "HERBIVORE",
       1,
-      "What term describes an animal that primarily eats plants?"
+      "On a zoo feeding chart, which diet group would include both a grass-eating zebra and a leaf-eating giraffe?"
     ],
     [
       "HORIZON",
@@ -759,22 +759,22 @@
     [
       "HYDROGEN",
       1,
-      "What lightest chemical element has the symbol H?"
+      "Water molecules contain one oxygen atom and two atoms of which element?"
     ],
     [
       "INERTIA",
-      1,
-      "What property makes an object resist changes in its motion?"
+      2,
+      "When a bus stops suddenly, a loose backpack keeps moving forward. What property of matter explains that?"
     ],
     [
       "ISOTOPE",
-      1,
-      "What term describes atoms of an element with different neutron counts?"
+      2,
+      "Carbon-14 and carbon-12 are two forms of carbon. Each one is called an ___ of carbon. Which seven-letter science word fits?"
     ],
     [
       "JUPITER",
       1,
-      "What planet is the largest in our solar system?"
+      "Ancient Romans named the largest planet after their king of the gods. What name did they give it?"
     ],
     [
       "KILOGRAM",
@@ -784,7 +784,7 @@
     [
       "LATITUDE",
       1,
-      "What geographic coordinate measures distance north or south of the equator in degrees?"
+      "A map labels a town “35° N, 80° W.” What is the name of the coordinate given by 35° N?"
     ],
     [
       "LAVA",
@@ -809,7 +809,7 @@
     [
       "MAMMAL",
       1,
-      "What class of animals feeds its young with milk?"
+      "A dolphin breathes air and nurses its babies. What kind of animal does that make it, even though it swims?"
     ],
     [
       "MANTLE",
@@ -843,13 +843,13 @@
     ],
     [
       "NEURON",
-      1,
-      "What specialized cell transmits signals in the nervous system?"
+      2,
+      "What kind of cell receives messages with branches called dendrites and can send them along an axon?"
     ],
     [
       "NITROGEN",
       1,
-      "What gas makes up approximately 78 percent of Earth's atmosphere?"
+      "When gardeners read the N in an N-P-K fertilizer label, which plant nutrient does it stand for?"
     ],
     [
       "NUMERATOR",
@@ -859,7 +859,7 @@
     [
       "ORBIT",
       1,
-      "What curved path does a planet follow around the Sun?"
+      "Which five-letter verb describes what the Moon does once around Earth in about a month?"
     ],
     [
       "ORGAN",
@@ -884,12 +884,12 @@
     [
       "POLLEN",
       1,
-      "What tiny grains carry the male reproductive cells of seed plants?"
+      "What powdery material from a flower's anthers can cling to a bee and be carried to another flower?"
     ],
     [
       "PRISM",
       1,
-      "What transparent optical object can separate white light into colors?"
+      "What solid shape has two matching, parallel polygon bases joined by flat sides, like the shape of a triangular camping tent?"
     ],
     [
       "PULLEY",
@@ -914,7 +914,7 @@
     [
       "REPTILE",
       1,
-      "What animal class includes snakes and lizards?"
+      "A snake, a lizard, and a turtle all belong to the same animal group. What kind of animal is each one?"
     ],
     [
       "SATELLITE",
@@ -969,7 +969,7 @@
     [
       "ULTRASOUND",
       1,
-      "What imaging technique uses sound waves above human hearing?"
+      "During a pregnancy scan, a probe sends high-pitched pulses and listens for echoes. What kind of scan is this?"
     ],
     [
       "VELOCITY",
@@ -993,23 +993,23 @@
     ],
     [
       "WAVELENGTH",
-      1,
-      "What distance separates two successive crests of a wave?"
+      2,
+      "A water wave travels six meters during one complete cycle. Which property of the wave measures six meters?"
     ],
     [
       "XYLEM",
-      1,
-      "What plant tissue transports water from roots toward leaves?"
+      2,
+      "White flowers standing in dyed water develop colored petals. Which plant tissue took the dye up their stems?"
     ],
     [
       "YEAST",
       1,
-      "What single-celled fungus makes bread dough rise?"
+      "Which living ingredient gives off the gas that makes little holes inside a loaf of bread?"
     ],
     [
       "ZINC",
       1,
-      "What metallic element has the chemical symbol Zn?"
+      "Brass mixes copper with which four-letter metal?"
     ],
     [
       "ALLELE",
@@ -1034,7 +1034,7 @@
     [
       "ARCHIPELAGO",
       2,
-      "What geographic term describes a group or chain of islands?"
+      "The Maldives and the Galápagos each have many islands. Which eleven-letter geographic term describes either group as a whole?"
     ],
     [
       "BIOME",
@@ -1044,17 +1044,17 @@
     [
       "CATALYST",
       2,
-      "What substance speeds up a chemical reaction without being consumed overall?"
+      "In a car's exhaust system, platinum helps harmful gases react again and again. What is the chemical role of the platinum?"
     ],
     [
       "CATHODE",
       2,
-      "At which electrode does reduction occur in an electrochemical cell?"
+      "In a simple copper-plating cell, copper ions gain electrons at the object being plated. Which electrode is that object?"
     ],
     [
       "CENTROMERE",
       2,
-      "What chromosome region joins sister chromatids before separation?"
+      "At what constricted chromosome region does a kinetochore form so that spindle fibers can attach during cell division?"
     ],
     [
       "CHLOROPHYLL",
@@ -1069,7 +1069,7 @@
     [
       "DENSITY",
       2,
-      "What physical quantity equals mass divided by volume?"
+      "Two solid cubes have the same volume, but one has twice the mass. Which physical property is twice as large for the heavier cube?"
     ],
     [
       "DIFFUSION",
@@ -1079,12 +1079,12 @@
     [
       "ELECTRON",
       2,
-      "What negatively charged subatomic particle surrounds an atomic nucleus?"
+      "Which negatively charged particle can a neutral atom lose to become a positive ion?"
     ],
     [
       "ENTROPY",
       2,
-      "What thermodynamic quantity measures the dispersal of energy and relates to possible microscopic arrangements?"
+      "In the second law of thermodynamics, which state function cannot decrease for an isolated system?"
     ],
     [
       "EPIDERMIS",
@@ -1099,7 +1099,7 @@
     [
       "FREQUENCY",
       2,
-      "What wave property counts cycles per unit time?"
+      "A tuning fork has a period of one four-hundredth of a second. Which wave property therefore has a value of 400 hertz?"
     ],
     [
       "GENOTYPE",
@@ -1109,7 +1109,7 @@
     [
       "GOLGI",
       2,
-      "What cellular apparatus modifies and packages proteins for transport?"
+      "Which scientist's surname completes the name of the ___ apparatus, the stack of flattened sacs that sorts proteins in a cell?"
     ],
     [
       "HAPLOID",
@@ -1134,12 +1134,12 @@
     [
       "JOULE",
       2,
-      "What SI unit measures energy and work?"
+      "A two-watt lamp runs for half a second. Which SI unit names the amount of energy it uses in that time?"
     ],
     [
       "KELVIN",
       2,
-      "What SI base unit measures thermodynamic temperature?"
+      "An increase of one degree Celsius is a change of exactly one of which SI base unit?"
     ],
     [
       "LARYNX",
@@ -1174,37 +1174,37 @@
     [
       "OSMOSIS",
       2,
-      "What process moves water across a selectively permeable membrane toward higher solute concentration?"
+      "A raisin left in plain water can swell as water crosses its cell membranes. Which passive transport process accounts for that movement?"
     ],
     [
       "PERIHELION",
       2,
-      "What point in a planet's orbit is closest to the Sun?"
+      "In Kepler's model of an elliptical planetary orbit, a planet travels fastest at which sunward orbital turning point?"
     ],
     [
       "PHENOTYPE",
       2,
-      "What term describes observable traits resulting from genes and environment?"
+      "Two genetically identical plants grow to different heights in different soils. Which term describes the expressed characteristics that differ here?"
     ],
     [
       "PROTON",
       2,
-      "What positively charged particle determines an element's atomic number?"
+      "Which particle is both the entire nucleus of ordinary hydrogen and the particle a Brønsted–Lowry acid donates?"
     ],
     [
       "QUARK",
       2,
-      "What elementary particle combines with others to form protons and neutrons?"
+      "What kind of elementary particle comes in flavors called up, down, strange, charm, top and bottom?"
     ],
     [
       "REFRACTION",
       2,
-      "What bending of light occurs when it enters a medium at an angle and changes speed?"
+      "A ray traveling obliquely from air into glass turns toward the normal. Which optical process explains its change of direction?"
     ],
     [
       "RIBOSOME",
       2,
-      "What cellular structure assembles proteins from amino acids?"
+      "Which RNA-and-protein structure contains the A, P, and E sites that transfer RNAs visit during protein synthesis?"
     ],
     [
       "SUBLIMATION",
@@ -1234,12 +1234,12 @@
     [
       "VISCOSITY",
       2,
-      "What fluid property measures resistance to flow?"
+      "In the same tube, cold syrup needs a larger pressure difference than warm syrup to maintain the same flow. Which fluid property is higher in the cold syrup?"
     ],
     [
       "WATT",
       2,
-      "What SI unit of power equals one joule per second?"
+      "A lamp draws one ampere at one volt of direct current. Its power is one what?"
     ],
     [
       "XENOLITH",
@@ -1254,7 +1254,7 @@
     [
       "DOORBELL",
       0,
-      "What button beside a front door makes a sound to tell someone a visitor is there?"
+      "What rings or chimes inside a home when a visitor presses a button outside?"
     ],
     [
       "DOORMAT",
@@ -1264,7 +1264,7 @@
     [
       "CHALKBOARD",
       0,
-      "What classroom board can you write on with a stick of chalk?"
+      "What ten-letter classroom surface can be dark green and is cleaned with a dusty eraser?"
     ],
     [
       "LUNCHBOX",
@@ -1309,7 +1309,7 @@
     [
       "TEACUP",
       0,
-      "What small cup with a handle is made for sipping tea?"
+      "At a doll's tea party, what six-letter little drinking dish sits on a matching saucer?"
     ],
     [
       "RAINBOOT",
@@ -1319,12 +1319,12 @@
     [
       "EARMUFFS",
       0,
-      "What two soft pads on a band keep your ears warm without covering your head?"
+      "What winter headband has a warm pad at each end to cover the parts of your head that hear?"
     ],
     [
       "CUPCAKE",
       0,
-      "What little cake is usually baked in a paper cup and topped with frosting?"
+      "What small frosted birthday treat usually comes in its own fluted paper wrapper?"
     ],
     [
       "SLEEPINGBAG",
@@ -1384,7 +1384,7 @@
     [
       "SPINNINGTOP",
       0,
-      "What pointed toy can twirl on the floor after you twist and let go?"
+      "Which two-word toy balances on its point and wobbles just before it stops turning?"
     ],
     [
       "BUTTERFLYNET",
@@ -1404,7 +1404,7 @@
     [
       "MAILBOX",
       0,
-      "What kind of box at a home receives letters from the mail carrier?"
+      "What outdoor container might have a little flag you raise when a letter is ready for the postal worker?"
     ],
     [
       "DUSTPAN",
@@ -1414,7 +1414,7 @@
     [
       "PENTAGON",
       1,
-      "What is the name of a polygon with five sides?"
+      "A builder sketches a square, then cuts off just one corner with a straight line. What five-sided shape is left?"
     ],
     [
       "QUOTIENT",
@@ -1434,12 +1434,12 @@
     [
       "BISECT",
       1,
-      "What verb means to divide an angle or a line segment into two equal parts?"
+      "You draw a line through the middle of an angle, making two equal angles. Which verb beginning with B tells what you did to the first angle?"
     ],
     [
       "PARALLELOGRAM",
       1,
-      "What quadrilateral has two pairs of opposite sides that are parallel?"
+      "What is the general name for a four-sided shape whose two pairs of opposite sides are parallel?"
     ],
     [
       "EQUILATERAL",
@@ -1484,7 +1484,7 @@
     [
       "MARIMBA",
       1,
-      "What percussion instrument has wooden bars and resonator tubes and is played by striking the bars with mallets?"
+      "Which seven-letter cousin of the xylophone has wooden bars, tubes beneath them, and a rich, mellow sound?"
     ],
     [
       "ANAGRAM",
@@ -1494,7 +1494,7 @@
     [
       "SUFFIX",
       1,
-      "What do you call a group of letters added to the end of a word, like -less in fearless?"
+      "What word part goes after a base word to change it, like -s in cats or -ful in helpful?"
     ],
     [
       "HOMOPHONE",
@@ -1514,11 +1514,11 @@
     [
       "ONOMATOPOEIA",
       1,
-      "What term describes a word whose sound imitates the noise it means, as buzz imitates a bee?"
+      "What term names the use of a sound-imitating word such as “buzz” to echo a noise?"
     ],
     [
       "GLISSANDO",
-      1,
+      2,
       "What musical term means a glide from one pitch to another?"
     ],
     [
@@ -1533,7 +1533,7 @@
     ],
     [
       "ARPEGGIO",
-      1,
+      2,
       "What musical term means playing the notes of a chord one after another instead of all at once?"
     ],
     [
@@ -1553,8 +1553,8 @@
     ],
     [
       "DIACRITIC",
-      1,
-      "What is a sign added to a letter, such as the mark over the e in café, to show its pronunciation or distinguish it?"
+      2,
+      "What nine-letter word names a mark added to a letter, like the little mark over the e in café?"
     ],
     [
       "ELLIPSIS",
@@ -1689,12 +1689,12 @@
     [
       "SUBTITLE",
       1,
-      "What do you call the words at the bottom of a movie that show what the people are saying?"
+      "What eight-letter word means a line of translated dialogue printed at the bottom of a movie screen?"
     ],
     [
       "SEISMOMETER",
-      1,
-      "What instrument measures how the ground moves during an earthquake?"
+      2,
+      "Which eleven-letter device senses how the ground moves during an earthquake? Its name ends in “meter.”"
     ],
     [
       "STETHOSCOPE",
@@ -1729,7 +1729,7 @@
     [
       "XINTERCEPT",
       2,
-      "What is the point where a graph crosses the horizontal axis and its y-coordinate is zero called?"
+      "What name does a graph point such as (3, 0) get because it lies on the horizontal axis?"
     ],
     [
       "YAW",
@@ -2385,6 +2385,2006 @@
       "WHISK",
       0,
       "What kitchen tool has loops of thin wire that beat eggs or mix batter?"
+    ],
+    [
+      "PUPPY",
+      0,
+      "A kitten is a young cat. What do we call a young dog?"
+    ],
+    [
+      "PIGLET",
+      0,
+      "A sow is feeding her tiny pink baby. What is a baby pig called?"
+    ],
+    [
+      "DUCKLING",
+      0,
+      "Who hatches from a duck's egg and follows its mother into the pond?"
+    ],
+    [
+      "GOSLING",
+      0,
+      "What do you call the fluffy baby that hatches from a goose egg?"
+    ],
+    [
+      "CUB",
+      0,
+      "A mother bear and her baby share a den. What do we call the baby?"
+    ],
+    [
+      "CALF",
+      0,
+      "A farmer says the cow had a baby today. What do we call her baby?"
+    ],
+    [
+      "FOAL",
+      0,
+      "What do we call a baby horse, whether it grows up to be a mare or a stallion?"
+    ],
+    [
+      "CHICK",
+      0,
+      "What little bird peeps when it breaks out of a hen's egg?"
+    ],
+    [
+      "KID",
+      0,
+      "What word for a child also names a baby goat?"
+    ],
+    [
+      "TADPOLE",
+      0,
+      "What baby animal swims with a tail before it grows legs and becomes a frog?"
+    ],
+    [
+      "ROOSTER",
+      0,
+      "Which farm bird greets the morning with a cock-a-doodle-doo?"
+    ],
+    [
+      "HEN",
+      0,
+      "Which female chicken might sit on a nest of eggs?"
+    ],
+    [
+      "PONY",
+      0,
+      "What kind of horse stays small even when it is fully grown?"
+    ],
+    [
+      "BULL",
+      0,
+      "What is the special name for the grown male that fathers calves on a cattle farm?"
+    ],
+    [
+      "SHEEP",
+      0,
+      "Which fluffy farm animal gives us wool and says baa?"
+    ],
+    [
+      "RAM",
+      0,
+      "A ewe is a grown female sheep. What is a grown male sheep called?"
+    ],
+    [
+      "TURKEY",
+      0,
+      "Which large farm bird makes a gobbling sound and fans out its tail?"
+    ],
+    [
+      "SKUNK",
+      0,
+      "Which black-and-white animal can lift its tail and spray a smelly liquid?"
+    ],
+    [
+      "BAT",
+      0,
+      "Which furry animal hangs upside down and flies on wings at night?"
+    ],
+    [
+      "PORCUPINE",
+      0,
+      "Which animal has a back covered with sharp quills and a name starting with P?"
+    ],
+    [
+      "SLOTH",
+      0,
+      "Which tree animal moves very slowly and hangs by long curved claws?"
+    ],
+    [
+      "CHIPMUNK",
+      0,
+      "Which little squirrel relative has stripes down its back and carries nuts in its cheeks?"
+    ],
+    [
+      "ANTEATER",
+      0,
+      "Which long-snouted animal sweeps up ants with its sticky tongue?"
+    ],
+    [
+      "HYENA",
+      0,
+      "Which spotted animal makes a call that sounds like laughter and has a name starting with H?"
+    ],
+    [
+      "RHINOCEROS",
+      0,
+      "Which huge gray animal has one or two horns on its nose? Give its full name."
+    ],
+    [
+      "HIPPO",
+      0,
+      "What five-letter nickname names the huge animal that opens its wide mouth in an African river?"
+    ],
+    [
+      "CHEETAH",
+      0,
+      "Which spotted cat wins the race for fastest runner on land?"
+    ],
+    [
+      "GORILLA",
+      0,
+      "Which large ape has a male called a silverback?"
+    ],
+    [
+      "ORANGUTAN",
+      0,
+      "Which large ape with shaggy orange hair spends much of its time in trees?"
+    ],
+    [
+      "POLARBEAR",
+      0,
+      "Which white bear walks across Arctic sea ice?"
+    ],
+    [
+      "REINDEER",
+      0,
+      "In stories, which animals pull Santa's sleigh?"
+    ],
+    [
+      "BISON",
+      0,
+      "Which shaggy animal of the American plains has a hump above its front legs and a name beginning with B?"
+    ],
+    [
+      "PELICAN",
+      0,
+      "Which waterbird scoops fish into the pouch under its bill?"
+    ],
+    [
+      "WOODPECKER",
+      0,
+      "Which bird makes a drumming noise by tapping a tree trunk with its bill?"
+    ],
+    [
+      "HUMMINGBIRD",
+      0,
+      "Which tiny bird can hover in front of a flower to sip nectar?"
+    ],
+    [
+      "SWAN",
+      0,
+      "The ugly duckling in the story grows into which graceful, long-necked bird?"
+    ],
+    [
+      "TOUCAN",
+      0,
+      "Which rainforest bird has a huge colorful bill and a name that starts with T?"
+    ],
+    [
+      "PUFFIN",
+      0,
+      "Which small black-and-white seabird has a brightly colored beak during nesting season and a name beginning with P?"
+    ],
+    [
+      "CANARY",
+      0,
+      "Which pet songbird shares its name with a shade of yellow?"
+    ],
+    [
+      "GOLDFISH",
+      0,
+      "Which pet fish has a name made from the words for a shiny yellow metal and an animal with fins?"
+    ],
+    [
+      "SEAHORSE",
+      0,
+      "Which tiny fish swims upright and has a head shaped like a pony's?"
+    ],
+    [
+      "CLOWNFISH",
+      0,
+      "Which orange-and-white striped fish hides among a sea anemone's tentacles?"
+    ],
+    [
+      "STINGRAY",
+      0,
+      "Which flat fish has wide fins like wings and a tail that can sting?"
+    ],
+    [
+      "PUFFERFISH",
+      0,
+      "Which fish can puff its body up like a balloon when frightened?"
+    ],
+    [
+      "SWORDFISH",
+      0,
+      "Which ocean fish has a long, flat bill shaped like a sword?"
+    ],
+    [
+      "NARWHAL",
+      0,
+      "Which whale is nicknamed the unicorn of the sea because of its long spiral tusk?"
+    ],
+    [
+      "ORCA",
+      0,
+      "What four-letter name means the black-and-white whale also called a killer whale?"
+    ],
+    [
+      "SEALION",
+      0,
+      "Which sea animal has little ear flaps, walks on its flippers, and barks?"
+    ],
+    [
+      "CRAB",
+      0,
+      "Which beach animal scuttles sideways and waves a pair of pinching claws?"
+    ],
+    [
+      "SANDDOLLAR",
+      0,
+      "Which flat round sea animal has a name that makes it sound like money at the beach?"
+    ],
+    [
+      "STARFISH",
+      0,
+      "Which sea creature is also called a sea star and often has five arms?"
+    ],
+    [
+      "HERMITCRAB",
+      0,
+      "Which crab moves into an empty snail shell and carries that home along?"
+    ],
+    [
+      "DRAGONFLY",
+      0,
+      "Which insect zooms over a pond on four long wings and has dragon in its name?"
+    ],
+    [
+      "LADYBUG",
+      0,
+      "Which little beetle has a name beginning with LADY and often has spots on its back?"
+    ],
+    [
+      "GRASSHOPPER",
+      0,
+      "Which insect can spring from blade to blade on long back legs and has GRASS in its name?"
+    ],
+    [
+      "FIREFLY",
+      0,
+      "Which beetle blinks a tiny light in the dark and has FIRE in its name?"
+    ],
+    [
+      "MOTH",
+      0,
+      "Which butterfly relative often flutters around porch lights at night?"
+    ],
+    [
+      "SILKWORM",
+      0,
+      "Which caterpillar spins a cocoon made of the thread used for silk cloth?"
+    ],
+    [
+      "SLUG",
+      0,
+      "Which slimy garden animal looks like a snail without a visible shell?"
+    ],
+    [
+      "BEETLE",
+      0,
+      "A ladybug is one kind of what insect with hard covers over its flight wings?"
+    ],
+    [
+      "TRICYCLE",
+      0,
+      "What can a small child pedal that has one wheel in front and two behind?"
+    ],
+    [
+      "SCOOTER",
+      0,
+      "What two-wheeled ride has handlebars and a low board you stand on while pushing off with one foot?"
+    ],
+    [
+      "SKATEBOARD",
+      0,
+      "What board with four little wheels do you stand on to roll down a path?"
+    ],
+    [
+      "ROLLERSKATES",
+      0,
+      "What do you strap to your feet to glide on wheels around a rink?"
+    ],
+    [
+      "SLED",
+      0,
+      "What short word names a seat with runners you can ride down a snowy hill?"
+    ],
+    [
+      "SNOWBOARD",
+      0,
+      "What single wide board clips to both your boots for a ride down a snowy slope?"
+    ],
+    [
+      "SKIS",
+      0,
+      "What pair of long narrow boards can you fasten to your boots to glide over snow?"
+    ],
+    [
+      "CANOE",
+      0,
+      "What open boat can you kneel in and move with a paddle that has just one blade?"
+    ],
+    [
+      "SAILBOAT",
+      0,
+      "Which boat catches the wind in big sheets of cloth to move across the water?"
+    ],
+    [
+      "FERRY",
+      0,
+      "Which boat carries people and sometimes their cars back and forth between two shores?"
+    ],
+    [
+      "SUBMARINE",
+      0,
+      "Which vessel can dive with its crew and travel far beneath the waves?"
+    ],
+    [
+      "TUGBOAT",
+      0,
+      "Which small strong boat helps push or pull large ships into place?"
+    ],
+    [
+      "RAFT",
+      0,
+      "What simple floating platform could you build by tying several logs together?"
+    ],
+    [
+      "AMBULANCE",
+      0,
+      "Which emergency vehicle carries sick or hurt people to the hospital on a stretcher?"
+    ],
+    [
+      "SCHOOLBUS",
+      0,
+      "What big yellow vehicle picks up groups of children each morning in many American towns?"
+    ],
+    [
+      "GARBAGETRUCK",
+      0,
+      "Which truck lifts bins and carries away the trash from your street?"
+    ],
+    [
+      "DUMPTRUCK",
+      0,
+      "Which truck tips its open back to let a load of dirt slide out?"
+    ],
+    [
+      "TOWTRUCK",
+      0,
+      "Which truck gives a broken-down car a lift or a pull to the repair shop?"
+    ],
+    [
+      "TRACTOR",
+      0,
+      "Which farm vehicle has big back tires and can pull a plow across a field?"
+    ],
+    [
+      "BULLDOZER",
+      0,
+      "Which work vehicle pushes piles of dirt with a wide blade on its front?"
+    ],
+    [
+      "CRANE",
+      0,
+      "Which tall building-site machine uses a long arm and a hook to lift heavy loads?"
+    ],
+    [
+      "HELICOPTER",
+      0,
+      "Which flying machine can hover over one spot using long spinning blades on top?"
+    ],
+    [
+      "HOTAIRBALLOON",
+      0,
+      "Which aircraft carries riders in a basket beneath a huge bag full of heated air?"
+    ],
+    [
+      "GLIDER",
+      0,
+      "Which kind of plane can soar on air currents without using an engine and starts with G?"
+    ],
+    [
+      "BLIMP",
+      0,
+      "Which balloon-like aircraft with a motor might float over a big game with a message on its side?"
+    ],
+    [
+      "MOTORCYCLE",
+      0,
+      "Which two-wheeled road vehicle has a motor, handlebars, and a seat you sit astride?"
+    ],
+    [
+      "SUBWAY",
+      0,
+      "Which kind of city train runs through tunnels beneath the streets and starts with S?"
+    ],
+    [
+      "TAXI",
+      0,
+      "Which four-letter word names a car you can hire for a ride and pay by the trip?"
+    ],
+    [
+      "TRAILER",
+      0,
+      "What can a car pull behind it to carry a boat, bikes, or a load of boxes?"
+    ],
+    [
+      "SWING",
+      0,
+      "Which playground seat hangs from chains and takes you back and forth through the air?"
+    ],
+    [
+      "SLIDE",
+      0,
+      "Which playground ride has steps up to a smooth slope you sit on to come down?"
+    ],
+    [
+      "SANDBOX",
+      0,
+      "Which play area is a box filled with sand where children can dig little roads?"
+    ],
+    [
+      "MONKEYBARS",
+      0,
+      "Which playground bars do you hang from and cross hand over hand?"
+    ],
+    [
+      "TRAMPOLINE",
+      0,
+      "What bouncy sheet stretched across a frame lets you jump high in your backyard?"
+    ],
+    [
+      "HOPSCOTCH",
+      0,
+      "In which game do you toss a marker and hop through numbered squares drawn on the ground?"
+    ],
+    [
+      "TAG",
+      0,
+      "In which running game does the person who is It try to touch another player?"
+    ],
+    [
+      "HIDEANDSEEK",
+      0,
+      "In which game does one player cover their eyes and count while everyone else finds a hiding place?"
+    ],
+    [
+      "TUGOFWAR",
+      0,
+      "Which game has two teams pulling on opposite ends of the same rope?"
+    ],
+    [
+      "FRISBEE",
+      0,
+      "What flying disc starting with F can you toss to a friend in the park?"
+    ],
+    [
+      "PINWHEEL",
+      0,
+      "What colorful toy on a stick spins when you run with it or blow on it?"
+    ],
+    [
+      "WINDSOCK",
+      0,
+      "What long cloth tube at an airport stretches out to show which way the wind blows?"
+    ],
+    [
+      "LIFEGUARD",
+      0,
+      "Who watches swimmers from a tall chair and helps anyone in trouble in the water?"
+    ],
+    [
+      "PILOT",
+      0,
+      "Who sits at the controls of an airplane to fly it?"
+    ],
+    [
+      "BARBER",
+      0,
+      "Whose shop often has a striped pole outside and chairs for people getting haircuts?"
+    ],
+    [
+      "BAKER",
+      0,
+      "Who mixes dough and puts loaves in the oven to sell fresh bread?"
+    ],
+    [
+      "FIREFIGHTER",
+      0,
+      "Who wears protective gear and uses a hose to put out burning buildings?"
+    ],
+    [
+      "PLUMBER",
+      0,
+      "Who comes with tools to repair a leaking pipe under the sink?"
+    ],
+    [
+      "MAILCARRIER",
+      0,
+      "Whose job is to bring letters from the post office to your mailbox?"
+    ],
+    [
+      "ZOOKEEPER",
+      0,
+      "Who prepares food and cares for animals at the zoo?"
+    ],
+    [
+      "VET",
+      0,
+      "What three-letter word names the animal doctor who gives a puppy a checkup?"
+    ],
+    [
+      "LIBRARIAN",
+      0,
+      "Who helps readers find and borrow books at the library?"
+    ],
+    [
+      "FARMER",
+      0,
+      "Who might plant a field of corn or raise a herd of dairy cows for a living?"
+    ],
+    [
+      "TEACHER",
+      0,
+      "Who plans classroom lessons and helps children learn to read and count?"
+    ],
+    [
+      "USHER",
+      0,
+      "At a theater, who checks your ticket and shows you to your seat?"
+    ],
+    [
+      "CROSSINGGUARD",
+      0,
+      "Who holds up a stop sign to help children cross the road near school?"
+    ],
+    [
+      "PLAYGROUND",
+      0,
+      "What place at a park or school often has swings, slides, and climbing bars for children?"
+    ],
+    [
+      "BAKERY",
+      0,
+      "What shop smells of fresh bread because its workers bake loaves there?"
+    ],
+    [
+      "AQUARIUM",
+      0,
+      "Which public place has large tanks where visitors can watch fish swim?"
+    ],
+    [
+      "LIGHTHOUSE",
+      0,
+      "What tall building shines a strong light from the coast to guide ships at night?"
+    ],
+    [
+      "BARN",
+      0,
+      "What farm building might hold hay in a loft and horses in stalls below?"
+    ],
+    [
+      "KENNEL",
+      0,
+      "What place beginning with K can board dogs while their families are away?"
+    ],
+    [
+      "AIRPORT",
+      0,
+      "Where do you check in for a flight and watch planes take off from runways?"
+    ],
+    [
+      "CAMPGROUND",
+      0,
+      "What place has marked spots where many families can set up tents for the night?"
+    ],
+    [
+      "X",
+      0,
+      "On a pirate treasure map, which letter traditionally marks the spot to dig?"
+    ],
+    [
+      "YARD",
+      0,
+      "What four-letter word names the outdoor space around a house where you might run and play?"
+    ],
+    [
+      "ZIPLINE",
+      0,
+      "Which ride starting with Z lets you zoom along a sloping cable while hanging from a harness or handle?"
+    ],
+    [
+      "AMPHIBIAN",
+      1,
+      "What kind of animal is a frog, which starts life breathing through gills and later grows lungs?"
+    ],
+    [
+      "ANTLERS",
+      1,
+      "What branching structures does a buck shed and grow again each year?"
+    ],
+    [
+      "ADAPTATION",
+      1,
+      "What do scientists call a trait, such as a duck's webbed feet, that helps an organism survive where it lives?"
+    ],
+    [
+      "AIRPRESSURE",
+      1,
+      "What push from the air around you does a barometer measure?"
+    ],
+    [
+      "ANNUAL",
+      1,
+      "What word describes a plant that sprouts, flowers, makes seeds and dies within one growing season?"
+    ],
+    [
+      "ABDOMEN",
+      1,
+      "Which of an ant's three main body sections comes after its head and thorax?"
+    ],
+    [
+      "AXIS",
+      1,
+      "What imaginary line through Earth's poles does the planet spin around?"
+    ],
+    [
+      "BARK",
+      1,
+      "What outer covering can you rub with a crayon through paper to record a tree trunk's texture?"
+    ],
+    [
+      "BLOWHOLE",
+      1,
+      "What opening on top of a dolphin's head lets it take a quick breath at the surface?"
+    ],
+    [
+      "BASKING",
+      1,
+      "What word describes a lizard resting in the sunshine to warm its body?"
+    ],
+    [
+      "BURROW",
+      1,
+      "What underground home might a groundhog dig with its claws?"
+    ],
+    [
+      "BUD",
+      1,
+      "What tightly closed bump on a twig may open into a flower when spring comes?"
+    ],
+    [
+      "BLUBBER",
+      1,
+      "What thick layer of fat under a whale's skin helps it stay warm in cold water?"
+    ],
+    [
+      "BIVALVE",
+      1,
+      "What type of mollusk has a shell made of two hinged halves, like a clam?"
+    ],
+    [
+      "BOILING",
+      1,
+      "What process makes bubbles of water vapor form throughout water in a hot kettle?"
+    ],
+    [
+      "BOULDER",
+      1,
+      "What word for a very large loose rock might describe one as tall as a hiker?"
+    ],
+    [
+      "CAMOUFLAGE",
+      1,
+      "What helps a stick insect escape notice by making it look like part of a twig?"
+    ],
+    [
+      "CANOPY",
+      1,
+      "Which layer of a forest forms a leafy roof where neighboring treetops meet?"
+    ],
+    [
+      "CHRYSALIS",
+      1,
+      "What name does a butterfly keeper give the pupa hanging from a twig after a caterpillar sheds its skin?"
+    ],
+    [
+      "COLONY",
+      1,
+      "What word describes the whole community of ants living and working together in one nest?"
+    ],
+    [
+      "CONIFER",
+      1,
+      "What kind of tree bears cones, as pines and spruces do?"
+    ],
+    [
+      "CONDENSATION",
+      1,
+      "What process makes little drops of liquid appear when water vapor touches a cold mirror?"
+    ],
+    [
+      "CRESCENT",
+      1,
+      "What shape do we call the Moon when its bright part looks like a thin curved banana?"
+    ],
+    [
+      "CORE",
+      1,
+      "Which main layer of Earth lies below the mantle and includes the planet's center?"
+    ],
+    [
+      "CREST",
+      1,
+      "If a floating cork rides to the very top of a wave, what part of the wave is it on?"
+    ],
+    [
+      "CLIMATE",
+      1,
+      "What word describes a town's usual pattern of temperature and rainfall over many years?"
+    ],
+    [
+      "CUMULUS",
+      1,
+      "Which fair-weather clouds pile up like heaps of cotton with fairly flat bottoms?"
+    ],
+    [
+      "CIRRUS",
+      1,
+      "Which thin, wispy clouds high in the sky look like feathers and are made of ice crystals?"
+    ],
+    [
+      "DECOMPOSER",
+      1,
+      "What do ecologists call an organism, such as a mushroom-producing fungus, that breaks down dead matter?"
+    ],
+    [
+      "DORMANT",
+      1,
+      "What word describes a living seed that has paused its growth while it waits for suitable conditions?"
+    ],
+    [
+      "DEW",
+      1,
+      "What drops appear on cool grass overnight when water vapor turns to liquid?"
+    ],
+    [
+      "DRIZZLE",
+      1,
+      "What type of light rain falls in very fine droplets, almost like mist?"
+    ],
+    [
+      "DUNE",
+      1,
+      "What hill of loose sand can change shape as wind moves grains up and over it?"
+    ],
+    [
+      "DOWN",
+      1,
+      "What soft feathers beneath a duck's outer feathers trap warm air near its body?"
+    ],
+    [
+      "DRONE",
+      1,
+      "In a honeybee colony, what is the name for a male bee?"
+    ],
+    [
+      "DECIDUOUS",
+      1,
+      "What word describes trees such as maples that shed all their leaves for part of the year?"
+    ],
+    [
+      "DISPERSAL",
+      1,
+      "In the phrase “seed ___,” what word means seeds spreading away from the parent plant?"
+    ],
+    [
+      "ECOSYSTEM",
+      1,
+      "What do scientists call a pond's living things together with the water, mud and other surroundings they interact with?"
+    ],
+    [
+      "EVAPORATION",
+      1,
+      "Which process can shrink a puddle on a sunny day as liquid water escapes into the air?"
+    ],
+    [
+      "EXOSKELETON",
+      1,
+      "What hard supporting covering does a grasshopper wear on the outside of its body?"
+    ],
+    [
+      "EXTINCT",
+      1,
+      "What word describes a species once its very last living member has died?"
+    ],
+    [
+      "EVERGREEN",
+      1,
+      "What word describes a tree that keeps some green leaves through every season?"
+    ],
+    [
+      "FOODCHAIN",
+      1,
+      "What name do we give a single feeding path such as grass to rabbit to fox?"
+    ],
+    [
+      "FOODWEB",
+      1,
+      "What diagram connects many feeding paths to show who eats whom in a pond?"
+    ],
+    [
+      "FROND",
+      1,
+      "What is the name for a fern leaf that may uncurl from a tight coil?"
+    ],
+    [
+      "FRONT",
+      1,
+      "What do weather maps call a boundary where two different air masses meet?"
+    ],
+    [
+      "FAULT",
+      1,
+      "Along what kind of break in Earth's crust can two blocks of rock slide past each other?"
+    ],
+    [
+      "FLOODPLAIN",
+      1,
+      "What flat land beside a river can be covered when the water rises over its banks?"
+    ],
+    [
+      "FINS",
+      1,
+      "What broad, thin body parts does a trout spread to steer and keep its balance?"
+    ],
+    [
+      "FREEZING",
+      1,
+      "What change of state happens when the liquid inside an ice tray turns solid?"
+    ],
+    [
+      "GERMINATION",
+      1,
+      "What is the name for the start of growth when a seed puts out its first root?"
+    ],
+    [
+      "GRAZER",
+      1,
+      "What word describes an animal such as a cow that feeds by cropping grass in a pasture?"
+    ],
+    [
+      "GIZZARD",
+      1,
+      "Which muscular part inside a chicken grinds food, sometimes with help from swallowed grit?"
+    ],
+    [
+      "GROUNDWATER",
+      1,
+      "What name is given to water stored below our feet in cracks and spaces in soil and rock?"
+    ],
+    [
+      "GUST",
+      1,
+      "What weather word means a brief, sudden increase in wind speed?"
+    ],
+    [
+      "GEYSER",
+      1,
+      "What hot spring sometimes shoots a column of water and steam into the air?"
+    ],
+    [
+      "HATCHLING",
+      1,
+      "What name is given to a baby sea turtle that has just broken out of its egg?"
+    ],
+    [
+      "HERD",
+      1,
+      "What collective word fits a group of grazing cattle moving from one pasture to another?"
+    ],
+    [
+      "HUMIDITY",
+      1,
+      "What does a weather reporter mean when talking about how much water vapor is in the air?"
+    ],
+    [
+      "HAILSTONE",
+      1,
+      "What do we call one ball of ice that grows inside a thunderstorm and falls to the ground?"
+    ],
+    [
+      "HEADWATERS",
+      1,
+      "What word names the streams and springs at the beginning of a river system?"
+    ],
+    [
+      "HIBERNATION",
+      1,
+      "What long winter rest slows a ground squirrel's heartbeat and helps it use less energy?"
+    ],
+    [
+      "INVERTEBRATE",
+      1,
+      "What kind of animal is an earthworm if you group animals by whether they have a backbone?"
+    ],
+    [
+      "INCUBATE",
+      1,
+      "What verb means to keep eggs warm while the young inside develop?"
+    ],
+    [
+      "INSULATOR",
+      1,
+      "What do scientists call a material such as wool that slows the transfer of heat?"
+    ],
+    [
+      "ICEBERG",
+      1,
+      "What floating mass of freshwater ice can break off a glacier and drift at sea?"
+    ],
+    [
+      "JUVENILE",
+      1,
+      "What word on a birdwatcher's checklist describes a young bird that has yet to reach adulthood?"
+    ],
+    [
+      "JETSTREAM",
+      1,
+      "What narrow band of fast-moving winds high in the atmosphere can help carry weather systems along?"
+    ],
+    [
+      "KERNEL",
+      1,
+      "What is a single seed from an ear of corn called?"
+    ],
+    [
+      "KELP",
+      1,
+      "What large brown seaweed grows in underwater forests, giving sea otters a place to anchor themselves?"
+    ],
+    [
+      "LARVA",
+      1,
+      "What word names the young stage of a mosquito that wiggles in water before becoming a pupa?"
+    ],
+    [
+      "LITTER",
+      1,
+      "What word means all the kittens born to one mother at the same time?"
+    ],
+    [
+      "LICHEN",
+      1,
+      "What growth on bark or rock usually consists of a fungus living together with an alga?"
+    ],
+    [
+      "LEAFLET",
+      1,
+      "What do you call one of the three small blades that together make up a typical clover leaf?"
+    ],
+    [
+      "LOAM",
+      1,
+      "What garden soil contains a useful mixture of sand, silt and clay?"
+    ],
+    [
+      "LIMESTONE",
+      1,
+      "Which rock can form from layers of shells and is dissolved by weak acids to create caves?"
+    ],
+    [
+      "LIGHTNING",
+      1,
+      "What electric discharge heats the air so quickly that you hear thunder afterward?"
+    ],
+    [
+      "MOLT",
+      1,
+      "What verb means to shed an old outer covering, as a growing crab must do?"
+    ],
+    [
+      "MELTING",
+      1,
+      "What change of state occurs as an ice cube becomes liquid water in your hand?"
+    ],
+    [
+      "MOSS",
+      1,
+      "What small, flowerless plant often forms a soft green cushion on a damp log?"
+    ],
+    [
+      "MUDSLIDE",
+      1,
+      "What downhill flow can happen when heavy rain turns loose soil on a steep slope into thick mud?"
+    ],
+    [
+      "MINERAL",
+      1,
+      "What type of naturally occurring solid includes both quartz and the halite used as table salt?"
+    ],
+    [
+      "MIGRATORY",
+      1,
+      "What word describes a bird that travels between its breeding grounds and winter home each year?"
+    ],
+    [
+      "NOCTURNAL",
+      1,
+      "What word describes an owl that rests during the day and hunts after dark?"
+    ],
+    [
+      "NESTLING",
+      1,
+      "What name do birdwatchers give a young bird that still lives in its nest?"
+    ],
+    [
+      "NYMPH",
+      1,
+      "What is a young grasshopper called while it looks like a smaller adult without fully developed wings?"
+    ],
+    [
+      "NORTHPOLE",
+      1,
+      "At what point on Earth would every direction you could walk be south?"
+    ],
+    [
+      "OMNIVORE",
+      1,
+      "What kind of eater is a raccoon that feeds on both crayfish and berries?"
+    ],
+    [
+      "OUTCROP",
+      1,
+      "What do geologists call bedrock that sticks out above the soil where you can see it?"
+    ],
+    [
+      "OVERCAST",
+      1,
+      "What forecast word means clouds cover the whole sky?"
+    ],
+    [
+      "POLLINATOR",
+      1,
+      "What name fits a bee when it moves pollen between flowers while visiting them for nectar?"
+    ],
+    [
+      "PETAL",
+      1,
+      "Which often brightly colored flower part might you pluck one at a time from a rose?"
+    ],
+    [
+      "PUPA",
+      1,
+      "During which stage between larva and adult does a beetle's body take on its adult form?"
+    ],
+    [
+      "PREDATOR",
+      1,
+      "When an owl catches a mouse, what word describes the owl's role as the hunter?"
+    ],
+    [
+      "PREY",
+      1,
+      "In a chase between a fox and a rabbit, what word describes the animal being hunted?"
+    ],
+    [
+      "PRODUCER",
+      1,
+      "Which role in a food chain belongs to grass because it makes its own food using sunlight?"
+    ],
+    [
+      "PRECIPITATION",
+      1,
+      "What umbrella term do meteorologists use for rain, sleet, hail and snow falling from clouds?"
+    ],
+    [
+      "PERMAFROST",
+      1,
+      "What name do scientists give to ground that stays frozen for at least two years in a row?"
+    ],
+    [
+      "QUEEN",
+      1,
+      "Which member of a honeybee colony lays nearly all the eggs?"
+    ],
+    [
+      "RUNOFF",
+      1,
+      "What term describes rainwater flowing over the ground into a storm drain or stream?"
+    ],
+    [
+      "RAINSHADOW",
+      1,
+      "What dry area can form on the far side of a mountain after moist air drops rain on the slope facing the wind?"
+    ],
+    [
+      "RAPIDS",
+      1,
+      "What choppy, fast-moving stretches of a river often form where water rushes over rocks?"
+    ],
+    [
+      "RESERVOIR",
+      1,
+      "What body of water might a town store behind a dam as a supply of drinking water?"
+    ],
+    [
+      "SPORE",
+      1,
+      "What tiny reproductive cell does a fern release from cases often found under its fronds?"
+    ],
+    [
+      "SAP",
+      1,
+      "What liquid collected from maple trees can be boiled down to make syrup?"
+    ],
+    [
+      "SEPAL",
+      1,
+      "What usually green, leaflike flower part helps protect the petals before the bud opens?"
+    ],
+    [
+      "STAMEN",
+      1,
+      "Which flower part includes a stalk topped by an anther that makes pollen?"
+    ],
+    [
+      "SCAVENGER",
+      1,
+      "What feeding role does a vulture fill when it eats an animal that was already dead?"
+    ],
+    [
+      "SILK",
+      1,
+      "What fiber does a silkworm produce to wrap itself in a cocoon?"
+    ],
+    [
+      "SALINITY",
+      1,
+      "What measure tells you how much salt is dissolved in a sample of ocean water?"
+    ],
+    [
+      "SILT",
+      1,
+      "What fine sediment has particles smaller than sand but larger than clay?"
+    ],
+    [
+      "SEEDLING",
+      1,
+      "What do gardeners call a very young plant just after it has sprouted from seed?"
+    ],
+    [
+      "THORAX",
+      1,
+      "Which part of an insect's body sits between its head and abdomen and carries its six legs?"
+    ],
+    [
+      "TALON",
+      1,
+      "What sharply curved claw lets a hawk grip its catch?"
+    ],
+    [
+      "TAPROOT",
+      1,
+      "What kind of main root grows straight down and forms the part of a carrot that we eat?"
+    ],
+    [
+      "TRIBUTARY",
+      1,
+      "What do we call a stream that flows into a larger river?"
+    ],
+    [
+      "THAW",
+      1,
+      "What verb describes frozen ground warming enough for its ice to melt?"
+    ],
+    [
+      "TROUGH",
+      1,
+      "What is the lowest part of a wave between two neighboring crests?"
+    ],
+    [
+      "UNDERSTORY",
+      1,
+      "Which forest layer contains small trees and shrubs growing beneath the canopy?"
+    ],
+    [
+      "ULTRAVIOLET",
+      1,
+      "Which kind of invisible light from the Sun is called UV for short?"
+    ],
+    [
+      "VIBRATION",
+      1,
+      "When a plucked string moves rapidly back and forth, what motion is making the sound?"
+    ],
+    [
+      "VEIN",
+      1,
+      "What branching tube in a leaf helps carry water and gives the blade support?"
+    ],
+    [
+      "VAPOR",
+      1,
+      "In the phrase “water ___,” which word means the invisible gas that liquid water can become?"
+    ],
+    [
+      "WAX",
+      1,
+      "What material do honeybees produce to build the walls of their honeycomb?"
+    ],
+    [
+      "WEATHERING",
+      1,
+      "What process breaks exposed rock into smaller pieces while those pieces are still in place?"
+    ],
+    [
+      "WETLAND",
+      1,
+      "What name applies to waterlogged land such as a bog, marsh or swamp?"
+    ],
+    [
+      "WINDCHILL",
+      1,
+      "What forecast term tells how cold moving air makes exposed skin feel?"
+    ],
+    [
+      "YEARLING",
+      1,
+      "What word describes a horse that has turned one year old but has yet to turn two?"
+    ],
+    [
+      "ZOOLOGY",
+      1,
+      "What branch of biology would you study if your main interest were animals?"
+    ],
+    [
+      "ACROSTIC",
+      1,
+      "What kind of poem can spell your name down the page with the first letter of each line?"
+    ],
+    [
+      "ADJECTIVE",
+      1,
+      "In the sentence \"The spotted cow slept,\" what part of speech is \"spotted\"?"
+    ],
+    [
+      "ADVERB",
+      1,
+      "In \"Jules waved cheerfully,\" what part of speech tells how Jules waved?"
+    ],
+    [
+      "ANTONYM",
+      1,
+      "What is \"empty\" to \"full\" in a word game that pairs opposites?"
+    ],
+    [
+      "APOSTROPHE",
+      1,
+      "Which punctuation mark fills the spot where the letter o disappears when \"do not\" becomes \"don't\"?"
+    ],
+    [
+      "ARTICLE",
+      1,
+      "In English grammar, what kind of word is each of \"a,\" \"an,\" and \"the\"?"
+    ],
+    [
+      "AUTOBIOGRAPHY",
+      1,
+      "What kind of book did a dancer write if it tells the true story of her own life?"
+    ],
+    [
+      "BILINGUAL",
+      1,
+      "Which word describes a storybook that prints the same story in two languages?"
+    ],
+    [
+      "CAPTION",
+      1,
+      "What short piece of text beneath a news photo might tell you who is in the picture?"
+    ],
+    [
+      "CHARACTER",
+      1,
+      "In a story about a talking teapot, what story term describes the teapot that speaks and acts?"
+    ],
+    [
+      "CHAPTER",
+      1,
+      "What numbered division of a novel might stretch from page 12 to page 24?"
+    ],
+    [
+      "COLON",
+      1,
+      "Which punctuation mark made of two stacked dots can introduce a list of ingredients?"
+    ],
+    [
+      "COMMA",
+      1,
+      "Which small curved punctuation mark separates \"red\" from \"blue\" in \"red, blue and green\"?"
+    ],
+    [
+      "COMPOUND",
+      1,
+      "What kind of word is \"bedtime,\" made by joining two words that can each stand alone?"
+    ],
+    [
+      "CONTRACTION",
+      1,
+      "What do we call a shortened form such as \"we'll\" that combines \"we\" and \"will\"?"
+    ],
+    [
+      "DIALOGUE",
+      1,
+      "What part of a story could you read aloud with a friend, taking turns as two characters talking?"
+    ],
+    [
+      "DIARY",
+      1,
+      "What personal book might have a dated entry each night describing the writer's day?"
+    ],
+    [
+      "DICTIONARY",
+      1,
+      "Which reference book would tell you what \"scramble\" means and how to pronounce it?"
+    ],
+    [
+      "DRAFT",
+      1,
+      "What do writers call an early version of a story they plan to revise?"
+    ],
+    [
+      "EDITOR",
+      1,
+      "Whose job at a publishing company includes helping authors improve their manuscripts?"
+    ],
+    [
+      "EXCLAMATION",
+      1,
+      "Which word comes before \"mark\" in the name of the punctuation at the end of \"Watch out!\"?"
+    ],
+    [
+      "FABLE",
+      1,
+      "What short kind of tale often teaches a lesson through talking animals such as a fox and a crow?"
+    ],
+    [
+      "FICTION",
+      1,
+      "Which library label covers both a made-up school adventure and a made-up space adventure?"
+    ],
+    [
+      "GLOSSARY",
+      1,
+      "What list near the back of a science book explains special words used in that book?"
+    ],
+    [
+      "HAIKU",
+      1,
+      "What short Japanese poetry form is often taught in English with lines of five, seven and five syllables?"
+    ],
+    [
+      "HYPHEN",
+      1,
+      "Which short punctuation mark joins the parts of the number word \"twenty-one\"?"
+    ],
+    [
+      "ILLUSTRATOR",
+      1,
+      "Whose name on a picture book tells you who created the drawings?"
+    ],
+    [
+      "INDEX",
+      1,
+      "What alphabetical list would help you find every page of a cookbook that mentions carrots?"
+    ],
+    [
+      "INITIALS",
+      1,
+      "What do the letters B and L represent when someone called Bea Lee signs a drawing \"B.L.\"?"
+    ],
+    [
+      "ITALICS",
+      1,
+      "What style of type makes printed letters lean to one side to emphasize a word?"
+    ],
+    [
+      "JOURNALIST",
+      1,
+      "Who might interview a town's mayor and then write about the interview for a newspaper?"
+    ],
+    [
+      "MARGIN",
+      1,
+      "What strip of space separates the writing on a page from the edge of the paper?"
+    ],
+    [
+      "NARRATOR",
+      1,
+      "In a tale told by the family dog, what storytelling role does the dog have?"
+    ],
+    [
+      "NONFICTION",
+      1,
+      "Which library label covers a real astronaut's life story and a guide to real moon rocks?"
+    ],
+    [
+      "NOUN",
+      1,
+      "In \"A hamster sneezed,\" what part of speech is the word that names the animal?"
+    ],
+    [
+      "OUTLINE",
+      1,
+      "What writing plan arranges a report's main points and supporting details before you write full paragraphs?"
+    ],
+    [
+      "PARAGRAPH",
+      1,
+      "What block of sentences usually starts on a new line and develops one main idea?"
+    ],
+    [
+      "PAST",
+      1,
+      "Which tense changes \"I dance\" to \"I danced\"?"
+    ],
+    [
+      "PLURAL",
+      1,
+      "Which word describes \"mice\" because it names more than one mouse?"
+    ],
+    [
+      "PREFIX",
+      1,
+      "What kind of word part is \"re-\" when you put it before \"read\" to mean \"read again\"?"
+    ],
+    [
+      "PRONOUN",
+      1,
+      "What kind of word is \"she\" when it takes the place of \"Priya\" in a sentence?"
+    ],
+    [
+      "QUOTATION",
+      1,
+      "Which word comes before \"marks\" in the name of the paired signs around a speaker's exact words?"
+    ],
+    [
+      "RHYME",
+      1,
+      "What do \"tight\" and \"kite\" do when you say them, despite their different spellings?"
+    ],
+    [
+      "SETTING",
+      1,
+      "Which story element changes when a scene moves from a summer beach to a winter cabin?"
+    ],
+    [
+      "SIMILE",
+      1,
+      "What kind of comparison does a writer make by saying \"My mitten felt like a wet sponge\"?"
+    ],
+    [
+      "SINGULAR",
+      1,
+      "What grammar term describes \"goose\" because the word names just one bird?"
+    ],
+    [
+      "STANZA",
+      1,
+      "What group of lines in a poem is often set apart from the next group by a blank line?"
+    ],
+    [
+      "SYLLABLE",
+      1,
+      "What sound unit are you counting if you clap three times as you say \"ba-na-na\"?"
+    ],
+    [
+      "SYNONYM",
+      1,
+      "What is \"tiny\" to \"small\" when a word puzzle asks for another word with almost the same meaning?"
+    ],
+    [
+      "THESAURUS",
+      1,
+      "Which reference book could suggest \"drowsy\" when a writer wants another word for \"sleepy\"?"
+    ],
+    [
+      "VERB",
+      1,
+      "In \"The lantern flickered,\" what part of speech tells what the lantern did?"
+    ],
+    [
+      "VOWEL",
+      1,
+      "What kind of letter do you add to \"ct\" when you slip an a between the c and the t to spell \"cat\"?"
+    ],
+    [
+      "WORDBANK",
+      1,
+      "What list printed beside a classroom fill-in-the-blanks puzzle gives you the words to choose from?"
+    ],
+    [
+      "YEARBOOK",
+      1,
+      "What book collects class photos and memories from a single school year?"
+    ],
+    [
+      "ACCORDION",
+      1,
+      "Which instrument can play a tune as you press its keys and open and close its bellows?"
+    ],
+    [
+      "AUDIENCE",
+      1,
+      "What collective name describes the people who gather to watch a play?"
+    ],
+    [
+      "BALLET",
+      1,
+      "Which form of dance has named positions of the feet and movements called pliés?"
+    ],
+    [
+      "BATON",
+      1,
+      "What small stick might an orchestra conductor raise to signal the first beat?"
+    ],
+    [
+      "BACKDROP",
+      1,
+      "What painted scenery might hang behind actors to make the stage look like a castle courtyard?"
+    ],
+    [
+      "CANVAS",
+      1,
+      "What strong fabric can a painter stretch over a wooden frame before painting a picture?"
+    ],
+    [
+      "CAST",
+      1,
+      "What collective name means all the actors appearing in one play?"
+    ],
+    [
+      "CHOIR",
+      1,
+      "Which group might divide into high and low voices to sing a song together?"
+    ],
+    [
+      "CHOREOGRAPHER",
+      1,
+      "Who plans the steps and movements that dancers learn for a stage show?"
+    ],
+    [
+      "CLAY",
+      1,
+      "What soft material can a potter pinch into the shape of a cup and harden in a kiln?"
+    ],
+    [
+      "COLLAGE",
+      1,
+      "What type of picture could you make by gluing torn magazine pages and scraps of fabric to cardboard?"
+    ],
+    [
+      "COMPOSER",
+      1,
+      "Whose name on a sheet of music identifies the person who wrote the music?"
+    ],
+    [
+      "CONDUCTOR",
+      1,
+      "Which musician can cue a whole orchestra to start playing with a single hand movement?"
+    ],
+    [
+      "COSTUME",
+      1,
+      "What might a theater designer fit on an actor to make the actor look like a medieval jester?"
+    ],
+    [
+      "DUET",
+      1,
+      "What kind of performance could two singers give if a song has one part for each of them?"
+    ],
+    [
+      "ENCORE",
+      1,
+      "What extra performance might musicians give when the crowd keeps clapping after the final song?"
+    ],
+    [
+      "EASEL",
+      1,
+      "What stand holds a painter's board upright so the artist can step back to look at it?"
+    ],
+    [
+      "EXHIBIT",
+      1,
+      "What E-word would a museum use for a display that brings drawings, costumes and photographs together for visitors?"
+    ],
+    [
+      "FRESCO",
+      1,
+      "What painting technique lets wet wall plaster absorb the colors an artist brushes onto it?"
+    ],
+    [
+      "GALLERY",
+      1,
+      "What kind of room might you tour in a museum to see a collection of paintings on its walls?"
+    ],
+    [
+      "HARMONICA",
+      1,
+      "Which small instrument can play different notes as you blow or draw air through its row of holes?"
+    ],
+    [
+      "HARMONY",
+      1,
+      "What musical term describes the way different notes sound together when backing singers join a tune?"
+    ],
+    [
+      "KILN",
+      1,
+      "What special oven makes a shaped clay bowl hard enough to use?"
+    ],
+    [
+      "LANDSCAPE",
+      1,
+      "What type of painting would show a whole stretch of countryside with hills and a winding river?"
+    ],
+    [
+      "LYRICS",
+      1,
+      "Which part of a song would you copy out if a friend wanted to learn the words?"
+    ],
+    [
+      "MELODY",
+      1,
+      "What musical term names the sequence of notes you hum when you remember a tune?"
+    ],
+    [
+      "METRONOME",
+      1,
+      "What practice tool can click at an even speed to help a drummer stay on the beat?"
+    ],
+    [
+      "MIME",
+      1,
+      "Which kind of performer might pretend to press against an invisible wall without speaking?"
+    ],
+    [
+      "MONOCHROME",
+      1,
+      "What word describes a painting that uses only lighter and darker versions of a single color?"
+    ],
+    [
+      "MURAL",
+      1,
+      "What kind of artwork might cover the whole side of a school if an artist paints directly on its bricks?"
+    ],
+    [
+      "ORCHESTRA",
+      1,
+      "What group brings string, woodwind, brass and percussion sections together under one conductor?"
+    ],
+    [
+      "ORIGAMI",
+      1,
+      "What Japanese paper art could turn a flat square into a crane through a series of folds?"
+    ],
+    [
+      "PALETTE",
+      1,
+      "What flat surface might an artist hold in one hand while mixing dabs of paint on it?"
+    ],
+    [
+      "PASTEL",
+      1,
+      "What colored artist's stick might leave a soft, powdery line that you can smudge with a finger?"
+    ],
+    [
+      "PERCUSSION",
+      1,
+      "Which family of instruments includes a triangle you strike and maracas you shake?"
+    ],
+    [
+      "PORTRAIT",
+      1,
+      "What type of artwork would a painter make if someone sat still to have their likeness painted?"
+    ],
+    [
+      "POTTER",
+      1,
+      "Which artist might use both a spinning wheel and a kiln to make a set of bowls?"
+    ],
+    [
+      "PRINT",
+      1,
+      "What is the picture on the paper called after you press it against an inked block and lift it away?"
+    ],
+    [
+      "PUPPETEER",
+      1,
+      "Who makes a string puppet wave to the audience by moving the controls above it?"
+    ],
+    [
+      "QUARTET",
+      1,
+      "What musical group could have one player each on violin, viola, cello and piano?"
+    ],
+    [
+      "REHEARSAL",
+      1,
+      "What practice session lets actors try their lines and movements together before opening night?"
+    ],
+    [
+      "REST",
+      1,
+      "Which sign on a page of music tells a player to stay silent for a counted length of time?"
+    ],
+    [
+      "SCULPTURE",
+      1,
+      "What kind of artwork can you make by carving a block of wood into a figure you can walk around?"
+    ],
+    [
+      "SELFPORTRAIT",
+      1,
+      "What kind of picture is an artist making when she looks in a mirror to paint her own face?"
+    ],
+    [
+      "SOLO",
+      1,
+      "In a school concert, what do you call a musical part played by just one performer?"
+    ],
+    [
+      "SOPRANO",
+      1,
+      "Which standard singing part sits above alto in a four-part choir?"
+    ],
+    [
+      "STENCIL",
+      1,
+      "What cutout guide could help you paint the same star shape on twenty posters?"
+    ],
+    [
+      "STUDIO",
+      1,
+      "What S-word names both an artist's workspace and a room specially set up for recording music?"
+    ],
+    [
+      "TEMPO",
+      1,
+      "What part of the music changes if you play the very same notes twice as fast?"
+    ],
+    [
+      "TRACING",
+      1,
+      "What are you doing when you lay thin paper over a picture and follow its lines with a pencil?"
+    ],
+    [
+      "TRIO",
+      1,
+      "What do you call a group of musicians if a duet gains one more player?"
+    ],
+    [
+      "TROMBONE",
+      1,
+      "Which brass instrument often changes notes when the player pushes a long slide forward?"
+    ],
+    [
+      "TUBA",
+      1,
+      "Which large, low-pitched brass instrument wraps its tubing into loops and usually has a wide, upward-facing bell?"
+    ],
+    [
+      "UNDERSTUDY",
+      1,
+      "Which actor learns another performer's role so the play can go on if that performer is ill?"
+    ],
+    [
+      "WATERCOLOR",
+      1,
+      "What type of paint might you brush from a damp cake in a paint box to make a see-through wash?"
+    ],
+    [
+      "WOODWIND",
+      1,
+      "What instrument family includes the flute, clarinet and bassoon?"
+    ],
+    [
+      "XAXIS",
+      1,
+      "What do you call the horizontal number line on a coordinate map where positions are written as pairs of numbers?"
+    ],
+    [
+      "ZOOM",
+      1,
+      "What camera control lets a photographer change the framing from a wide view to a close-up while staying in place?"
+    ],
+    [
+      "BOUNDARY",
+      1,
+      "What B-word describes the line on a map where one country's territory ends and another begins?"
+    ],
+    [
+      "COASTLINE",
+      1,
+      "What line would you trace on a map if you followed all the places where an island meets the sea?"
+    ],
+    [
+      "CONTINENT",
+      1,
+      "What large land division do Africa and South America each represent on a world map?"
+    ],
+    [
+      "DOWNTOWN",
+      1,
+      "Which D-word describes the central business district of a city in American English?"
+    ],
+    [
+      "EAST",
+      1,
+      "Which direction would be on your right as you face north on a map?"
+    ],
+    [
+      "GRID",
+      1,
+      "What G-word names the network of crossing lines that divides a street map into labeled squares?"
+    ],
+    [
+      "INLAND",
+      1,
+      "Which direction are you going if you hike straight away from the seashore toward the middle of the country?"
+    ],
+    [
+      "SYMBOL",
+      1,
+      "What map term describes the tiny airplane picture that stands for an airport?"
+    ],
+    [
+      "LANDFORM",
+      1,
+      "What geography term covers a hill, a mountain and a valley because each is a shape of the land?"
+    ],
+    [
+      "MAINLAND",
+      1,
+      "What M-word names the larger stretch of land that people on a small offshore island might reach by ferry?"
+    ],
+    [
+      "NORTHEAST",
+      1,
+      "Which direction lies halfway between the N and the E on a compass rose?"
+    ],
+    [
+      "OASIS",
+      1,
+      "What green spot in a desert can support date palms because water is available there?"
+    ],
+    [
+      "PENINSULA",
+      1,
+      "What landform would you be on if water surrounded you on three sides and land connected you to the mainland on the fourth?"
+    ],
+    [
+      "PLATEAU",
+      1,
+      "Which landform rises above nearby land but has a wide, fairly level top?"
+    ],
+    [
+      "RURAL",
+      1,
+      "What word describes a countryside area of scattered farms, while \"urban\" describes a city?"
+    ],
+    [
+      "SCALE",
+      1,
+      "What map feature might say that one centimeter on the page stands for five kilometers on the ground?"
+    ],
+    [
+      "SUBURB",
+      1,
+      "What kind of community sits just outside a larger city and is often home to people who work in that city?"
+    ],
+    [
+      "VALLEY",
+      1,
+      "Which low landform between ridges might let a trail follow a river through the mountains?"
+    ],
+    [
+      "WEST",
+      1,
+      "If a compass points north and you turn a quarter turn left from that direction, which way do you face?"
+    ],
+    [
+      "ARCHAEOLOGIST",
+      1,
+      "Which scientist might study a broken cooking pot to learn about the people who lived at an ancient campsite?"
+    ],
+    [
+      "ARTIFACT",
+      1,
+      "What would a museum call an old bead made by human hands and found at a dig?"
+    ],
+    [
+      "CENTURY",
+      1,
+      "What unit of time separates the years 1900 and 2000?"
+    ],
+    [
+      "DECADE",
+      1,
+      "If a town celebrates the same festival every ten years, what unit of time passes between festivals?"
+    ],
+    [
+      "HISTORIAN",
+      1,
+      "Who studies the past by comparing evidence such as old letters, photographs and records?"
+    ],
+    [
+      "TIMELINE",
+      1,
+      "What diagram might show a town's founding, first school and first railway station in order along a line?"
+    ],
+    [
+      "ARCHERY",
+      1,
+      "Which target sport awards points for how close an arrow lands to the middle of a set of rings?"
+    ],
+    [
+      "BADMINTON",
+      1,
+      "Which racket sport can use a shuttlecock tipped with cork and ringed with feathers?"
+    ],
+    [
+      "DRIBBLE",
+      1,
+      "What must a basketball player do with the ball to keep moving across the court without passing or shooting?"
+    ],
+    [
+      "INNING",
+      1,
+      "What division of a baseball game has a top half and a bottom half?"
+    ],
+    [
+      "MEDLEY",
+      1,
+      "What swimming event combines butterfly, backstroke, breaststroke and freestyle in one race?"
+    ],
+    [
+      "RELAY",
+      1,
+      "What kind of running race lets one teammate hand a baton to the next?"
+    ],
+    [
+      "UMPIRE",
+      1,
+      "Which official calls balls and strikes from behind the catcher in a baseball game?"
+    ],
+    [
+      "VOLLEYBALL",
+      1,
+      "Which team sport uses a bump, a set and a spike to send the ball across a high net?"
     ]
   ]
 }

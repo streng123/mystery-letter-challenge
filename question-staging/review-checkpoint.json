@@ -1,31 +1,29 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 274,
-    "medium": 135,
-    "hard": 67
+    "easy": 400,
+    "medium": 400,
+    "hard": 76
   },
   "reviewed": {
-    "easy": 127,
-    "medium": 0,
-    "hard": 0
+    "easy": 400,
+    "medium": 400,
+    "hard": 76
+  },
+  "totalReviewed": 876,
+  "initialBatch": {
+    "originalRowsReviewed": 349,
+    "originalAnswersPreserved": 349,
+    "editorialProcess": "Age and ambiguity review, same-answer comparison with existing banks, normalized exact text and similarity screening; overlapping or weak candidates revised or held."
   },
   "validation": {
     "command": "node scripts/validate-staging.cjs",
-    "schemaErrors": 0,
-    "normalizedExactClueCollisions": 0,
     "missingInitialsByDifficulty": [
-      "XYZ",
+      "",
       "",
       ""
     ],
-    "semanticReview": "Two-pass editorial review of admitted household, clothing and food clues; checked same-answer and similar clues across staging and app data."
-  },
-  "reviewedRanges": [
-    {
-      "file": "original-batch-001.json",
-      "firstRow": 350,
-      "lastRow": 476
-    }
-  ]
+    "schemaErrors": 0,
+    "normalizedExactClueCollisions": 0
+  }
 }
