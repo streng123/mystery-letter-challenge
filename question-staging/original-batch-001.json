@@ -4,7 +4,7 @@
     400,
     200
   ],
-  "status": "partial; authored and exact-text screened; factual review pending",
+  "status": "partial; rows 1–349 pending editorial review; rows 350–476 reviewed",
   "rows": [
     [
       "AIRPLANE",
@@ -1750,6 +1750,641 @@
       "YOKE",
       1,
       "What wooden crosspiece joins two oxen so they can pull a load as a team?"
+    ],
+    [
+      "APPLESAUCE",
+      0,
+      "What smooth snack do you get when you cook apples and mash them?"
+    ],
+    [
+      "ARMCHAIR",
+      0,
+      "What seat for one person has a back and a place to rest each elbow?"
+    ],
+    [
+      "ATTIC",
+      0,
+      "What room is tucked under a house's sloping roof?"
+    ],
+    [
+      "BAGEL",
+      0,
+      "What chewy bread ring might you slice and spread with cream cheese?"
+    ],
+    [
+      "BATHROBE",
+      0,
+      "What soft coat can you tie around yourself after a bath?"
+    ],
+    [
+      "BATHTUB",
+      0,
+      "What do you fill with warm water so you can sit and take a bath?"
+    ],
+    [
+      "BEANBAG",
+      0,
+      "What squishy chair gets its shape from lots of little beads inside?"
+    ],
+    [
+      "BEDROOM",
+      0,
+      "What room has the bed you sleep in each night?"
+    ],
+    [
+      "BLENDER",
+      0,
+      "What kitchen machine spins blades inside a jug to make a smoothie?"
+    ],
+    [
+      "BLUEBERRY",
+      0,
+      "What little round fruit has blue skin and a tiny star on the end opposite the stem?"
+    ],
+    [
+      "BUCKLE",
+      0,
+      "What part of a belt has a little pin that fits through a hole to hold it closed?"
+    ],
+    [
+      "BOTTLE",
+      0,
+      "What drink container has a narrow neck and often a screw-on cap?"
+    ],
+    [
+      "BOWL",
+      0,
+      "What deep, round dish keeps your cereal and milk together?"
+    ],
+    [
+      "BOWTIE",
+      0,
+      "What small bow do you wear at the front of a shirt collar?"
+    ],
+    [
+      "BROWNIE",
+      0,
+      "What chewy chocolate treat is baked in a pan and often cut into squares?"
+    ],
+    [
+      "BUTTER",
+      0,
+      "What yellow spread can you make by shaking cream in a jar?"
+    ],
+    [
+      "TISSUE",
+      0,
+      "What soft paper square can you pull from a box to blow your nose?"
+    ],
+    [
+      "CANDLESTICK",
+      0,
+      "What holder keeps a tall candle standing straight on the table?"
+    ],
+    [
+      "CANDYCANE",
+      0,
+      "What striped peppermint sweet hooks over a branch like a tiny walking stick?"
+    ],
+    [
+      "CANTALOUPE",
+      0,
+      "What melon has a tan, bumpy skin and orange fruit inside?"
+    ],
+    [
+      "CARROT",
+      0,
+      "What long orange root vegetable often becomes a snowman's nose?"
+    ],
+    [
+      "CAULIFLOWER",
+      0,
+      "What vegetable looks like a bunch of tiny white trees packed into one head?"
+    ],
+    [
+      "CELERY",
+      0,
+      "What crunchy green vegetable has long stalks with grooves that can hold peanut butter?"
+    ],
+    [
+      "CEREAL",
+      0,
+      "What breakfast food comes in flakes, loops, or puffs that you can pour into milk?"
+    ],
+    [
+      "CHEESE",
+      0,
+      "What dairy food can have holes in a slice or come as a stick you pull into strings?"
+    ],
+    [
+      "CHERRY",
+      0,
+      "What little red fruit with a hard pit often sits on top of an ice cream sundae?"
+    ],
+    [
+      "CHEST",
+      0,
+      "What large box with a lifting lid might a pirate use to store treasure?"
+    ],
+    [
+      "CHOCOLATE",
+      0,
+      "What sweet food made from cocoa beans can be shaped into bars or Easter bunnies?"
+    ],
+    [
+      "CHOPSTICKS",
+      0,
+      "What pair of thin sticks can you hold in one hand to pick up noodles?"
+    ],
+    [
+      "CINNAMON",
+      0,
+      "What brown spice comes in rolled sticks and gives a swirl of flavor to some breakfast buns?"
+    ],
+    [
+      "CLOSET",
+      0,
+      "What small space behind a door often has a rod for hanging clothes?"
+    ],
+    [
+      "COASTER",
+      0,
+      "What small mat sits under your glass to catch drips on the table?"
+    ],
+    [
+      "COCONUT",
+      0,
+      "What fruit has a hard, hairy brown shell with white flesh inside?"
+    ],
+    [
+      "COFFEE",
+      0,
+      "What drink do grown-ups brew from roasted brown beans?"
+    ],
+    [
+      "COIN",
+      0,
+      "What small piece of money has two sides called heads and tails?"
+    ],
+    [
+      "COLANDER",
+      0,
+      "What kitchen bowl has lots of holes so the water runs out when you drain pasta?"
+    ],
+    [
+      "CORK",
+      0,
+      "What stopper can you pull out of the neck of a bottle with a twisting tool?"
+    ],
+    [
+      "CORN",
+      0,
+      "What vegetable grows in rows of yellow kernels on a cob?"
+    ],
+    [
+      "CRADLE",
+      0,
+      "What little bed for a baby can rock from side to side?"
+    ],
+    [
+      "CRIB",
+      0,
+      "What baby bed has tall sides made of bars?"
+    ],
+    [
+      "CROISSANT",
+      0,
+      "What flaky breakfast roll is often shaped like a crescent moon?"
+    ],
+    [
+      "CRUTCH",
+      0,
+      "What walking aid has a handgrip and can fit under your arm when one leg is hurt?"
+    ],
+    [
+      "CUCUMBER",
+      0,
+      "What long green vegetable can be sliced into pale rounds or turned into pickles?"
+    ],
+    [
+      "DENTALFLOSS",
+      0,
+      "What thin string is made for cleaning between your teeth?"
+    ],
+    [
+      "NAPKINRING",
+      0,
+      "What little loop slides over a rolled napkin at a fancy table?"
+    ],
+    [
+      "DISHWASHER",
+      0,
+      "What machine sprays soapy water over plates and cups on racks?"
+    ],
+    [
+      "DOORKNOB",
+      0,
+      "What round part of a door do you turn to open it?"
+    ],
+    [
+      "DOUGH",
+      0,
+      "What soft mixture do you knead and shape before baking bread?"
+    ],
+    [
+      "DOUGHNUT",
+      0,
+      "What sweet ring from a bakery might have frosting and sprinkles on top?"
+    ],
+    [
+      "DRESSER",
+      0,
+      "What bedroom furniture has a stack of drawers for folded clothes?"
+    ],
+    [
+      "DRUMSTICK",
+      0,
+      "What chicken leg piece has a thick end and a thin end you can hold?"
+    ],
+    [
+      "DRYER",
+      0,
+      "What laundry machine tumbles wet clothes until they're ready to wear?"
+    ],
+    [
+      "SUITCASE",
+      0,
+      "What travel bag might you roll through an airport by its long pull-up handle?"
+    ],
+    [
+      "EGGCARTON",
+      0,
+      "What box has little cups that keep a dozen eggs from bumping together?"
+    ],
+    [
+      "EGGSHELL",
+      0,
+      "What brittle covering do you crack to reach the white and yolk?"
+    ],
+    [
+      "FAUCET",
+      0,
+      "What part of the sink sends out a stream of water when you turn it on?"
+    ],
+    [
+      "FIREPLACE",
+      0,
+      "What place built into a room holds a fire and sends smoke up the chimney?"
+    ],
+    [
+      "FREEZER",
+      0,
+      "What cold part of the fridge keeps ice cream hard?"
+    ],
+    [
+      "FUNNEL",
+      0,
+      "What tool has a wide top and a tiny bottom to guide liquid into a bottle?"
+    ],
+    [
+      "GINGERBREAD",
+      0,
+      "What spiced cookie dough can be baked into little people or walls for a candy house?"
+    ],
+    [
+      "WASHCLOTH",
+      0,
+      "What small square cloth can you wet and use to wipe your face at the sink?"
+    ],
+    [
+      "GRATER",
+      0,
+      "What kitchen tool has sharp little holes that turn a block of cheese into shreds?"
+    ],
+    [
+      "GRAVY",
+      0,
+      "What warm sauce made with meat juices might you pour over mashed potatoes?"
+    ],
+    [
+      "TEABAG",
+      0,
+      "What little paper pouch holds leaves that give hot water color and flavor?"
+    ],
+    [
+      "HAIRBRUSH",
+      0,
+      "What tool has rows of bristles that smooth the tangles out of your hair?"
+    ],
+    [
+      "HAIRDRYER",
+      0,
+      "What handheld tool blows warm air to dry wet hair?"
+    ],
+    [
+      "HAIRTIE",
+      0,
+      "What stretchy loop holds your hair together in a ponytail?"
+    ],
+    [
+      "HAMPER",
+      0,
+      "What basket holds dirty clothes until laundry day?"
+    ],
+    [
+      "HANGER",
+      0,
+      "What has a hook at the top and shoulders to hold your shirt in a closet?"
+    ],
+    [
+      "HEADBAND",
+      0,
+      "What band crosses the top of your head to keep your hair out of your face?"
+    ],
+    [
+      "HEADPHONES",
+      0,
+      "What do you wear over your ears so you can hear music without filling the room with sound?"
+    ],
+    [
+      "HONEYCOMB",
+      0,
+      "What waxy part of a beehive holds honey in tiny six-sided cells?"
+    ],
+    [
+      "HOODIE",
+      0,
+      "What cozy sweatshirt has a part you can pull up over your head?"
+    ],
+    [
+      "HOTDOG",
+      0,
+      "What sausage is usually served whole in a long bun with mustard?"
+    ],
+    [
+      "ICECREAMSCOOP",
+      0,
+      "What kitchen tool helps you put round balls of frozen dessert into a cone?"
+    ],
+    [
+      "ICECUBETRAY",
+      0,
+      "What tray has little empty spaces that you fill with water and put in the freezer?"
+    ],
+    [
+      "IRONINGBOARD",
+      0,
+      "What folding board with a padded top holds clothes while you press out wrinkles?"
+    ],
+    [
+      "JELLYBEAN",
+      0,
+      "What small candy looks like a shiny bean and comes in many colors?"
+    ],
+    [
+      "KETCHUP",
+      0,
+      "What red sauce made from tomatoes do many people dip their fries into?"
+    ],
+    [
+      "KEYHOLE",
+      0,
+      "What small opening in a lock is shaped for the key to slide into?"
+    ],
+    [
+      "KNEEPAD",
+      0,
+      "What piece of gear covers the bend in your leg when you skate?"
+    ],
+    [
+      "LASAGNA",
+      0,
+      "What baked pasta dish has layers of wide flat noodles, sauce, and cheese?"
+    ],
+    [
+      "LAUNDRY",
+      0,
+      "What word means the pile of clothes waiting to be washed?"
+    ],
+    [
+      "LEMONADE",
+      0,
+      "What sweet, tart drink do you make with lemon juice, water, and sugar?"
+    ],
+    [
+      "LETTUCE",
+      0,
+      "What leafy vegetable makes up most of a green salad and adds crunch to a sandwich?"
+    ],
+    [
+      "LIGHTBULB",
+      0,
+      "What part of a lamp lights up and can often be unscrewed when it burns out?"
+    ],
+    [
+      "LOAF",
+      0,
+      "What do you call a whole block of baked bread before you cut it into slices?"
+    ],
+    [
+      "LOLLIPOP",
+      0,
+      "What hard candy comes on a stick so you can lick it without sticky fingers?"
+    ],
+    [
+      "MACARONI",
+      0,
+      "What pasta is often shaped like little bent tubes and served with cheese?"
+    ],
+    [
+      "MARSHMALLOW",
+      0,
+      "What puffy white sweet can you toast on a stick and put in a s'more?"
+    ],
+    [
+      "MATTRESS",
+      0,
+      "What thick, soft part of a bed goes under the sheet and supports you while you sleep?"
+    ],
+    [
+      "MINT",
+      0,
+      "What green herb gives many toothpastes their cool, fresh taste?"
+    ],
+    [
+      "MEASURINGCUP",
+      0,
+      "What kitchen cup has marks on the side to show how much liquid you have poured?"
+    ],
+    [
+      "MEATBALL",
+      0,
+      "What round topping on spaghetti can you make by rolling little scoops of ground beef in your hands?"
+    ],
+    [
+      "MICROWAVE",
+      0,
+      "What kitchen oven can quickly heat leftovers on a plate that often turns?"
+    ],
+    [
+      "MILKSHAKE",
+      0,
+      "What thick, cold drink do you make by blending ice cream with milk?"
+    ],
+    [
+      "TAPE",
+      0,
+      "What sticky strip comes on a roll and can hold wrapping paper in place?"
+    ],
+    [
+      "MUSTARD",
+      0,
+      "What yellow sauce might you squeeze in a zigzag on a hot dog?"
+    ],
+    [
+      "NECKLACE",
+      0,
+      "What piece of jewelry hangs around your neck on a string or chain?"
+    ],
+    [
+      "NIGHTGOWN",
+      0,
+      "What loose piece of clothing looks like a dress and is made for sleeping?"
+    ],
+    [
+      "NIGHTLIGHT",
+      0,
+      "What small light helps you see your way in a dark bedroom while others sleep?"
+    ],
+    [
+      "NIGHTSTAND",
+      0,
+      "What small table beside a bed might hold a lamp and your bedtime book?"
+    ],
+    [
+      "OIL",
+      0,
+      "What cooking liquid comes in kinds made from olives, corn, or sunflowers?"
+    ],
+    [
+      "OVENMITT",
+      0,
+      "What thick padded mitten protects your hand when you lift a hot baking tray?"
+    ],
+    [
+      "OVERALLS",
+      0,
+      "What pants have a bib in front and straps that go over your shoulders?"
+    ],
+    [
+      "PAJAMAS",
+      0,
+      "What clothes called PJs might you put on before a bedtime story?"
+    ],
+    [
+      "PAPERTOWEL",
+      0,
+      "What sheet can you tear off a kitchen roll to wipe up a spill?"
+    ],
+    [
+      "PEACH",
+      0,
+      "What juicy fruit has fuzzy skin, one hard pit, and a name that is also an orange-pink color?"
+    ],
+    [
+      "PEANUTBUTTER",
+      0,
+      "What spread comes in creamy or chunky kinds and pairs with jelly in a sandwich?"
+    ],
+    [
+      "PEELER",
+      0,
+      "What tool lets you shave the skin off a potato in thin strips?"
+    ],
+    [
+      "PEPPERONI",
+      0,
+      "What small, round slices of spicy sausage are a common pizza topping?"
+    ],
+    [
+      "PICKLE",
+      0,
+      "What do you call a cucumber after it has soaked in salty brine or vinegar?"
+    ],
+    [
+      "PILLOWCASE",
+      0,
+      "What cloth cover slips over the pillow where you rest your head?"
+    ],
+    [
+      "PLACEMAT",
+      0,
+      "What mat goes under one person's plate at the dinner table?"
+    ],
+    [
+      "PLUM",
+      0,
+      "What smooth-skinned fruit has a pit and shares its name with a dark purple color?"
+    ],
+    [
+      "POPCORN",
+      0,
+      "What crunchy snack bursts into fluffy white shapes when you heat its kernels?"
+    ],
+    [
+      "POPSICLE",
+      0,
+      "What frozen fruit-flavored treat do you lick while holding its wooden stick?"
+    ],
+    [
+      "POTATO",
+      0,
+      "What vegetable can you mash, bake in its jacket, or cut into french fries?"
+    ],
+    [
+      "PRETZEL",
+      0,
+      "What salty snack is often twisted into a knot with three holes?"
+    ],
+    [
+      "RAISIN",
+      0,
+      "What do you call a grape after it dries into a wrinkly little snack?"
+    ],
+    [
+      "ROLLINGPIN",
+      0,
+      "What kitchen tool rolls back and forth to flatten cookie dough?"
+    ],
+    [
+      "SHAMPOO",
+      0,
+      "What bubbly liquid do you rub into wet hair to wash it?"
+    ],
+    [
+      "SLIPPER",
+      0,
+      "What soft indoor shoe can you slide onto your foot when you get out of bed?"
+    ],
+    [
+      "TOASTER",
+      0,
+      "What kitchen machine has slots that brown slices of bread and pop them up?"
+    ],
+    [
+      "WAFFLE",
+      0,
+      "What breakfast cake has little square pockets that can hold syrup?"
+    ],
+    [
+      "WALLET",
+      0,
+      "What folding holder can you tuck into a pocket with money and cards inside?"
+    ],
+    [
+      "WHISK",
+      0,
+      "What kitchen tool has loops of thin wire that beat eggs or mix batter?"
     ]
   ]
 }

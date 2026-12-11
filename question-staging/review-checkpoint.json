@@ -1,12 +1,31 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
-  "staged": { "easy": 147, "medium": 135, "hard": 67 },
-  "reviewed": { "easy": 0, "medium": 0, "hard": 0 },
+  "staged": {
+    "easy": 274,
+    "medium": 135,
+    "hard": 67
+  },
+  "reviewed": {
+    "easy": 127,
+    "medium": 0,
+    "hard": 0
+  },
   "validation": {
     "command": "node scripts/validate-staging.cjs",
     "schemaErrors": 0,
     "normalizedExactClueCollisions": 0,
-    "missingInitialsByDifficulty": ["XYZ", "", ""],
-    "semanticReview": "Pending"
-  }
+    "missingInitialsByDifficulty": [
+      "XYZ",
+      "",
+      ""
+    ],
+    "semanticReview": "Two-pass editorial review of admitted household, clothing and food clues; checked same-answer and similar clues across staging and app data."
+  },
+  "reviewedRanges": [
+    {
+      "file": "original-batch-001.json",
+      "firstRow": 350,
+      "lastRow": 476
+    }
+  ]
 }
