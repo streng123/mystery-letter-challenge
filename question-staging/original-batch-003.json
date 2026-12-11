@@ -1,0 +1,215 @@
+{
+  "target": [
+    400,
+    400,
+    200
+  ],
+  "status": "partial_reviewed",
+  "rows": [
+    [
+      "CUBBY",
+      0,
+      "At school, what small open space in a row of boxes might have your name on it for storing your bag?"
+    ],
+    [
+      "EARFLAPS",
+      0,
+      "What parts of a winter hat hang down on both sides to keep your ears warm?"
+    ],
+    [
+      "FLOSS",
+      0,
+      "What thin string do you slide between your teeth to clean where the toothbrush cannot reach?"
+    ],
+    [
+      "INKPAD",
+      0,
+      "What small cushion do you press a rubber stamp onto before pressing it onto paper?"
+    ],
+    [
+      "JUICEBOX",
+      0,
+      "What little drink carton has a hole on top where you push in a straw?"
+    ],
+    [
+      "KNEEPADS",
+      0,
+      "What pair of pads can a new skater strap on to protect the joints in the middle of their legs?"
+    ],
+    [
+      "LINT",
+      0,
+      "What word beginning with L names the tiny fuzzy fibers you peel off a dryer's filter?"
+    ],
+    [
+      "MITTENS",
+      0,
+      "What warm hand covers give your thumb its own space but keep the other four fingers together?"
+    ],
+    [
+      "NAPTIME",
+      0,
+      "What part of a preschool day is set aside for a short sleep?"
+    ],
+    [
+      "ROD",
+      0,
+      "What three-letter word names the pole that a curtain hangs from?"
+    ],
+    [
+      "TAP",
+      0,
+      "Which word starting with T means to touch a screen lightly once with your finger?"
+    ],
+    [
+      "YOGAMAT",
+      0,
+      "What kind of mat can you roll out to practice poses such as Downward Dog?"
+    ],
+    [
+      "ARCHWAY",
+      1,
+      "What do you call a passage you walk through that has a curved top instead of square corners?"
+    ],
+    [
+      "BIRDHOUSE",
+      1,
+      "What small wooden shelter with a round entry hole can you hang up to give nesting birds a place to raise chicks?"
+    ],
+    [
+      "EYEDROPPER",
+      1,
+      "What small tube with a rubber bulb on top can squeeze out a liquid one drop at a time?"
+    ],
+    [
+      "INSTEP",
+      1,
+      "What is the raised middle part on top of your foot, between your toes and ankle, called?"
+    ],
+    [
+      "LUGNUT",
+      1,
+      "What kind of nut is tightened onto a stud to help hold a car wheel in place?"
+    ],
+    [
+      "NEARSIGHTED",
+      1,
+      "What word describes someone who sees nearby words clearly but needs glasses to see a road sign far away?"
+    ],
+    [
+      "PLUMBLINE",
+      1,
+      "What string with a weight at the end hangs straight down so a builder can check if a wall leans?"
+    ],
+    [
+      "SPIGOT",
+      1,
+      "What word starting with S means the outdoor faucet you attach a garden hose to?"
+    ],
+    [
+      "THREADCOUNT",
+      1,
+      "What number on sheets adds up the threads running in both directions in one square inch of fabric?"
+    ],
+    [
+      "UNDERTOW",
+      1,
+      "What current flows back toward deeper water underneath incoming waves near a shore?"
+    ],
+    [
+      "VANISHINGPOINT",
+      1,
+      "In a drawing of a straight road, what is the spot called where the sides appear to meet in the distance?"
+    ],
+    [
+      "WEATHERVANE",
+      1,
+      "What arrow can swing on top of a roof to show which direction the wind is coming from?"
+    ],
+    [
+      "XYLOPHONIST",
+      1,
+      "What do you call a musician who taps wooden bars with mallets to play different notes on a xylophone?"
+    ],
+    [
+      "YARDWORK",
+      1,
+      "What word starting with Y covers outdoor chores such as mowing grass and raking leaves around a house?"
+    ],
+    [
+      "ZESTER",
+      1,
+      "What kitchen tool scrapes off fine strips of the fragrant outer peel of a lemon?"
+    ],
+    [
+      "BRACKISH",
+      2,
+      "What word describes estuary water that is saltier than river water but less salty than seawater?"
+    ],
+    [
+      "CALIPER",
+      2,
+      "What instrument uses two jaws that slide apart to measure the outside diameter of a small cylinder?"
+    ],
+    [
+      "EXCLAVE",
+      2,
+      "What is a piece of a country or state called when other territory separates it from the main part?"
+    ],
+    [
+      "GIMBAL",
+      2,
+      "What pivoting support lets a camera stay level even as the handle holding it tilts?"
+    ],
+    [
+      "JIB",
+      2,
+      "On a sloop, what three-letter name is given to the triangular sail in front of the mast?"
+    ],
+    [
+      "KNURLING",
+      2,
+      "What name is given to the pattern of small ridges machined onto a metal knob to improve your grip?"
+    ],
+    [
+      "LAPIDARY",
+      2,
+      "What do you call an artisan who cuts, shapes, and polishes gemstones?"
+    ],
+    [
+      "NULLSET",
+      2,
+      "Which two-word name beginning with N means the empty set in math?"
+    ],
+    [
+      "OBELISK",
+      2,
+      "What tall monument has four tapering sides and a small pyramid at its top?"
+    ],
+    [
+      "PANTOGRAPH",
+      2,
+      "What hinged drawing device can trace lines from an original while making an enlarged or reduced copy?"
+    ],
+    [
+      "SIBILANT",
+      2,
+      "What kind of consonant makes a hissing sound like the first sounds in 'sip' and 'ship'?"
+    ],
+    [
+      "VERTIGRIS",
+      2,
+      "What is the green coating that can form on copper or bronze exposed to air and moisture?"
+    ],
+    [
+      "XEROSIS",
+      2,
+      "What medical term beginning with X means unusual dryness of the skin?"
+    ],
+    [
+      "ZUGZWANG",
+      2,
+      "What German chess term describes having to move when staying put would be better than any legal move?"
+    ]
+  ]
+}

@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 800,
-    "medium": 800,
-    "hard": 400
+    "easy": 812,
+    "medium": 815,
+    "hard": 414
   },
   "reviewed": {
-    "easy": 800,
-    "medium": 800,
-    "hard": 400
+    "easy": 812,
+    "medium": 815,
+    "hard": 414
   },
-  "totalReviewed": 2000,
+  "totalReviewed": 2041,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -62,5 +62,23 @@
     ],
     "mostRecentIncrement": 125,
     "mostRecentBaseline": "fe03cd0e40a77901f169c7291a986695b0e6e051"
+  },
+  "nextCluesBatch003": {
+    "currentBatch": 3,
+    "reviewedInBatch003": 41,
+    "batch003Counts": [
+      12,
+      15,
+      14
+    ],
+    "complete": false,
+    "mostRecentIncrement": 41,
+    "mostRecentBaseline": "80cc6f2fae6800bc2b34b824d7783a924a93546d",
+    "editorialProcess": "Checked wording and age fit, and excluded candidate answers found in the existing app and earlier staged batches.",
+    "validationCommand": "node scripts/validate-staging.cjs",
+    "sourceNotes": {
+      "XEROSIS": "https://medlineplus.gov/ency/article/000835.htm",
+      "ZUGZWANG": "https://www.chess.com/article/view/what-is-zugzwang-chess-terms"
+    }
   }
 }
