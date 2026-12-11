@@ -1,0 +1,226 @@
+{
+  "target": [
+    400,
+    400,
+    200
+  ],
+  "status": "review_pending",
+  "rows": [
+    [
+      "ANKLE",
+      0,
+      "What joint connects your foot to your lower leg?"
+    ],
+    [
+      "BACKPACK",
+      0,
+      "What bag with two shoulder straps can you wear to carry school supplies?"
+    ],
+    [
+      "BANDAGE",
+      0,
+      "What covering can you stick over a small scrape to keep it clean?"
+    ],
+    [
+      "BATHMAT",
+      0,
+      "What small mat lies beside a tub to catch water from wet feet?"
+    ],
+    [
+      "BEACHBALL",
+      0,
+      "What inflatable ball with colorful panels is often tossed around at the beach?"
+    ],
+    [
+      "BOOTS",
+      0,
+      "What footwear comes up above your ankles and can keep your feet dry in mud?"
+    ],
+    [
+      "BUBBLEGUM",
+      0,
+      "What chewy candy is especially made for blowing bubbles?"
+    ],
+    [
+      "CASHREGISTER",
+      0,
+      "What machine at a checkout counter records sales and often holds money?"
+    ],
+    [
+      "CHECKERS",
+      0,
+      "What board game uses round pieces that jump over opposing pieces and can become kings?"
+    ],
+    [
+      "CLOVER",
+      0,
+      "What plant commonly has three leaflets and is lucky when found with four?"
+    ],
+    [
+      "COTTONBALL",
+      0,
+      "What little fluffy white ball made of cotton can be used to dab lotion?"
+    ],
+    [
+      "CUFF",
+      0,
+      "What part of a long shirt sleeve wraps around your wrist?"
+    ],
+    [
+      "DOLLHOUSE",
+      0,
+      "What miniature building has rooms for toy people and tiny furniture?"
+    ],
+    [
+      "EARPLUG",
+      0,
+      "What small object fits inside your ear opening to reduce noise?"
+    ],
+    [
+      "FINGERNAIL",
+      0,
+      "What hard covering grows at the tip of each finger?"
+    ],
+    [
+      "FOOTPRINT",
+      0,
+      "What mark shaped like your foot can you leave in wet sand?"
+    ],
+    [
+      "GUMBALL",
+      0,
+      "What round piece of chewing gum often rolls out of a coin-operated candy machine?"
+    ],
+    [
+      "HANDPRINT",
+      0,
+      "What mark do you make by pressing your painted palm and fingers onto paper?"
+    ],
+    [
+      "JACKINABOX",
+      0,
+      "What toy has a crank and a surprise figure that springs out of a box?"
+    ],
+    [
+      "KICKBALL",
+      0,
+      "What playground game is like baseball but players kick a large rubber ball instead of batting?"
+    ],
+    [
+      "LEASH",
+      0,
+      "What strap clips to a dog's collar so you can walk it safely?"
+    ],
+    [
+      "MOUSETRAP",
+      0,
+      "What device is designed to catch a mouse in a building?"
+    ],
+    [
+      "MUFFIN",
+      0,
+      "What small baked bread or cake often has a domed top and blueberries inside?"
+    ],
+    [
+      "NUTCRACKER",
+      0,
+      "What tool squeezes a hard nutshell until it breaks open?"
+    ],
+    [
+      "PAPERCLIP",
+      0,
+      "What bent piece of wire holds loose sheets together without making holes?"
+    ],
+    [
+      "PINATA",
+      0,
+      "What decorated party container is broken open to release candy?"
+    ],
+    [
+      "PLAYPEN",
+      0,
+      "What enclosed space with low walls keeps a baby in a small play area?"
+    ],
+    [
+      "RAG",
+      0,
+      "What short word means an old piece of cloth used for wiping dirt?"
+    ],
+    [
+      "SADDLE",
+      0,
+      "What seat is strapped onto a horse for a rider?"
+    ],
+    [
+      "SHOELACE",
+      0,
+      "What cord passes through holes in a sneaker and is tied in a bow?"
+    ],
+    [
+      "SNOWMAN",
+      0,
+      "What figure can you build from stacked balls of snow and give a carrot nose?"
+    ],
+    [
+      "STAPLER",
+      0,
+      "What desk tool pushes a tiny metal fastener through sheets of paper?"
+    ],
+    [
+      "TAMBOURINE",
+      0,
+      "What handheld musical instrument has little metal jingles around its rim?"
+    ],
+    [
+      "TOOTHBRUSH",
+      0,
+      "What small brush do you use with toothpaste?"
+    ],
+    [
+      "WATERINGCAN",
+      0,
+      "What container with a handle and long spout is used to water garden plants?"
+    ],
+    [
+      "WRIST",
+      0,
+      "What joint connects your hand to your forearm?"
+    ],
+    [
+      "YELLOWJACKET",
+      1,
+      "What black-and-yellow social wasp is named for its bright markings and often visits picnic food?"
+    ],
+    [
+      "ZIGGURAT",
+      2,
+      "What stepped temple platform was built in ancient Mesopotamia?"
+    ],
+    [
+      "QUADRICEPS",
+      1,
+      "What group of four muscles at the front of the thigh helps straighten the knee?"
+    ],
+    [
+      "XEROPHYTE",
+      2,
+      "What term describes a plant adapted to survive in very dry conditions?"
+    ],
+    [
+      "ZIRCON",
+      2,
+      "What mineral made of zirconium silicate is used in radiometric dating of ancient rocks?"
+    ],
+    [
+      "YARDANG",
+      2,
+      "What streamlined ridge of rock or sediment is carved by wind abrasion in dry regions?"
+    ],
+    [
+      "QUASAR",
+      2,
+      "What extremely luminous active galactic nucleus is powered by matter accreting onto a supermassive black hole?"
+    ]
+  ],
+  "review_notes": "The 43 overflow rows from the original staging file, preserved without edits. Not part of the completed first batch."
+}

@@ -4,12 +4,12 @@
     400,
     200
   ],
-  "status": "review_pending",
+  "status": "editorial_reviewed",
   "rows": [
     [
       "AIRPLANE",
       0,
-      "What eight-letter flying machine has wings, carries people, and lands on a runway?"
+      "What eight-letter flying machine has fixed wings, carries people, and takes off on a runway?"
     ],
     [
       "APRON",
@@ -64,12 +64,12 @@
     [
       "BLANKET",
       0,
-      "What warm covering goes over you in bed?"
+      "What seven-letter cover can you spread on the grass for a picnic or wrap around yourself to keep warm?"
     ],
     [
       "BOW",
       0,
-      "What decoration has two loops and is tied on a present?"
+      "What three-letter word names the shape you get when you tie a gift ribbon into two loops?"
     ],
     [
       "BREAD",
@@ -79,7 +79,7 @@
     [
       "BRIDGE",
       0,
-      "What structure lets cars cross over a river?"
+      "What six-letter word names a structure that carries a road across a river so cars can drive over the water?"
     ],
     [
       "BUCKET",
@@ -99,7 +99,7 @@
     [
       "CAMERA",
       0,
-      "What device takes photographs?"
+      "What six-letter device has a lens and a shutter button and is made just for taking pictures?"
     ],
     [
       "CAPE",
@@ -154,7 +154,7 @@
     [
       "COAT",
       0,
-      "What warm outer garment do you wear over a sweater?"
+      "What four-letter outer garment can be long enough to reach your knees and keep you warm in winter?"
     ],
     [
       "COMB",
@@ -164,7 +164,7 @@
     [
       "CONE",
       0,
-      "What shape is an ice cream wafer with a pointed bottom?"
+      "What four-letter solid shape has a circular base and tapers to a single point, like an ice cream holder?"
     ],
     [
       "COUCH",
@@ -174,7 +174,7 @@
     [
       "CUP",
       0,
-      "What small drinking container often has a handle?"
+      "What three-letter word names a small drink holder and rhymes with “up”?"
     ],
     [
       "CURTAIN",
@@ -269,7 +269,7 @@
     [
       "GIFT",
       0,
-      "What do you call a present given to someone?"
+      "Which four-letter word means a present you give someone and rhymes with “lift”?"
     ],
     [
       "GLASSES",
@@ -334,7 +334,7 @@
     [
       "LACE",
       0,
-      "What four-letter word names one string threaded through the holes in a shoe?"
+      "What four-letter word names the cord you thread through holes in a shoe and tie in a bow?"
     ],
     [
       "LEAF",
@@ -379,7 +379,7 @@
     [
       "MUG",
       0,
-      "What three-letter word names a thick cup with a handle, just right for hot chocolate?"
+      "Which three-letter word rhymes with “hug” and means a sturdy cup with a handle?"
     ],
     [
       "NAPKIN",
@@ -404,12 +404,12 @@
     [
       "PENCIL",
       0,
-      "In a classroom, what wooden writing tool gets shorter each time you sharpen it?"
+      "What six-letter writing tool can you sharpen to a point and use to make marks you can erase?"
     ],
     [
       "PIANO",
       0,
-      "What large musical instrument has black and white keys?"
+      "What five-letter instrument makes a note when a key moves a small hammer to strike a string inside?"
     ],
     [
       "PLATE",
@@ -484,7 +484,7 @@
     [
       "SOAP",
       0,
-      "What slippery cleaning product makes bubbles when you wash?"
+      "Rub a wet bar of this between your hands to make suds. What four-letter cleaner is it?"
     ],
     [
       "SOCK",
@@ -494,7 +494,7 @@
     [
       "SPOON",
       0,
-      "Which five-letter utensil would you choose to stir honey into a mug of tea?"
+      "Which five-letter tool has a small rounded bowl and lets you stir honey or sip soup?"
     ],
     [
       "STAIRS",
@@ -524,7 +524,7 @@
     [
       "UMBRELLA",
       0,
-      "What eight-letter object opens above a beach chair to make a patch of shade?"
+      "What eight-letter thing snaps open above your head on a rainy walk and folds up when you go inside?"
     ],
     [
       "VACUUM",
@@ -557,9 +557,9 @@
       "Before electronic calculators, shopkeepers could move rows of counters in a frame to add up a bill. What six-letter tool did they use?"
     ],
     [
-      "ACRE",
+      "XENON",
       1,
-      "What unit of land area equals 43,560 square feet?"
+      "NASA's Dawn spacecraft carried a gas marked Xe on the periodic table. What five-letter name does Xe stand for?"
     ],
     [
       "ALPHABET",
@@ -619,7 +619,7 @@
     [
       "CAPILLARY",
       1,
-      "What tiny blood vessel has a wall just one cell thick, so oxygen can pass into nearby tissues?"
+      "What tiny vessel links the smallest arteries to the smallest veins? Its thin wall lets oxygen pass into nearby tissue."
     ],
     [
       "CARBON",
@@ -634,7 +634,7 @@
     [
       "CELSIUS",
       1,
-      "What temperature scale places water's freezing point at zero degrees?"
+      "Which temperature scale uses 0 degrees for water freezing and about 100 for water boiling at sea level?"
     ],
     [
       "CIRCUIT",
@@ -699,7 +699,7 @@
     [
       "FOSSIL",
       1,
-      "Long after a dinosaur vanished, its footprint hardened in rock. What six-letter word names the trace it left for scientists?"
+      "A dinosaur left a footprint in mud that later turned to rock. What six-letter word names this preserved trace of ancient life?"
     ],
     [
       "FRACTION",
@@ -834,7 +834,7 @@
     [
       "MONSOON",
       1,
-      "What seasonal wind system brings heavy rains to parts of Asia?"
+      "Which seven-letter word names a seasonal shift in winds that brings a rainy season to much of South Asia?"
     ],
     [
       "NEBULA",
@@ -859,7 +859,7 @@
     [
       "ORBIT",
       1,
-      "Which five-letter verb describes what the Moon does once around Earth in about a month?"
+      "Which five-letter verb means to follow a curved path around a body in space, the way the Moon goes around Earth?"
     ],
     [
       "ORGAN",
@@ -889,7 +889,7 @@
     [
       "PRISM",
       1,
-      "What solid shape has two matching, parallel polygon bases joined by flat sides, like the shape of a triangular camping tent?"
+      "Which solid has two matching, parallel polygon ends joined by flat faces? A triangular one looks like the basic shape of an A-frame tent."
     ],
     [
       "PULLEY",
@@ -969,7 +969,7 @@
     [
       "ULTRASOUND",
       1,
-      "During a pregnancy scan, a probe sends high-pitched pulses and listens for echoes. What kind of scan is this?"
+      "A scanner sends out sound too high for you to hear. It uses the echoes to make a picture of a baby before birth. What kind of scan is that?"
     ],
     [
       "VELOCITY",
@@ -994,7 +994,7 @@
     [
       "WAVELENGTH",
       2,
-      "A water wave travels six meters during one complete cycle. Which property of the wave measures six meters?"
+      "On a snapshot of a wave, two neighboring crests are six meters apart. Which property of the wave equals six meters?"
     ],
     [
       "XYLEM",
@@ -1202,9 +1202,9 @@
       "A ray traveling obliquely from air into glass turns toward the normal. Which optical process explains its change of direction?"
     ],
     [
-      "RIBOSOME",
+      "ZOOPLANKTON",
       2,
-      "Which RNA-and-protein structure contains the A, P, and E sites that transfer RNAs visit during protein synthesis?"
+      "Fish larvae can drift with the currents before they can swim strongly. What collective name covers these and other animal plankton?"
     ],
     [
       "SUBLIMATION",
@@ -1279,7 +1279,7 @@
     [
       "CLOTHESPIN",
       0,
-      "What small spring clip, also called a clothes peg, holds a shirt to a washing line?"
+      "What ten-letter spring clip holds a wet shirt on a line so it won't blow away?"
     ],
     [
       "BIRDBATH",
@@ -1312,9 +1312,9 @@
       "At a doll's tea party, what six-letter little drinking dish sits on a matching saucer?"
     ],
     [
-      "RAINBOOT",
+      "YES",
       0,
-      "What is the common name for a tall waterproof boot worn to splash through puddles?"
+      "You say “no” if you don't agree. What three-letter word can you say when you do agree?"
     ],
     [
       "EARMUFFS",
@@ -1364,12 +1364,12 @@
     [
       "SLEIGH",
       0,
-      "What kind of carriage slides on runners across snow instead of rolling on wheels?"
+      "What six-letter word rhymes with “day” and names the big ride Santa uses that slides on runners?"
     ],
     [
       "LIFEVEST",
       0,
-      "What sleeveless safety jacket helps you float if you fall into the water?"
+      "What two-word item has straps to hold it on your chest and helps you float if you fall out of a boat?"
     ],
     [
       "HOOD",
@@ -1382,14 +1382,14 @@
       "What do you swing under your feet and over your head while hopping in place?"
     ],
     [
-      "SPINNINGTOP",
+      "XOXO",
       0,
-      "Which two-word toy balances on its point and wobbles just before it stops turning?"
+      "On a card, X can mean a kiss and O can mean a hug. What four letters show kiss, hug, kiss, hug?"
     ],
     [
       "BUTTERFLYNET",
       0,
-      "What long-handled mesh basket is made for gently catching flying insects?"
+      "What two-word tool with a handle and a mesh bag is named for the insects with colorful wings that it catches?"
     ],
     [
       "POMPOM",
@@ -1409,12 +1409,12 @@
     [
       "DUSTPAN",
       0,
-      "What flat scoop holds the dirt you sweep up with a broom?"
+      "What scoop has a flat edge you hold against the floor while you sweep crumbs into it?"
     ],
     [
       "PENTAGON",
       1,
-      "A builder sketches a square, then cuts off just one corner with a straight line. What five-sided shape is left?"
+      "You cut one corner off a square without touching any other corner. What five-sided shape is left?"
     ],
     [
       "QUOTIENT",
@@ -1512,9 +1512,9 @@
       "What is a made-up name that someone uses instead of their real name, such as an author's pen name?"
     ],
     [
-      "ONOMATOPOEIA",
+      "XCHROMOSOME",
       1,
-      "What term names the use of a sound-imitating word such as “buzz” to echo a noise?"
+      "Most human cells have two sex chromosomes. In the pair called XY, which one is also present in the pair called XX? Give the two-word name."
     ],
     [
       "GLISSANDO",
@@ -1577,9 +1577,9 @@
       "What is a current of rising air called in a thunderstorm?"
     ],
     [
-      "ADVECTION",
+      "UMBRA",
       2,
-      "What term means transport of heat or another property by the bulk movement of a fluid, such as wind carrying warmer air?"
+      "During a total solar eclipse, the Moon's shadow has a lighter rim and a dark center. What is the name of the central shadow where the Sun's bright face is fully hidden?"
     ],
     [
       "THERMOCLINE",
@@ -1592,9 +1592,9 @@
       "What property is the fraction of incoming light that a surface reflects?"
     ],
     [
-      "MOLALITY",
+      "YIELD",
       2,
-      "What concentration is expressed as moles of solute per kilogram of solvent?"
+      "The largest amount of product a reaction could make is 10 grams, but you collect only 8. You got an 80 percent what?"
     ],
     [
       "HYDROLYSIS",
@@ -1704,7 +1704,7 @@
     [
       "LULLABY",
       1,
-      "What kind of gentle song is meant to help a baby fall asleep?"
+      "Which seven-letter word names a song you sing quietly to help a baby fall asleep?"
     ],
     [
       "UPSTREAM",
@@ -1759,7 +1759,7 @@
     [
       "ARMCHAIR",
       0,
-      "What seat for one person has a back and a place to rest each elbow?"
+      "What eight-letter word joins a body part and a piece of furniture to name a seat for one with support on both sides?"
     ],
     [
       "ATTIC",
@@ -1837,9 +1837,9 @@
       "What soft paper square can you pull from a box to blow your nose?"
     ],
     [
-      "CANDLESTICK",
+      "UNDER",
       0,
-      "What holder keeps a tall candle standing straight on the table?"
+      "The cat is on top of the table. If it jumps down and hides right beneath the tabletop, it is ___ the table. What word fills the blank?"
     ],
     [
       "CANDYCANE",
@@ -1847,9 +1847,9 @@
       "What striped peppermint sweet hooks over a branch like a tiny walking stick?"
     ],
     [
-      "CANTALOUPE",
+      "XRAY",
       0,
-      "What melon has a tan, bumpy skin and orange fruit inside?"
+      "At some airports, a machine can look inside a closed suitcase without opening it. What kind of ray, named for a letter, does it use?"
     ],
     [
       "CARROT",
@@ -1894,7 +1894,7 @@
     [
       "CHOPSTICKS",
       0,
-      "What pair of thin sticks can you hold in one hand to pick up noodles?"
+      "What two skinny sticks do you squeeze together in one hand to pick up pieces of food?"
     ],
     [
       "CINNAMON",
@@ -1909,7 +1909,7 @@
     [
       "COASTER",
       0,
-      "What small mat sits under your glass to catch drips on the table?"
+      "What seven-letter pad keeps a cold glass from leaving a wet ring on a table?"
     ],
     [
       "COCONUT",
@@ -1927,14 +1927,14 @@
       "What small piece of money has two sides called heads and tails?"
     ],
     [
-      "COLANDER",
+      "VISOR",
       0,
-      "What kitchen bowl has lots of holes so the water runs out when you drain pasta?"
+      "Which five-letter part at the front of a cap shades your eyes and rhymes with “wiser”?"
     ],
     [
-      "CORK",
+      "YESTERDAY",
       0,
-      "What stopper can you pull out of the neck of a bottle with a twisting tool?"
+      "Today is Tuesday. What word means the day before today?"
     ],
     [
       "CORN",
@@ -1954,7 +1954,7 @@
     [
       "CROISSANT",
       0,
-      "What flaky breakfast roll is often shaped like a crescent moon?"
+      "Which flaky breakfast roll has many buttery layers and a name that sounds like “kwah-sahnt”?"
     ],
     [
       "CRUTCH",
@@ -2004,7 +2004,7 @@
     [
       "DRUMSTICK",
       0,
-      "What chicken leg piece has a thick end and a thin end you can hold?"
+      "At dinner, what nine-letter cut of chicken is the lower part of the leg, below the thigh?"
     ],
     [
       "DRYER",
@@ -2089,7 +2089,7 @@
     [
       "HAMPER",
       0,
-      "What basket holds dirty clothes until laundry day?"
+      "What six-letter word names a basket with a lid where you can put dirty clothes until wash day?"
     ],
     [
       "HANGER",
@@ -2099,7 +2099,7 @@
     [
       "HEADBAND",
       0,
-      "What band crosses the top of your head to keep your hair out of your face?"
+      "What strip do you wear across your forehead or over the top of your head to keep your hair out of your face?"
     ],
     [
       "HEADPHONES",
@@ -2109,7 +2109,7 @@
     [
       "HONEYCOMB",
       0,
-      "What waxy part of a beehive holds honey in tiny six-sided cells?"
+      "What two-part word names the wax structure in a hive that has rows of six-sided cells?"
     ],
     [
       "HOODIE",
@@ -2204,7 +2204,7 @@
     [
       "MATTRESS",
       0,
-      "What thick, soft part of a bed goes under the sheet and supports you while you sleep?"
+      "What eight-letter padded part of your bed goes under the fitted sheet and supports your whole body?"
     ],
     [
       "MINT",
@@ -2259,7 +2259,7 @@
     [
       "NIGHTSTAND",
       0,
-      "What small table beside a bed might hold a lamp and your bedtime book?"
+      "What ten-letter piece of bedroom furniture gets its name from bedtime and is just the right height for a lamp beside the bed?"
     ],
     [
       "OIL",
@@ -2332,9 +2332,9 @@
       "What crunchy snack bursts into fluffy white shapes when you heat its kernels?"
     ],
     [
-      "POPSICLE",
+      "ZERO",
       0,
-      "What frozen fruit-flavored treat do you lick while holding its wooden stick?"
+      "Both teams start with no points. Which number looks like a ring and goes on both sides of the scoreboard?"
     ],
     [
       "POTATO",
@@ -2434,7 +2434,7 @@
     [
       "TADPOLE",
       0,
-      "What baby animal swims with a tail before it grows legs and becomes a frog?"
+      "What do you call the stage of a frog that first swims with a tail and has no legs?"
     ],
     [
       "ROOSTER",
@@ -2474,7 +2474,7 @@
     [
       "SKUNK",
       0,
-      "Which black-and-white animal can lift its tail and spray a smelly liquid?"
+      "Which five-letter animal has a black coat with white stripes and sprays a strong smell when scared?"
     ],
     [
       "BAT",
@@ -2507,9 +2507,9 @@
       "Which spotted animal makes a call that sounds like laughter and has a name starting with H?"
     ],
     [
-      "RHINOCEROS",
+      "QUARTER",
       0,
-      "Which huge gray animal has one or two horns on its nose? Give its full name."
+      "When the long hand on a clock points to the 3, it is a ___ past the hour. What word fills the blank?"
     ],
     [
       "HIPPO",
@@ -2527,9 +2527,9 @@
       "Which large ape has a male called a silverback?"
     ],
     [
-      "ORANGUTAN",
+      "QUICK",
       0,
-      "Which large ape with shaggy orange hair spends much of its time in trees?"
+      "Which five-letter word means “fast” and rhymes with “stick”?"
     ],
     [
       "POLARBEAR",
@@ -2574,7 +2574,7 @@
     [
       "PUFFIN",
       0,
-      "Which small black-and-white seabird has a brightly colored beak during nesting season and a name beginning with P?"
+      "Which six-letter seabird has a bright striped bill in spring and is sometimes called a sea parrot?"
     ],
     [
       "CANARY",
@@ -2654,17 +2654,17 @@
     [
       "LADYBUG",
       0,
-      "Which little beetle has a name beginning with LADY and often has spots on its back?"
+      "Which small spotted beetle has a first syllable that sounds like the word for a grown woman?"
     ],
     [
       "GRASSHOPPER",
       0,
-      "Which insect can spring from blade to blade on long back legs and has GRASS in its name?"
+      "Which insect has strong back legs that let it leap across a lawn, and a name that describes that jump?"
     ],
     [
       "FIREFLY",
       0,
-      "Which beetle blinks a tiny light in the dark and has FIRE in its name?"
+      "What insect gives off flashes like tiny sparks on a summer night? Its seven-letter name ends in “fly.”"
     ],
     [
       "MOTH",
@@ -2694,7 +2694,7 @@
     [
       "SCOOTER",
       0,
-      "What two-wheeled ride has handlebars and a low board you stand on while pushing off with one foot?"
+      "Which seven-letter ride has handlebars and a narrow platform you stand on while one foot pushes off the ground?"
     ],
     [
       "SKATEBOARD",
@@ -2844,7 +2844,7 @@
     [
       "SANDBOX",
       0,
-      "Which play area is a box filled with sand where children can dig little roads?"
+      "What seven-letter play area lets you dig with a toy shovel even when you aren't at the beach?"
     ],
     [
       "MONKEYBARS",
@@ -2864,7 +2864,7 @@
     [
       "TAG",
       0,
-      "In which running game does the person who is It try to touch another player?"
+      "In which three-letter running game does the person who is “It” touch another player to pass on that role?"
     ],
     [
       "HIDEANDSEEK",
@@ -2954,7 +2954,7 @@
     [
       "USHER",
       0,
-      "At a theater, who checks your ticket and shows you to your seat?"
+      "At a theater, who leads you to your seat after you show your ticket?"
     ],
     [
       "CROSSINGGUARD",
@@ -3039,7 +3039,7 @@
     [
       "ANNUAL",
       1,
-      "What word describes a plant that sprouts, flowers, makes seeds and dies within one growing season?"
+      "Which word describes a plant that completes its whole life cycle in one growing season, unlike a perennial?"
     ],
     [
       "ABDOMEN",
@@ -3169,7 +3169,7 @@
     [
       "DEW",
       1,
-      "What drops appear on cool grass overnight when water vapor turns to liquid?"
+      "What name is given to droplets that form when water vapor condenses on cool grass without falling from a cloud?"
     ],
     [
       "DRIZZLE",
@@ -3429,7 +3429,7 @@
     [
       "MIGRATORY",
       1,
-      "What word describes a bird that travels between its breeding grounds and winter home each year?"
+      "Which nine-letter adjective describes a bird that makes regular journeys between its breeding and winter homes?"
     ],
     [
       "NOCTURNAL",
@@ -3469,7 +3469,7 @@
     [
       "POLLINATOR",
       1,
-      "What name fits a bee when it moves pollen between flowers while visiting them for nectar?"
+      "What role does a bee fill when it carries pollen to another flower, helping the plant make seeds?"
     ],
     [
       "PETAL",
@@ -3649,7 +3649,7 @@
     [
       "WINDCHILL",
       1,
-      "What forecast term tells how cold moving air makes exposed skin feel?"
+      "Which forecast measure estimates how cold exposed skin feels as moving air carries heat away faster?"
     ],
     [
       "YEARLING",
@@ -3664,7 +3664,7 @@
     [
       "ACROSTIC",
       1,
-      "What kind of poem can spell your name down the page with the first letter of each line?"
+      "What kind of poem can spell your name if a reader reads just the first letter of each line from top to bottom?"
     ],
     [
       "ADJECTIVE",
@@ -3684,7 +3684,7 @@
     [
       "APOSTROPHE",
       1,
-      "Which punctuation mark fills the spot where the letter o disappears when \"do not\" becomes \"don't\"?"
+      "Which punctuation mark shows that the letter o has been left out of “don't,” the short form of “do not”?"
     ],
     [
       "ARTICLE",
@@ -4432,9 +4432,9 @@
       "What adjective describes 8 and 15 because their only common positive factor is 1?"
     ],
     [
-      "COTANGENT",
+      "ZEROSUM",
       2,
-      "For an acute angle in a right triangle, which trigonometric function equals the adjacent leg divided by the opposite leg?"
+      "In a two-player game, the winner gains one point and the loser loses one, or a tie gives both zero. What two-word term describes games where the gains and losses always add to zero?"
     ],
     [
       "DECAGON",
@@ -4469,7 +4469,7 @@
     [
       "HEPTAGON",
       2,
-      "A regular polygon has seven lines of symmetry. What is the usual H-name for that shape?"
+      "What is the H-name for a polygon with seven straight sides?"
     ],
     [
       "HISTOGRAM",
@@ -4589,7 +4589,7 @@
     [
       "TANGENT",
       2,
-      "If a line touches a circle at just one point, what is that line called?"
+      "What name describes a straight line that meets a circle at exactly one point, at right angles to the radius at that point?"
     ],
     [
       "TESSELLATION",
@@ -4719,7 +4719,7 @@
     [
       "RADIATION",
       2,
-      "Which mode of heat transfer carries energy from the Sun across the vacuum of space?"
+      "Heat from the Sun reaches Earth through a region with almost no matter. Which mode of heat transfer can cross that gap?"
     ],
     [
       "RESONANCE",
@@ -4734,7 +4734,7 @@
     [
       "ALLITERATION",
       2,
-      "Which sound device links the opening consonants in “mice mend mittens”?"
+      "Which sound device repeats the same beginning consonant sound across nearby words, as in “mice mend mittens”?"
     ],
     [
       "ANAPHORA",
@@ -4932,9 +4932,9 @@
       "In a church with a cross-shaped floor plan, what name is given to the part that crosses the long nave?"
     ],
     [
-      "APSE",
+      "WATERTABLE",
       2,
-      "What architectural term names the often semicircular recess at the end of a church beyond the choir?"
+      "If you dig into the ground, what two-word term names the upper surface of the zone where the connected spaces are filled with groundwater?"
     ],
     [
       "FINIAL",
@@ -4994,7 +4994,7 @@
     [
       "TRIPLET",
       2,
-      "In a beat normally divided into two equal eighth notes, what group lets a musician fit three equal notes instead?"
+      "Which group of three notes lets a musician divide one beat into three equal parts instead of the usual two?"
     ],
     [
       "UNION",
@@ -5005,222 +5005,7 @@
       "GESSO",
       2,
       "What traditional white artist's ground is used to prepare a panel before painting?"
-    ],
-    [
-      "ANKLE",
-      0,
-      "What joint connects your foot to your lower leg?"
-    ],
-    [
-      "BACKPACK",
-      0,
-      "What bag with two shoulder straps can you wear to carry school supplies?"
-    ],
-    [
-      "BANDAGE",
-      0,
-      "What covering can you stick over a small scrape to keep it clean?"
-    ],
-    [
-      "BATHMAT",
-      0,
-      "What small mat lies beside a tub to catch water from wet feet?"
-    ],
-    [
-      "BEACHBALL",
-      0,
-      "What inflatable ball with colorful panels is often tossed around at the beach?"
-    ],
-    [
-      "BOOTS",
-      0,
-      "What footwear comes up above your ankles and can keep your feet dry in mud?"
-    ],
-    [
-      "BUBBLEGUM",
-      0,
-      "What chewy candy is especially made for blowing bubbles?"
-    ],
-    [
-      "CASHREGISTER",
-      0,
-      "What machine at a checkout counter records sales and often holds money?"
-    ],
-    [
-      "CHECKERS",
-      0,
-      "What board game uses round pieces that jump over opposing pieces and can become kings?"
-    ],
-    [
-      "CLOVER",
-      0,
-      "What plant commonly has three leaflets and is lucky when found with four?"
-    ],
-    [
-      "COTTONBALL",
-      0,
-      "What little fluffy white ball made of cotton can be used to dab lotion?"
-    ],
-    [
-      "CUFF",
-      0,
-      "What part of a long shirt sleeve wraps around your wrist?"
-    ],
-    [
-      "DOLLHOUSE",
-      0,
-      "What miniature building has rooms for toy people and tiny furniture?"
-    ],
-    [
-      "EARPLUG",
-      0,
-      "What small object fits inside your ear opening to reduce noise?"
-    ],
-    [
-      "FINGERNAIL",
-      0,
-      "What hard covering grows at the tip of each finger?"
-    ],
-    [
-      "FOOTPRINT",
-      0,
-      "What mark shaped like your foot can you leave in wet sand?"
-    ],
-    [
-      "GUMBALL",
-      0,
-      "What round piece of chewing gum often rolls out of a coin-operated candy machine?"
-    ],
-    [
-      "HANDPRINT",
-      0,
-      "What mark do you make by pressing your painted palm and fingers onto paper?"
-    ],
-    [
-      "JACKINABOX",
-      0,
-      "What toy has a crank and a surprise figure that springs out of a box?"
-    ],
-    [
-      "KICKBALL",
-      0,
-      "What playground game is like baseball but players kick a large rubber ball instead of batting?"
-    ],
-    [
-      "LEASH",
-      0,
-      "What strap clips to a dog's collar so you can walk it safely?"
-    ],
-    [
-      "MOUSETRAP",
-      0,
-      "What device is designed to catch a mouse in a building?"
-    ],
-    [
-      "MUFFIN",
-      0,
-      "What small baked bread or cake often has a domed top and blueberries inside?"
-    ],
-    [
-      "NUTCRACKER",
-      0,
-      "What tool squeezes a hard nutshell until it breaks open?"
-    ],
-    [
-      "PAPERCLIP",
-      0,
-      "What bent piece of wire holds loose sheets together without making holes?"
-    ],
-    [
-      "PINATA",
-      0,
-      "What decorated party container is broken open to release candy?"
-    ],
-    [
-      "PLAYPEN",
-      0,
-      "What enclosed space with low walls keeps a baby in a small play area?"
-    ],
-    [
-      "RAG",
-      0,
-      "What short word means an old piece of cloth used for wiping dirt?"
-    ],
-    [
-      "SADDLE",
-      0,
-      "What seat is strapped onto a horse for a rider?"
-    ],
-    [
-      "SHOELACE",
-      0,
-      "What cord passes through holes in a sneaker and is tied in a bow?"
-    ],
-    [
-      "SNOWMAN",
-      0,
-      "What figure can you build from stacked balls of snow and give a carrot nose?"
-    ],
-    [
-      "STAPLER",
-      0,
-      "What desk tool pushes a tiny metal fastener through sheets of paper?"
-    ],
-    [
-      "TAMBOURINE",
-      0,
-      "What handheld musical instrument has little metal jingles around its rim?"
-    ],
-    [
-      "TOOTHBRUSH",
-      0,
-      "What small brush do you use with toothpaste?"
-    ],
-    [
-      "WATERINGCAN",
-      0,
-      "What container with a handle and long spout is used to water garden plants?"
-    ],
-    [
-      "WRIST",
-      0,
-      "What joint connects your hand to your forearm?"
-    ],
-    [
-      "YELLOWJACKET",
-      1,
-      "What black-and-yellow social wasp is named for its bright markings and often visits picnic food?"
-    ],
-    [
-      "ZIGGURAT",
-      2,
-      "What stepped temple platform was built in ancient Mesopotamia?"
-    ],
-    [
-      "QUADRICEPS",
-      1,
-      "What group of four muscles at the front of the thigh helps straighten the knee?"
-    ],
-    [
-      "XEROPHYTE",
-      2,
-      "What term describes a plant adapted to survive in very dry conditions?"
-    ],
-    [
-      "ZIRCON",
-      2,
-      "What mineral made of zirconium silicate is used in radiometric dating of ancient rocks?"
-    ],
-    [
-      "YARDANG",
-      2,
-      "What streamlined ridge of rock or sediment is carved by wind abrasion in dry regions?"
-    ],
-    [
-      "QUASAR",
-      2,
-      "What extremely luminous active galactic nucleus is powered by matter accreting onto a supermassive black hole?"
     ]
   ],
-  "review_notes": "Earlier 1000 rows were labeled reviewed by prior run; independent full-bank semantic review remains pending. Latest appended chunk screened for distinct answer, factual accuracy and age suitability; not a certification of earlier rows."
+  "review_notes": "Staging only. Editorial pass over the first 1,000 clues addressed ambiguity, factual phrasing, age fit and low initial-letter coverage. Each tier now has at least three distinct answers for every initial. Existing-bank exact matches checked; not a claim of a second independent semantic audit. No app bank was modified."
 }

@@ -25,5 +25,23 @@
     ],
     "schemaErrors": 0,
     "normalizedExactClueCollisions": 0
+  },
+  "latestEditorialPass": {
+    "baseCommit": "13fc49ad41940ebddd99a97238ccbded2af21a6c",
+    "status": "staging_only",
+    "clueWordingRevisions": 63,
+    "answerReplacements": 16,
+    "unchangedRows": 921,
+    "overflowPreserved": 43,
+    "minimumDistinctAnswersPerInitial": [
+      3,
+      3,
+      3
+    ],
+    "sourceNotes": {
+      "XENON": "https://science.nasa.gov/mission/dawn/technology/spacecraft/",
+      "ZOOPLANKTON": "https://oceanservice.noaa.gov/facts/plankton.html"
+    },
+    "notes": "Checked the original 1,000 row by row for clarity, factual wording and age fit, prioritizing the audit findings. Compared new coverage answers with existing-bank wording so new prompts use different angles when sharing an answer. Validator checks exact normalized collisions, not all semantic matches. No Dev or production release."
   }
 }
