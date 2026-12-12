@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 2271,
-    "medium": 2196,
-    "hard": 1155
+    "easy": 2278,
+    "medium": 2206,
+    "hard": 1159
   },
   "reviewed": {
-    "easy": 2271,
-    "medium": 2196,
-    "hard": 1155
+    "easy": 2278,
+    "medium": 2206,
+    "hard": 1159
   },
-  "totalReviewed": 5622,
+  "totalReviewed": 5643,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -165,14 +165,14 @@
     "currentBatch": 6,
     "baseCommit": "2edd489d30a9ca1ff8af6686867acab8f9407115",
     "validationCommand": "node scripts/validate-staging.cjs",
-    "reviewedInBatch006": 622,
+    "reviewedInBatch006": 643,
     "batch006Counts": [
-      271,
-      196,
-      155
+      278,
+      206,
+      159
     ],
-    "mostRecentIncrement": 35,
-    "mostRecentBaseline": "ddf6423bba5c44ff14f959606de707722e15d124",
+    "mostRecentIncrement": 21,
+    "mostRecentBaseline": "11632fe1510e9434567110dbd66012695c362c03",
     "complete": false,
     "sameAnswerReview": {
       "X": "Tests recognition of the printed initial and the unusual spoken Z sound in xylophone; earlier X tasks test a missing alphabet position, end-of-word ks, treasure signs, or game notation.",
@@ -188,8 +188,7 @@
     },
     "remainingCoverageToMinimum": {
       "easy": {
-        "X": 1,
-        "Z": 1
+        "X": 1
       },
       "medium": {},
       "hard": {}
