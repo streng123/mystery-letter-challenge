@@ -4315,6 +4315,341 @@
       "HOP",
       0,
       "What three-letter H word means to make a small jump, often on one foot?"
+    ],
+    [
+      "IDENTIFY",
+      1,
+      "What I word means to figure out what something is, like naming a bird from its call?"
+    ],
+    [
+      "IDLE",
+      1,
+      "What four-letter I word describes a running engine when the vehicle is stopped?"
+    ],
+    [
+      "IGNORE",
+      1,
+      "What I word means to choose not to pay attention to something you heard or saw?"
+    ],
+    [
+      "ILLNESS",
+      1,
+      "What I word means a condition such as the flu that makes someone feel sick?"
+    ],
+    [
+      "IMITATE",
+      1,
+      "What I verb means to copy how someone sounds or moves, like mimicking a friend's laugh?"
+    ],
+    [
+      "IMPRESS",
+      1,
+      "What I verb means to make someone admire what you did, like learning a difficult song?"
+    ],
+    [
+      "IMPROVE",
+      1,
+      "What I word means to make something better than it was before?"
+    ],
+    [
+      "INCLUDE",
+      1,
+      "What I verb means to make someone or something part of a group rather than leaving them out?"
+    ],
+    [
+      "INCREASE",
+      1,
+      "What I word means to become greater, like a score that goes from 3 to 5?"
+    ],
+    [
+      "INDICATE",
+      1,
+      "What I verb means to show or point something out, as a sign may show where to turn?"
+    ],
+    [
+      "INFANT",
+      1,
+      "What I word means a very young child, often a baby not yet able to walk?"
+    ],
+    [
+      "INFLATE",
+      1,
+      "What I word means to fill something with air and make it swell, like a balloon?"
+    ],
+    [
+      "INSERT",
+      1,
+      "What I word means to put one thing into another, such as sliding a card into a slot?"
+    ],
+    [
+      "INSTANT",
+      1,
+      "What I word means a very short moment, like the time it takes to blink?"
+    ],
+    [
+      "INTACT",
+      1,
+      "What I adjective describes something still in one piece instead of broken?"
+    ],
+    [
+      "INTEND",
+      1,
+      "What I word means to plan to do something, like finishing a book by Friday?"
+    ],
+    [
+      "INTEREST",
+      1,
+      "What I extra money might your bank add to your savings just for keeping them there?"
+    ],
+    [
+      "INTERIOR",
+      1,
+      "What I word names the inside part of a building, as opposed to its outside?"
+    ],
+    [
+      "INTERVIEW",
+      1,
+      "What I conversation has someone asking questions to learn about a person or event?"
+    ],
+    [
+      "INVESTIGATE",
+      1,
+      "What I word means to look carefully for facts that help explain what happened?"
+    ],
+    [
+      "JEWELRY",
+      1,
+      "What J word names things people wear for decoration, like rings and necklaces?"
+    ],
+    [
+      "JOKEBOOK",
+      0,
+      "What J book has funny lines you might read aloud to make someone laugh?"
+    ],
+    [
+      "JOLT",
+      1,
+      "What four-letter J word names the quick shake you feel when a bus hits a pothole?"
+    ],
+    [
+      "JUMBLE",
+      1,
+      "What J verb means to mix things up until they are no longer in order?"
+    ],
+    [
+      "JUMPINGJACK",
+      1,
+      "What J exercise spreads your arms and legs as you jump and brings them together on the next jump?"
+    ],
+    [
+      "KICK",
+      0,
+      "What four-letter K word means to hit something with your foot?"
+    ],
+    [
+      "KITCHENTABLE",
+      0,
+      "What K table is in the room where people make meals?"
+    ],
+    [
+      "KNIFEBLOCK",
+      1,
+      "What K holder has slots to keep sharp kitchen blades safely stored?"
+    ],
+    [
+      "KNOCKOUT",
+      1,
+      "What K type of contest removes a player or team from later rounds after they lose?"
+    ],
+    [
+      "KNOWLEDGE",
+      1,
+      "What K word means the things you have learned or know about a subject?"
+    ],
+    [
+      "LAID",
+      0,
+      "What four-letter L word finishes “The hen ___ an egg this morning”?"
+    ],
+    [
+      "LANDED",
+      0,
+      "What L word finishes “The bird ___ on the fence, then sat there awhile”?"
+    ],
+    [
+      "LAPTOP",
+      0,
+      "What L kind of computer folds shut like a book?"
+    ],
+    [
+      "LEAP",
+      0,
+      "What four-letter L word means a big jump, like one taken over a puddle?"
+    ],
+    [
+      "LEMONCANDY",
+      0,
+      "What L candy might taste like the sour yellow fruit that goes in lemonade?"
+    ],
+    [
+      "LENS",
+      1,
+      "What four-letter L curved piece inside a magnifying glass makes things look bigger?"
+    ],
+    [
+      "LETTER",
+      0,
+      "What L word means a message on paper that you can mail in an envelope?"
+    ],
+    [
+      "LIFTOFF",
+      1,
+      "What L moment is when a rocket rises from the ground to start its flight?"
+    ],
+    [
+      "LIGHTWEIGHT",
+      1,
+      "What L adjective describes a bag that doesn't weigh much when you carry it?"
+    ],
+    [
+      "LINE",
+      0,
+      "What four-letter L word means a row of people waiting one behind the next?"
+    ],
+    [
+      "LINEN",
+      1,
+      "What L cloth made from flax is often used in light summer shirts or tablecloths?"
+    ],
+    [
+      "LISTEN",
+      0,
+      "What L word means to pay attention to a sound?"
+    ],
+    [
+      "LOCKBOX",
+      1,
+      "What L hard container has a lock to keep the things inside safe?"
+    ],
+    [
+      "LONG",
+      0,
+      "What four-letter L word means far from end to end, not short?"
+    ],
+    [
+      "LOOP",
+      0,
+      "What four-letter L part of a rope bends around to make a closed opening?"
+    ],
+    [
+      "LOUDSPEAKER",
+      1,
+      "What L device makes a voice or music loud enough for a big crowd to hear?"
+    ],
+    [
+      "LOWER",
+      0,
+      "What L word finishes “Please ___ your hand; you had your turn”?"
+    ],
+    [
+      "LUGGAGE",
+      1,
+      "What L word means the bags and suitcases people take when traveling?"
+    ],
+    [
+      "LUMBER",
+      1,
+      "What L word means wood already cut into boards for building things?"
+    ],
+    [
+      "LUNAR",
+      1,
+      "What L adjective means having to do with the Moon?"
+    ],
+    [
+      "MAGICSHOW",
+      0,
+      "What M show might have someone making cards or coins seem to disappear?"
+    ],
+    [
+      "MAILBAG",
+      0,
+      "What M bag might a mail carrier bring from house to house?"
+    ],
+    [
+      "MAJOR",
+      1,
+      "What M adjective means important or serious, as when a road needs a big repair?"
+    ],
+    [
+      "MAKE",
+      0,
+      "What M word means to create something, like building a toy from blocks?"
+    ],
+    [
+      "MARMALADE",
+      1,
+      "What M spread for toast is often made from oranges and includes little strips of peel?"
+    ],
+    [
+      "MAT",
+      0,
+      "What three-letter M flat piece can you stand on to wipe muddy shoes?"
+    ],
+    [
+      "MATTE",
+      1,
+      "What M finish has very little shine, unlike the glossy finish on some photos?"
+    ],
+    [
+      "MEDAL",
+      0,
+      "What M round prize might someone wear on a ribbon for winning a race?"
+    ],
+    [
+      "MESSAGE",
+      1,
+      "What M word means information someone sends to you in a note or text?"
+    ],
+    [
+      "MICE",
+      0,
+      "What four-letter M word means more than one mouse?"
+    ],
+    [
+      "MILL",
+      1,
+      "What M building or machine can turn wheat into flour by grinding it?"
+    ],
+    [
+      "MINUS",
+      0,
+      "What M word means take away in a math problem?"
+    ],
+    [
+      "MIXER",
+      1,
+      "What M tool uses beaters to blend ingredients into smooth batter?"
+    ],
+    [
+      "MONITOR",
+      1,
+      "What M screen shows words and pictures from a desktop computer?"
+    ],
+    [
+      "MUFFLE",
+      1,
+      "What M verb means to make a sound quieter, as a closed door does?"
+    ],
+    [
+      "MULTIPLE",
+      1,
+      "What M word names a number made by multiplying another whole number, such as 15 from 5 × 3?"
+    ],
+    [
+      "MUTTER",
+      1,
+      "What M verb means to speak so quietly and unclearly that others may not understand you?"
     ]
   ]
 }
