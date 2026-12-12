@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 2356,
-    "medium": 2373,
+    "easy": 2400,
+    "medium": 2400,
     "hard": 1200
   },
   "reviewed": {
-    "easy": 2356,
-    "medium": 2373,
+    "easy": 2400,
+    "medium": 2400,
     "hard": 1200
   },
-  "totalReviewed": 5929,
+  "totalReviewed": 6000,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -165,15 +165,15 @@
     "currentBatch": 6,
     "baseCommit": "2edd489d30a9ca1ff8af6686867acab8f9407115",
     "validationCommand": "node scripts/validate-staging.cjs",
-    "reviewedInBatch006": 929,
+    "reviewedInBatch006": 1000,
     "batch006Counts": [
-      356,
-      373,
+      400,
+      400,
       200
     ],
-    "mostRecentIncrement": 67,
-    "mostRecentBaseline": "47655676edb73ef2fd4bca248cf43160f8ebd23e",
-    "complete": false,
+    "mostRecentIncrement": 71,
+    "mostRecentBaseline": "e14bc1650337b84de4f098eba357c5afa03b56f1",
+    "complete": true,
     "sameAnswerReview": {
       "X": "Tests recognition of the printed initial and the unusual spoken Z sound in xylophone; earlier X tasks test a missing alphabet position, end-of-word ks, treasure signs, or game notation.",
       "XYLEM": "Tests identification of wood tissue from annual growth rings; earlier XYLEM questions test transport of water, including dyed water.",
@@ -190,6 +190,11 @@
       "easy": {},
       "medium": {},
       "hard": {}
-    }
+    },
+    "minimumDistinctAnswersPerInitial": [
+      3,
+      3,
+      3
+    ]
   }
 }

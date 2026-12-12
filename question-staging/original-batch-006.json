@@ -4,7 +4,7 @@
     400,
     200
   ],
-  "status": "partial_reviewed",
+  "status": "editorial_reviewed",
   "rows": [
     [
       "ABOVE",
@@ -4650,6 +4650,361 @@
       "MUTTER",
       1,
       "What M verb means to speak so quietly and unclearly that others may not understand you?"
+    ],
+    [
+      "NAILCLIPPERS",
+      1,
+      "What N little hinged tool lets you cut fingernails shorter?"
+    ],
+    [
+      "NAMECALLING",
+      1,
+      "What N behavior means using unkind names to insult another person?"
+    ],
+    [
+      "NATIVE",
+      1,
+      "What N adjective describes a plant that grew naturally in this area before people brought plants from elsewhere?"
+    ],
+    [
+      "NAVIGATE",
+      1,
+      "What N verb means to find and follow the right route to a place?"
+    ],
+    [
+      "NEIGHBOR",
+      1,
+      "What N person lives close to your home, such as in the house next door?"
+    ],
+    [
+      "NETWORK",
+      1,
+      "What N connected group lets computers send information to each other?"
+    ],
+    [
+      "NINTH",
+      0,
+      "What N place does a runner take when eight people finish ahead of her?"
+    ],
+    [
+      "NOTICEABLE",
+      1,
+      "What N adjective describes something easy to see or spot?"
+    ],
+    [
+      "NOVEL",
+      1,
+      "What five-letter N word means a long story written as a book?"
+    ],
+    [
+      "NUDGE",
+      0,
+      "What five-letter N word means to give a little push, like with your elbow?"
+    ],
+    [
+      "NUTS",
+      0,
+      "What N hard snacks include pecans, cashews, and walnuts?"
+    ],
+    [
+      "OAKLEAF",
+      0,
+      "What O leaf comes from the kind of tree that grows acorns?"
+    ],
+    [
+      "OBEY",
+      0,
+      "What four-letter O word means to do what a rule or a teacher tells you?"
+    ],
+    [
+      "OCCASION",
+      1,
+      "What O word can mean a special time or event, like a wedding or birthday?"
+    ],
+    [
+      "OCTAGON",
+      1,
+      "What O flat shape has eight sides like a stop sign?"
+    ],
+    [
+      "OFFICE",
+      1,
+      "What O room has a desk where someone works or answers questions?"
+    ],
+    [
+      "ONGOING",
+      1,
+      "What O adjective describes something that is continuing and has not finished yet?"
+    ],
+    [
+      "OPPOSITE",
+      0,
+      "What O word describes meanings as different as up and down?"
+    ],
+    [
+      "ORDINARY",
+      1,
+      "What O adjective means not unusual or special, like a regular day?"
+    ],
+    [
+      "ORGANIZE",
+      1,
+      "What O word means to put things in a useful order so they're easy to find?"
+    ],
+    [
+      "ORIGIN",
+      1,
+      "What O point is where both axes of a coordinate graph cross at zero?"
+    ],
+    [
+      "ORNAMENT",
+      1,
+      "What O decoration can hang among the branches of a Christmas tree?"
+    ],
+    [
+      "OUTGROW",
+      0,
+      "What O word means to grow so big that your old coat doesn't fit?"
+    ],
+    [
+      "OVERHEAD",
+      1,
+      "What O word means above your head, like where a plane might fly?"
+    ],
+    [
+      "OVERHEAR",
+      1,
+      "What O verb means to hear someone talking when they weren't speaking to you?"
+    ],
+    [
+      "OVERRIPE",
+      1,
+      "What O word describes fruit that's too ripe, like a very soft, brown banana?"
+    ],
+    [
+      "OWE",
+      1,
+      "What three-letter O word means you need to give back money you borrowed?"
+    ],
+    [
+      "OX",
+      0,
+      "What two-letter O animal looks like a big cow and can pull a wagon?"
+    ],
+    [
+      "PARADE",
+      0,
+      "What P event has people and decorated trucks moving in a line while others watch?"
+    ],
+    [
+      "PASSENGER",
+      1,
+      "What P person rides in a car, bus or plane but does not drive it?"
+    ],
+    [
+      "PATCH",
+      0,
+      "What five-letter P word names a bit of cloth you can sew over a hole?"
+    ],
+    [
+      "PEDAL",
+      0,
+      "What P bike part do you press with your foot to turn the wheels?"
+    ],
+    [
+      "PEPPERMINT",
+      1,
+      "What P cool-tasting plant gives some striped holiday candies their flavor?"
+    ],
+    [
+      "PERFECT",
+      0,
+      "What P word means just right with no mistakes?"
+    ],
+    [
+      "PETSITTER",
+      1,
+      "What P person takes care of an animal while its owner is away?"
+    ],
+    [
+      "PHOTOCOPY",
+      1,
+      "What P second paper image can a machine make by scanning the first?"
+    ],
+    [
+      "PICNICBASKET",
+      0,
+      "What P basket could you pack with lunch to take to the park?"
+    ],
+    [
+      "PIECE",
+      0,
+      "What five-letter P word means part of a whole, like a slice of pie?"
+    ],
+    [
+      "PINT",
+      1,
+      "What P US measure is equal to two cups?"
+    ],
+    [
+      "PIT",
+      0,
+      "What three-letter P hard center is inside a peach or plum?"
+    ],
+    [
+      "PLANTER",
+      1,
+      "What P container can hold soil for growing plants outdoors?"
+    ],
+    [
+      "PLEASANT",
+      1,
+      "What eight-letter P adjective means enjoyable, like a nice walk on a sunny day?"
+    ],
+    [
+      "PONYTAIL",
+      0,
+      "What P bunch of hair is tied together at the back of your head?"
+    ],
+    [
+      "POSTER",
+      0,
+      "What P large sheet on a wall might show a picture or an announcement?"
+    ],
+    [
+      "PRESENT",
+      0,
+      "What P word means a gift you might wrap for a friend's birthday?"
+    ],
+    [
+      "PRICKLY",
+      0,
+      "What P word describes something that feels covered with tiny points?"
+    ],
+    [
+      "PROMISE",
+      0,
+      "What P word means when you say for sure that you will do something?"
+    ],
+    [
+      "PUPPET",
+      0,
+      "What P toy can you move by putting your hand inside and moving your fingers?"
+    ],
+    [
+      "PUZZLE",
+      0,
+      "What P game might ask you to fit pieces together to make a picture?"
+    ],
+    [
+      "PAPERHAT",
+      0,
+      "What P hat can you fold from a big sheet without using cloth?"
+    ],
+    [
+      "RAISINS",
+      0,
+      "What R little snacks do you get when you dry grapes?"
+    ],
+    [
+      "RATTLE",
+      0,
+      "What R toy makes a sound when a baby shakes it?"
+    ],
+    [
+      "RAW",
+      0,
+      "What three-letter R word describes a carrot you eat without cooking it?"
+    ],
+    [
+      "REDO",
+      0,
+      "What four-letter R word means to do something again, like a drawing that got smudged?"
+    ],
+    [
+      "RICH",
+      0,
+      "What four-letter R word means having lots of money?"
+    ],
+    [
+      "RINGFINGER",
+      0,
+      "What R finger is between your middle finger and your smallest finger?"
+    ],
+    [
+      "RIP",
+      0,
+      "What three-letter R word means to tear something, like a piece of paper?"
+    ],
+    [
+      "RIPE",
+      0,
+      "What four-letter R word describes fruit that is ready to eat?"
+    ],
+    [
+      "RISE",
+      0,
+      "What four-letter R word means to go up, as the sun does in the morning?"
+    ],
+    [
+      "ROT",
+      0,
+      "What three-letter R word means to go bad, like fruit left outside for weeks?"
+    ],
+    [
+      "ROW",
+      0,
+      "What three-letter R word means a line of things side by side, like desks?"
+    ],
+    [
+      "RUG",
+      0,
+      "What three-letter R floor covering can be rolled up and moved to another room?"
+    ],
+    [
+      "RUN",
+      0,
+      "What three-letter R word means to move faster than walking on your feet?"
+    ],
+    [
+      "SUNNY",
+      0,
+      "What S word describes a bright day when few clouds block the sun?"
+    ],
+    [
+      "SPLASHED",
+      0,
+      "What S word finishes “I jumped in the puddle and ___ water onto my socks”?"
+    ],
+    [
+      "SPARKLY",
+      0,
+      "What S word describes something that shines with lots of tiny flashes of light?"
+    ],
+    [
+      "SLEEPY",
+      0,
+      "What S word means tired enough that you might close your eyes and doze off?"
+    ],
+    [
+      "SILLY",
+      0,
+      "What S word means a little foolish and funny, like wearing socks on your ears?"
+    ],
+    [
+      "SANDWICH",
+      0,
+      "What S lunch might you make by putting cheese between two slices of bread?"
+    ],
+    [
+      "SOCCERBALL",
+      0,
+      "What S ball do players try to kick into a net with their feet?"
+    ],
+    [
+      "SOMEWHERE",
+      0,
+      "What S word means in a place you don't know or haven't named?"
     ]
   ]
 }
