@@ -2655,6 +2655,291 @@
       "FUZZY",
       0,
       "What F word describes a teddy bear covered with soft little hairs?"
+    ],
+    [
+      "SAIL",
+      0,
+      "What four-letter S sheet catches wind to move a boat?"
+    ],
+    [
+      "SANG",
+      0,
+      "What four-letter S word finishes “We ___ the birthday song yesterday”?"
+    ],
+    [
+      "SEA",
+      0,
+      "What three-letter S word names a large area of salty water?"
+    ],
+    [
+      "SEASON",
+      0,
+      "What S word means a time of year such as spring or winter?"
+    ],
+    [
+      "SEED",
+      0,
+      "What S small thing can grow into a plant when it gets water and warmth?"
+    ],
+    [
+      "SEE",
+      0,
+      "What three-letter S word means to use your eyes to notice what's there?"
+    ],
+    [
+      "SELL",
+      0,
+      "What S word means to give someone something in exchange for money?"
+    ],
+    [
+      "SETTLE",
+      1,
+      "What S verb means to sink to the bottom, like sand in a jar of still water?"
+    ],
+    [
+      "SHAKE",
+      0,
+      "What S word means to move back and forth quickly, like a rattle?"
+    ],
+    [
+      "SHED",
+      0,
+      "What four-letter S building might hold a mower or garden tools?"
+    ],
+    [
+      "SHOP",
+      0,
+      "What four-letter S word means a place where you can buy things?"
+    ],
+    [
+      "SHY",
+      0,
+      "What three-letter S word means nervous about meeting people or talking to a group?"
+    ],
+    [
+      "SICK",
+      0,
+      "What four-letter S word means not feeling well?"
+    ],
+    [
+      "SIDE",
+      0,
+      "What four-letter S word means one of the four faces around a box?"
+    ],
+    [
+      "SIP",
+      0,
+      "What three-letter S word means to take a little drink without gulping?"
+    ],
+    [
+      "SIT",
+      0,
+      "What three-letter S word means to rest your body on a seat?"
+    ],
+    [
+      "SKILL",
+      1,
+      "What S word means something you can do well after practice?"
+    ],
+    [
+      "SKIP",
+      0,
+      "What four-letter S word means to pass over a question without answering it?"
+    ],
+    [
+      "SKY",
+      0,
+      "What S space above the ground can look blue in the daytime?"
+    ],
+    [
+      "SLAM",
+      0,
+      "What S word means to shut a door hard enough to make a bang?"
+    ],
+    [
+      "SLICE",
+      0,
+      "What S word names a flat piece of bread cut from a loaf?"
+    ],
+    [
+      "SNACK",
+      0,
+      "What S word means a small thing to eat between meals?"
+    ],
+    [
+      "SOGGY",
+      0,
+      "What S word means wet and soft, like cereal left in milk too long?"
+    ],
+    [
+      "SON",
+      0,
+      "What three-letter S word means a parent's boy?"
+    ],
+    [
+      "SORE",
+      0,
+      "What four-letter S word describes muscles that ache after a lot of exercise?"
+    ],
+    [
+      "SORRY",
+      0,
+      "What S word do you say to show you feel bad about a mistake?"
+    ],
+    [
+      "SPACE",
+      0,
+      "What five-letter S word means an empty spot, like the gap between two toys?"
+    ],
+    [
+      "SPELL",
+      0,
+      "What S word means to say or write the letters of a word in order?"
+    ],
+    [
+      "SPENT",
+      0,
+      "What S word finishes “Yesterday I ___ a dollar on a snack”?"
+    ],
+    [
+      "SPILL",
+      0,
+      "What S word means to make liquid accidentally come out of its container?"
+    ],
+    [
+      "STALE",
+      1,
+      "What S word means no longer fresh, like bread left out until it gets hard?"
+    ],
+    [
+      "STEP",
+      0,
+      "What S word means one movement of a foot when you walk?"
+    ],
+    [
+      "STICKY",
+      0,
+      "What S word describes something that clings to your fingers, like syrup?"
+    ],
+    [
+      "STIFF",
+      0,
+      "What S word means hard to bend, like cloth dried with glue on it?"
+    ],
+    [
+      "STING",
+      0,
+      "What S word means the sharp sore feeling from an insect like a bee?"
+    ],
+    [
+      "STOOL",
+      0,
+      "What S seat usually has no back and might be at a counter?"
+    ],
+    [
+      "STORM",
+      0,
+      "What S kind of bad weather may bring thunder, heavy rain and strong wind?"
+    ],
+    [
+      "STORY",
+      0,
+      "What S word means a tale you can tell about something real or made up?"
+    ],
+    [
+      "STRAP",
+      0,
+      "What S flat strip holds a bag on your shoulder?"
+    ],
+    [
+      "STRAY",
+      1,
+      "What S word can describe a lost or homeless animal wandering outside?"
+    ],
+    [
+      "STREAK",
+      1,
+      "What S long narrow mark might a wet finger leave on dusty glass?"
+    ],
+    [
+      "STRONG",
+      0,
+      "What S word describes someone who can lift heavy things easily?"
+    ],
+    [
+      "SUIT",
+      0,
+      "What S outfit usually has a matching jacket and pants?"
+    ],
+    [
+      "SUNLIGHT",
+      0,
+      "What S light comes from the sun rather than from a lamp?"
+    ],
+    [
+      "SURE",
+      0,
+      "What four-letter S word means certain, like knowing something is true?"
+    ],
+    [
+      "SWEAT",
+      0,
+      "What S damp drops form on your skin when you run and get hot?"
+    ],
+    [
+      "SWEET",
+      0,
+      "What S word describes the taste of sugar or honey?"
+    ],
+    [
+      "SWIM",
+      0,
+      "What S word means to move through water using your arms and legs?"
+    ],
+    [
+      "QUANTIFY",
+      2,
+      "What Q verb means to put an observation into numbers, such as counting how much rain fell?"
+    ],
+    [
+      "QUARANTINE",
+      2,
+      "What Q word describes a period of keeping an exposed person apart to see whether they become ill?"
+    ],
+    [
+      "QUARRY",
+      2,
+      "What Q place is dug out to collect stone, sand or gravel?"
+    ],
+    [
+      "QUARTERBACK",
+      1,
+      "What Q football player usually receives the snap and may pass the ball to a teammate?"
+    ],
+    [
+      "QUARTERFINAL",
+      1,
+      "What Q round in a knockout contest has eight players competing for four places in the semifinals?"
+    ],
+    [
+      "QUENCH",
+      2,
+      "What Q verb means to put out a flame or satisfy a strong thirst?"
+    ],
+    [
+      "UNZIP",
+      0,
+      "What U word means to slide a zipper open?"
+    ],
+    [
+      "USED",
+      0,
+      "What U word describes a toy someone has already played with before?"
+    ],
+    [
+      "XKEY",
+      0,
+      "What two-word key name fits the key between Z and C on a US keyboard?"
     ]
   ]
 }
