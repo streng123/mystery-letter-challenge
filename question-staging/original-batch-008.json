@@ -4016,6 +4016,441 @@
       "SPIDERMONKEY",
       2,
       "What S American monkey is named for its long, thin limbs and uses its tail to grip branches?"
+    ],
+    [
+      "TITLEPAGE",
+      0,
+      "What T page near the front of a book shows its name and writer?"
+    ],
+    [
+      "ACKNOWLEDGMENTS",
+      2,
+      "What A section of a book thanks the people who helped the writer create it?"
+    ],
+    [
+      "CONTENTSPAGE",
+      1,
+      "What C page near the front of a book lists the chapters and where each starts?"
+    ],
+    [
+      "COPYRIGHTPAGE",
+      2,
+      "What C page gives the publication and rights information, usually near the front of a book?"
+    ],
+    [
+      "AFTERWORD",
+      2,
+      "What A extra piece at the end of a book can explain how the writer got the idea?"
+    ],
+    [
+      "SIDEBAR",
+      1,
+      "What S small block next to an article gives a related fact without interrupting the main story?"
+    ],
+    [
+      "HEADLINE",
+      1,
+      "What H line in big letters tells what a news story is about?"
+    ],
+    [
+      "SUBHEADING",
+      1,
+      "What S smaller title divides an article into parts and tells what one part covers?"
+    ],
+    [
+      "BLACKLETTER",
+      2,
+      "What B style of calligraphy has dense, angular letters like those in many medieval European manuscripts?"
+    ],
+    [
+      "ALLCAPS",
+      1,
+      "What A phrase describes a word printed without any lowercase letters, like HELLO?"
+    ],
+    [
+      "QUOTATIONMARK",
+      1,
+      "What Q punctuation mark is placed at either end of a person's exact words?"
+    ],
+    [
+      "SQUAREBRACKETS",
+      2,
+      "What S marks enclose the added word in “She [Lily] agreed” when editing a quote for clarity?"
+    ],
+    [
+      "DOTDOTDOT",
+      0,
+      "What D phrase names the three dots at the end of “I wonder…”??"
+    ],
+    [
+      "MACRON",
+      2,
+      "What M mark is the straight line above a vowel in forms like ā?"
+    ],
+    [
+      "CEDILLA",
+      2,
+      "What C mark is the little hook below the c in the French word garçon?"
+    ],
+    [
+      "TILDE",
+      2,
+      "What T mark is the wavy line over the n in the Spanish word niño?"
+    ],
+    [
+      "DIALOGUETAG",
+      2,
+      "What D term names words like “Mia whispered” that tell who spoke a line in a story?"
+    ],
+    [
+      "SPEECHBUBBLE",
+      0,
+      "What S shape has a little tail pointing to the character who is talking??"
+    ],
+    [
+      "THOUGHTBUBBLE",
+      0,
+      "What T cloud in a comic shows what a character is thinking without speaking??"
+    ],
+    [
+      "UNRELIABLENARRATOR",
+      2,
+      "What U storyteller in a novel gives an account the reader has reason not to trust?"
+    ],
+    [
+      "ONOMATOPOEIA",
+      2,
+      "What O term names the way words like buzz and clang imitate the noises they describe?"
+    ],
+    [
+      "HOMOGRAPH",
+      2,
+      "What H word applies to lead the metal and lead meaning guide because their spellings match?"
+    ],
+    [
+      "INITIALISM",
+      2,
+      "What I term applies to FBI because it's pronounced letter by letter instead of as one word?"
+    ],
+    [
+      "ABBREVIATION",
+      1,
+      "What A word describes a shortened form like “Feb.” for “February”?"
+    ],
+    [
+      "PORTMANTEAU",
+      2,
+      "What P term names a word like brunch made by blending parts of breakfast and lunch?"
+    ],
+    [
+      "ALPHABETIZE",
+      1,
+      "What A word means to sort your friends' names in order from A to Z?"
+    ],
+    [
+      "WORDLADDER",
+      1,
+      "What W puzzle turns CAT into DOG through steps like CAT, COT, DOT, DOG?"
+    ],
+    [
+      "WORDJUMBLE",
+      1,
+      "What W puzzle asks you to put mixed-up letters back in order to find a word?"
+    ],
+    [
+      "WORDPROBLEM",
+      1,
+      "What W math question tells a short story about numbers instead of giving you only an equation?"
+    ],
+    [
+      "SIGHTWORD",
+      1,
+      "What S term names a common word children learn to recognize as soon as they see it?"
+    ],
+    [
+      "SPELLINGLIST",
+      0,
+      "What S list can you practice before a test on how to write words?"
+    ],
+    [
+      "WORDFAMILY",
+      1,
+      "What W group does “cat, bat, rat” form in phonics because the words share an ending sound and letters?"
+    ],
+    [
+      "PARTOFSPEECH",
+      1,
+      "What P term names a grammar group such as noun, verb, or adjective?"
+    ],
+    [
+      "ACTIONVERB",
+      1,
+      "What A kind of verb tells what someone does, such as run or jump?"
+    ],
+    [
+      "HELPINGVERB",
+      1,
+      "What H kind of verb is “is” in “She is running” because it supports the main verb?"
+    ],
+    [
+      "VERBPHRASE",
+      2,
+      "What V group of words includes both helpers and the main verb in “I have been waiting”?"
+    ],
+    [
+      "COMMONNOUN",
+      1,
+      "What C kind of noun is “town” rather than the name of a specific town?"
+    ],
+    [
+      "PROPERNOUN",
+      1,
+      "What P kind of noun names a particular person or place, like Mia or Chicago?"
+    ],
+    [
+      "DEMONSTRATIVE",
+      2,
+      "What D kind of word is “that” in “that pencil,” pointing out which pencil you mean?"
+    ],
+    [
+      "PREPOSITION",
+      1,
+      "What P part of speech is “under” in “under the table”?"
+    ],
+    [
+      "INTERJECTION",
+      2,
+      "What I part of speech can stand alone to show a feeling, as “Wow!” does?"
+    ],
+    [
+      "SUPERLATIVE",
+      2,
+      "What S form of an adjective is “tallest,” comparing one thing with all others in a group?"
+    ],
+    [
+      "INDIRECTOBJECT",
+      2,
+      "What I part of “Lee gave Maya a pencil” tells who received the pencil?"
+    ],
+    [
+      "RELATIVECLAUSE",
+      2,
+      "What R part of a sentence is “that fell” in “I picked up the pen that fell”?"
+    ],
+    [
+      "COORDINATINGCONJUNCTION",
+      2,
+      "What C kind of connector is “but” in “I was tired, but I finished”?"
+    ],
+    [
+      "PRESENTTENSE",
+      1,
+      "What P verb tense describes what happens now or regularly, as in “I walk to school”?"
+    ],
+    [
+      "PASTTENSE",
+      1,
+      "What P verb tense tells that something already happened, as in “We played”?"
+    ],
+    [
+      "PASTPARTICIPLE",
+      2,
+      "What P verb form is “broken” in “The cup has broken”?"
+    ],
+    [
+      "GERUND",
+      2,
+      "What G name is given to “swimming” when it serves as a noun in “Swimming is fun”?"
+    ],
+    [
+      "INFINITIVE",
+      2,
+      "What I verb form is “to play” in “I want to play”?"
+    ],
+    [
+      "PREDICATE",
+      2,
+      "What P part is “carried the box” in the sentence “Jo carried the box”??"
+    ],
+    [
+      "MAINIDEA",
+      1,
+      "What M term means the central point that the details of a paragraph help explain?"
+    ],
+    [
+      "TOPICSENTENCE",
+      1,
+      "What T sentence tells what the rest of a paragraph will explain?"
+    ],
+    [
+      "THESISSTATEMENT",
+      2,
+      "What T part of an essay states the main claim the writer plans to support?"
+    ],
+    [
+      "PARAPHRASE",
+      2,
+      "What P word means to restate an idea in your own words without changing its meaning?"
+    ],
+    [
+      "SUMMARY",
+      1,
+      "What S brief retelling keeps the main points and leaves out many small details?"
+    ],
+    [
+      "STORYBOARD",
+      2,
+      "What S sequence of drawings plans what a camera will show in successive shots?"
+    ],
+    [
+      "REVISION",
+      1,
+      "What R step comes after a first draft and can change the wording, order, or content?"
+    ],
+    [
+      "COPYEDIT",
+      2,
+      "What C verb means to edit a text for spelling, grammar, consistency and style before publication?"
+    ],
+    [
+      "CHECKBOX",
+      0,
+      "What C little square can you mark to show you've done a chore?"
+    ],
+    [
+      "SHORTANSWER",
+      1,
+      "What S kind of answer uses a few words of your own instead of picking from choices?"
+    ],
+    [
+      "BOOKREPORT",
+      0,
+      "What B school assignment tells what you read and what happened in the story?"
+    ],
+    [
+      "AUTOCORRECT",
+      1,
+      "What A feature can turn a mistyped word into another word while you're writing a message?"
+    ],
+    [
+      "SPACEBAR",
+      0,
+      "What S long key makes a gap between words?"
+    ],
+    [
+      "DELETEKEY",
+      1,
+      "What D key removes the character after the cursor on many computer keyboards?"
+    ],
+    [
+      "SHIFTKEY",
+      0,
+      "What S key can you hold down while typing a letter to make it big?"
+    ],
+    [
+      "ENTERKEY",
+      0,
+      "What E key can start a new line when you are typing?"
+    ],
+    [
+      "TABKEY",
+      1,
+      "What T key can move the text cursor to the next set stopping point in a document?"
+    ],
+    [
+      "ARROWKEYS",
+      0,
+      "What A keys move the blinking typing line up, down, left, or right?"
+    ],
+    [
+      "NUMBERPAD",
+      1,
+      "What N group of calculator-like keys is found on the right side of some keyboards?"
+    ],
+    [
+      "RIGHTCLICK",
+      1,
+      "What R computer action opens a menu by pressing the mouse button on the right?"
+    ],
+    [
+      "DOUBLECLICK",
+      1,
+      "What D action means pressing a mouse button twice quickly to open an item?"
+    ],
+    [
+      "TRACKPAD",
+      1,
+      "What T flat surface on a laptop moves the pointer when you slide a finger across it?"
+    ],
+    [
+      "DROPDOWN",
+      1,
+      "What D menu appears below a box when you tap its arrow to show more choices?"
+    ],
+    [
+      "TOOLBAR",
+      1,
+      "What T row of buttons gives quick access to actions such as save, print, or undo?"
+    ],
+    [
+      "STATUSBAR",
+      2,
+      "What S strip at the edge of a window can show things like page number or download progress?"
+    ],
+    [
+      "SCREENSAVER",
+      1,
+      "What S animation may appear after a computer sits untouched for a while?"
+    ],
+    [
+      "VOLUMEBUTTON",
+      0,
+      "What V button on a remote can make the TV louder or quieter?"
+    ],
+    [
+      "HEADPHONEJACK",
+      1,
+      "What H socket can you plug a wired pair of headphones into to hear sound?"
+    ],
+    [
+      "CHARGERCABLE",
+      0,
+      "What C cord can bring power to a phone when its battery is low?"
+    ],
+    [
+      "CAMERALENS",
+      1,
+      "What C curved glass part gathers light to form the picture in a camera?"
+    ],
+    [
+      "TELEPHOTOLENS",
+      2,
+      "What T camera lens gives a narrow view so faraway wildlife appears larger in the frame?"
+    ],
+    [
+      "CAMERAFLASH",
+      0,
+      "What C quick light can help brighten a photo taken in a dark room?"
+    ],
+    [
+      "IMAGESENSOR",
+      2,
+      "What I part in a digital camera turns light into an electrical signal used to form the photo?"
+    ],
+    [
+      "BURSTMODE",
+      2,
+      "What B camera setting takes a fast series of shots with one press of the button?"
+    ],
+    [
+      "LONGEXPOSURE",
+      2,
+      "What L photography method keeps capturing light over time, making car headlights look like streaks?"
+    ],
+    [
+      "PANORAMA",
+      1,
+      "What P wide picture can show almost everything you see as you turn to look across a landscape?"
     ]
   ]
 }
