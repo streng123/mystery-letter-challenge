@@ -15,7 +15,7 @@
     [
       "SNOWSUIT",
       0,
-      "What S warm outfit covers your arms and legs when you play in the snow??"
+      "What S warm outfit covers your arms and legs when you play in the snow?"
     ],
     [
       "CEREALBOX",
@@ -30,12 +30,12 @@
     [
       "BIKEPEDAL",
       0,
-      "What B part do you push with your foot to make your bicycle go??"
+      "What B part do you push with your foot to make your bicycle go?"
     ],
     [
       "BEDPOST",
       0,
-      "What B upright piece can rise above the mattress at a corner of a bed??"
+      "What B upright piece can rise above the mattress at a corner of a bed?"
     ],
     [
       "SPOONREST",
@@ -200,7 +200,7 @@
     [
       "DOUGHNUTHOLE",
       0,
-      "What D little round treat can be cut from the center of a doughnut??"
+      "What D little round treat can be cut from the center of a doughnut?"
     ],
     [
       "EGGSLICER",
@@ -335,7 +335,7 @@
     [
       "ANTTRAIL",
       0,
-      "What A path do you see when ants walk in a line toward sugar??"
+      "What A path do you see when ants walk in a line toward sugar?"
     ],
     [
       "ANIMALDEN",
@@ -650,7 +650,7 @@
     [
       "FINGERPUPPET",
       0,
-      "What F tiny puppet turns just one fingertip into a little character??"
+      "What F tiny puppet turns just one fingertip into a little character?"
     ],
     [
       "GAMEPIECE",
@@ -750,7 +750,7 @@
     [
       "AFFORD",
       1,
-      "What A verb means that buying something is within your budget??"
+      "What A verb means that buying something is within your budget?"
     ],
     [
       "ALTHOUGH",
@@ -1710,7 +1710,7 @@
     [
       "PLANTSTAKE",
       1,
-      "What P garden stick keeps a growing stem upright after you tie it on??"
+      "What P garden stick keeps a growing stem upright after you tie it on?"
     ],
     [
       "PLASTICWRAP",
@@ -1770,7 +1770,7 @@
     [
       "RECYCLETRUCK",
       0,
-      "What R vehicle picks up empty cans and paper to be used again??"
+      "What R vehicle picks up empty cans and paper to be used again?"
     ],
     [
       "REFRIGERANT",
@@ -1960,7 +1960,7 @@
     [
       "SCHOOLBUSSTOP",
       0,
-      "What S spot do students wait at for the yellow bus to school??"
+      "What S spot do students wait at for the yellow bus to school?"
     ],
     [
       "SCHOOLLUNCH",
@@ -2071,6 +2071,256 @@
       "SHUTTERBUTTON",
       1,
       "What S camera control starts the action that records a photograph?"
+    ],
+    [
+      "GOODMORNING",
+      0,
+      "What G greeting can you say to Dad when you first see him at breakfast?"
+    ],
+    [
+      "SOFTLY",
+      0,
+      "What S word means to speak so quietly you won't wake the baby?"
+    ],
+    [
+      "TIDYUP",
+      0,
+      "What T phrase means to make the room neat again after playing?"
+    ],
+    [
+      "HIGHFIVE",
+      0,
+      "What H cheer can two friends give each other by slapping their raised palms?"
+    ],
+    [
+      "STANDUP",
+      0,
+      "What S phrase means to rise from your chair and get on your feet?"
+    ],
+    [
+      "SITDOWN",
+      0,
+      "What S phrase means to put your bottom on a seat?"
+    ],
+    [
+      "TOES",
+      0,
+      "What T parts at the ends of your feet can you wiggle in the bath?"
+    ],
+    [
+      "SOCKDRAWER",
+      0,
+      "What S drawer holds the pairs you wear under your shoes?"
+    ],
+    [
+      "HAIRCLIPS",
+      0,
+      "What H things snap shut over your bangs to keep them out of your eyes?"
+    ],
+    [
+      "SHOWANDTELL",
+      0,
+      "What S classroom activity lets you bring a toy and tell classmates about it?"
+    ],
+    [
+      "TAKETURNS",
+      0,
+      "What T phrase means letting each friend have a go, one after another?"
+    ],
+    [
+      "TUBE",
+      0,
+      "What T kind of container do you squeeze to get toothpaste onto your brush?"
+    ],
+    [
+      "COOKIECRUMBS",
+      0,
+      "What C bits are left on the plate when you finish a cookie?"
+    ],
+    [
+      "SOAPBUBBLES",
+      0,
+      "What S bubbles can you blow through a little wand?"
+    ],
+    [
+      "DOGDISH",
+      0,
+      "What D dish holds a puppy's food?"
+    ],
+    [
+      "CHEWTOY",
+      0,
+      "What C toy can a puppy gnaw on instead of your shoe?"
+    ],
+    [
+      "LONGJOHNS",
+      1,
+      "What L two-word name refers to warm underwear with legs down to your ankles?"
+    ],
+    [
+      "PUTAWAY",
+      0,
+      "What P phrase means to return your toy cars to the shelf where they belong?"
+    ],
+    [
+      "ROLLOVER",
+      0,
+      "What R phrase tells a dog to turn all the way over on the floor?"
+    ],
+    [
+      "WINDOWSCREEN",
+      0,
+      "What W mesh lets air through an open window but keeps bugs out?"
+    ],
+    [
+      "CEREALBOWL",
+      0,
+      "What C bowl can you fill with cornflakes and milk?"
+    ],
+    [
+      "LUNCHSACK",
+      0,
+      "What L sack can you carry your sandwich to school in?"
+    ],
+    [
+      "BAGGIE",
+      0,
+      "What B word means a small plastic bag you might put crackers in?"
+    ],
+    [
+      "HOTPAD",
+      0,
+      "What H pad keeps a hot pan from burning the table?"
+    ],
+    [
+      "POPUPBOOK",
+      0,
+      "What P book has paper shapes that unfold and stand up when you turn pages?"
+    ],
+    [
+      "BACKCOVER",
+      0,
+      "What B cover is at the very end of a book, opposite the front cover?"
+    ],
+    [
+      "DUSTJACKET",
+      1,
+      "What D paper wrap slips over a hardcover book to protect and decorate it?"
+    ],
+    [
+      "WINDOWBLIND",
+      1,
+      "What W window covering with tilting slats lets you control how much daylight comes in?"
+    ],
+    [
+      "PHOTOFRAME",
+      0,
+      "What P frame holds a photo so you can stand it on a shelf?"
+    ],
+    [
+      "FRIDGEMAGNET",
+      0,
+      "What F magnet sticks your drawing to the door that keeps the milk cold?"
+    ],
+    [
+      "SANDSHOVEL",
+      0,
+      "What S shovel lets you scoop sand into a bucket at the beach?"
+    ],
+    [
+      "SHOVELFUL",
+      1,
+      "What S word means the amount that fits in one scoop of a shovel?"
+    ],
+    [
+      "PORCHLIGHT",
+      0,
+      "What P light helps visitors see your front porch after dark?"
+    ],
+    [
+      "TELLTIME",
+      0,
+      "What T phrase means to look at a clock and say what time it is?"
+    ],
+    [
+      "TIMEOUT",
+      0,
+      "What T phrase names a short pause a coach can ask for during a game?"
+    ],
+    [
+      "COLORINGBOOK",
+      0,
+      "What C book has lots of outlines you can fill in with crayons?"
+    ],
+    [
+      "ELBOWPADS",
+      0,
+      "What E pads protect the bends in your arms if you fall while skating?"
+    ],
+    [
+      "SNAPBUTTON",
+      1,
+      "What S fastener has two parts that click together when pressed?"
+    ],
+    [
+      "HAIRBOW",
+      0,
+      "What H bow can you wear on your ponytail?"
+    ],
+    [
+      "SWEATPANTS",
+      0,
+      "What S soft, stretchy pants might you pull on before jogging?"
+    ],
+    [
+      "PENCILPOINT",
+      0,
+      "What P part of a pencil gets sharp when you use a sharpener?"
+    ],
+    [
+      "CURLUP",
+      0,
+      "What C phrase means to tuck yourself into a ball like a sleeping cat?"
+    ],
+    [
+      "CALMDOWN",
+      0,
+      "What C phrase means to get less upset, perhaps by taking some slow breaths?"
+    ],
+    [
+      "DRYOFF",
+      0,
+      "What D phrase means to get the water off your skin with a towel?"
+    ],
+    [
+      "BABYWIPES",
+      0,
+      "What B wipes do grown-ups use to clean a baby's bottom when changing a diaper?"
+    ],
+    [
+      "WIPEUP",
+      0,
+      "What W phrase means to mop a spill off the counter with a cloth?"
+    ],
+    [
+      "UNFASTEN",
+      1,
+      "What U word means to release a clasp or buckle you previously closed?"
+    ],
+    [
+      "SPILLPROOF",
+      1,
+      "What S word describes a cup designed not to leak when knocked over?"
+    ],
+    [
+      "OVENTIMER",
+      0,
+      "What O timer can beep to tell you the cookies have baked long enough?"
+    ],
+    [
+      "BIRDFEEDER",
+      0,
+      "What B holder do you fill with seed so birds can come eat?"
     ]
   ]
 }
