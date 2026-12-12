@@ -2470,6 +2470,81 @@
       "TIEBEAM",
       2,
       "What horizontal beam holds opposite walls or rafters from spreading apart?"
+    ],
+    [
+      "QUARTO",
+      2,
+      "What book format beginning with Q is made by folding each printed sheet twice to create four leaves?"
+    ],
+    [
+      "QUARTILE",
+      2,
+      "What statistical term beginning with Q names a cutoff that separates ordered data into quarters?"
+    ],
+    [
+      "GUESSTIMATE",
+      1,
+      "What playful word combines 'guess' and 'estimate' to mean a rough answer you work out with little information?"
+    ],
+    [
+      "HALFSISTER",
+      1,
+      "What do you call a sister who shares one parent with you, rather than both?"
+    ],
+    [
+      "HAMMERHEAD",
+      1,
+      "What kind of shark has a head that spreads out to either side like the top of a hammer?"
+    ],
+    [
+      "HAMMOCK",
+      0,
+      "What hanging bed made of cloth or netting can swing gently between two trees?"
+    ],
+    [
+      "HAYBALE",
+      0,
+      "What bundle of dried grass is often rolled or tied into a big shape for keeping as animal feed?"
+    ],
+    [
+      "HEARTBEAT",
+      0,
+      "What rhythmic thump can you feel by placing your hand on your chest?"
+    ],
+    [
+      "HEATWAVE",
+      1,
+      "What is a stretch of several days that are much hotter than usual called?"
+    ],
+    [
+      "HIKINGBOOTS",
+      0,
+      "What sturdy footwear with thick grips can help protect your feet on a rocky walking trail?"
+    ],
+    [
+      "HOBBYHORSE",
+      1,
+      "What toy with a horse's head on a stick can a child pretend to ride?"
+    ],
+    [
+      "HOMEMADE",
+      0,
+      "What word describes cookies made in your own kitchen, not bought ready-made?"
+    ],
+    [
+      "HOMESICK",
+      0,
+      "What word beginning with H describes feeling sad because you are far from home and miss it?"
+    ],
+    [
+      "HORNSECTION",
+      1,
+      "What two-word name starting with H can refer to the trumpet, trombone, and saxophone players performing together in a band?"
+    ],
+    [
+      "HUMIDIFIER",
+      1,
+      "What device adds moisture to dry indoor air?"
     ]
   ]
 }

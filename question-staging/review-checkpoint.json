@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 992,
-    "medium": 971,
-    "hard": 530
+    "easy": 998,
+    "medium": 978,
+    "hard": 532
   },
   "reviewed": {
-    "easy": 992,
-    "medium": 971,
-    "hard": 530
+    "easy": 998,
+    "medium": 978,
+    "hard": 532
   },
-  "totalReviewed": 2493,
+  "totalReviewed": 2508,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -65,15 +65,15 @@
   },
   "nextCluesBatch003": {
     "currentBatch": 3,
-    "reviewedInBatch003": 493,
+    "reviewedInBatch003": 508,
     "batch003Counts": [
-      192,
-      171,
-      130
+      198,
+      178,
+      132
     ],
     "complete": false,
-    "mostRecentIncrement": 97,
-    "mostRecentBaseline": "c5a27bbdcaca7ba9f4dd73f7f552f4b845690cb5",
+    "mostRecentIncrement": 15,
+    "mostRecentBaseline": "68a5e01f73acdf930b5cb3131ce42dd12b829216",
     "editorialProcess": "Checked wording and age fit, and excluded candidate answers found in the existing app and earlier staged batches.",
     "validationCommand": "node scripts/validate-staging.cjs",
     "sourceNotes": {
@@ -96,7 +96,8 @@
       "QUARTZITE": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm",
       "ZWIEBACK": "https://scrabble.m-w.com/wordplay/big-list-of-bread-words",
       "FANLIGHT": "https://npgallery.nps.gov/GetAsset/387eff9f-4d52-45dc-bd6f-d7267fc3fa11#page=76",
-      "TACHYMETER": "https://www.seikowatches.com/instructions/html/SEIKO_8T61_8T63_8T67_EN/BONDSYsndwzmfd.html"
+      "TACHYMETER": "https://www.seikowatches.com/instructions/html/SEIKO_8T61_8T63_8T67_EN/BONDSYsndwzmfd.html",
+      "QUARTO": "https://www.folger.edu/explore/shakespeare-in-print/publishing-shakespeare/"
     }
   }
 }
