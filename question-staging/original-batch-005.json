@@ -295,6 +295,106 @@
       "AUTOFOCUS",
       1,
       "What A camera setting sharpens the image without you turning a focus ring by hand?"
+    ],
+    [
+      "GOLFCLUB",
+      0,
+      "What G stick can you swing to hit a little white ball toward a hole?"
+    ],
+    [
+      "GOOSEFEATHER",
+      0,
+      "What G thing with soft fluff can fall from a bird that honks?"
+    ],
+    [
+      "GRASSSTAIN",
+      0,
+      "What G green mark might you get on your knee after sliding across a lawn?"
+    ],
+    [
+      "GRINNED",
+      0,
+      "What G word means smiled widely and showed your teeth?"
+    ],
+    [
+      "HALLPASS",
+      0,
+      "What H note can a teacher give you to walk to the office?"
+    ],
+    [
+      "HUGS",
+      0,
+      "What H things do friends give by putting their arms around each other?"
+    ],
+    [
+      "INKMARK",
+      0,
+      "What I mark could a leaky pen leave on your sleeve?"
+    ],
+    [
+      "INSECTBITE",
+      0,
+      "What I itchy spot could a mosquito leave on your arm?"
+    ],
+    [
+      "BALLOONPUMP",
+      1,
+      "What B hand tool can push air into a party decoration without blowing into it yourself?"
+    ],
+    [
+      "BOOKJACKET",
+      1,
+      "What B removable paper cover wraps around a hardcover book?"
+    ],
+    [
+      "BOOTH",
+      1,
+      "What B restaurant seat has a table between padded benches, often beside a wall?"
+    ],
+    [
+      "BOWLINGPIN",
+      1,
+      "What B tall white object can get knocked down by a ball rolled along a lane?"
+    ],
+    [
+      "BREAKFASTNOOK",
+      1,
+      "What B little corner with a table and seating beside a kitchen is useful for morning meals?"
+    ],
+    [
+      "BUSSHELTER",
+      1,
+      "What B small roofed structure protects waiting passengers from the rain?"
+    ],
+    [
+      "BUTTERDISH",
+      1,
+      "What B covered plate can hold a stick of butter to serve at a meal?"
+    ],
+    [
+      "CABLECLIP",
+      1,
+      "What C small fastener keeps a cord close to a desk leg or wall?"
+    ],
+    [
+      "XERIC",
+      2,
+      "What five-letter ecology adjective starting with X describes a very dry habitat?"
+    ],
+    [
+      "XBAND",
+      2,
+      "Which letter-named microwave band carries many NASA Deep Space Network signals near eight gigahertz?"
+    ],
+    [
+      "KITETAIL",
+      0,
+      "What K strip hangs behind a kite as it flies?"
+    ],
+    [
+      "KNOCKOVER",
+      0,
+      "What K phrase means to bump something and make it fall down?"
     ]
   ]
 }

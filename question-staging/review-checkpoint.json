@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 1624,
-    "medium": 1624,
-    "hard": 810
+    "easy": 1634,
+    "medium": 1632,
+    "hard": 812
   },
   "reviewed": {
-    "easy": 1624,
-    "medium": 1624,
-    "hard": 810
+    "easy": 1634,
+    "medium": 1632,
+    "hard": 812
   },
-  "totalReviewed": 4058,
+  "totalReviewed": 4078,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -136,14 +136,18 @@
     "currentBatch": 5,
     "baseCommit": "d5b08283042dd6ab699c596e256e25f668604263",
     "validationCommand": "node scripts/validate-staging.cjs",
-    "reviewedInBatch005": 58,
+    "reviewedInBatch005": 78,
     "batch005Counts": [
-      24,
-      24,
-      10
+      34,
+      32,
+      12
     ],
-    "mostRecentIncrement": 33,
-    "mostRecentBaseline": "d4eafc3d00fab34df5915d2028758bcbb200e5ba",
-    "complete": false
+    "mostRecentIncrement": 20,
+    "mostRecentBaseline": "aa17d85585a60a44027f44d4ad883daa349b68da",
+    "complete": false,
+    "sourceNotes": {
+      "XERIC": "https://water.usgs.gov/fisp/docs/OFR20081217.pdf#page=53",
+      "XBAND": "https://oig.nasa.gov/wp-content/uploads/2024/02/ig-17-012.pdf#page=15"
+    }
   }
 }
