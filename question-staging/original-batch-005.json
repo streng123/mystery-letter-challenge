@@ -1905,6 +1905,126 @@
       "EXTRAPOLATE",
       2,
       "What E math verb means using an existing trend to estimate a value beyond the data already observed?"
+    ],
+    [
+      "ABSENT",
+      0,
+      "What A word fits “He was ___ from school because he stayed home”?"
+    ],
+    [
+      "ACORNCAP",
+      0,
+      "What A top sits like a little hat on an oak tree’s nut?"
+    ],
+    [
+      "ADDED",
+      0,
+      "What A word fits “I ___ more apples to the bowl”?"
+    ],
+    [
+      "AWAY",
+      0,
+      "What A word fits “My dog ran ___ from the loud sound”?"
+    ],
+    [
+      "DOZED",
+      0,
+      "What D word fits “I sat on the couch and ___ for a few minutes”?"
+    ],
+    [
+      "ELEVENTH",
+      0,
+      "What E place comes after tenth in a line?"
+    ],
+    [
+      "JANITOR",
+      0,
+      "What J worker helps keep a school building clean?"
+    ],
+    [
+      "MACHINEWASH",
+      1,
+      "What M instruction on a tag says clothes can go in a washer instead of being cleaned by hand?"
+    ],
+    [
+      "MAGNETICCLIP",
+      1,
+      "What M clip can hold a piece of paper on the front of a steel refrigerator?"
+    ],
+    [
+      "MEALPLAN",
+      1,
+      "What M list tells you what you’re going to eat on each day before you start cooking?"
+    ],
+    [
+      "MENDINGKIT",
+      1,
+      "What M set of tools and supplies for fixing clothes may contain spare buttons and thread?"
+    ],
+    [
+      "METALDETECTOR",
+      1,
+      "What M device can signal when a hidden coin or other metal object is nearby?"
+    ],
+    [
+      "MINIATURE",
+      1,
+      "What M word describes a small model made to look like a much bigger thing?"
+    ],
+    [
+      "MIRRORFRAME",
+      1,
+      "What M border surrounds a sheet of glass that reflects your face?"
+    ],
+    [
+      "NAMEPLATE",
+      1,
+      "What N small sign on a desk or office door tells you whose workspace it is?"
+    ],
+    [
+      "NEWSLETTER",
+      1,
+      "What N regular message shares updates with people in a club, neighborhood, or school?"
+    ],
+    [
+      "NIGHTFLIGHT",
+      1,
+      "What N trip by plane leaves after dark instead of in the daytime?"
+    ],
+    [
+      "NOMORETHAN",
+      1,
+      "What N phrase means there is an upper limit, as in “___ five passengers”?"
+    ],
+    [
+      "FACADE",
+      2,
+      "What F architectural term names the outward face of a building, especially its main front?"
+    ],
+    [
+      "FALSESTART",
+      2,
+      "What F action can be called when a runner leaves the starting line before the signal?"
+    ],
+    [
+      "FANFICTION",
+      2,
+      "What F type of story uses existing fictional characters or worlds but is written by a reader rather than the original author?"
+    ],
+    [
+      "FEATUREARTICLE",
+      2,
+      "What F type of newspaper article explores a subject in more detail than a brief report of breaking events?"
+    ],
+    [
+      "FEEDBACKLOOP",
+      2,
+      "What F system occurs when part of an output changes the next round of the input?"
+    ],
+    [
+      "FERROUS",
+      2,
+      "What F adjective means containing iron as a substantial component?"
     ]
   ]
 }
