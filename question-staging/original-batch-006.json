@@ -4095,6 +4095,91 @@
       "EYECONTACT",
       1,
       "What E kind of contact happens when people look at each other's eyes while talking?"
+    ],
+    [
+      "FANCY",
+      0,
+      "What F word describes extra nice clothes you might wear to a big party?"
+    ],
+    [
+      "FARE",
+      1,
+      "What four-letter F word means the money you pay to ride a bus or train?"
+    ],
+    [
+      "FEAST",
+      1,
+      "What five-letter F word means a large special meal with lots of food?"
+    ],
+    [
+      "FIREDRILL",
+      1,
+      "What F practice lets you learn how to get outside safely if there is a fire?"
+    ],
+    [
+      "FLAME",
+      0,
+      "What F bright part of a fire dances above the wood?"
+    ],
+    [
+      "FLIGHT",
+      1,
+      "What F word can mean a trip in an airplane from one airport to another?"
+    ],
+    [
+      "FLOORLAMP",
+      0,
+      "What F light stands on its own tall post rather than sitting on a table?"
+    ],
+    [
+      "FLOWERBUD",
+      0,
+      "What F small closed part can open up into a colorful flower?"
+    ],
+    [
+      "FOODCART",
+      0,
+      "What F cart can a person roll outside to sell snacks or meals?"
+    ],
+    [
+      "FOODTRUCK",
+      0,
+      "What F truck lets people cook and sell meals through a window on the side?"
+    ],
+    [
+      "FOOTPATH",
+      1,
+      "What F narrow way is meant for people walking on it, not for cars?"
+    ],
+    [
+      "FORGIVE",
+      1,
+      "What F verb means to stop holding a mistake against someone after they say sorry?"
+    ],
+    [
+      "FORKLIFT",
+      1,
+      "What F vehicle slides two long metal bars under a load to lift and carry it?"
+    ],
+    [
+      "FRAY",
+      1,
+      "What F word describes what a cloth edge does when its threads come loose and stick out?"
+    ],
+    [
+      "FRENCHTOAST",
+      1,
+      "What F breakfast food is bread dipped in eggs and cooked in a pan?"
+    ],
+    [
+      "FRIGHT",
+      1,
+      "What F word means a sudden feeling of fear, as when a door slams behind you?"
+    ],
+    [
+      "FUELGAUGE",
+      1,
+      "What F display shows how much fuel is left in a vehicle's tank?"
     ]
   ]
 }
