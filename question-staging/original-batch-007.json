@@ -1,0 +1,230 @@
+{
+  "target": [
+    400,
+    400,
+    200
+  ],
+  "status": "partial_reviewed",
+  "rows": [
+    [
+      "PLOW",
+      1,
+      "What P farm tool turns the soil over before seeds are planted?"
+    ],
+    [
+      "POLL",
+      1,
+      "What P set of questions asks people what they think or how they plan to vote?"
+    ],
+    [
+      "PORT",
+      1,
+      "What P harbor has places for boats to load cargo or take on passengers?"
+    ],
+    [
+      "PRACTICE",
+      1,
+      "What P word means to do something again and again so you get better at it?"
+    ],
+    [
+      "PRIME",
+      1,
+      "What P kind of whole number greater than one is only divisible by one and itself?"
+    ],
+    [
+      "PRIVATE",
+      1,
+      "What P adjective describes information you would not want to share with everybody?"
+    ],
+    [
+      "PUBLIC",
+      1,
+      "What P word means open to everyone, like a park the whole town can use?"
+    ],
+    [
+      "RAP",
+      1,
+      "What three-letter R style of music often uses rhyming words spoken in time with a beat?"
+    ],
+    [
+      "RECITE",
+      1,
+      "What R verb means to say a poem out loud from memory?"
+    ],
+    [
+      "RECYCLE",
+      1,
+      "What R verb means to turn used material, such as old paper, into something new?"
+    ],
+    [
+      "RELATIVE",
+      1,
+      "What R word means a member of your family such as an aunt or cousin?"
+    ],
+    [
+      "RELIABLE",
+      1,
+      "What R word describes something you can count on, like a clock that keeps the right time?"
+    ],
+    [
+      "RENT",
+      1,
+      "What four-letter R word means to pay for using a home or item without buying it?"
+    ],
+    [
+      "RESCUE",
+      1,
+      "What R word means to help someone out of danger, like carrying a kitten out of a tree?"
+    ],
+    [
+      "RETURN",
+      1,
+      "What R verb means to give something back, like taking a library book back on time?"
+    ],
+    [
+      "ROADMAP",
+      1,
+      "What R drawing shows the roads you could use to drive between two towns?"
+    ],
+    [
+      "RUNG",
+      1,
+      "What R short bar on a ladder is one of the steps you climb?"
+    ],
+    [
+      "RUNWAY",
+      1,
+      "What R long strip at an airport is used for planes to take off and land?"
+    ],
+    [
+      "RUST",
+      1,
+      "What R flaky reddish coating can form on iron when it gets wet and sits outside?"
+    ],
+    [
+      "SUGAR",
+      0,
+      "What S sweet kitchen ingredient can make lemonade less sour?"
+    ],
+    [
+      "SUPPER",
+      0,
+      "What S word means the meal you eat in the evening?"
+    ],
+    [
+      "TABLECLOTH",
+      0,
+      "What T large piece of cloth protects a table while people eat?"
+    ],
+    [
+      "TAKEOUT",
+      0,
+      "What T food do you order from a restaurant and take home to eat?"
+    ],
+    [
+      "TANK",
+      0,
+      "What four-letter T large container can hold a lot of water?"
+    ],
+    [
+      "TEACH",
+      0,
+      "What T word means to help somebody learn how to do something?"
+    ],
+    [
+      "TEAM",
+      0,
+      "What four-letter T word means a group of players who work together to win?"
+    ],
+    [
+      "THEM",
+      0,
+      "What four-letter T word finishes “I saw my friends and waved to ___”?"
+    ],
+    [
+      "THEN",
+      0,
+      "What four-letter T word means next, like “We ate lunch and ___ we played”?"
+    ],
+    [
+      "THINK",
+      0,
+      "What T word means to use your mind to form an idea?"
+    ],
+    [
+      "THREAD",
+      0,
+      "What T thin strand can you push through the eye of a needle to sew?"
+    ],
+    [
+      "TICK",
+      0,
+      "What T sound might a clock make once a second?"
+    ],
+    [
+      "TIGHT",
+      0,
+      "What T word means not loose, like a shoe that squeezes your foot?"
+    ],
+    [
+      "TIPTOE",
+      0,
+      "What T word means to walk quietly on the ends of your feet?"
+    ],
+    [
+      "TOENAIL",
+      0,
+      "What T hard part at the tip of your toe can be trimmed with clippers?"
+    ],
+    [
+      "TORN",
+      0,
+      "What four-letter T word describes paper that has been ripped into pieces?"
+    ],
+    [
+      "TOWN",
+      0,
+      "What four-letter T word means a place with homes and shops smaller than a city?"
+    ],
+    [
+      "TRAY",
+      0,
+      "What four-letter T flat piece can you carry with food on it?"
+    ],
+    [
+      "TROPHY",
+      0,
+      "What T prize might a winning team lift up after a big game?"
+    ],
+    [
+      "TRUNK",
+      0,
+      "What T thick part of a tree holds up all the branches?"
+    ],
+    [
+      "TWO",
+      0,
+      "What T number tells how many shoes make a pair?"
+    ],
+    [
+      "AFFIX",
+      2,
+      "What A term describes a word part attached at the beginning or end of a base word?"
+    ],
+    [
+      "ALIGNMENT",
+      2,
+      "What A term describes how things are lined up, like the edges of paragraphs on a page?"
+    ],
+    [
+      "ARTIFICIAL",
+      2,
+      "What A adjective describes something made by people to imitate something natural?"
+    ],
+    [
+      "ALIAS",
+      2,
+      "What A alternate name might a writer use instead of their real name?"
+    ]
+  ]
+}
