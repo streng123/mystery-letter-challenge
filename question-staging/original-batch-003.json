@@ -2545,6 +2545,201 @@
       "HUMIDIFIER",
       1,
       "What device adds moisture to dry indoor air?"
+    ],
+    [
+      "AGAIN",
+      0,
+      "Which A word means one more time?"
+    ],
+    [
+      "AHEAD",
+      0,
+      "What A word means in front, as in “Go ___ without me”?"
+    ],
+    [
+      "ALMOST",
+      0,
+      "What word means nearly, as in “My cup is ___ full”?"
+    ],
+    [
+      "ANGRY",
+      0,
+      "What A word means upset or mad?"
+    ],
+    [
+      "ANYWHERE",
+      0,
+      "If you can sit in any spot, you can sit ___."
+    ],
+    [
+      "AROUND",
+      0,
+      "What A word fits “We walked ___ the pond”?"
+    ],
+    [
+      "ARRIVE",
+      0,
+      "What A word means to get to the place you were going?"
+    ],
+    [
+      "ASTRONAUT",
+      0,
+      "Who wears a space suit and travels in a spaceship?"
+    ],
+    [
+      "BACKWARD",
+      0,
+      "Which B word describes walking with your back leading the way?"
+    ],
+    [
+      "BEADS",
+      0,
+      "What little pieces with holes can you slide onto string to make a necklace?"
+    ],
+    [
+      "BEST",
+      0,
+      "What B word means better than all the others?"
+    ],
+    [
+      "BITE",
+      0,
+      "What B word means to cut into food with your teeth?"
+    ],
+    [
+      "BUMP",
+      0,
+      "What B word can mean a small lump on your head?"
+    ],
+    [
+      "BUNCH",
+      0,
+      "What B word names a group of grapes still joined on one stem?"
+    ],
+    [
+      "BURNED",
+      0,
+      "What B word describes toast that got too hot and turned black?"
+    ],
+    [
+      "BUSY",
+      0,
+      "What B word means you have a lot to do right now?"
+    ],
+    [
+      "CAREFUL",
+      0,
+      "What C word means paying attention so you do not slip or spill?"
+    ],
+    [
+      "CARRY",
+      0,
+      "What C word means to take something with you in your hands?"
+    ],
+    [
+      "CATCH",
+      0,
+      "What C word means to grab a ball while it is still in the air?"
+    ],
+    [
+      "CHASING",
+      0,
+      "What C word ending in ING means running after someone to catch them?"
+    ],
+    [
+      "CHEERING",
+      0,
+      "What C word means shouting to show you want your team to win?"
+    ],
+    [
+      "CHOOSE",
+      0,
+      "What C word means to pick the one you want?"
+    ],
+    [
+      "CLAPPED",
+      0,
+      "What C word fits “I ___ my hands to the beat yesterday”?"
+    ],
+    [
+      "CLEAR",
+      0,
+      "What C word describes a window you can see right through?"
+    ],
+    [
+      "COUGHING",
+      0,
+      "What are you doing when short bursts of air come out of a tickly throat?"
+    ],
+    [
+      "CRAWLING",
+      0,
+      "What are you doing when you move on your hands and knees?"
+    ],
+    [
+      "CRUMB",
+      0,
+      "What tiny piece of bread can fall on your plate when you bite your toast?"
+    ],
+    [
+      "CUTTING",
+      0,
+      "What are you doing when you use scissors to split a page in two?"
+    ],
+    [
+      "DANCE",
+      0,
+      "What D word means to move your body to music?"
+    ],
+    [
+      "DEEP",
+      0,
+      "What D word describes a pool where the bottom is far below the top?"
+    ],
+    [
+      "DIFFERENT",
+      0,
+      "What D word describes two socks that do not match?"
+    ],
+    [
+      "DIRTY",
+      0,
+      "What D word means not clean?"
+    ],
+    [
+      "DIZZY",
+      0,
+      "What word describes how you feel when the room seems to spin?"
+    ],
+    [
+      "DREAM",
+      0,
+      "What do you call a story your mind makes while you are asleep?"
+    ],
+    [
+      "DROPPED",
+      0,
+      "What D word fits “I ___ my cup and it fell to the floor”?"
+    ],
+    [
+      "DULL",
+      0,
+      "What D word means a pencil tip is not sharp?"
+    ],
+    [
+      "DUNK",
+      0,
+      "What D word means to put a cookie into milk for a moment?"
+    ],
+    [
+      "EASIER",
+      0,
+      "If this puzzle takes less work than the last one, it is ___."
+    ],
+    [
+      "EATEN",
+      0,
+      "What word completes “The birds have ___ all the seeds”?"
     ]
   ]
 }
