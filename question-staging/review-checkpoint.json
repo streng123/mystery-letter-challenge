@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 1545,
-    "medium": 1472,
-    "hard": 759
+    "easy": 1551,
+    "medium": 1488,
+    "hard": 760
   },
   "reviewed": {
-    "easy": 1545,
-    "medium": 1472,
-    "hard": 759
+    "easy": 1551,
+    "medium": 1488,
+    "hard": 760
   },
-  "totalReviewed": 3776,
+  "totalReviewed": 3799,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -116,15 +116,15 @@
       "XIPHOIDPROCESS": "https://pressbooks.nvcc.edu/ap1labmanual/chapter/axial-skeleton-lab/",
       "YIELDSTRENGTH": "https://courses.ems.psu.edu/matse81/node/2104"
     },
-    "reviewedInBatch004": 776,
+    "reviewedInBatch004": 799,
     "batch004Counts": [
-      345,
-      272,
-      159
+      351,
+      288,
+      160
     ],
     "complete": false,
-    "mostRecentIncrement": 76,
-    "mostRecentBaseline": "b5ee3dfab3fd878c2525021ffa0345283c3a1d4d",
+    "mostRecentIncrement": 23,
+    "mostRecentBaseline": "8f5dfad8ac68277d14ebc70b789d4c877b7da56c",
     "editorialNote": "Retained one single-letter X answer for phonics (final ks sound), distinct from earlier treasure-map and tic-tac-toe prompts; the other two Easy X answers use familiar phrases."
   }
 }

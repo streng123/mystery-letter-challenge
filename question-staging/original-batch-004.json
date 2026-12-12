@@ -3885,6 +3885,121 @@
       "INVERSEOPERATION",
       2,
       "What I math operation undoes another one, like subtraction undoing addition?"
+    ],
+    [
+      "BANGED",
+      0,
+      "What B word fits “The wind ___ the loose gate against the fence”?"
+    ],
+    [
+      "BLURRY",
+      0,
+      "What B word describes a picture that isn’t sharp or clear?"
+    ],
+    [
+      "BRAVER",
+      0,
+      "What B word fits “Maya felt ___ on her second try and wasn’t as scared”?"
+    ],
+    [
+      "BUMPED",
+      0,
+      "What B word fits “I ___ my elbow against the wall while walking past”?"
+    ],
+    [
+      "CREASED",
+      0,
+      "What C word describes paper after you fold it and leave a sharp line?"
+    ],
+    [
+      "DIPPED",
+      0,
+      "What D word fits “I ___ the spoon into the soup”?"
+    ],
+    [
+      "SKYBRIDGE",
+      1,
+      "What S walkway joins two separate buildings above the street?"
+    ],
+    [
+      "SNOWFENCE",
+      1,
+      "What S fence can keep blowing snow from drifting onto a highway?"
+    ],
+    [
+      "SPRINGCLAMP",
+      1,
+      "What S tool with two jaws uses a spring to grip two pieces together?"
+    ],
+    [
+      "STICKYNOTE",
+      1,
+      "What S square of paper has a removable strip of glue for leaving a reminder?"
+    ],
+    [
+      "STORAGEBIN",
+      1,
+      "What S container can keep toys together under a bed?"
+    ],
+    [
+      "STORMDRAIN",
+      1,
+      "What S opening at the curb takes rainwater off a street?"
+    ],
+    [
+      "STRINGLIGHTS",
+      1,
+      "What S row of little lamps is attached to one long flexible cord?"
+    ],
+    [
+      "SUNDAYPAPER",
+      1,
+      "What S newspaper comes out the day after the Saturday edition?"
+    ],
+    [
+      "SUNPORCH",
+      1,
+      "What S porch often has many windows so you can sit in the light even on a cool day?"
+    ],
+    [
+      "TABLELEG",
+      1,
+      "What T support holds up one corner of a dining table?"
+    ],
+    [
+      "TAKEOUTBOX",
+      1,
+      "What T container can a restaurant give you to carry leftover dinner home?"
+    ],
+    [
+      "TENTFLAP",
+      1,
+      "What T flexible cover can open and close over a tent’s entrance?"
+    ],
+    [
+      "TEXTURE",
+      1,
+      "What T word describes how a surface feels, such as rough, bumpy, or smooth?"
+    ],
+    [
+      "THROWPILLOW",
+      1,
+      "What T small cushion can decorate a sofa without being the pillow used for sleeping?"
+    ],
+    [
+      "TRACINGPAPER",
+      1,
+      "What T thin sheet can you see through well enough to copy an outline below?"
+    ],
+    [
+      "TRAVELMUG",
+      1,
+      "What T cup with a lid can carry a hot drink on the way to school or work?"
+    ],
+    [
+      "ISOSCELESTRIANGLE",
+      2,
+      "What I triangle has at least two sides of equal length?"
     ]
   ]
 }
