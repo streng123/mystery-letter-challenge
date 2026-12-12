@@ -3985,6 +3985,341 @@
       "MAKING",
       0,
       "What are you doing when you turn paper and glue into a kite?"
+    ],
+    [
+      "MAYBE",
+      0,
+      "What M word means something might happen, but you are not sure?"
+    ],
+    [
+      "MEALS",
+      0,
+      "What M word names the food you eat at breakfast, lunch, and dinner?"
+    ],
+    [
+      "MEAN",
+      0,
+      "What M word is the opposite of kind?"
+    ],
+    [
+      "MINE",
+      0,
+      "What M word means it belongs to me?"
+    ],
+    [
+      "MIX",
+      0,
+      "What M word means to stir two or more things together?"
+    ],
+    [
+      "MOST",
+      0,
+      "What M word means a bigger amount than all the others?"
+    ],
+    [
+      "MUNCH",
+      0,
+      "What M word means to eat with a loud crunch?"
+    ],
+    [
+      "NAILPOLISH",
+      0,
+      "What liquid can you brush onto your nails to give them a color?"
+    ],
+    [
+      "NARROW",
+      0,
+      "What N word describes a path wide enough for just one person?"
+    ],
+    [
+      "NEAR",
+      0,
+      "What N word means not far away?"
+    ],
+    [
+      "NEAT",
+      0,
+      "What N word describes a room with everything put away?"
+    ],
+    [
+      "NEVER",
+      0,
+      "What N word means not even one time?"
+    ],
+    [
+      "NEXT",
+      0,
+      "Which N word means right after this one?"
+    ],
+    [
+      "NIBBLE",
+      0,
+      "What N word means to take little bites from food?"
+    ],
+    [
+      "NICE",
+      0,
+      "What N word means friendly and kind?"
+    ],
+    [
+      "OLDER",
+      0,
+      "What O word describes someone who has lived more years than you?"
+    ],
+    [
+      "ONE",
+      0,
+      "What number comes before two?"
+    ],
+    [
+      "OUTRUN",
+      0,
+      "What O word means to run faster than another person?"
+    ],
+    [
+      "OVER",
+      0,
+      "What O word fits “The bird flew ___ the house”?"
+    ],
+    [
+      "PAIR",
+      0,
+      "What P word means two things that go together, like socks?"
+    ],
+    [
+      "PASSED",
+      0,
+      "What P word fits “In the race, I ran by and ___ my brother”?"
+    ],
+    [
+      "PAUSE",
+      0,
+      "What P word means to stop for a little while and then keep going?"
+    ],
+    [
+      "PEELED",
+      0,
+      "What P word fits “I ___ the orange before eating it”?"
+    ],
+    [
+      "PINCH",
+      0,
+      "What P word means to squeeze something between your thumb and one finger?"
+    ],
+    [
+      "PLAYFUL",
+      0,
+      "What P word describes someone who likes to have fun and play?"
+    ],
+    [
+      "PLENTY",
+      0,
+      "What P word means more than enough?"
+    ],
+    [
+      "POINTED",
+      0,
+      "What P word describes the sharp tip of a pencil?"
+    ],
+    [
+      "PRETEND",
+      0,
+      "What P word means acting like something is real when you are just playing?"
+    ],
+    [
+      "PRIZE",
+      0,
+      "What P word means a reward you get for winning?"
+    ],
+    [
+      "PROUD",
+      0,
+      "What P word means happy with something you worked hard to do?"
+    ],
+    [
+      "PULLED",
+      0,
+      "What P word fits “I ___ the wagon toward me”?"
+    ],
+    [
+      "RACING",
+      0,
+      "What are two runners doing when both try to finish first?"
+    ],
+    [
+      "RAKE",
+      0,
+      "What garden tool has a long handle and teeth for gathering leaves?"
+    ],
+    [
+      "RAN",
+      0,
+      "What R word fits “Yesterday I ___ all the way home”?"
+    ],
+    [
+      "READY",
+      0,
+      "What R word means you are all set to start?"
+    ],
+    [
+      "REMEMBER",
+      0,
+      "What R word is the opposite of forget?"
+    ],
+    [
+      "ROUND",
+      0,
+      "What R word means shaped like a ball or a circle?"
+    ],
+    [
+      "RUB",
+      0,
+      "What R word means to move your hand against something over and over?"
+    ],
+    [
+      "RUDE",
+      0,
+      "What R word means not polite?"
+    ],
+    [
+      "SAW",
+      0,
+      "What S word fits “Yesterday I ___ a rainbow”?"
+    ],
+    [
+      "SEW",
+      0,
+      "What S word means to join cloth with a needle and thread?"
+    ],
+    [
+      "SHARED",
+      0,
+      "What S word fits “I ___ my crayons so we could both draw”?"
+    ],
+    [
+      "SHINY",
+      0,
+      "What S word describes a coin that gleams when light hits it?"
+    ],
+    [
+      "SHOUT",
+      0,
+      "What S word means to speak very loudly?"
+    ],
+    [
+      "SIXTY",
+      0,
+      "What S number tells how many minutes are in an hour?"
+    ],
+    [
+      "SMOOTH",
+      0,
+      "What S word means flat to the touch, with no bumps?"
+    ],
+    [
+      "SOFT",
+      0,
+      "What S word is the opposite of hard, like a pillow compared with a rock?"
+    ],
+    [
+      "SOLVE",
+      0,
+      "What S word means to find the answer to a puzzle?"
+    ],
+    [
+      "SPILLED",
+      0,
+      "What S word fits “I tipped my cup and ___ the milk”?"
+    ],
+    [
+      "SQUEAK",
+      0,
+      "What S word means the little high sound a mouse can make?"
+    ],
+    [
+      "SQUISH",
+      0,
+      "What S word means to press something soft until it gets flat?"
+    ],
+    [
+      "STACK",
+      0,
+      "What S word means a pile of things set neatly one on top of another?"
+    ],
+    [
+      "STRAIGHT",
+      0,
+      "What S word means not bent or curved?"
+    ],
+    [
+      "STRETCH",
+      0,
+      "What S word means to reach out or make something longer?"
+    ],
+    [
+      "STUCK",
+      0,
+      "What S word describes a shoe you cannot pull out of the mud?"
+    ],
+    [
+      "SWEEP",
+      0,
+      "What S word means to clear dust off the floor with a broom?"
+    ],
+    [
+      "TASTE",
+      0,
+      "What T word means to try a bite to find out how food is flavored?"
+    ],
+    [
+      "THANKFUL",
+      0,
+      "What T word describes how you feel when you are glad someone helped you?"
+    ],
+    [
+      "THIRSTY",
+      0,
+      "What T word means you feel like you need a drink?"
+    ],
+    [
+      "THREW",
+      0,
+      "What T word fits “Yesterday I ___ the ball to my friend”?"
+    ],
+    [
+      "TIDY",
+      0,
+      "What T word describes a room with everything put away?"
+    ],
+    [
+      "TINY",
+      0,
+      "What T word means very, very small?"
+    ],
+    [
+      "TIRED",
+      0,
+      "What T word means worn out and ready to rest?"
+    ],
+    [
+      "TODAY",
+      0,
+      "What T word means the day it is right now?"
+    ],
+    [
+      "TREAT",
+      0,
+      "What T word means a special snack you do not get all the time?"
+    ],
+    [
+      "TRICKY",
+      0,
+      "What T word means a little difficult or easy to get wrong?"
+    ],
+    [
+      "TYPE",
+      0,
+      "What T word means to press keys on a keyboard to spell words?"
     ]
   ]
 }

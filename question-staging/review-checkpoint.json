@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 1133,
+    "easy": 1200,
     "medium": 1095,
     "hard": 568
   },
   "reviewed": {
-    "easy": 1133,
+    "easy": 1200,
     "medium": 1095,
     "hard": 568
   },
-  "totalReviewed": 2796,
+  "totalReviewed": 2863,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -65,15 +65,15 @@
   },
   "nextCluesBatch003": {
     "currentBatch": 3,
-    "reviewedInBatch003": 796,
+    "reviewedInBatch003": 863,
     "batch003Counts": [
-      333,
+      400,
       295,
       168
     ],
     "complete": false,
-    "mostRecentIncrement": 33,
-    "mostRecentBaseline": "cff7264c537a657efbb22b7f1e911df45a9dcf07",
+    "mostRecentIncrement": 67,
+    "mostRecentBaseline": "465b02f0806c7012b57e4137af727507bf434c0e",
     "editorialProcess": "Checked wording and age fit, and excluded candidate answers found in the existing app and earlier staged batches.",
     "validationCommand": "node scripts/validate-staging.cjs",
     "sourceNotes": {
