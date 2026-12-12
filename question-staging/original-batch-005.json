@@ -1,0 +1,135 @@
+{
+  "target": [
+    400,
+    400,
+    200
+  ],
+  "status": "partial_reviewed",
+  "rows": [
+    [
+      "AIRPLANEWING",
+      0,
+      "What A part sticks out from a plane’s side and helps hold it up?"
+    ],
+    [
+      "BABYBOTTLE",
+      0,
+      "What B container with a soft top can a baby drink milk from?"
+    ],
+    [
+      "COATPOCKET",
+      0,
+      "What C place in your coat can hold your hands to keep them warm?"
+    ],
+    [
+      "DOGBOWL",
+      0,
+      "What D dish might hold your puppy’s dinner?"
+    ],
+    [
+      "GLASSDOOR",
+      0,
+      "What G kind of door can you see straight through?"
+    ],
+    [
+      "HANDSOAP",
+      0,
+      "What H thing helps wash the dirt off your hands at the sink?"
+    ],
+    [
+      "JELLYJAR",
+      0,
+      "What J glass container holds a clear fruit spread you can put on toast?"
+    ],
+    [
+      "LATER",
+      0,
+      "What L word means not right now but after some time has passed?"
+    ],
+    [
+      "YEAROLD",
+      0,
+      "What two-word Y phrase finishes “A baby who just turned one is one ___”?"
+    ],
+    [
+      "YOGURTCUP",
+      0,
+      "What Y small container often has a foil lid over a thick spoonable dairy snack?"
+    ],
+    [
+      "ZIGZAGGED",
+      0,
+      "What Z word fits “The skier ___ downhill with sharp left and right turns”?"
+    ],
+    [
+      "QUARTERHOUR",
+      1,
+      "What Q time period lasts fifteen minutes?"
+    ],
+    [
+      "QUESTIONNAIRE",
+      1,
+      "What Q form asks people a series of things to answer in writing?"
+    ],
+    [
+      "QUIZMASTER",
+      1,
+      "What Q person reads the questions aloud during a trivia contest?"
+    ],
+    [
+      "UNEVEN",
+      1,
+      "What U word describes a floor with higher and lower spots instead of one flat surface?"
+    ],
+    [
+      "UNPEELED",
+      1,
+      "What U word describes an orange whose outer skin is still on?"
+    ],
+    [
+      "VERTICALSTRIPE",
+      1,
+      "What V mark on a shirt goes up and down rather than across?"
+    ],
+    [
+      "YEARPLANNER",
+      1,
+      "What Y calendar can show all twelve months so you can plan far ahead?"
+    ],
+    [
+      "YOUTHCLUB",
+      1,
+      "What Y group offers activities for young people after school or on weekends?"
+    ],
+    [
+      "ZIPPERFOOT",
+      1,
+      "What Z sewing-machine attachment lets you stitch close to a zipper’s teeth?"
+    ],
+    [
+      "ZONEMAP",
+      1,
+      "What Z kind of map divides a city or park into areas with different rules?"
+    ],
+    [
+      "QUADRUPED",
+      2,
+      "What Q word names an animal that normally walks using four feet?"
+    ],
+    [
+      "QUIESCENT",
+      2,
+      "What Q adjective means temporarily inactive, as a volcano might be between eruptions?"
+    ],
+    [
+      "ZIGZAGSTITCH",
+      2,
+      "What Z sewing stitch alternates left and right instead of forming a straight line?"
+    ],
+    [
+      "ZONEDEFENSE",
+      2,
+      "What Z sports strategy assigns each defender an area rather than a specific opposing player?"
+    ]
+  ]
+}
