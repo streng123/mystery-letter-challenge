@@ -2575,6 +2575,226 @@
       "HUMID",
       1,
       "What H adjective describes air that contains a lot of water vapor?"
+    ],
+    [
+      "ICING",
+      0,
+      "What I soft sweet layer can you spread over the top of a cake?"
+    ],
+    [
+      "INBOUND",
+      1,
+      "What I describes a train coming in toward the station rather than leaving it?"
+    ],
+    [
+      "JANGLE",
+      1,
+      "What J verb describes keys knocking together and making a harsh ringing noise?"
+    ],
+    [
+      "JAZZY",
+      1,
+      "What J adjective describes music that sounds like a style known for swing and improvising?"
+    ],
+    [
+      "JUMBO",
+      0,
+      "What J means extra big when you ask for the largest bag of popcorn?"
+    ],
+    [
+      "JUNK",
+      0,
+      "What J word means old things that are no longer useful?"
+    ],
+    [
+      "KINGDOM",
+      1,
+      "What K land is ruled by a king or queen?"
+    ],
+    [
+      "KNEEL",
+      0,
+      "What K means to rest on your knees instead of standing on your feet?"
+    ],
+    [
+      "KNIT",
+      1,
+      "What K means to make fabric by using needles to pull loops of yarn through each other?"
+    ],
+    [
+      "LAND",
+      0,
+      "What L means to come down and touch the ground after flying?"
+    ],
+    [
+      "LANE",
+      0,
+      "What L strip between lines on a road gives cars room to drive single file?"
+    ],
+    [
+      "LARGE",
+      0,
+      "What L size is bigger than medium when you buy a shirt?"
+    ],
+    [
+      "LATHER",
+      1,
+      "What L is the foam you make by rubbing a bar of soap with wet hands?"
+    ],
+    [
+      "LEADER",
+      0,
+      "What L person goes first and shows the group where to go?"
+    ],
+    [
+      "LEG",
+      0,
+      "What L part of your body has a knee in the middle?"
+    ],
+    [
+      "LEVEL",
+      1,
+      "What L adjective describes a surface that is flat and not tilted?"
+    ],
+    [
+      "LILYPAD",
+      0,
+      "What L flat green leaf floats on a pond and can hold a frog?"
+    ],
+    [
+      "LIME",
+      0,
+      "What L green fruit tastes sour like a lemon?"
+    ],
+    [
+      "LINK",
+      1,
+      "What L single loop of metal joins to others to form a chain?"
+    ],
+    [
+      "LOFT",
+      1,
+      "What L open space under a roof may be reached by a ladder from the room below?"
+    ],
+    [
+      "LOUNGE",
+      1,
+      "What L room, such as one at an airport, has comfortable seats for people waiting?"
+    ],
+    [
+      "LUG",
+      1,
+      "What L verb means to carry something heavy with some effort?"
+    ],
+    [
+      "LURK",
+      1,
+      "What L verb means to stay hidden nearby while waiting for a chance to act?"
+    ],
+    [
+      "MAD",
+      0,
+      "What M can you feel if you are angry that somebody took your turn?"
+    ],
+    [
+      "MEAL",
+      0,
+      "What M are you eating if you sit down for breakfast or dinner?"
+    ],
+    [
+      "MEET",
+      0,
+      "What M means to come together with a friend at the place you picked?"
+    ],
+    [
+      "MEND",
+      1,
+      "What M verb means to repair something, such as sewing up a hole in a sock?"
+    ],
+    [
+      "MESS",
+      0,
+      "What M do you need to clean up after papers and toys get scattered?"
+    ],
+    [
+      "METAL",
+      0,
+      "What M is iron or steel, like the hard stuff a spoon is made from?"
+    ],
+    [
+      "MISTY",
+      0,
+      "What M describes the air when tiny water drops make faraway things look fuzzy?"
+    ],
+    [
+      "MOTION",
+      1,
+      "What M is a change in position over time?"
+    ],
+    [
+      "MOTOR",
+      0,
+      "What M part can make the wheels of a toy car turn on their own?"
+    ],
+    [
+      "MUMBLE",
+      0,
+      "What M means to speak so softly and unclearly that words are hard to hear?"
+    ],
+    [
+      "MUSIC",
+      0,
+      "What M can you make by playing notes on a piano?"
+    ],
+    [
+      "NEWEST",
+      0,
+      "What N toy of all your toys is the one you got most recently?"
+    ],
+    [
+      "NOISE",
+      0,
+      "What N can you hear when a pile of blocks falls down?"
+    ],
+    [
+      "NOOK",
+      1,
+      "What N small tucked-away corner can be a nice spot for reading?"
+    ],
+    [
+      "NOTE",
+      0,
+      "What N small written message might you leave on the table for someone?"
+    ],
+    [
+      "NOW",
+      0,
+      "What N means right at this time instead of later?"
+    ],
+    [
+      "ODOR",
+      1,
+      "What O is a smell you can notice with your nose?"
+    ],
+    [
+      "OMIT",
+      1,
+      "What O verb means to leave out a detail when telling or writing a story?"
+    ],
+    [
+      "OUNCE",
+      1,
+      "What O unit of weight is one sixteenth of a pound in the U.S. customary system?"
+    ],
+    [
+      "OUTSMART",
+      1,
+      "What O verb means to win against someone by thinking more cleverly than they do?"
+    ],
+    [
+      "OWNER",
+      0,
+      "What O is the person a pet or toy belongs to?"
     ]
   ]
 }
