@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 2744,
-    "medium": 2741,
-    "hard": 1375
+    "easy": 2761,
+    "medium": 2765,
+    "hard": 1378
   },
   "reviewed": {
-    "easy": 2744,
-    "medium": 2741,
-    "hard": 1375
+    "easy": 2761,
+    "medium": 2765,
+    "hard": 1378
   },
-  "totalReviewed": 6860,
+  "totalReviewed": 6904,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -201,17 +201,17 @@
     "currentBatch": 7,
     "baseCommit": "6feeae0059aa4c1634b15031f8f492f9d705bffe",
     "validationCommand": "node scripts/validate-staging.cjs",
-    "reviewedInBatch007": 860,
+    "reviewedInBatch007": 904,
     "batch007Counts": {
-      "easy": 344,
-      "medium": 341,
-      "hard": 175
+      "easy": 361,
+      "medium": 365,
+      "hard": 178
     },
-    "mostRecentIncrement": 51,
-    "mostRecentBaseline": "df6d127598f5df044944a11fd128c774b423c5ab",
+    "mostRecentIncrement": 44,
+    "mostRecentBaseline": "7f0017cf683405324304894283e619743a9677c6",
     "remainingCoverageToMinimum": {
       "easy": {
-        "X": 3
+        "X": 2
       },
       "medium": {},
       "hard": {}
@@ -219,7 +219,11 @@
     "complete": false,
     "factCheckSources": {
       "XRAYBINARY": "https://heasarc.gsfc.nasa.gov/docs/objects/binaries/binariestext.html",
-      "XRAYTECHNICIAN": "https://www.bls.gov/ocs/additional-resources/a206-radiologic-technicians.htm"
+      "XRAYTECHNICIAN": "https://www.bls.gov/ocs/additional-resources/a206-radiologic-technicians.htm",
+      "X": "https://www.electoralcommission.org.uk/resources/resources-young-people/your-vote/ways-vote/voting-person"
+    },
+    "reusedAnswerExceptions": {
+      "X": "Single literal X in batch 007. The clue identifies the cross marking a choice on some paper votes, not treasure, a game mark, alphabet position, an X key, a wrong answer, or phonics."
     }
   }
 }

@@ -4305,6 +4305,226 @@
       "FLYWHEEL",
       2,
       "What F heavy rotating part stores energy and helps smooth changes in speed?"
+    ],
+    [
+      "SCENE",
+      1,
+      "What S section of a play usually shows events in one place and time?"
+    ],
+    [
+      "SCHEDULE",
+      1,
+      "What S list tells you what will happen and at what times?"
+    ],
+    [
+      "SCREEN",
+      0,
+      "What S flat part of a television shows you the picture?"
+    ],
+    [
+      "SEATINGCHART",
+      1,
+      "What S drawing of a room tells people which chairs have been assigned to them?"
+    ],
+    [
+      "SENSIBLE",
+      1,
+      "What S adjective describes an idea that shows good judgment for the situation?"
+    ],
+    [
+      "SENTENCE",
+      1,
+      "What S group of words expresses a complete thought and usually ends with a period or question mark?"
+    ],
+    [
+      "SEQUENCE",
+      1,
+      "What S is the order that steps happen in, such as mixing before baking?"
+    ],
+    [
+      "SHIP",
+      0,
+      "What S large boat can carry people or cargo across the sea?"
+    ],
+    [
+      "SIMPLE",
+      0,
+      "What S describes something easy to understand because it has few parts?"
+    ],
+    [
+      "SKETCHBOOK",
+      0,
+      "What S book has blank pages for keeping drawings you make?"
+    ],
+    [
+      "SKILLET",
+      1,
+      "What S shallow wide pan can you use to brown food on a stove?"
+    ],
+    [
+      "SLEET",
+      1,
+      "What S frozen pellets bounce on the ground rather than falling as snowflakes?"
+    ],
+    [
+      "SLIDEWHISTLE",
+      1,
+      "What S instrument changes pitch when you move its sliding plunger while blowing?"
+    ],
+    [
+      "SLOSH",
+      1,
+      "What S verb describes water washing back and forth inside a partly filled bucket?"
+    ],
+    [
+      "SMASH",
+      0,
+      "What S means to break something by hitting it hard?"
+    ],
+    [
+      "SMELL",
+      0,
+      "What S sense tells you there are cookies baking before you see them?"
+    ],
+    [
+      "SMILE",
+      0,
+      "What S happy look happens when the corners of your mouth turn up?"
+    ],
+    [
+      "SNAG",
+      1,
+      "What S means to catch on a sharp part and pull, like cloth catching on a nail?"
+    ],
+    [
+      "SNOW",
+      0,
+      "What S white flakes can fall from the sky on a cold day?"
+    ],
+    [
+      "SOFA",
+      0,
+      "What S long padded seat is big enough for several people to sit together?"
+    ],
+    [
+      "SOLID",
+      1,
+      "What S state of matter has its own shape instead of taking the container's shape?"
+    ],
+    [
+      "SORT",
+      0,
+      "What S means to put toys into groups based on something such as their color?"
+    ],
+    [
+      "SOUVENIR",
+      1,
+      "What S small item from a trip can remind you of the place you visited?"
+    ],
+    [
+      "SPEAK",
+      0,
+      "What S means to use your voice to say words?"
+    ],
+    [
+      "SPEED",
+      1,
+      "What S tells how much distance an object covers in a given amount of time?"
+    ],
+    [
+      "SPONGE",
+      0,
+      "What S soft thing can soak up water and let you squeeze it back out?"
+    ],
+    [
+      "SPRAY",
+      0,
+      "What S mist of small drops can come out when you squeeze a bottle's trigger?"
+    ],
+    [
+      "STAGEHAND",
+      1,
+      "What S worker moves scenery and equipment behind the scenes during a play?"
+    ],
+    [
+      "STITCH",
+      1,
+      "What S single loop or length of thread can be made by one pass of a sewing needle?"
+    ],
+    [
+      "SWAMP",
+      1,
+      "What S wetland often has trees growing in ground that stays very wet?"
+    ],
+    [
+      "SWITCH",
+      0,
+      "What S piece can you flip up to turn a light on?"
+    ],
+    [
+      "X",
+      0,
+      "On some paper votes, what letter looks like the cross next to your choice?"
+    ],
+    [
+      "TAKE",
+      0,
+      "What T means to pick something up and bring it along with you?"
+    ],
+    [
+      "TARGET",
+      1,
+      "What T is the thing you aim to hit in a game of darts?"
+    ],
+    [
+      "TEA",
+      0,
+      "What T drink can you make by putting certain dried leaves in hot water?"
+    ],
+    [
+      "TEASE",
+      1,
+      "What T means to make fun of somebody, sometimes as a joke?"
+    ],
+    [
+      "TEAMWORK",
+      1,
+      "What T is when everyone in a group pitches in to get a job done?"
+    ],
+    [
+      "TERM",
+      1,
+      "What T word can name a span of months in a school year before a break?"
+    ],
+    [
+      "THIEF",
+      1,
+      "What T do you call someone who takes things that don't belong to them?"
+    ],
+    [
+      "THRESHOLD",
+      2,
+      "What T strip at the bottom of a doorway lies between the floor surfaces on either side?"
+    ],
+    [
+      "TRADEOFF",
+      2,
+      "What T is a choice in which gaining one advantage means giving up a different advantage?"
+    ],
+    [
+      "TRANSLATE",
+      1,
+      "What T verb means to say or write the same thing in a different language?"
+    ],
+    [
+      "TRANSPOSE",
+      2,
+      "What T verb means to shift a tune to a higher or lower key while keeping the intervals between its notes?"
+    ],
+    [
+      "TREK",
+      1,
+      "What T long, demanding journey is usually taken on foot?"
     ]
   ]
 }
