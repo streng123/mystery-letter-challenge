@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 931,
-    "medium": 883,
-    "hard": 461
+    "easy": 933,
+    "medium": 913,
+    "hard": 511
   },
   "reviewed": {
-    "easy": 931,
-    "medium": 883,
-    "hard": 461
+    "easy": 933,
+    "medium": 913,
+    "hard": 511
   },
-  "totalReviewed": 2275,
+  "totalReviewed": 2357,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -65,15 +65,15 @@
   },
   "nextCluesBatch003": {
     "currentBatch": 3,
-    "reviewedInBatch003": 275,
+    "reviewedInBatch003": 357,
     "batch003Counts": [
-      131,
-      83,
-      61
+      133,
+      113,
+      111
     ],
     "complete": false,
-    "mostRecentIncrement": 44,
-    "mostRecentBaseline": "05605bff5cef630642c96d2f18637aa2ef4aa32d",
+    "mostRecentIncrement": 82,
+    "mostRecentBaseline": "1d338509404d423a32076b4ef6c03fe3519d7712",
     "editorialProcess": "Checked wording and age fit, and excluded candidate answers found in the existing app and earlier staged batches.",
     "validationCommand": "node scripts/validate-staging.cjs",
     "sourceNotes": {
@@ -88,7 +88,13 @@
       "XRAYDIFFRACTION": "https://als.lbl.gov/science/research-techniques/",
       "DRAWDOWN": "https://wi.water.usgs.gov/glpf/cn_pmp_wls.html",
       "YARDARM": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/shiploading-picture-dictionary.html",
-      "ZEBRASHARK": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/zebra-shark"
+      "ZEBRASHARK": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/zebra-shark",
+      "ORRERY": "https://americanhistory.si.edu/collections/object/nmah_1187609",
+      "RADIOSONDE": "https://www.weather.gov/upperair/factsheet",
+      "XHEIGHT": "https://www.adobe.com/studio/print/pdf/typographic_terms.pdf#page=5",
+      "HOLDFAST": "https://repository.library.noaa.gov/view/noaa/39075/noaa_39075_DS7.pdf#page=15",
+      "QUARTZITE": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm",
+      "ZWIEBACK": "https://scrabble.m-w.com/wordplay/big-list-of-bread-words"
     }
   }
 }

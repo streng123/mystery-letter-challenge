@@ -1380,6 +1380,416 @@
       "ZEBRASHARK",
       1,
       "What shark gets its name from the light stripes it has when young, even though an adult typically has dark spots instead?"
+    ],
+    [
+      "AFTERIMAGE",
+      2,
+      "What is the faint spot you may still see for a moment after a camera flash is over?"
+    ],
+    [
+      "ALLEGORY",
+      2,
+      "What kind of story uses its characters and events to represent another layer of meaning, such as moral or political ideas?"
+    ],
+    [
+      "AMPLIFIER",
+      2,
+      "What device makes an audio signal stronger before it goes to a speaker?"
+    ],
+    [
+      "ANEROID",
+      2,
+      "What adjective describes a barometer that uses a flexible sealed chamber rather than a liquid column?"
+    ],
+    [
+      "ARABLE",
+      2,
+      "What word beginning with A describes land suitable for growing crops?"
+    ],
+    [
+      "BEATERS",
+      1,
+      "What attachments spin on a kitchen mixer to whip cream or blend cake batter?"
+    ],
+    [
+      "BERM",
+      2,
+      "What low raised strip of earth can block water or form a barrier along the edge of a road?"
+    ],
+    [
+      "BOOKPLATE",
+      2,
+      "What label stuck inside the front cover of a book identifies its owner?"
+    ],
+    [
+      "BOOMTOWN",
+      1,
+      "What kind of town grows rapidly when a new industry or discovery brings in lots of people?"
+    ],
+    [
+      "BRAINSTORM",
+      1,
+      "What word means to think up a lot of ideas before deciding which one to use?"
+    ],
+    [
+      "CAMBER",
+      2,
+      "In road design, what term names the slight rise in the center that lets water drain toward the edges?"
+    ],
+    [
+      "CHECKDIGIT",
+      2,
+      "What number added to a code is calculated from the other digits to help detect typing mistakes?"
+    ],
+    [
+      "COMPOSTHEAP",
+      1,
+      "What pile of food scraps and leaves is left to rot so it can help plants grow later?"
+    ],
+    [
+      "CONFLUENCE",
+      2,
+      "What word beginning with C means the point where two streams join?"
+    ],
+    [
+      "COUNTOFF",
+      1,
+      "What verb means to say numbers in order, one per person, to see how many people are in a line?"
+    ],
+    [
+      "DECKHAND",
+      1,
+      "What worker helps with lines, cleaning, and other jobs on the deck of a boat?"
+    ],
+    [
+      "DEHUMIDIFIER",
+      2,
+      "What machine removes moisture from the air inside a damp room?"
+    ],
+    [
+      "DETACHABLE",
+      1,
+      "Which word beginning with D describes a jacket hood that can be removed and put back on again?"
+    ],
+    [
+      "DIPSTICK",
+      1,
+      "What long marked rod can you pull out to check the level of a liquid inside an engine?"
+    ],
+    [
+      "DRYDOCK",
+      2,
+      "What type of enclosure can be emptied of water after a ship enters so workers can repair its hull?"
+    ],
+    [
+      "DUCT",
+      1,
+      "What kind of enclosed passage moves warm or cool air from a furnace or air conditioner to the rooms?"
+    ],
+    [
+      "DYNAMOMETER",
+      2,
+      "What measuring instrument has a name beginning with D and can be used to measure force, torque, or power output?"
+    ],
+    [
+      "EARTHENWARE",
+      2,
+      "What general name is given to pottery fired at a relatively low temperature that is usually porous unless it is glazed?"
+    ],
+    [
+      "EDITORIAL",
+      2,
+      "What type of article states the opinion of a newspaper itself instead of just reporting an event?"
+    ],
+    [
+      "EIGHTHNOTE",
+      1,
+      "What musical note has half the duration of a quarter note and a single flag if it is not joined to another note by a beam?"
+    ],
+    [
+      "ENDPAPER",
+      2,
+      "Which sheet at the beginning or end of a hardcover book helps join its pages to the cover?"
+    ],
+    [
+      "EYEBOLT",
+      1,
+      "What kind of bolt has a closed loop, instead of a plain head, for attaching a hook or line?"
+    ],
+    [
+      "FERRULE",
+      2,
+      "What small metal sleeve holds the bristles of many paintbrushes to the handle?"
+    ],
+    [
+      "FLAGSTONE",
+      1,
+      "What flat piece of stone can be laid with others to make a garden walkway?"
+    ],
+    [
+      "FLICKER",
+      1,
+      "What word beginning with F means to flash unsteadily, like the light of a candle in a draft?"
+    ],
+    [
+      "FLIGHTLESS",
+      1,
+      "What adjective describes a bird such as a penguin that has wings but cannot fly?"
+    ],
+    [
+      "FLUE",
+      2,
+      "What hollow passage in a fireplace chimney carries smoke and hot gases away?"
+    ],
+    [
+      "FOIL",
+      2,
+      "In a story, what term names a character whose differences help show another character's traits more clearly?"
+    ],
+    [
+      "FOLIAGE",
+      1,
+      "What word beginning with F refers to the leaves of a plant or tree as a group?"
+    ],
+    [
+      "FOREWORD",
+      2,
+      "What opening section of a book is usually written by someone other than the author to introduce the work?"
+    ],
+    [
+      "FRACTAL",
+      2,
+      "What pattern shows similar shapes again and again at smaller scales, like a mathematical shape built from copies of itself?"
+    ],
+    [
+      "FROSTLINE",
+      2,
+      "In building, what two-word term names the depth to which the ground is expected to freeze in winter?"
+    ],
+    [
+      "HALYARD",
+      2,
+      "What line is used on a sailing boat to raise a sail?"
+    ],
+    [
+      "HAWSER",
+      2,
+      "What word starting with H means a heavy rope used for mooring or towing a ship?"
+    ],
+    [
+      "HEADLAND",
+      1,
+      "What part of a coast sticks out into the sea and can sometimes be seen far away from a ship?"
+    ],
+    [
+      "HECTARE",
+      2,
+      "What metric area unit equals the size of a square that measures 100 meters on each side?"
+    ],
+    [
+      "HERBARIUM",
+      2,
+      "What collection stores dried, labeled plant specimens for scientific study?"
+    ],
+    [
+      "HERRINGBONE",
+      2,
+      "What repeating zigzag pattern made with short angled rows of bricks or stitches takes its name from a fish's skeleton?"
+    ],
+    [
+      "HOLDFAST",
+      2,
+      "What rootlike structure attaches kelp to rock without absorbing nutrients the way a plant root does?"
+    ],
+    [
+      "HOMEROOM",
+      1,
+      "What word starting with H means the classroom where a group of students usually meets for attendance?"
+    ],
+    [
+      "HOUSEWARMING",
+      1,
+      "What kind of party celebrates someone moving into a new home?"
+    ],
+    [
+      "ICECORE",
+      2,
+      "What long cylinder drilled from a glacier contains layers scientists can study to learn about past climates?"
+    ],
+    [
+      "IMAGINARY",
+      1,
+      "Which word beginning with I describes a friend who exists only in someone's make-believe?"
+    ],
+    [
+      "IMPERVIOUS",
+      2,
+      "What adjective means not allowing a liquid to pass through?"
+    ],
+    [
+      "INSEAM",
+      1,
+      "What sewing term means the seam running along the inside of a pant leg?"
+    ],
+    [
+      "INTAGLIO",
+      2,
+      "What type of printmaking holds the ink in lines cut below the plate's surface instead of on raised areas?"
+    ],
+    [
+      "JACKPLANE",
+      2,
+      "What type of hand plane beginning with J is often used first to level rough boards?"
+    ],
+    [
+      "JUMPSEAT",
+      1,
+      "What foldaway seat can be opened for an extra passenger in a vehicle?"
+    ],
+    [
+      "KATA",
+      2,
+      "In karate, what word beginning with K means a fixed sequence of moves practiced in order?"
+    ],
+    [
+      "KEEP",
+      2,
+      "What word beginning with K names the strongest inner tower or building of many medieval castles?"
+    ],
+    [
+      "KEYFRAME",
+      2,
+      "In animation, what kind of frame sets a main pose or change, with drawings or generated frames in between?"
+    ],
+    [
+      "KNOTHOLE",
+      1,
+      "What round hole can form in a plank when the knot where a branch once grew falls out?"
+    ],
+    [
+      "LAGBOLT",
+      2,
+      "What heavy fastener has coarse threads for wood and a bolt-like head turned by a wrench?"
+    ],
+    [
+      "LANDLOCKED",
+      1,
+      "What adjective describes a country such as Switzerland that has no coast on the ocean?"
+    ],
+    [
+      "LEACH",
+      2,
+      "What verb means to wash a dissolved substance out of soil or another material as water passes through?"
+    ],
+    [
+      "LEVELHEADED",
+      1,
+      "What adjective describes someone who stays calm and makes sensible decisions under pressure?"
+    ],
+    [
+      "LIGHTMETER",
+      2,
+      "What device can a photographer use to measure light and choose an exposure?"
+    ],
+    [
+      "LIGHTSHIP",
+      2,
+      "What kind of anchored vessel acts like a floating lighthouse where a fixed tower is not suitable?"
+    ],
+    [
+      "LOFTBED",
+      1,
+      "What kind of raised bed leaves open space underneath for a desk or storage, instead of having a second bed?"
+    ],
+    [
+      "NEUTRALIZE",
+      2,
+      "What word beginning with N means to reduce the effect of an acid by adding a base?"
+    ],
+    [
+      "ORRERY",
+      2,
+      "What mechanical model moves miniature planets around a model Sun to show their relative motions?"
+    ],
+    [
+      "QUARTZITE",
+      2,
+      "What very hard metamorphic rock generally forms when quartz-rich sandstone is changed by heat and pressure?"
+    ],
+    [
+      "QUOTATIONMARKS",
+      1,
+      "What punctuation marks enclose the exact words someone spoke in a story?"
+    ],
+    [
+      "RADIOSONDE",
+      2,
+      "What instrument carried aloft by a weather balloon sends measurements back to the ground by radio?"
+    ],
+    [
+      "REDECORATE",
+      1,
+      "What verb means to change the way a room looks again by repainting or changing its furnishings?"
+    ],
+    [
+      "REGATTA",
+      2,
+      "What organized event has a series of boat races?"
+    ],
+    [
+      "RIDGEPOLE",
+      2,
+      "What pole runs lengthwise under the top of some tents to support the material on both sides?"
+    ],
+    [
+      "ROSETTE",
+      2,
+      "What name means a circular pattern of leaves, petals, or decoration spreading out like a rose?"
+    ],
+    [
+      "ROUNDTABLE",
+      1,
+      "What word beginning with R describes a discussion organized so all the people taking part can contribute on equal terms?"
+    ],
+    [
+      "UNDERTONE",
+      2,
+      "What term beginning with U means the subtle color beneath an obvious surface color or a feeling beneath someone's words?"
+    ],
+    [
+      "URSAMAJOR",
+      2,
+      "What constellation, whose name means Great Bear, contains the Big Dipper pattern?"
+    ],
+    [
+      "XHEIGHT",
+      2,
+      "In typography, what measurement is taken from the baseline to the top of a lowercase x?"
+    ],
+    [
+      "ZED",
+      0,
+      "What name for the last letter of the alphabet rhymes with red?"
+    ],
+    [
+      "ZEAL",
+      1,
+      "What word beginning with Z means great energy and excitement for something you believe in?"
+    ],
+    [
+      "ZENGARDEN",
+      1,
+      "What two-word name starting with Z is often given to a Japanese-style garden with carefully raked gravel and a few stones?"
+    ],
+    [
+      "ZIPPERPULL",
+      0,
+      "What little tab do you hold when you slide a zipper up or down?"
+    ],
+    [
+      "ZWIEBACK",
+      2,
+      "What twice-baked toast with a German name starts with Z?"
     ]
   ]
 }
