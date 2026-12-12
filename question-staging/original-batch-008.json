@@ -1486,6 +1486,256 @@
       "LOLLIPOPSTICK",
       0,
       "What L handle do you hold while licking a round hard candy?"
+    ],
+    [
+      "MAKEBELIEVE",
+      0,
+      "What M words mean pretending something is real just for fun?"
+    ],
+    [
+      "MANUAL",
+      1,
+      "What M book gives instructions for setting up or using a particular device?"
+    ],
+    [
+      "MARKINGGAUGE",
+      2,
+      "What M woodworking tool scratches a line a set distance from the edge of a board?"
+    ],
+    [
+      "MAST",
+      1,
+      "What M tall post rises from a sailboat and holds up the sail?"
+    ],
+    [
+      "MATCHBOX",
+      0,
+      "What M small sliding box might an adult use to keep matches dry?"
+    ],
+    [
+      "MATINEE",
+      2,
+      "What M performance takes place in the afternoon rather than the evening?"
+    ],
+    [
+      "MEDIATION",
+      2,
+      "What M process has a neutral person help people settle a disagreement themselves?"
+    ],
+    [
+      "MEMO",
+      1,
+      "What M short written notice can share information with people in the same organization?"
+    ],
+    [
+      "MICROPHONESTAND",
+      1,
+      "What M support lets a singer use a microphone without holding it?"
+    ],
+    [
+      "MILLSTONE",
+      2,
+      "What M large round stone once turned against another stone to grind grain?"
+    ],
+    [
+      "MINIGOLF",
+      0,
+      "What M game has you putt a ball through little gates or around silly obstacles?"
+    ],
+    [
+      "MITERBOX",
+      2,
+      "What M holder has angled slots that guide a hand saw while cutting trim?"
+    ],
+    [
+      "MODELPLANE",
+      0,
+      "What M small copy of an airplane can you build from a kit?"
+    ],
+    [
+      "MOTORHOME",
+      1,
+      "What M vehicle has an engine and a built-in place to sleep on trips?"
+    ],
+    [
+      "MUTE",
+      1,
+      "What M tool can make a trumpet softer when placed in its wide opening?"
+    ],
+    [
+      "NAILBRUSH",
+      0,
+      "What N little brush can scrub dirt out from under your fingernails?"
+    ],
+    [
+      "NAPKINFOLD",
+      1,
+      "What N arranged shape might a restaurant make from a cloth napkin before a meal?"
+    ],
+    [
+      "NASALSOUND",
+      2,
+      "What N speech sound uses air flowing through the nose, such as the beginning of moon?"
+    ],
+    [
+      "NATIVEPLANT",
+      1,
+      "What N plant has grown naturally in an area rather than having been brought from elsewhere?"
+    ],
+    [
+      "NEEDLECASE",
+      1,
+      "What N container keeps sewing needles together where their sharp points will not poke you?"
+    ],
+    [
+      "NICHE",
+      2,
+      "What N is the role a species fills in its habitat, including what it eats and when it is active?"
+    ],
+    [
+      "NOBLEMETAL",
+      2,
+      "What N type of metal, such as gold or platinum, resists corrosion and oxidation?"
+    ],
+    [
+      "OBLONG",
+      1,
+      "What O adjective describes a flat shape that is much longer than it is wide?"
+    ],
+    [
+      "OBSTACLECOURSE",
+      1,
+      "What O course sends you over, under, or around barriers to reach the end?"
+    ],
+    [
+      "OCCUPIED",
+      1,
+      "What O word on a sign can mean somebody is already using a room?"
+    ],
+    [
+      "OCEANLINER",
+      1,
+      "What O large ship is built to carry passengers on a regular route across the sea?"
+    ],
+    [
+      "OFFSEASON",
+      1,
+      "What O time of year happens after a sport's regular games end and before they begin again?"
+    ],
+    [
+      "OILLAMP",
+      1,
+      "What O lamp burns liquid fuel in a wick instead of using an electric bulb?"
+    ],
+    [
+      "OLDGROWTH",
+      2,
+      "What O kind of forest has developed for a long time without major disturbance and often includes very old trees?"
+    ],
+    [
+      "OPENHOURS",
+      1,
+      "What O times posted on a shop's door tell when customers can go inside?"
+    ],
+    [
+      "ORBITER",
+      2,
+      "What O spacecraft is sent to circle around a body instead of landing on it?"
+    ],
+    [
+      "OUTERSPACE",
+      0,
+      "What O faraway place past the air around Earth is where rockets travel?"
+    ],
+    [
+      "OUTFIELDER",
+      1,
+      "What O baseball player tries to catch balls hit beyond the area around the bases?"
+    ],
+    [
+      "OVERCROWD",
+      2,
+      "What O verb means to fill a space with more people than it can comfortably hold?"
+    ],
+    [
+      "OWLPELLET",
+      2,
+      "What O small lump of bones and fur is brought up after a bird digests its meal?"
+    ],
+    [
+      "PAINTSTAMP",
+      0,
+      "What P stamp could you dip in paint to press the same shape onto paper?"
+    ],
+    [
+      "PAPERCUP",
+      0,
+      "What P light cup can be made from thick paper instead of glass?"
+    ],
+    [
+      "PAPERSACK",
+      0,
+      "What P sack from a store can fold flat and rustles when you open it?"
+    ],
+    [
+      "PAPERSTRAW",
+      0,
+      "What P drinking tube is made from rolled paper instead of plastic?"
+    ],
+    [
+      "PENLIGHT",
+      1,
+      "What P slender flashlight is small enough to clip to a shirt pocket like a pen?"
+    ],
+    [
+      "PEPPERGRINDER",
+      1,
+      "What P kitchen tool crushes whole peppercorns when you twist it?"
+    ],
+    [
+      "PICKETFENCE",
+      1,
+      "What P fence is made of spaced vertical boards, often with pointed tops?"
+    ],
+    [
+      "PINEWOOD",
+      0,
+      "What P wood comes from a tree with long needles that stay green in winter?"
+    ],
+    [
+      "PLANTHOOK",
+      0,
+      "What P bent metal hanger can hold a pot of flowers up off the floor?"
+    ],
+    [
+      "PLANTSTAKE",
+      1,
+      "What P garden stick keeps a growing stem upright after you tie it on??"
+    ],
+    [
+      "PLASTICWRAP",
+      1,
+      "What P thin clingy sheet can stretch over a bowl to keep food covered?"
+    ],
+    [
+      "PONDLILY",
+      0,
+      "What P flower can grow in a pond with broad leaves floating nearby?"
+    ],
+    [
+      "PORE",
+      1,
+      "What P tiny opening in skin can let sweat reach the surface?"
+    ],
+    [
+      "POTTERSWHEEL",
+      2,
+      "What P turning platform lets an artist shape a lump of clay into a round pot?"
+    ],
+    [
+      "POWDERCOAT",
+      2,
+      "What P dry finish is applied as powder and then heated to form a tough layer?"
     ]
   ]
 }
