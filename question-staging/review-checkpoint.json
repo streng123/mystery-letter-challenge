@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 1669,
-    "medium": 1684,
-    "hard": 828
+    "easy": 1725,
+    "medium": 1686,
+    "hard": 831
   },
   "reviewed": {
-    "easy": 1669,
-    "medium": 1684,
-    "hard": 828
+    "easy": 1725,
+    "medium": 1686,
+    "hard": 831
   },
-  "totalReviewed": 4181,
+  "totalReviewed": 4242,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -136,18 +136,23 @@
     "currentBatch": 5,
     "baseCommit": "d5b08283042dd6ab699c596e256e25f668604263",
     "validationCommand": "node scripts/validate-staging.cjs",
-    "reviewedInBatch005": 181,
+    "reviewedInBatch005": 242,
     "batch005Counts": [
-      69,
-      84,
-      28
+      125,
+      86,
+      31
     ],
-    "mostRecentIncrement": 103,
-    "mostRecentBaseline": "19cb4c1203f931616b3e5ea44cf4f96560161011",
+    "mostRecentIncrement": 61,
+    "mostRecentBaseline": "91a460b7f0df7dc2aec799475b7683463829e59f",
     "complete": false,
     "sourceNotes": {
       "XERIC": "https://water.usgs.gov/fisp/docs/OFR20081217.pdf#page=53",
-      "XBAND": "https://oig.nasa.gov/wp-content/uploads/2024/02/ig-17-012.pdf#page=15"
+      "XBAND": "https://oig.nasa.gov/wp-content/uploads/2024/02/ig-17-012.pdf#page=15",
+      "XRAY": "https://vet.tufts.edu/news-events/news/keep-change",
+      "XRAYTELESCOPE": "https://science.nasa.gov/mission/chandra/",
+      "XLINKED": "https://www.genome.gov/genetics-glossary/X-Linked",
+      "YARNWEIGHT": "https://craftyarncouncil.com/standards/yarn-weight-system",
+      "XBRACE": "https://www.engr.psu.edu/AE/THESIS/portfolios/2010/jrt5027/Struc_Depth_Study.pdf#page=19"
     }
   }
 }

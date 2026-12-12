@@ -910,6 +910,311 @@
       "BYPASSROUTE",
       2,
       "What B road is designed to carry traffic around a crowded town rather than through its center?"
+    ],
+    [
+      "X",
+      0,
+      "Which letter is missing from this part of the alphabet: V, W, ___, Y, Z?"
+    ],
+    [
+      "XRAY",
+      0,
+      "What X picture can show a coin inside a puppy’s belly?"
+    ],
+    [
+      "XRAYTELESCOPE",
+      1,
+      "What type of space telescope, like Chandra, detects the same kind of rays doctors use to look inside bodies?"
+    ],
+    [
+      "XLINKED",
+      2,
+      "What two-part genetics adjective describes a trait influenced by a gene on the X chromosome?"
+    ],
+    [
+      "YARNWEIGHT",
+      2,
+      "What Y term on a knitting label tells how thick the strand is, not how heavy the ball is?"
+    ],
+    [
+      "YARDAGE",
+      2,
+      "What Y word in sewing means how many yards of fabric a project needs?"
+    ],
+    [
+      "ZOOTICKET",
+      0,
+      "What two-word Z pass lets you visit a park with lions and monkeys?"
+    ],
+    [
+      "RAINWATER",
+      0,
+      "What R liquid can fill a bucket left outside during a storm?"
+    ],
+    [
+      "RAISINBOX",
+      0,
+      "What R little container might hold dried grapes in your lunch?"
+    ],
+    [
+      "REMINDER",
+      0,
+      "What R note can help you not forget to bring your lunch?"
+    ],
+    [
+      "RICEBOWL",
+      0,
+      "What R dish could hold small white grains you eat with a spoon?"
+    ],
+    [
+      "ROADSIGN",
+      0,
+      "What R sign might tell a driver to stop or which way to turn?"
+    ],
+    [
+      "ROCKINGHORSE",
+      0,
+      "What R toy animal can you sit on and tip gently back and forth?"
+    ],
+    [
+      "RUBBERDUCK",
+      0,
+      "What R floating bath toy looks like a bird that quacks?"
+    ],
+    [
+      "RUSTY",
+      0,
+      "What R word describes old iron covered with rough reddish-brown spots?"
+    ],
+    [
+      "SALTSHAKER",
+      0,
+      "What S table container sprinkles salty grains through holes in the lid?"
+    ],
+    [
+      "SEASHELLS",
+      0,
+      "What S hard little shapes can wash up after being homes for ocean animals?"
+    ],
+    [
+      "SEATBELT",
+      0,
+      "What S strap clicks shut to hold you safely in a car seat?"
+    ],
+    [
+      "SEEDPOD",
+      0,
+      "What S plant part can open up to let seeds fall out?"
+    ],
+    [
+      "SHAPED",
+      0,
+      "What S word fits “We ___ the dough into round balls with our hands”?"
+    ],
+    [
+      "SHOELACES",
+      0,
+      "What S strings do you tie to hold your shoes snug?"
+    ],
+    [
+      "SHORTSLEEVES",
+      0,
+      "What S parts of a shirt leave your elbows uncovered?"
+    ],
+    [
+      "SHOWERDOOR",
+      0,
+      "What S sliding panel keeps spray from getting all over the bathroom floor?"
+    ],
+    [
+      "SIDEWALKCHALK",
+      0,
+      "What S colored sticks can you use to draw pictures on the pavement?"
+    ],
+    [
+      "SINKDRAIN",
+      0,
+      "What S hole can water run through after you wash your hands?"
+    ],
+    [
+      "SMELLED",
+      0,
+      "What S word fits “I ___ the flowers by holding them up to my nose”?"
+    ],
+    [
+      "SNOWBALLFIGHT",
+      0,
+      "What S game means tossing balls made of packed snow at each other?"
+    ],
+    [
+      "SOUPBOWL",
+      0,
+      "What S dish with tall sides holds your hot broth?"
+    ],
+    [
+      "SQUIRT",
+      0,
+      "What S word means to make a thin stream shoot from a toy?"
+    ],
+    [
+      "STARSTICKER",
+      0,
+      "What S sticky shape with pointed tips might a teacher put on your homework?"
+    ],
+    [
+      "STORMCLOUD",
+      0,
+      "What S dark cloud might bring loud thunder and heavy rain?"
+    ],
+    [
+      "SUNSET",
+      0,
+      "What S name fits the sky just as the sun goes down?"
+    ],
+    [
+      "TABLETOP",
+      0,
+      "What T flat part of a table holds your plate?"
+    ],
+    [
+      "TAPWATER",
+      0,
+      "What T drink comes out of the faucet?"
+    ],
+    [
+      "THUMBPRINT",
+      0,
+      "What T pattern can your thumb leave when you press it onto an ink pad?"
+    ],
+    [
+      "TICKLED",
+      0,
+      "What T word fits “I laughed when my sister lightly ___ my foot”?"
+    ],
+    [
+      "TONIGHT",
+      0,
+      "What T word means during the evening or night of this very day?"
+    ],
+    [
+      "TOPSHELF",
+      0,
+      "What T high shelf sits above all the other shelves?"
+    ],
+    [
+      "TOYCAR",
+      0,
+      "What T small plaything can you push along the floor on four wheels?"
+    ],
+    [
+      "TRAILMIX",
+      0,
+      "What T snack mix might have raisins and nuts in one bag?"
+    ],
+    [
+      "TREEBRANCH",
+      0,
+      "What T part sticks out from a tree trunk and holds leaves?"
+    ],
+    [
+      "TREEHOUSE",
+      0,
+      "What T little building can sit high in the branches?"
+    ],
+    [
+      "UNLOCKED",
+      0,
+      "What U word describes a door after you turn the key so it can open?"
+    ],
+    [
+      "UNSAFE",
+      0,
+      "What U word means not safe, like a step that might break?"
+    ],
+    [
+      "UPON",
+      0,
+      "What U word fits “Once ___ a time, there was a big green frog”?"
+    ],
+    [
+      "VACUUMBAG",
+      0,
+      "What V bag catches the dust sucked up by a floor cleaner?"
+    ],
+    [
+      "VEGETABLEGARDEN",
+      0,
+      "What V place can you plant and grow things like carrots and beans?"
+    ],
+    [
+      "VIDEOGAME",
+      0,
+      "What V game do you play using a screen and buttons or a controller?"
+    ],
+    [
+      "VOICEMAIL",
+      0,
+      "What V recorded message can you leave when someone does not answer their phone?"
+    ],
+    [
+      "WALLCLOCK",
+      0,
+      "What W clock hangs above the furniture rather than standing on a table?"
+    ],
+    [
+      "WATERBOTTLE",
+      0,
+      "What W container can you refill at a drinking fountain to take with you?"
+    ],
+    [
+      "WATERFALL",
+      0,
+      "What W sight can you see where a stream pours over a cliff?"
+    ],
+    [
+      "WHITEBOARD",
+      0,
+      "What W light-colored board can you draw on with markers and wipe clean?"
+    ],
+    [
+      "WINDMILL",
+      0,
+      "What W tall structure has wings that spin in the wind?"
+    ],
+    [
+      "WINDOWSILL",
+      0,
+      "What W ledge beneath a window can hold a small potted plant?"
+    ],
+    [
+      "WINTERCOAT",
+      0,
+      "What W thick coat can keep you warm when there is snow outside?"
+    ],
+    [
+      "ZIPPERTEETH",
+      0,
+      "What Z rows lock together when you slide the little tab to close a jacket?"
+    ],
+    [
+      "QUICKSNACK",
+      0,
+      "What Q phrase describes a small bite to eat when you have little time?"
+    ],
+    [
+      "QUIETVOICE",
+      0,
+      "What Q kind of voice should you use so only your friend can hear?"
+    ],
+    [
+      "XBRACE",
+      1,
+      "What two-part name fits a support brace made of two bars that cross like the letter after W?"
+    ],
+    [
+      "QUIETGAME",
+      0,
+      "What two-word Q game do you lose by making the first sound?"
     ]
   ]
 }
