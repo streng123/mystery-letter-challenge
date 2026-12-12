@@ -1736,6 +1736,181 @@
       "POWDERCOAT",
       2,
       "What P dry finish is applied as powder and then heated to form a tough layer?"
+    ],
+    [
+      "RAINPANTS",
+      0,
+      "What R outer pants can you wear to keep your legs dry during a shower?"
+    ],
+    [
+      "RANGERSTATION",
+      1,
+      "What R building in a park may offer maps and advice from the people who help manage it?"
+    ],
+    [
+      "RASHGUARD",
+      1,
+      "What R snug water shirt protects your skin from rubbing on a surfboard?"
+    ],
+    [
+      "RATCHETING",
+      2,
+      "What R motion allows a tool to turn on its driving stroke and reset on the return stroke?"
+    ],
+    [
+      "READINGGLASSES",
+      1,
+      "What R pair of glasses helps your eyes focus on words held close to you?"
+    ],
+    [
+      "REARWINDOW",
+      0,
+      "What R car window do you look through to see behind the car?"
+    ],
+    [
+      "RECYCLETRUCK",
+      0,
+      "What R vehicle picks up empty cans and paper to be used again??"
+    ],
+    [
+      "REFRIGERANT",
+      2,
+      "What R substance carries heat by changing between liquid and gas inside a cooling system?"
+    ],
+    [
+      "REFRIGERATORDOOR",
+      0,
+      "What R door do you open to reach the milk that needs to stay cold?"
+    ],
+    [
+      "REINFORCEMENT",
+      2,
+      "What R material added to concrete helps a slab resist forces that try to stretch or bend it?"
+    ],
+    [
+      "RELAYSWITCH",
+      2,
+      "What R electrically operated switch lets a smaller control signal open or close another circuit?"
+    ],
+    [
+      "RENDEZVOUS",
+      2,
+      "What R noun means an agreed meeting at a particular time and place?"
+    ],
+    [
+      "REPAINT",
+      0,
+      "What R means to put paint on something again, like a fence that looks faded?"
+    ],
+    [
+      "RESTSTOP",
+      1,
+      "What R spot beside a highway has a safe place to pull over and often has restrooms?"
+    ],
+    [
+      "RETRACTABLE",
+      2,
+      "What R adjective describes a pen tip that can be drawn back inside its case?"
+    ],
+    [
+      "RETURNADDRESS",
+      1,
+      "What R writing on an envelope tells the mail carrier where it came from?"
+    ],
+    [
+      "REVERSIBLE",
+      1,
+      "What R word describes a jacket designed so either side can be worn facing out?"
+    ],
+    [
+      "RHUBARB",
+      1,
+      "What R plant has tart stalks often cooked with sugar to make pie?"
+    ],
+    [
+      "RIBBONBOW",
+      0,
+      "What R loops can you tie from a shiny strip to decorate a present?"
+    ],
+    [
+      "RIMLESS",
+      1,
+      "What R kind of glasses holds the lenses without frames going all the way around them?"
+    ],
+    [
+      "RINGER",
+      1,
+      "What R part of a telephone makes a sound to announce a call?"
+    ],
+    [
+      "RINSECYCLE",
+      1,
+      "What R part of a washer's program uses clean water to remove leftover soap?"
+    ],
+    [
+      "ROADDITCH",
+      1,
+      "What R channel beside a road carries standing water away from the pavement?"
+    ],
+    [
+      "ROADSHOULDER",
+      1,
+      "What R strip next to a driving lane can give a broken-down vehicle room to pull over?"
+    ],
+    [
+      "ROBOTARM",
+      1,
+      "What R machine part uses moving joints to pick up or move an object like a human limb?"
+    ],
+    [
+      "ROLLERBRUSH",
+      1,
+      "What R tool spreads paint by rolling a padded cylinder across a wall?"
+    ],
+    [
+      "ROLLERDOOR",
+      1,
+      "What R door curls around a long cylinder overhead when it opens?"
+    ],
+    [
+      "ROLLERRINK",
+      0,
+      "What R indoor place has a smooth floor made for skating on wheels?"
+    ],
+    [
+      "ROOMDIVIDER",
+      1,
+      "What R screen can split one large room into two smaller-looking spaces?"
+    ],
+    [
+      "ROOTCELLAR",
+      2,
+      "What R underground room stays cool enough to store vegetables without powered cooling?"
+    ],
+    [
+      "ROUGHDRAFT",
+      1,
+      "What R version of a report is written before all its details and mistakes are fixed?"
+    ],
+    [
+      "ROWCOVER",
+      2,
+      "What R layer of light fabric can be spread above garden plants to shield them from chilly weather or insects?"
+    ],
+    [
+      "RUBBERGLOVES",
+      0,
+      "What R hand covers keep your fingers dry when you wash dishes?"
+    ],
+    [
+      "RUBBING",
+      1,
+      "What R picture is made by sliding a crayon over paper laid on top of a raised design?"
+    ],
+    [
+      "RUGPAD",
+      1,
+      "What R layer underneath a loose rug can help stop it sliding across the floor?"
     ]
   ]
 }
