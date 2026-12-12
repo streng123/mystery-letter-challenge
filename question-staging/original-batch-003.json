@@ -1790,6 +1790,201 @@
       "ZWIEBACK",
       2,
       "What twice-baked toast with a German name starts with Z?"
+    ],
+    [
+      "ACROBATS",
+      0,
+      "What do you call performers who do flips and balance on one another in a circus?"
+    ],
+    [
+      "ALMONDBUTTER",
+      0,
+      "What spread is made by grinding almonds until they become smooth like peanut butter?"
+    ],
+    [
+      "APRILFOOL",
+      0,
+      "What might someone shout when they tell you their surprise on the first day of April was just a prank?"
+    ],
+    [
+      "AWAKE",
+      0,
+      "What word starting with A describes how you are right after you stop sleeping?"
+    ],
+    [
+      "BACKSTROKE",
+      0,
+      "What swimming stroke is done while you are floating on your back and bringing your arms over your head one at a time?"
+    ],
+    [
+      "BAGGAGECLAIM",
+      1,
+      "Where at an airport do people pick up their checked suitcases after a flight?"
+    ],
+    [
+      "BALLOONANIMAL",
+      0,
+      "What toy is made by twisting a long inflated balloon into the shape of a dog or another creature?"
+    ],
+    [
+      "BASEBOARD",
+      1,
+      "What narrow trim board sits at the bottom of an inside wall where the wall meets the floor?"
+    ],
+    [
+      "BASEPATH",
+      1,
+      "What word names the route a baseball runner takes between two bases?"
+    ],
+    [
+      "BEANSPROUT",
+      1,
+      "What food is a young crunchy shoot grown from a bean seed?"
+    ],
+    [
+      "BELLHOP",
+      1,
+      "What worker in a hotel might help take your suitcases up to your room?"
+    ],
+    [
+      "BICYCLEPUMP",
+      0,
+      "What tool do you press up and down to put air into bike tires?"
+    ],
+    [
+      "BIKEPATH",
+      0,
+      "What path marked with a picture of a bicycle is set aside for riding bikes?"
+    ],
+    [
+      "BIRCHBARK",
+      1,
+      "What outer covering is white and papery on many kinds of birch trees?"
+    ],
+    [
+      "BLANK",
+      0,
+      "What word describes a page with no writing or pictures on it?"
+    ],
+    [
+      "BOATHOOK",
+      1,
+      "What long pole with a hook can help pull a floating line close enough to grab from a boat?"
+    ],
+    [
+      "BOBBLEHEAD",
+      0,
+      "What little figure has a head on a spring so it nods when you tap it?"
+    ],
+    [
+      "BOUNCY",
+      0,
+      "What word beginning with B describes a rubber ball that springs up again each time it hits the floor?"
+    ],
+    [
+      "BUCKETSEAT",
+      1,
+      "What kind of car seat is shaped for one person rather than being a flat bench for several people?"
+    ],
+    [
+      "BUBBLEWAND",
+      0,
+      "What little stick ends in a loop you dip in soapy liquid and blow through?"
+    ],
+    [
+      "BUSSTOP",
+      0,
+      "What place marked by a sign is where you wait so a passing bus can pick you up?"
+    ],
+    [
+      "BUTTONUP",
+      1,
+      "Which two-word phrase means to fasten the buttons of your coat?"
+    ],
+    [
+      "CAKESTAND",
+      0,
+      "What raised plate can hold a finished cake so everyone can see it on the table?"
+    ],
+    [
+      "CALCULATOR",
+      0,
+      "What tool with number buttons can give you the answer to a math problem such as 8 + 6?"
+    ],
+    [
+      "CALLBACK",
+      2,
+      "What term in theater means an invitation to return for another audition after the first round?"
+    ],
+    [
+      "CANOEIST",
+      1,
+      "What word beginning with C names someone who paddles a canoe?"
+    ],
+    [
+      "CANNERY",
+      1,
+      "What kind of factory cooks or packs foods so they can be stored in sealed metal cans?"
+    ],
+    [
+      "CARABINER",
+      2,
+      "What metal loop has a spring-loaded gate that can snap closed over a climbing rope or a gear loop?"
+    ],
+    [
+      "CARDBOARDBOX",
+      0,
+      "What kind of box can you flatten by folding its flaps in when you finish unpacking a delivery?"
+    ],
+    [
+      "CARTOGRAPHER",
+      2,
+      "What is the job title for a person who designs or makes maps?"
+    ],
+    [
+      "CATFISH",
+      0,
+      "What fish is named for the whisker-like parts around its mouth?"
+    ],
+    [
+      "CEILINGFAN",
+      0,
+      "What spinning device hangs overhead and moves air down toward the people in a room?"
+    ],
+    [
+      "CHALKSTICK",
+      0,
+      "What do you hold to draw on a chalkboard that wears down each time you use it?"
+    ],
+    [
+      "XFACTOR",
+      1,
+      "What phrase beginning with X means a hard-to-explain quality that makes one performer stand out from the rest?"
+    ],
+    [
+      "XMARKSTHESPOT",
+      0,
+      "A pirate's map shows the letter X where treasure is buried. What four-word saying tells you that's the place to dig?"
+    ],
+    [
+      "XRAYVISION",
+      0,
+      "What fictional kind of vision, named for rays that can pass through many materials, lets a superhero see through a wall?"
+    ],
+    [
+      "MEANDER",
+      2,
+      "What is a broad winding bend made by a river called?"
+    ],
+    [
+      "PALINDROME",
+      2,
+      "What term names a word that reads the same from either end?"
+    ],
+    [
+      "PERCOLATION",
+      2,
+      "What term beginning with P means the passage of water downward through small openings in soil or rock?"
     ]
   ]
 }
