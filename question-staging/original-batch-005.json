@@ -3970,6 +3970,111 @@
       "WHITEBALANCE",
       2,
       "What W camera adjustment can prevent white objects from looking blue or orange under different lighting?"
+    ],
+    [
+      "QUARTILES",
+      2,
+      "What Q values at the quarter, halfway, and three-quarter points divide ordered data into four parts?"
+    ],
+    [
+      "QUANTITATIVE",
+      2,
+      "What Q adjective describes observations collected as numbers rather than as descriptions?"
+    ],
+    [
+      "SECONDPERSON",
+      2,
+      "What S point of view addresses the reader as “you”?"
+    ],
+    [
+      "SUBORDINATECLAUSE",
+      2,
+      "What S group of words has a subject and verb but depends on another clause to complete its meaning?"
+    ],
+    [
+      "SUBTRACTIONPROPERTY",
+      2,
+      "What S equality rule says subtracting the same number from both sides keeps the two sides equal?"
+    ],
+    [
+      "HAPPILY",
+      0,
+      "What H word means in a cheerful way, like smiling while you open a present?"
+    ],
+    [
+      "HEAVIER",
+      0,
+      "What H word describes the bag that takes more effort to lift?"
+    ],
+    [
+      "HERE",
+      0,
+      "What H word means in this place, where I am right now?"
+    ],
+    [
+      "HIGHER",
+      0,
+      "What H word describes one shelf that is farther up than another?"
+    ],
+    [
+      "HURRIED",
+      0,
+      "What H word fits “I ___ to class when I saw I was running late”?"
+    ],
+    [
+      "HURT",
+      0,
+      "What H word fits “My knee ___ after I fell down”?"
+    ],
+    [
+      "INSTEAD",
+      0,
+      "What I word fits “I didn’t choose red; I chose blue ___”?"
+    ],
+    [
+      "JOLTED",
+      0,
+      "What J word fits “The car ___ when it went over a big bump”?"
+    ],
+    [
+      "JOTDOWN",
+      0,
+      "What J two-word phrase means write something quickly so you don’t forget?"
+    ],
+    [
+      "JOYFUL",
+      0,
+      "What J word means really happy, like how you feel when good news comes?"
+    ],
+    [
+      "JUMPINGJACKS",
+      0,
+      "What J exercise has you jump your feet apart while clapping above your head?"
+    ],
+    [
+      "KINDER",
+      0,
+      "What K word means being nicer to people than you were before?"
+    ],
+    [
+      "KNEW",
+      0,
+      "What K word fits “I had studied, so I ___ the answer”?"
+    ],
+    [
+      "LIGHTER",
+      0,
+      "What L word describes a bag that weighs less than the bag next to it?"
+    ],
+    [
+      "LONGER",
+      0,
+      "What L word describes a string that reaches farther from end to end?"
+    ],
+    [
+      "LOVELY",
+      0,
+      "What L word means very nice or beautiful?"
     ]
   ]
 }
