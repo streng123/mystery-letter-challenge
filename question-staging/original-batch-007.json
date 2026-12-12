@@ -355,6 +355,176 @@
       "ZOOGEOGRAPHY",
       2,
       "What Z branch of geography studies where animal species live around the world and why?"
+    ],
+    [
+      "PAGING",
+      1,
+      "What P means calling someone by name on a loudspeaker to get their attention?"
+    ],
+    [
+      "READINGLOG",
+      1,
+      "What R record lists the books you've read and often the date you finished each one?"
+    ],
+    [
+      "SHIRTTAIL",
+      0,
+      "What S bottom part of a button-up shirt can you tuck into your pants?"
+    ],
+    [
+      "SKATEBLADE",
+      0,
+      "What S metal part under your ice skate slides across the rink?"
+    ],
+    [
+      "SNOWPANTS",
+      0,
+      "What S warm pants keep your legs dry when you go sledding?"
+    ],
+    [
+      "SHOETONGUE",
+      0,
+      "What S flap under your laces helps keep them from rubbing your foot?"
+    ],
+    [
+      "UPPERBUNK",
+      0,
+      "What U bed do you get to by climbing a ladder over the bottom bunk?"
+    ],
+    [
+      "VACUUMHOSE",
+      0,
+      "What V tube helps you suck up crumbs from under the couch?"
+    ],
+    [
+      "WHISKBROOM",
+      1,
+      "What W small broom can you hold in one hand to sweep crumbs into a dustpan?"
+    ],
+    [
+      "WINDOWLATCH",
+      0,
+      "What W catch keeps the window shut until you flip it open?"
+    ],
+    [
+      "WRISTBAND",
+      0,
+      "What W paper band around your wrist shows you paid to swim?"
+    ],
+    [
+      "WHEELRIM",
+      1,
+      "What W metal ring around the outside of a bicycle wheel holds its tire?"
+    ],
+    [
+      "WRAPAROUND",
+      1,
+      "What W type of sunglasses curves to shield the sides of your eyes as well as the front?"
+    ],
+    [
+      "YELLOWPAINT",
+      0,
+      "What Y color of paint would you brush on paper to make a banana picture?"
+    ],
+    [
+      "ZIPPERSLIDER",
+      1,
+      "What Z moving part brings two rows of zipper teeth together as it travels up?"
+    ],
+    [
+      "ZINCCOATING",
+      2,
+      "What Z layer added when galvanizing steel protects the metal beneath from rust?"
+    ],
+    [
+      "ZONEREFINING",
+      2,
+      "What Z process purifies a solid by moving a small melted region along it to collect impurities?"
+    ],
+    [
+      "BOUNDARYLAYER",
+      2,
+      "What B thin region of flowing air next to a wing is slowed by friction with the surface?"
+    ],
+    [
+      "CLOCKDRIFT",
+      2,
+      "What C is the gradual change in the difference between a clock's reading and a reference clock?"
+    ],
+    [
+      "DEPTHOFFIELD",
+      2,
+      "What D in photography describes the range of distances that look acceptably sharp?"
+    ],
+    [
+      "AUTOBIOGRAPHICAL",
+      2,
+      "What A adjective describes a novel that draws heavily on events in its author's own life?"
+    ],
+    [
+      "BUILDINGPERMIT",
+      1,
+      "What B written permission from local officials lets someone put up a new house?"
+    ],
+    [
+      "BUTTONHOLESTITCH",
+      2,
+      "What B sewing stitch wraps thread around the cut edge of the slit a button passes through?"
+    ],
+    [
+      "CATFLAP",
+      0,
+      "What C little door lets a pet kitten get inside on its own?"
+    ],
+    [
+      "CHALKTRAY",
+      0,
+      "What C ledge under the classroom blackboard holds the chalk?"
+    ],
+    [
+      "DOGLEASH",
+      0,
+      "What D strap lets you keep hold of your puppy on a walk?"
+    ],
+    [
+      "EGGTIMER",
+      0,
+      "What E small timer can ring when the eggs are done cooking?"
+    ],
+    [
+      "FOLDEDGE",
+      1,
+      "What F edge of a greeting card has a crease instead of a cut?"
+    ],
+    [
+      "GREENPEPPER",
+      0,
+      "What G crunchy pepper is the color of grass?"
+    ],
+    [
+      "GROUNDLEVEL",
+      1,
+      "What G height is even with the soil outside a building?"
+    ],
+    [
+      "GUMWRAPPER",
+      0,
+      "What G paper cover do you take off a stick before chewing it?"
+    ],
+    [
+      "HALLCLOSET",
+      0,
+      "What H small room off the hallway is a good place for coats?"
+    ],
+    [
+      "HANDTOWEL",
+      0,
+      "What H small towel by the bathroom sink dries your hands?"
+    ],
+    [
+      "HOPSCOTCHGRID",
+      1,
+      "What H set of numbered squares do players jump on using one foot or both?"
     ]
   ]
 }
