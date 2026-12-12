@@ -521,6 +521,216 @@
       "CROSSWIND",
       1,
       "What C wind blows from the side across a path instead of along it?"
+    ],
+    [
+      "DAISYCHAIN",
+      0,
+      "What D string of little flowers might you make by joining their stems?"
+    ],
+    [
+      "DANCECLASS",
+      0,
+      "What D class can teach you how to move your feet to music?"
+    ],
+    [
+      "DECKCHAIR",
+      0,
+      "What D folding seat might you open on a patio to sit in the sun?"
+    ],
+    [
+      "DESKMAT",
+      0,
+      "What D flat pad protects the top of your desk while you draw?"
+    ],
+    [
+      "DIALLOCK",
+      1,
+      "What D lock opens after you turn a round control to the right numbers?"
+    ],
+    [
+      "DIAMONDPATTERN",
+      1,
+      "What D row of repeated shapes has slanting sides that meet at a top point?"
+    ],
+    [
+      "DISHTOWEL",
+      0,
+      "What D cloth can you use to dry a bowl after you wash it?"
+    ],
+    [
+      "DOGBRUSH",
+      0,
+      "What D tool with bristles can help remove loose hair from your puppy?"
+    ],
+    [
+      "DOGGATE",
+      0,
+      "What D short barrier across a doorway can keep your puppy out of a room?"
+    ],
+    [
+      "DOORSPRING",
+      1,
+      "What D wound part can pull a screen door closed again after you open it?"
+    ],
+    [
+      "DRUMKIT",
+      1,
+      "What D group of drums and cymbals can one person play together onstage?"
+    ],
+    [
+      "EARTHBANK",
+      1,
+      "What E raised mound of dirt can help keep water from flowing onto a path?"
+    ],
+    [
+      "ECHOCHAMBER",
+      2,
+      "What E space is shaped so sound bounces back strongly and keeps repeating?"
+    ],
+    [
+      "EDUCATIONAL",
+      1,
+      "What E adjective describes a game designed to teach you something while you play?"
+    ],
+    [
+      "ENVELOPESEAL",
+      1,
+      "What E sticky strip holds the folded flap of a mailed letter closed?"
+    ],
+    [
+      "ERASERSHIELD",
+      2,
+      "What E thin plate with shaped openings protects neighboring marks while you erase a small part of a drawing?"
+    ],
+    [
+      "FENCEWIRE",
+      1,
+      "What F metal strand can be stretched between posts to make a barrier around a field?"
+    ],
+    [
+      "FLOORWAX",
+      1,
+      "What F coating can be rubbed onto a floor to protect it and leave a shine?"
+    ],
+    [
+      "FLYSWATTER",
+      0,
+      "What F tool has a flat head on a handle for hitting a fly?"
+    ],
+    [
+      "FLASHDRIVE",
+      1,
+      "What F small plug-in device can carry files from one computer to another?"
+    ],
+    [
+      "FRUITPICKER",
+      1,
+      "What F basket on a pole can gather fruit from high branches without a ladder?"
+    ],
+    [
+      "FIREPOKER",
+      1,
+      "What F long metal tool can move a log in a fireplace without touching it by hand?"
+    ],
+    [
+      "FIREGRATE",
+      2,
+      "What F metal frame supports logs above the bottom of a fireplace so air can flow beneath them?"
+    ],
+    [
+      "FOGHORN",
+      1,
+      "What F loud signal helps boats know the shore or another ship is near when visibility is poor?"
+    ],
+    [
+      "FRONTSEAT",
+      0,
+      "What F seat next to the driver is ahead of the back row?"
+    ],
+    [
+      "FINGERPUPPET",
+      0,
+      "What F tiny puppet turns just one fingertip into a little character??"
+    ],
+    [
+      "GAMEPIECE",
+      0,
+      "What G little marker do you move along spaces on a board when you play?"
+    ],
+    [
+      "GARDENTROWEL",
+      1,
+      "What G small hand tool digs a hole just big enough for a young plant?"
+    ],
+    [
+      "GASTANK",
+      1,
+      "What G container in a gasoline car holds fuel until the engine needs it?"
+    ],
+    [
+      "GATEPOST",
+      1,
+      "What G upright part is fixed in the ground and holds the hinges of a gate?"
+    ],
+    [
+      "GLUEBOTTLE",
+      0,
+      "What G container do you squeeze to stick pieces of paper together?"
+    ],
+    [
+      "GRAPHITEPENCIL",
+      1,
+      "What G writing tool uses a dark mineral core instead of a colored one?"
+    ],
+    [
+      "GRAPEBUNCH",
+      0,
+      "What G cluster can you pull little round fruit off one at a time?"
+    ],
+    [
+      "GRIDPAPER",
+      1,
+      "What G sheet has straight lines forming little squares useful for drawing graphs?"
+    ],
+    [
+      "GRANDPIANO",
+      1,
+      "What G piano has horizontal strings inside a long body supported by legs?"
+    ],
+    [
+      "HASP",
+      2,
+      "What H hinged metal strap fits over a fixed loop so a padlock can hold a door shut?"
+    ],
+    [
+      "HANDCART",
+      1,
+      "What H wheeled platform can one person push to carry a stack of boxes?"
+    ],
+    [
+      "HEATRESISTANT",
+      1,
+      "What H adjective describes a mat that can take heat from a hot pot without damage?"
+    ],
+    [
+      "HEDGETRIMMER",
+      1,
+      "What H tool cuts many twigs along the face of a row of bushes to make them even?"
+    ],
+    [
+      "HOUSEBOAT",
+      1,
+      "What H floating home has living space built onto a boat-like base?"
+    ],
+    [
+      "HOUSEFLY",
+      0,
+      "What H little insect may buzz around your kitchen and land on food indoors?"
+    ],
+    [
+      "HYPERLINK",
+      1,
+      "What H word or image on a web page can you click to open a different page?"
     ]
   ]
 }
