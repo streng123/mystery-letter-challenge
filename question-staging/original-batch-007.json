@@ -1500,6 +1500,141 @@
       "VOTERREGISTRATION",
       2,
       "What V process puts an eligible person's name on the official list for an election?"
+    ],
+    [
+      "ALLDONE",
+      0,
+      "What A words can you say when you have finished every bite of lunch?"
+    ],
+    [
+      "ASKAROUND",
+      0,
+      "What A phrase means to ask several people the same question?"
+    ],
+    [
+      "BALLOONSTRING",
+      0,
+      "What B string do you hold so a floating party decoration won't blow away?"
+    ],
+    [
+      "BLOWUP",
+      0,
+      "What B phrase means to fill a beach ball with air by using your breath?"
+    ],
+    [
+      "BUNKLADDER",
+      0,
+      "What B ladder lets you climb to the bed above your brother's?"
+    ],
+    [
+      "BAKINGTRAY",
+      1,
+      "What B flat sheet can go in a hot oven with cookie dough on it?"
+    ],
+    [
+      "BALANCEBEAM",
+      1,
+      "What B narrow piece of gymnastics equipment do you walk along without stepping off?"
+    ],
+    [
+      "BEVELCUT",
+      2,
+      "What B cut leaves a slanted edge instead of one that's square to a board's face?"
+    ],
+    [
+      "BALANCEDFORCES",
+      2,
+      "What B forces add up to zero and therefore don't change an object's velocity?"
+    ],
+    [
+      "BACKWASH",
+      2,
+      "What B is the water that flows back down a beach after a wave runs up it?"
+    ],
+    [
+      "BROADCASTSEEDING",
+      2,
+      "What B planting method scatters seed across the ground instead of placing it in rows?"
+    ],
+    [
+      "BUTTONCELL",
+      2,
+      "What B small round battery looks like a coin and fits in some watches?"
+    ],
+    [
+      "CLOSETDOOR",
+      0,
+      "What C door do you open to get to the coats you hung up?"
+    ],
+    [
+      "CRIBSHEET",
+      0,
+      "What C sheet fits the little bed a baby sleeps in?"
+    ],
+    [
+      "CARDBOARDTUBE",
+      1,
+      "What C hollow roll is left in the middle when the paper towels are gone?"
+    ],
+    [
+      "CLAPBOARD",
+      2,
+      "What C hinged board is snapped in front of a movie camera to help match sound to picture?"
+    ],
+    [
+      "COVERLETTER",
+      2,
+      "What C short letter goes with a job application to explain your interest and qualifications?"
+    ],
+    [
+      "CAMPSTOVE",
+      1,
+      "What C small cooker lets you heat food outside without building a fire?"
+    ],
+    [
+      "COLDCOMPRESS",
+      1,
+      "What C chilled cloth or pad can you hold against a bump to cool it?"
+    ],
+    [
+      "COLOREDPENCIL",
+      0,
+      "What C wooden pencil can make a blue line instead of a gray one?"
+    ],
+    [
+      "DOORHINGE",
+      0,
+      "What D part lets a door swing while staying fastened to its frame?"
+    ],
+    [
+      "DOVETAILJOINT",
+      2,
+      "What D woodworking joint interlocks pins with flared tails to resist pulling apart?"
+    ],
+    [
+      "DECKPOST",
+      1,
+      "What D upright piece supports an outdoor wooden platform from underneath?"
+    ],
+    [
+      "DAYPACK",
+      1,
+      "What D backpack is sized for a short trip rather than several nights away?"
+    ],
+    [
+      "DURATION",
+      2,
+      "What D measurement is the total time from the start of an event to its finish?"
+    ],
+    [
+      "EMPTYHANDED",
+      0,
+      "What E describes coming home with nothing after you went out to get something?"
+    ],
+    [
+      "ELECTRONBEAM",
+      2,
+      "What E narrow stream of moving charged particles is used to form images in some microscopes?"
     ]
   ]
 }
