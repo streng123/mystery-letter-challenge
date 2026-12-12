@@ -4525,6 +4525,236 @@
       "TREK",
       1,
       "What T long, demanding journey is usually taken on foot?"
+    ],
+    [
+      "FIND",
+      0,
+      "What F do you do when you finally see the toy you were looking for?"
+    ],
+    [
+      "FOOT",
+      0,
+      "What F body part fits into a shoe?"
+    ],
+    [
+      "GEESE",
+      0,
+      "What G birds are grown-up goslings?"
+    ],
+    [
+      "GLASS",
+      0,
+      "What G clear material is often used to make windows?"
+    ],
+    [
+      "GO",
+      0,
+      "What G means to start moving when a traffic light turns green?"
+    ],
+    [
+      "HARBOR",
+      1,
+      "What H sheltered part of the coast gives boats a place to stay out of rough waves?"
+    ],
+    [
+      "HEAT",
+      0,
+      "What H can a warm stove give off that you feel on your hands?"
+    ],
+    [
+      "HEAVY",
+      0,
+      "What H describes a box that is hard to lift because it weighs a lot?"
+    ],
+    [
+      "HOLE",
+      0,
+      "What H opening in a sock might let your toe stick out?"
+    ],
+    [
+      "BATTER",
+      0,
+      "What B runny mix do you pour into a pan before cooking a pancake?"
+    ],
+    [
+      "BATTERY",
+      0,
+      "What B small object inside a flashlight gives it power when you switch it on?"
+    ],
+    [
+      "BOOK",
+      0,
+      "What B has pages you can turn to read a story?"
+    ],
+    [
+      "BOOM",
+      0,
+      "What B loud sound can you hear after a firework goes off?"
+    ],
+    [
+      "BRICK",
+      0,
+      "What B small hard building block can be stacked up to make a wall?"
+    ],
+    [
+      "BRIGHT",
+      0,
+      "What B describes a light strong enough to see from far away?"
+    ],
+    [
+      "BROTH",
+      1,
+      "What B clear liquid is left after simmering meat or vegetables and straining out the solids?"
+    ],
+    [
+      "BRUSH",
+      0,
+      "What B do you move through your hair to get tangles out?"
+    ],
+    [
+      "BURY",
+      0,
+      "What B means to put a toy under the sand and cover it up?"
+    ],
+    [
+      "CABINET",
+      0,
+      "What C piece of furniture often has doors and shelves for dishes?"
+    ],
+    [
+      "CAPTURE",
+      1,
+      "What C means to catch someone or something and keep it from escaping?"
+    ],
+    [
+      "CART",
+      0,
+      "What C basket on wheels can hold your food while you shop??"
+    ],
+    [
+      "CASE",
+      0,
+      "What C cover can keep a pair of glasses safe in a bag?"
+    ],
+    [
+      "CENTER",
+      0,
+      "What C spot is right in the middle of a circle?"
+    ],
+    [
+      "CHAIR",
+      0,
+      "What C seat has a back and room for just one person??"
+    ],
+    [
+      "CHANNEL",
+      1,
+      "What C is a named or numbered place to find shows on a TV?"
+    ],
+    [
+      "CHART",
+      1,
+      "What C is an organized display of facts using rows, columns, or pictures?"
+    ],
+    [
+      "CHOICE",
+      0,
+      "What C do you make when you pick one of two snacks?"
+    ],
+    [
+      "CLANG",
+      0,
+      "What C loud ringing sound can two metal pans make when they hit?"
+    ],
+    [
+      "CLOWN",
+      0,
+      "What C performer wears funny clothes and tries to make people laugh?"
+    ],
+    [
+      "COCOA",
+      0,
+      "What C dark powder can make milk taste chocolatey?"
+    ],
+    [
+      "CODE",
+      1,
+      "What C system uses chosen marks or symbols to carry a message?"
+    ],
+    [
+      "COIL",
+      1,
+      "What C shape is made when you wind a length of wire into a series of loops?"
+    ],
+    [
+      "COMPLETE",
+      1,
+      "What C adjective describes a collection with every needed part present?"
+    ],
+    [
+      "COTTON",
+      1,
+      "What C soft plant fiber is used to make many T-shirts?"
+    ],
+    [
+      "CRACKER",
+      0,
+      "What C thin crispy snack might you put a slice of cheese on?"
+    ],
+    [
+      "CREASE",
+      1,
+      "What C line stays on a sheet of paper after you fold and unfold it?"
+    ],
+    [
+      "CREW",
+      1,
+      "What C group of people works together to operate a ship or make a movie?"
+    ],
+    [
+      "DINNER",
+      0,
+      "What D meal do many people have at the end of the day?"
+    ],
+    [
+      "DOLL",
+      0,
+      "What D toy looks like a person and often has clothes you can change?"
+    ],
+    [
+      "DOTS",
+      0,
+      "What D tiny round marks can you connect to make a drawing?"
+    ],
+    [
+      "DRAGON",
+      0,
+      "What D creature in stories can fly and breathe fire?"
+    ],
+    [
+      "DUMPSTER",
+      1,
+      "What D big metal bin is collected or emptied by a garbage truck?"
+    ],
+    [
+      "ELECT",
+      1,
+      "What E verb means to choose someone for an office by voting?"
+    ],
+    [
+      "ELECTRIC",
+      1,
+      "What E adjective describes a fan whose motor uses power from a plug or battery?"
+    ],
+    [
+      "ERA",
+      2,
+      "What E long stretch of history can be known for a feature or change that sets it apart?"
+    ],
+    [
+      "EXHAUST",
+      2,
+      "What E gas leaves a combustion engine after the fuel burns?"
     ]
   ]
 }
