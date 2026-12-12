@@ -3335,6 +3335,176 @@
       "TWIST",
       0,
       "What T means to turn one end of a straw while holding the other??"
+    ],
+    [
+      "QUEENBEE",
+      0,
+      "What Q bee lays most of the eggs in a honeybee hive?"
+    ],
+    [
+      "CHECK",
+      0,
+      "What C means to look again to see if something is right?"
+    ],
+    [
+      "CHUG",
+      0,
+      "What C loud puffing sound might an old train make as it moves away?"
+    ],
+    [
+      "COINPURSE",
+      0,
+      "What C small pouch can you use to carry pennies and dimes?"
+    ],
+    [
+      "CARET",
+      2,
+      "What C proofreading mark shaped like an upside-down V shows where to insert something?"
+    ],
+    [
+      "CARBONATION",
+      2,
+      "What C process dissolves carbon dioxide in a drink so it can fizz?"
+    ],
+    [
+      "CLOSEDINTERVAL",
+      2,
+      "What C set of numbers includes every point between two ends and the ends themselves?"
+    ],
+    [
+      "CONTOURLINE",
+      2,
+      "What C map line connects points of equal elevation?"
+    ],
+    [
+      "CONTACTPRINT",
+      2,
+      "What C photograph is made with the negative touching the light-sensitive paper?"
+    ],
+    [
+      "CROSSFADE",
+      2,
+      "What C sound transition gradually lowers one clip's volume as it raises another's?"
+    ],
+    [
+      "CURVEFITTING",
+      2,
+      "What C process finds a curve that approximates a set of measured points?"
+    ],
+    [
+      "DATAPOINT",
+      1,
+      "What D single observation on a graph can show a measurement for one day?"
+    ],
+    [
+      "DEADBOLT",
+      1,
+      "What D type of lock slides a solid bar into a door frame when you turn its key or knob?"
+    ],
+    [
+      "DEFAULT",
+      1,
+      "What D setting is the one a device uses unless you pick another?"
+    ],
+    [
+      "DEFLATE",
+      1,
+      "What D verb means to let the air out of something like a balloon?"
+    ],
+    [
+      "DETECTIVE",
+      1,
+      "What D person searches for evidence to solve a mystery or crime?"
+    ],
+    [
+      "DIRECTORY",
+      1,
+      "What D list helps you look up people's names, numbers, or offices?"
+    ],
+    [
+      "DISTRIBUTE",
+      1,
+      "What D verb means to hand things out among several people?"
+    ],
+    [
+      "DIVER",
+      1,
+      "What D person goes under the water to swim or explore?"
+    ],
+    [
+      "DOUBLEBLIND",
+      2,
+      "What D study keeps both the participants and the people assessing them from knowing who got each treatment during the test?"
+    ],
+    [
+      "DUSK",
+      1,
+      "What D period just after sunset still has a little daylight?"
+    ],
+    [
+      "DYELOT",
+      2,
+      "What D identifies yarn colored in the same batch to help avoid mismatched shades?"
+    ],
+    [
+      "ELECTORATE",
+      2,
+      "What E is the group of people eligible to vote in an election?"
+    ],
+    [
+      "EMBOSS",
+      2,
+      "What E verb means to press a design into material so the marks stand up from the surface?"
+    ],
+    [
+      "ENCYCLOPEDIA",
+      1,
+      "What E collection has articles about many different subjects, often arranged by title?"
+    ],
+    [
+      "ENDEMIC",
+      2,
+      "What E describes a species found naturally in just one geographic area and nowhere else?"
+    ],
+    [
+      "EXAGGERATE",
+      1,
+      "What E verb means to make an event sound bigger or more extreme than it really was?"
+    ],
+    [
+      "EXCAVATE",
+      2,
+      "What E verb means to dig and remove earth, for example to study objects buried long ago?"
+    ],
+    [
+      "EXPIRATIONDATE",
+      1,
+      "What E date on a pass tells you when it will stop being valid?"
+    ],
+    [
+      "FADEOUT",
+      2,
+      "What F happens when recorded sound gradually gets quieter until it stops?"
+    ],
+    [
+      "FIBER",
+      1,
+      "What F thin strand can be twisted with others to make yarn?"
+    ],
+    [
+      "FILTER",
+      1,
+      "What F sheet or screen lets some material pass while holding unwanted bits back?"
+    ],
+    [
+      "FLUENCY",
+      2,
+      "What F is the ability to speak or read smoothly without many pauses?"
+    ],
+    [
+      "FOURSQUARE",
+      1,
+      "What F playground game uses a bounced ball and a court divided into four boxes?"
     ]
   ]
 }
