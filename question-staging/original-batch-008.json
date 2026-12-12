@@ -81,6 +81,116 @@
       "TILESPACER",
       1,
       "What T small piece sets an even gap between tiles while they are being laid?"
+    ],
+    [
+      "BACONSTRIP",
+      0,
+      "What B thin piece can get crispy in a pan at breakfast?"
+    ],
+    [
+      "BASKETBALLHOOP",
+      0,
+      "What B ring do you throw a ball through to score on a court?"
+    ],
+    [
+      "BERRYPATCH",
+      0,
+      "What B place can have a lot of low plants with fruit to pick?"
+    ],
+    [
+      "BOOKSHELF",
+      0,
+      "What B long flat board holds books upright in a row?"
+    ],
+    [
+      "BREADKNIFE",
+      1,
+      "What B kitchen knife has teeth that cut a loaf without squashing it flat?"
+    ],
+    [
+      "CANDYBAR",
+      0,
+      "What C sweet snack can have chocolate and come in a long wrapper?"
+    ],
+    [
+      "CAPER",
+      1,
+      "What C pickled flower bud is small and often added to foods for a salty tang?"
+    ],
+    [
+      "CAULK",
+      1,
+      "What C soft material can fill a thin gap around the edge of a sink before it hardens?"
+    ],
+    [
+      "CHICKENFEED",
+      0,
+      "What C dry food might you scatter for the hens?"
+    ],
+    [
+      "CHIVES",
+      1,
+      "What C herb has thin green leaves that taste a bit like onion?"
+    ],
+    [
+      "CINNAMONSTICK",
+      1,
+      "What C rolled piece of spice bark can flavor a cup of hot cider?"
+    ],
+    [
+      "CLOCKWORK",
+      2,
+      "What C set of gears and springs can make a wind-up toy move without a battery?"
+    ],
+    [
+      "CLOTHNAPKIN",
+      0,
+      "What C can you wash and use again after wiping your mouth at dinner?"
+    ],
+    [
+      "COCOABUTTER",
+      2,
+      "What C fat extracted from cacao beans helps give chocolate its melt-in-the-mouth texture?"
+    ],
+    [
+      "CORNFLAKE",
+      0,
+      "What C crisp piece of cereal is made from a grain that grows on ears?"
+    ],
+    [
+      "CORNMEAL",
+      1,
+      "What C ground grain gives cornbread its grainy texture?"
+    ],
+    [
+      "CORNSILK",
+      1,
+      "What C fine threads grow from the top of an ear and can cling to the kernels?"
+    ],
+    [
+      "CROUTON",
+      1,
+      "What C crunchy toasted cube of bread might you add to a salad?"
+    ],
+    [
+      "CRUMBTOPPING",
+      1,
+      "What C topping uses small buttery lumps scattered over a pie or muffin before baking?"
+    ],
+    [
+      "CUTLERYTRAY",
+      1,
+      "What C drawer insert has separate spaces for forks, knives, and spoons?"
+    ],
+    [
+      "DRIEDFRUIT",
+      1,
+      "What D food, such as raisins, has had most of its water removed?"
+    ],
+    [
+      "DUTCHOVEN",
+      1,
+      "What D heavy pot with a snug lid can cook a stew slowly in an oven?"
     ]
   ]
 }
