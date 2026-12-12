@@ -2801,6 +2801,261 @@
       "MONOPHONY",
       2,
       "What M musical texture has a single melody with no accompanying harmony?"
+    ],
+    [
+      "TICKLISH",
+      0,
+      "What T word describes you if even a feather on your foot makes you giggle?"
+    ],
+    [
+      "CRUMBLY",
+      0,
+      "What C word describes a cookie that falls into little bits in your hand?"
+    ],
+    [
+      "GRUBBY",
+      1,
+      "What G word describes hands that are rather dirty after digging in the garden?"
+    ],
+    [
+      "GROGGY",
+      1,
+      "What G word describes how you feel when you're still sleepy just after waking?"
+    ],
+    [
+      "COLDEST",
+      0,
+      "What C word describes the day that was cooler than every other day this week?"
+    ],
+    [
+      "SLOPPY",
+      0,
+      "What S word describes handwriting so messy that it's hard to read?"
+    ],
+    [
+      "TACKY",
+      1,
+      "What T word describes glue that's partly dry but still sticks a little when touched?"
+    ],
+    [
+      "CLAMMY",
+      1,
+      "What C word describes hands that feel cool and slightly damp at the same time?"
+    ],
+    [
+      "LUMPY",
+      0,
+      "What L word describes mashed potatoes with little bumps that didn't get mashed?"
+    ],
+    [
+      "SOUPY",
+      1,
+      "What S word describes oatmeal that came out so thin you could sip it?"
+    ],
+    [
+      "FLAKY",
+      0,
+      "What F word describes a pie crust that breaks into thin, light layers?"
+    ],
+    [
+      "MUSHY",
+      0,
+      "What M word describes peas cooked until they're very soft and squish easily?"
+    ],
+    [
+      "ROASTED",
+      0,
+      "What R word describes carrots cooked uncovered with dry heat in the oven?"
+    ],
+    [
+      "TOASTED",
+      0,
+      "What T word describes bread that was browned and made crisp for breakfast?"
+    ],
+    [
+      "DICED",
+      1,
+      "What D word describes an onion chopped into very small cubes?"
+    ],
+    [
+      "GRATED",
+      1,
+      "What G word describes cheese rubbed into thin shreds against a rough kitchen tool?"
+    ],
+    [
+      "SEARED",
+      2,
+      "What S word describes food whose outer surface was quickly browned over very high heat?"
+    ],
+    [
+      "STEAMED",
+      1,
+      "What S word describes vegetables cooked over a pot of hot water without touching the water?"
+    ],
+    [
+      "FROZEN",
+      0,
+      "What F word describes water after it turns solid in an ice tray?"
+    ],
+    [
+      "SKIMMED",
+      1,
+      "What S word describes milk with nearly all its fat removed?"
+    ],
+    [
+      "SPECKLED",
+      1,
+      "What S word describes an egg covered with tiny dots or flecks of another color?"
+    ],
+    [
+      "CHECKERED",
+      1,
+      "What C word describes a pattern of dark and light squares like a chessboard?"
+    ],
+    [
+      "SHADY",
+      0,
+      "What S word describes a spot under a tree that's out of the bright sun?"
+    ],
+    [
+      "SQUIGGLY",
+      0,
+      "What S word describes a drawn line that wiggles this way and that?"
+    ],
+    [
+      "TWISTY",
+      0,
+      "What T word describes a road with lots of turns instead of a straight path?"
+    ],
+    [
+      "SPRINGY",
+      1,
+      "What S word describes a mattress that bounces right back after you push it down?"
+    ],
+    [
+      "SCRATCHY",
+      0,
+      "What S word describes a shirt tag that feels rough and makes your neck itch?"
+    ],
+    [
+      "SPLINTERY",
+      1,
+      "What S word describes wood covered in thin, sharp slivers that can stick in your skin?"
+    ],
+    [
+      "SQUEAKY",
+      0,
+      "What S word describes a door that makes a high little noise when opened?"
+    ],
+    [
+      "TANGLED",
+      0,
+      "What T word describes two jump ropes all mixed up in a knot?"
+    ],
+    [
+      "SHAGGY",
+      0,
+      "What S word describes a dog's coat with long, messy fur?"
+    ],
+    [
+      "BUSHY",
+      0,
+      "What B word describes a squirrel's tail that's thick with fur?"
+    ],
+    [
+      "PUNCTURED",
+      1,
+      "What P word describes a bike tire after a sharp nail pokes a hole in it?"
+    ],
+    [
+      "SCUFFED",
+      1,
+      "What S word describes shoes with marks where they rubbed against the floor?"
+    ],
+    [
+      "STOOPED",
+      1,
+      "What S past-tense word means you bent forward and down to pick something up?"
+    ],
+    [
+      "BOWED",
+      0,
+      "What B word completes this: “The actor ___ after the play, bending to thank everyone”??"
+    ],
+    [
+      "SAT",
+      0,
+      "What S word completes this: “At lunch I ___ on a bench”??"
+    ],
+    [
+      "GALLOPED",
+      0,
+      "What G word says the horse ran at top speed?"
+    ],
+    [
+      "TROTTED",
+      1,
+      "What T word describes a horse moving in a bouncy pace faster than a walk but slower than a canter?"
+    ],
+    [
+      "STROLLED",
+      1,
+      "What S word says you took a slow, relaxed walk with no need to hurry?"
+    ],
+    [
+      "GLARED",
+      1,
+      "What G word means you gave someone a fierce, angry look?"
+    ],
+    [
+      "STARED",
+      0,
+      "What S word says you gazed at something without looking away??"
+    ],
+    [
+      "BEAMED",
+      1,
+      "What B word means you smiled brightly with pride or joy?"
+    ],
+    [
+      "SNIFFLED",
+      1,
+      "What S word means you kept taking short breaths through a runny nose?"
+    ],
+    [
+      "SALUTED",
+      1,
+      "What S word says a soldier raised a hand to their forehead as a sign of respect?"
+    ],
+    [
+      "YANKED",
+      0,
+      "What Y word means you pulled on the rope with one quick, hard tug?"
+    ],
+    [
+      "PATTED",
+      0,
+      "What P word says you gave your dog's back a few gentle taps?"
+    ],
+    [
+      "DRIZZLED",
+      1,
+      "What D word means you poured a thin trickle of honey over your yogurt?"
+    ],
+    [
+      "POLISHED",
+      1,
+      "What P word says you rubbed a dull object until it shined?"
+    ],
+    [
+      "ARMLOAD",
+      1,
+      "What A word means as many books as you can carry at once in your arms?"
+    ],
+    [
+      "MOUTHFUL",
+      0,
+      "What M word means as much food as fits in your mouth??"
     ]
   ]
 }
