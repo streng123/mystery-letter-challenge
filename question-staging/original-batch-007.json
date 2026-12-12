@@ -4,7 +4,7 @@
     400,
     200
   ],
-  "status": "partial_reviewed",
+  "status": "editorial_reviewed",
   "rows": [
     [
       "PLOW",
@@ -4995,6 +4995,17 @@
       "BELLJAR",
       2,
       "What B glass dome with an open base can enclose an object on a flat plate for a science experiment?"
+    ],
+    [
+      "PAPERCHAIN",
+      0,
+      "What P decoration can you make by joining paper loops, one through the next?"
+    ],
+    [
+      "BUMBLEBEE",
+      0,
+      "What B fuzzy bee often has black and yellow bands and a loud buzz?"
     ]
-  ]
+  ],
+  "coverageScope": "whole_game"
 }
