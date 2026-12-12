@@ -1800,6 +1800,186 @@
       "NATURALFREQUENCY",
       2,
       "What N rate of vibration does a system tend to oscillate at after a brief disturbance?"
+    ],
+    [
+      "OPENINGACT",
+      1,
+      "What O performer or group plays before the main act at a show?"
+    ],
+    [
+      "OVERSHOOT",
+      1,
+      "What O verb means to go farther than the place you meant to stop?"
+    ],
+    [
+      "OFFSETPRINTING",
+      2,
+      "What O printing method transfers ink to a rubber blanket before it reaches the paper?"
+    ],
+    [
+      "ORTHOGRAPHIC",
+      2,
+      "What O type of projection draws parallel lines without making distant parts look smaller?"
+    ],
+    [
+      "PASTRYBRUSH",
+      0,
+      "What P kitchen brush can spread melted butter on dough?"
+    ],
+    [
+      "PEEPHOLE",
+      0,
+      "What P small opening lets you look through a door without opening it?"
+    ],
+    [
+      "PLAYHOUSE",
+      0,
+      "What P little house can children go inside to play pretend?"
+    ],
+    [
+      "PACKET",
+      1,
+      "What P small sealed envelope might hold seeds or powdered drink mix?"
+    ],
+    [
+      "PARTNERSHIP",
+      1,
+      "What P team arrangement has people working together and sharing responsibilities?"
+    ],
+    [
+      "PEPRALLY",
+      1,
+      "What P school gathering builds excitement before a game with cheers and music?"
+    ],
+    [
+      "PARTIALPRESSURE",
+      2,
+      "What P is the share of pressure that one kind of gas contributes to a mixture?"
+    ],
+    [
+      "PICTOGRAM",
+      2,
+      "What P symbol uses a small picture, such as a bicycle, to represent an object or idea?"
+    ],
+    [
+      "QUARTERPAST",
+      1,
+      "What Q phrase describes the time when it is fifteen minutes after an hour?"
+    ],
+    [
+      "QUANTUM",
+      2,
+      "What Q is a discrete amount of a physical quantity, such as the energy in a single photon?"
+    ],
+    [
+      "REDLIGHT",
+      0,
+      "What R traffic light tells drivers to stop?"
+    ],
+    [
+      "RAINJACKET",
+      0,
+      "What R coat keeps your shirt dry when the sky is dripping?"
+    ],
+    [
+      "ROOFVENT",
+      1,
+      "What R opening lets trapped air escape from an attic through the top of the house?"
+    ],
+    [
+      "RETAKE",
+      1,
+      "What R new recording replaces a shot where the actor forgot a line?"
+    ],
+    [
+      "RECYCLEBIN",
+      1,
+      "What R container collects bottles, cans, or paper that can be processed and used again?"
+    ],
+    [
+      "REFLECTORS",
+      1,
+      "What R safety pieces on a bike bounce light back toward a driver's headlights?"
+    ],
+    [
+      "REVERSEGEAR",
+      2,
+      "What R gear lets an engine power a vehicle backward rather than forward?"
+    ],
+    [
+      "RANKORDER",
+      2,
+      "What R arrangement lists items by their position from first to last rather than by their names?"
+    ],
+    [
+      "QUIETDOWN",
+      0,
+      "What Q words ask a noisy room of people to talk less loudly?"
+    ],
+    [
+      "QUILTER",
+      1,
+      "What Q person sews pieces of fabric into a blanket with padding and a backing?"
+    ],
+    [
+      "VIEW",
+      0,
+      "What V word means what you can see when you look out a window?"
+    ],
+    [
+      "ZOOFEEDING",
+      1,
+      "What Z event might visitors watch when an animal keeper brings out the animals' food?"
+    ],
+    [
+      "XRAYWAVELENGTH",
+      2,
+      "What X measurement tells the distance from one crest to the next in this kind of invisible radiation?"
+    ],
+    [
+      "SANDALSTRAP",
+      0,
+      "What S piece goes across your foot to keep a summer shoe from slipping off?"
+    ],
+    [
+      "SCRAP",
+      0,
+      "What S word means a small leftover piece, like cloth after cutting a shape?"
+    ],
+    [
+      "SPOONFUL",
+      0,
+      "What S amount is as much as one spoon can hold?"
+    ],
+    [
+      "SLACK",
+      1,
+      "What S loose part of a rope can be taken up to make it tight?"
+    ],
+    [
+      "SPELLCHECK",
+      1,
+      "What S tool underlines words in a document if their letters might be wrong?"
+    ],
+    [
+      "SWITCHBACK",
+      1,
+      "What S sharp turn lets a trail climb a slope by going back in the opposite direction?"
+    ],
+    [
+      "SPIRITLEVEL",
+      2,
+      "What S tool uses a bubble floating in liquid to show whether a surface is horizontal?"
+    ],
+    [
+      "SURFACEAREA",
+      2,
+      "What S is the total area of all the outside faces of a three-dimensional object?"
+    ],
+    [
+      "SEAMALLOWANCE",
+      2,
+      "What S is the width of fabric between a line of stitching and the raw edge?"
     ]
   ]
 }
