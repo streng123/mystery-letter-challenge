@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 1083,
-    "medium": 1057,
-    "hard": 557
+    "easy": 1101,
+    "medium": 1094,
+    "hard": 568
   },
   "reviewed": {
-    "easy": 1083,
-    "medium": 1057,
-    "hard": 557
+    "easy": 1101,
+    "medium": 1094,
+    "hard": 568
   },
-  "totalReviewed": 2697,
+  "totalReviewed": 2763,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -65,15 +65,15 @@
   },
   "nextCluesBatch003": {
     "currentBatch": 3,
-    "reviewedInBatch003": 697,
+    "reviewedInBatch003": 763,
     "batch003Counts": [
-      283,
-      257,
-      157
+      301,
+      294,
+      168
     ],
     "complete": false,
-    "mostRecentIncrement": 150,
-    "mostRecentBaseline": "553c9bc58a0fa09f6fcaf7015d6300e2908dff4e",
+    "mostRecentIncrement": 66,
+    "mostRecentBaseline": "7a535de22e11ccf9d1855d26d6592ee9757bf3f2",
     "editorialProcess": "Checked wording and age fit, and excluded candidate answers found in the existing app and earlier staged batches.",
     "validationCommand": "node scripts/validate-staging.cjs",
     "sourceNotes": {
@@ -99,7 +99,8 @@
       "TACHYMETER": "https://www.seikowatches.com/instructions/html/SEIKO_8T61_8T63_8T67_EN/BONDSYsndwzmfd.html",
       "QUARTO": "https://www.folger.edu/explore/shakespeare-in-print/publishing-shakespeare/",
       "CHROMOSPHERE": "https://science.nasa.gov/sun/facts/",
-      "CENTIGRADE": "https://www.nist.gov/pml/special-publication-330/sp-330-appendix-1"
+      "CENTIGRADE": "https://www.nist.gov/pml/special-publication-330/sp-330-appendix-1",
+      "DISCHARGE": "https://www.usgs.gov/water-science-school/science/how-streamflow-measured"
     }
   }
 }

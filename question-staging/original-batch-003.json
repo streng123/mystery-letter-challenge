@@ -3490,6 +3490,336 @@
       "CUSTOMMADE",
       1,
       "What two-word adjective means made to fit what one customer asked for, rather than bought ready to use?"
+    ],
+    [
+      "DARKER",
+      0,
+      "Which word means less bright, as in “This room is ___ than the other one”?"
+    ],
+    [
+      "DAUGHTER",
+      0,
+      "What D word means a person's child who is a girl?"
+    ],
+    [
+      "DEAR",
+      0,
+      "What D word can come right before someone's name at the start of a letter?"
+    ],
+    [
+      "DELAY",
+      1,
+      "What word means a wait that makes something happen later than planned?"
+    ],
+    [
+      "DELIGHTED",
+      1,
+      "What D word means very happy, as if you just got great news?"
+    ],
+    [
+      "DENT",
+      0,
+      "What small dip can be left in a can when it gets bumped?"
+    ],
+    [
+      "DID",
+      0,
+      "What D word fits “Yesterday I ___ my homework”?"
+    ],
+    [
+      "DIFFERENCE",
+      1,
+      "In subtraction, what name is given to the answer?"
+    ],
+    [
+      "DIGGING",
+      0,
+      "What are you doing when you use a shovel to make a hole in dirt?"
+    ],
+    [
+      "DILLPICKLE",
+      1,
+      "What kind of pickled cucumber is flavored with an herb that starts with D?"
+    ],
+    [
+      "DINER",
+      1,
+      "What word starting with D means a small restaurant that often serves breakfast all day?"
+    ],
+    [
+      "DISAGREE",
+      1,
+      "What word means to have a different opinion from someone else?"
+    ],
+    [
+      "DISAPPEAR",
+      1,
+      "If something was there and then cannot be seen anymore, what did it do?"
+    ],
+    [
+      "DISCHARGE",
+      2,
+      "What word beginning with D describes the volume of river water that passes a point per second?"
+    ],
+    [
+      "DISCOVER",
+      1,
+      "What D word means to find out something for the first time?"
+    ],
+    [
+      "DISPLAYCASE",
+      1,
+      "What glass cabinet lets you see things without touching them, as in a museum?"
+    ],
+    [
+      "DISPOSABLE",
+      1,
+      "What adjective means made to be thrown away after use?"
+    ],
+    [
+      "DISTANCE",
+      1,
+      "What word means how far apart two places or objects are?"
+    ],
+    [
+      "DISTRACTION",
+      1,
+      "What noun means something that draws your attention away from what you meant to do?"
+    ],
+    [
+      "DIVISIBLE",
+      1,
+      "What word means a number can be divided by another number with no remainder?"
+    ],
+    [
+      "DOLLOP",
+      1,
+      "What D word means a small soft mound of food like whipped cream placed with a spoon?"
+    ],
+    [
+      "DOME",
+      1,
+      "What word names a rounded roof shaped like the top half of a ball?"
+    ],
+    [
+      "DOMINO",
+      1,
+      "What small tile has dots divided into two groups and can stand upright in a row to be knocked over?"
+    ],
+    [
+      "DONATION",
+      1,
+      "What word means a gift of money or things given to a cause without expecting payment back?"
+    ],
+    [
+      "DOWNPOUR",
+      1,
+      "What D word means a short period of very heavy rain?"
+    ],
+    [
+      "DOWNSHIFT",
+      2,
+      "What verb beginning with D means to change a vehicle into a lower gear?"
+    ],
+    [
+      "DRAFTING",
+      2,
+      "What D word means making a precise technical drawing used to guide construction?"
+    ],
+    [
+      "DRAGGING",
+      0,
+      "What are you doing when you pull a box along the floor without lifting it?"
+    ],
+    [
+      "DRAIN",
+      0,
+      "What opening at the bottom of a sink lets water run out?"
+    ],
+    [
+      "DRAWSTRING",
+      1,
+      "What cord can pull the top of a bag shut when you tug its ends?"
+    ],
+    [
+      "DRESSMAKER",
+      1,
+      "What worker makes dresses, often to fit a particular person?"
+    ],
+    [
+      "DRIED",
+      0,
+      "What D word fits “I ___ my hands with a towel”?"
+    ],
+    [
+      "DRINKING",
+      0,
+      "What are you doing when you take water into your mouth and swallow it?"
+    ],
+    [
+      "DUCKWEED",
+      1,
+      "What tiny green plant floats on the surface of a still pond and takes its name from a bird?"
+    ],
+    [
+      "DWINDLE",
+      1,
+      "What D verb means to grow smaller little by little?"
+    ],
+    [
+      "EAGER",
+      0,
+      "What E word means you are excited and ready to start?"
+    ],
+    [
+      "EARLY",
+      0,
+      "What E word means arriving before the planned time?"
+    ],
+    [
+      "EARMARK",
+      2,
+      "What verb beginning with E means set aside money or supplies for one particular use?"
+    ],
+    [
+      "EARN",
+      0,
+      "What E word means to get money by doing a job?"
+    ],
+    [
+      "EASTBOUND",
+      1,
+      "What adjective describes a train that is heading east?"
+    ],
+    [
+      "EATERY",
+      1,
+      "What E word is an informal name for a place to buy and eat a meal?"
+    ],
+    [
+      "EAVES",
+      2,
+      "What do builders call the lower edges of a roof that extend past the outer walls?"
+    ],
+    [
+      "EDGEWISE",
+      2,
+      "What E word describes a board resting on its narrow edge rather than its broad face?"
+    ],
+    [
+      "EDIBLE",
+      1,
+      "What E word describes something that is safe to eat?"
+    ],
+    [
+      "EDIT",
+      1,
+      "What E verb means to make changes that improve a piece of writing or a video?"
+    ],
+    [
+      "EIGHTH",
+      0,
+      "If seven runners finished before you, what place did you finish in?"
+    ],
+    [
+      "ELLIPTICAL",
+      2,
+      "What adjective beginning with E means shaped like a stretched circle, as many orbits are?"
+    ],
+    [
+      "EMOTION",
+      1,
+      "What word names a feeling such as joy, anger, or fear?"
+    ],
+    [
+      "EMPHASIZE",
+      1,
+      "What E verb means to say or show something more strongly so people notice it?"
+    ],
+    [
+      "ENDLESS",
+      0,
+      "What E word means going on and on without stopping?"
+    ],
+    [
+      "ENDORSE",
+      2,
+      "What E word means to publicly say that you support a person or an idea?"
+    ],
+    [
+      "ENDZONE",
+      1,
+      "In American football, what area beyond a goal line must a player reach with the ball to score a touchdown?"
+    ],
+    [
+      "ENFORCE",
+      1,
+      "What E verb means to make sure people follow a rule?"
+    ],
+    [
+      "ENGAGED",
+      1,
+      "What E word describes two people who have agreed to get married?"
+    ],
+    [
+      "ENLARGE",
+      1,
+      "What E verb means to make a picture or object bigger?"
+    ],
+    [
+      "ENRICH",
+      2,
+      "What E verb means to add nutrients to a food or material to increase its value?"
+    ],
+    [
+      "ENTRANCEHALL",
+      1,
+      "What two-word name is given to the room just inside the front door?"
+    ],
+    [
+      "EQUALIZER",
+      2,
+      "What audio control lets you turn parts of the sound, such as bass or treble, up or down separately?"
+    ],
+    [
+      "ERUPT",
+      1,
+      "What E verb describes what a volcano does when hot material bursts from an opening?"
+    ],
+    [
+      "ESCAPE",
+      0,
+      "What E word means to get away from a place you cannot normally leave?"
+    ],
+    [
+      "ESSAY",
+      1,
+      "What type of short writing discusses a topic, often explaining or arguing a point?"
+    ],
+    [
+      "ETCH",
+      2,
+      "What E verb means to cut a design chemically into a surface such as glass or metal?"
+    ],
+    [
+      "EVERYDAY",
+      0,
+      "What E word means ordinary, as in “These are my ___ shoes”?"
+    ],
+    [
+      "EVIDENCE",
+      1,
+      "What E word means facts or signs that help show whether something is true?"
+    ],
+    [
+      "EXACTLY",
+      1,
+      "What word beginning with E means precisely, with no difference at all?"
+    ],
+    [
+      "EXCITED",
+      0,
+      "What E word means very happy and eager about something that is about to happen?"
     ]
   ]
 }
