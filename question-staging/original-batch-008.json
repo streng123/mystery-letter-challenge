@@ -2321,6 +2321,486 @@
       "BIRDFEEDER",
       0,
       "What B holder do you fill with seed so birds can come eat?"
+    ],
+    [
+      "PERPENDICULARLINES",
+      1,
+      "What P pair of straight lines meet to form an angle like the corner of a sheet of paper?"
+    ],
+    [
+      "COLLINEAR",
+      2,
+      "What C adjective describes three points that all lie on the same straight line?"
+    ],
+    [
+      "RAYS",
+      1,
+      "What R shapes start at a point and each continue forever in just one direction?"
+    ],
+    [
+      "ENDPOINTS",
+      1,
+      "What E points mark both ends of a line segment?"
+    ],
+    [
+      "SEGMENT",
+      1,
+      "What S word names the part of a line from one marked endpoint to another?"
+    ],
+    [
+      "INCENTER",
+      2,
+      "What I point where a triangle's three angle bisectors meet is the center of its inscribed circle?"
+    ],
+    [
+      "SECANTLINE",
+      2,
+      "What S line passes through a circle at two distinct points, unlike a tangent?"
+    ],
+    [
+      "ARCLENGTH",
+      2,
+      "What A measurement tells the distance along a curved part of a circle, not straight across it?"
+    ],
+    [
+      "SCALENE",
+      1,
+      "What S word describes a triangle with no two sides the same length?"
+    ],
+    [
+      "STRAIGHTANGLE",
+      1,
+      "What S angle measures 180 degrees and forms a single straight line?"
+    ],
+    [
+      "ROTATION",
+      1,
+      "What R geometry move turns a picture around a fixed point without flipping it over?"
+    ],
+    [
+      "POINTSYMMETRY",
+      2,
+      "What P symmetry does a shape have if a half-turn around its center maps it onto itself?"
+    ],
+    [
+      "TRANSLATIONALSYMMETRY",
+      2,
+      "What T symmetry does an endless pattern have if sliding it by a fixed distance lines it up with itself?"
+    ],
+    [
+      "LIKETERMS",
+      2,
+      "What L name do 3x and 7x share because their variable parts are identical?"
+    ],
+    [
+      "POLYNOMIAL",
+      2,
+      "What P name fits an expression like x squared plus 2x minus 5?"
+    ],
+    [
+      "PRODUCTRULE",
+      2,
+      "What P calculus rule gives the derivative of two multiplied functions using the derivative of each in turn?"
+    ],
+    [
+      "CHAINRULE",
+      2,
+      "What C calculus rule tells you how to differentiate a function inside another function?"
+    ],
+    [
+      "DIFFERENCEOFSQUARES",
+      2,
+      "What D pattern in x squared minus 9 lets you factor it as (x minus 3) times (x plus 3)?"
+    ],
+    [
+      "GREATESTCOMMONFACTOR",
+      1,
+      "What G phrase names the largest whole number that divides both 12 and 18 with no remainder?"
+    ],
+    [
+      "PRIMEFACTOR",
+      1,
+      "What P term names a divisor like 5 that divides 30 evenly and is itself prime?"
+    ],
+    [
+      "COMMONDENOMINATOR",
+      1,
+      "What C name goes to the matching bottom number when you rewrite one-half and one-third as sixths?"
+    ],
+    [
+      "CROSSMULTIPLY",
+      2,
+      "What C phrase means to multiply each fraction's top by the other fraction's bottom to compare them?"
+    ],
+    [
+      "FACTOR",
+      1,
+      "What F is 4 of 20 because you can multiply it by 5 to make 20?"
+    ],
+    [
+      "SAMPLESPACE",
+      2,
+      "What S term names the set of every possible outcome, such as heads and tails for one coin toss?"
+    ],
+    [
+      "BARGRAPH",
+      1,
+      "What B chart compares how many votes each snack got using rectangles of different heights?"
+    ],
+    [
+      "INTERQUARTILERANGE",
+      2,
+      "What I measure subtracts the lower quartile from the upper quartile to show the spread of the middle half?"
+    ],
+    [
+      "DOTPLOT",
+      1,
+      "What D chart can show repeated scores by stacking a mark above a number line for each score?"
+    ],
+    [
+      "LINEOFBESTFIT",
+      2,
+      "What L guide on a scatter plot follows the overall straight-line trend without having to hit every point?"
+    ],
+    [
+      "CONVERT",
+      1,
+      "What C word means to change a measurement from feet to inches without changing the actual length?"
+    ],
+    [
+      "MILLILITER",
+      1,
+      "What M metric unit is one thousandth of a liter, handy for measuring a few drops of liquid?"
+    ],
+    [
+      "MILLIGRAM",
+      1,
+      "What M metric unit is one thousandth of a gram?"
+    ],
+    [
+      "DECAMETER",
+      2,
+      "What D metric length unit is exactly ten meters?"
+    ],
+    [
+      "MILLIMETER",
+      1,
+      "What M unit of length has ten of itself in one centimeter?"
+    ],
+    [
+      "DECIMALPLACE",
+      1,
+      "What D term names a digit's position after the decimal point, such as tenths or hundredths?"
+    ],
+    [
+      "HEXAGON",
+      1,
+      "What H kind of polygon has six sides, like the shape of a honeycomb cell?"
+    ],
+    [
+      "VERTICES",
+      1,
+      "What V plural word names the corners of a cube where its edges meet?"
+    ],
+    [
+      "SQUAREPYRAMID",
+      1,
+      "What S solid has a square bottom and four triangles that meet at a tip?"
+    ],
+    [
+      "CONICSECTION",
+      2,
+      "What C name covers curves made by slicing a double cone with a flat plane?"
+    ],
+    [
+      "CONCAVEPOLYGON",
+      2,
+      "What C polygon has an inward dent, so at least one interior angle is greater than 180 degrees?"
+    ],
+    [
+      "CONVEXPOLYGON",
+      2,
+      "What C polygon has all line segments between any two of its points entirely inside or on its boundary?"
+    ],
+    [
+      "CONSERVATIONOFMASS",
+      2,
+      "What C principle says the total mass in a sealed container stays the same during a chemical reaction?"
+    ],
+    [
+      "CRYSTALLIZATION",
+      2,
+      "What C process forms ordered solid pieces, such as the salt left when salt water evaporates?"
+    ],
+    [
+      "DISTILLATE",
+      2,
+      "What D name is given to the liquid collected when vapor cools during distillation?"
+    ],
+    [
+      "FILTRATE",
+      2,
+      "What F name is given to the liquid that passes through a filter?"
+    ],
+    [
+      "SOLUTE",
+      1,
+      "What S chemistry term names the sugar, not the water, when sugar dissolves in a cup?"
+    ],
+    [
+      "SOLVENT",
+      1,
+      "What S chemistry term names the water, not the salt, when salt dissolves in a cup?"
+    ],
+    [
+      "EXOTHERMIC",
+      2,
+      "What E term describes a chemical reaction that releases heat into its surroundings?"
+    ],
+    [
+      "ABSORBENT",
+      1,
+      "What A word describes a paper towel that soaks up a puddle well?"
+    ],
+    [
+      "INSULATION",
+      1,
+      "What I material in an attic helps keep warmth indoors on cold days?"
+    ],
+    [
+      "CONVECTIONCURRENT",
+      2,
+      "What C pattern occurs when warmer water rises and cooler water sinks in a repeating loop?"
+    ],
+    [
+      "THERMALCONDUCTION",
+      2,
+      "What T process carries heat along a metal spoon from the hot soup to its handle?"
+    ],
+    [
+      "THERMALRADIATION",
+      2,
+      "What T heat transfer can cross empty space as electromagnetic waves?"
+    ],
+    [
+      "LATENTHEAT",
+      2,
+      "What L term names the energy needed to melt ice at its melting point without raising its temperature?"
+    ],
+    [
+      "SPECIFICHEAT",
+      2,
+      "What S term describes the heat needed per unit mass to raise a material's temperature by one degree?"
+    ],
+    [
+      "KINETICENERGY",
+      2,
+      "What K energy does a rolling ball have because it is moving?"
+    ],
+    [
+      "POTENTIALENERGY",
+      2,
+      "What P kind of energy does a book gain because you lift it onto a high shelf?"
+    ],
+    [
+      "ELASTICENERGY",
+      2,
+      "What E energy is stored when you stretch a rubber band and released when you let go?"
+    ],
+    [
+      "SPRINGCONSTANT",
+      2,
+      "What S quantity measures a spring's stiffness as force needed per unit of stretch?"
+    ],
+    [
+      "STATICFRICTION",
+      2,
+      "What S force keeps a heavy box from sliding when your first gentle push isn't strong enough?"
+    ],
+    [
+      "ROLLINGFRICTION",
+      2,
+      "What R resistance slows a wheel along a surface even when it turns without skidding?"
+    ],
+    [
+      "CLIMATEZONE",
+      1,
+      "What C term names a broad region whose typical weather is similar, such as the polar region?"
+    ],
+    [
+      "HIGHTIDE",
+      1,
+      "What H event happens when the sea level on a beach reaches its peak in the tide cycle?"
+    ],
+    [
+      "SPRINGTIDE",
+      2,
+      "What S tide has an extra large difference in height between high and low water around new and full moons?"
+    ],
+    [
+      "COASTALEROSION",
+      2,
+      "What C process slowly wears away beaches and sea cliffs as waves remove sand and rock?"
+    ],
+    [
+      "INTERTIDALZONE",
+      2,
+      "What I shore zone is underwater at high tide but exposed at low tide?"
+    ],
+    [
+      "LIMESTONECAVE",
+      1,
+      "What L kind of cave can form when slightly acidic water dissolves its calcium-rich rock?"
+    ],
+    [
+      "TRENCH",
+      1,
+      "What T word can mean a long, narrow ditch dug into the ground?"
+    ],
+    [
+      "HYDROTHERMALVENT",
+      2,
+      "What H opening in the sea floor releases hot water that was heated beneath Earth's crust?"
+    ],
+    [
+      "DEEPSEATRENCH",
+      2,
+      "What D name is given to a long, narrow depression in the ocean floor where one plate can sink under another?"
+    ],
+    [
+      "RIVERBED",
+      1,
+      "What R name is given to the ground beneath the flowing water of a river?"
+    ],
+    [
+      "AQUIFER",
+      2,
+      "What A underground layer of permeable rock or sediment stores and transmits water that wells can tap?"
+    ],
+    [
+      "SEEPAGE",
+      2,
+      "What S word names the slow movement of water through tiny openings in soil or rock?"
+    ],
+    [
+      "SURFACEWATER",
+      1,
+      "What S term includes water in rivers and lakes, rather than water stored underground?"
+    ],
+    [
+      "RIPCURRENT",
+      2,
+      "What R current swiftly carries water away from the beach through a narrow gap in breaking waves?"
+    ],
+    [
+      "MORAINE",
+      2,
+      "What M mound or ridge of rock and soil is left behind by a glacier?"
+    ],
+    [
+      "GLACIALVALLEY",
+      2,
+      "What G landform often has a broad floor and a U-shaped profile after ice carves through it?"
+    ],
+    [
+      "MELTWATER",
+      1,
+      "What M term means liquid runoff that started as frozen snow or ice?"
+    ],
+    [
+      "SEDIMENTATION",
+      2,
+      "What S process happens when grains settle out of water and form a layer on the bottom?"
+    ],
+    [
+      "SANDSPIT",
+      2,
+      "What S narrow strip of sand grows out from the coast and stays attached to land at one end?"
+    ],
+    [
+      "SEASTACK",
+      2,
+      "What S column of rock can stand offshore after the roof of a sea arch collapses?"
+    ],
+    [
+      "ISTHMUS",
+      2,
+      "What I narrow land strip connects two larger land areas with water on both sides?"
+    ],
+    [
+      "STRAIT",
+      2,
+      "What S natural channel of water connects two larger bodies of water between pieces of land?"
+    ],
+    [
+      "TIMBRE",
+      2,
+      "What T quality makes the same note sound different on a flute and a violin?"
+    ],
+    [
+      "TREBLECLEF",
+      1,
+      "What T symbol at the start of music tells you which staff line is the G above middle C?"
+    ],
+    [
+      "ALTOCLEF",
+      2,
+      "What A clef puts middle C on the center line of the music staff and is often used for viola?"
+    ],
+    [
+      "TENORCLEF",
+      2,
+      "What T clef locates middle C on the fourth staff line counting from the bottom?"
+    ],
+    [
+      "GRANDSTAFF",
+      2,
+      "What G term names the two staves commonly joined by a brace in piano music?"
+    ],
+    [
+      "MAJORTHIRD",
+      2,
+      "What M interval lies between C and E and spans four half steps?"
+    ],
+    [
+      "MINORTHIRD",
+      2,
+      "What M interval lies between C and E flat and spans three half steps?"
+    ],
+    [
+      "PERFECTFIFTH",
+      2,
+      "What P interval lies between C and G and spans seven half steps?"
+    ],
+    [
+      "ACCIDENTAL",
+      2,
+      "What A name is shared by a sharp, flat, or natural written directly before a note?"
+    ],
+    [
+      "NATURALSIGN",
+      1,
+      "What N music symbol tells you to play the note without the earlier sharp or flat?"
+    ],
+    [
+      "WHOLESTEP",
+      1,
+      "What W distance in pitch goes from C to D, with one piano key between?"
+    ],
+    [
+      "HALFSTEP",
+      1,
+      "What H distance in pitch separates neighboring piano keys like B and C?"
+    ],
+    [
+      "POLYPHONY",
+      2,
+      "What P musical texture features two or more independent melodies sounding at once?"
+    ],
+    [
+      "MONOPHONY",
+      2,
+      "What M musical texture has a single melody with no accompanying harmony?"
     ]
   ]
 }
