@@ -1215,6 +1215,441 @@
       "QUIETGAME",
       0,
       "What two-word Q game do you lose by making the first sound?"
+    ],
+    [
+      "XAXIS",
+      1,
+      "On which axis would you find the point (4, 0), since it is not above or below zero?"
+    ],
+    [
+      "XBUTTON",
+      0,
+      "What two-word name can you give the × you tap to close a pop-up?"
+    ],
+    [
+      "YEARTODATE",
+      2,
+      "What three-word Y phrase describes a rainfall total measured from January first up to today?"
+    ],
+    [
+      "ZSCORE",
+      2,
+      "What Z statistic tells how many standard deviations a value is above or below the mean?"
+    ],
+    [
+      "EDGEPIECE",
+      1,
+      "What E puzzle piece has a straight side that fits along the outside of the picture?"
+    ],
+    [
+      "EGGWASH",
+      1,
+      "What E liquid can be brushed on dough before baking to make its top shiny?"
+    ],
+    [
+      "ELASTICBAND",
+      1,
+      "What E stretchy loop keeps its shape again after you stop pulling it?"
+    ],
+    [
+      "ELEVATORSHAFT",
+      1,
+      "What E empty space runs vertically through a building so a lift can travel between floors?"
+    ],
+    [
+      "EMAILADDRESS",
+      1,
+      "What E string usually contains an “@” and tells a computer where to send a message?"
+    ],
+    [
+      "ENAMELPAINT",
+      1,
+      "What E type of paint usually dries to a hard, smooth coating?"
+    ],
+    [
+      "ENDCREDITS",
+      1,
+      "What E list after a movie names people who helped make it?"
+    ],
+    [
+      "ENGLISHCLASS",
+      1,
+      "What E class might have students practice writing paragraphs and reading stories?"
+    ],
+    [
+      "EQUALGROUPS",
+      1,
+      "What E groups must have exactly the same number of items in each?"
+    ],
+    [
+      "ERASERDUST",
+      1,
+      "What E bits are left behind on a page after you rub out a pencil line?"
+    ],
+    [
+      "EXITRAMP",
+      1,
+      "What E roadway curves away from a freeway to let you leave it?"
+    ],
+    [
+      "EXPLANATION",
+      1,
+      "What E statement tells how something works or why it happened?"
+    ],
+    [
+      "EXTRACREDIT",
+      1,
+      "What E points beyond the regular assignment can help raise a student’s grade?"
+    ],
+    [
+      "EYELEVEL",
+      1,
+      "What E height is the same as your eyes when you are looking straight ahead?"
+    ],
+    [
+      "FANCLUB",
+      1,
+      "What F group of people get together because they all like the same team or performer?"
+    ],
+    [
+      "FIELDBOOK",
+      1,
+      "What F notebook might a scientist carry outdoors to jot down what they observe?"
+    ],
+    [
+      "FIGURATIVELANGUAGE",
+      1,
+      "What F kind of language uses comparisons or other phrases that are not meant exactly as written?"
+    ],
+    [
+      "FISHHOOK",
+      1,
+      "What F curved piece on the end of a fishing line holds bait?"
+    ],
+    [
+      "FISHINGPIER",
+      1,
+      "What F platform juts out over a lake so people can cast lines from it?"
+    ],
+    [
+      "FLANNELSHIRT",
+      1,
+      "What F shirt made from a soft woven fabric can feel warm and often has a plaid pattern?"
+    ],
+    [
+      "FLATBOTTOM",
+      1,
+      "What F base on a container can rest level on a table without rolling sideways?"
+    ],
+    [
+      "FLOURSIFTER",
+      1,
+      "What F tool shakes flour through a mesh to remove clumps before baking?"
+    ],
+    [
+      "FLOWERBULB",
+      1,
+      "What F underground plant part looks like a round onion and can grow into a tulip?"
+    ],
+    [
+      "FOOTBRIDGE",
+      1,
+      "What F crossing over water is designed for people walking rather than for cars?"
+    ],
+    [
+      "FORECASTMAP",
+      1,
+      "What F weather map shows what conditions are expected later rather than what happened yesterday?"
+    ],
+    [
+      "FORESTFLOOR",
+      1,
+      "What F bottom layer of a wooded area is covered by fallen leaves, bits of wood, and soil?"
+    ],
+    [
+      "FORTUNECOOKIE",
+      1,
+      "What F sweet crisp dessert contains a little slip with a saying?"
+    ],
+    [
+      "FRUITSALAD",
+      1,
+      "What F dish mixes bites of apples, oranges, or other fruit in one bowl?"
+    ],
+    [
+      "FULLCOURT",
+      1,
+      "What F basketball setup uses both baskets instead of only playing on half of the playing area?"
+    ],
+    [
+      "GAMECLOCK",
+      1,
+      "What G timer displays the time remaining in a contest such as a basketball game?"
+    ],
+    [
+      "GASSTATION",
+      1,
+      "What G business sells fuel that drivers put in many cars?"
+    ],
+    [
+      "GIFTCARD",
+      1,
+      "What G card can be loaded with money for someone to spend later at a store?"
+    ],
+    [
+      "GIFTTAG",
+      1,
+      "What G small label on a wrapped box often says who the present is for?"
+    ],
+    [
+      "GLACIALICE",
+      1,
+      "What G ice forms when many layers of snow compress and become one thick mass that can slowly move?"
+    ],
+    [
+      "GLUESTICK",
+      1,
+      "What G solid item rubs onto paper like a crayon to help it stick?"
+    ],
+    [
+      "GOGGLES",
+      1,
+      "What G eyewear fits closely over both eyes to keep out water when you swim?"
+    ],
+    [
+      "GRAINMILL",
+      1,
+      "What G machine grinds wheat or other dry kernels into flour?"
+    ],
+    [
+      "GRAPHPAPER",
+      1,
+      "What G paper is printed with a grid of little boxes that help you draw charts?"
+    ],
+    [
+      "GRASSLAND",
+      1,
+      "What G open habitat is covered mostly by grass instead of by trees?"
+    ],
+    [
+      "GRASSSEED",
+      1,
+      "What G tiny things can you scatter to grow a lawn where only dirt is showing?"
+    ],
+    [
+      "GREENSCREEN",
+      1,
+      "What G brightly colored background can be digitally replaced with a different scene behind an actor?"
+    ],
+    [
+      "GROUNDCLOTH",
+      1,
+      "What G sheet keeps dirt and dampness away from a tent when placed underneath it?"
+    ],
+    [
+      "GUIDEDOG",
+      1,
+      "What G working animal can help someone who is blind move past obstacles?"
+    ],
+    [
+      "GUITARSTRINGS",
+      1,
+      "What G thin lengths of wire or nylon vibrate when you pluck a guitar?"
+    ],
+    [
+      "HANDDRUM",
+      1,
+      "What H drum can you strike with your palms and fingers instead of sticks?"
+    ],
+    [
+      "HANDHELD",
+      1,
+      "What H word means small enough to be used while holding it rather than setting it on a table?"
+    ],
+    [
+      "HANDWRITING",
+      1,
+      "What H way of putting words on paper uses a pen or pencil rather than a keyboard?"
+    ],
+    [
+      "HARVESTTIME",
+      1,
+      "What H time of year is when farmers gather crops that have ripened?"
+    ],
+    [
+      "HEADLINER",
+      1,
+      "What H performer is the main attraction at a concert or show?"
+    ],
+    [
+      "HEARINGAID",
+      1,
+      "What H device worn in or behind an ear can make some sounds easier to hear?"
+    ],
+    [
+      "HELPDESK",
+      1,
+      "What H service answers questions when people have a problem with a computer or account?"
+    ],
+    [
+      "HIDINGPLACE",
+      1,
+      "What H spot could keep someone out of sight during a game?"
+    ],
+    [
+      "HILLTOP",
+      1,
+      "What H place is at the highest point of a small rise in the land?"
+    ],
+    [
+      "HOBBYSHOP",
+      1,
+      "What H store might sell paint, glue, and supplies for people who enjoy building models?"
+    ],
+    [
+      "HOMEPLATE",
+      1,
+      "What H five-sided base in baseball is stepped on to score a run?"
+    ],
+    [
+      "HOMEROOMTEACHER",
+      1,
+      "What H teacher checks attendance with the same group at the start of the school day?"
+    ],
+    [
+      "HONEYCOMBCELL",
+      1,
+      "What H wax hexagon is one of many little compartments bees build inside a hive?"
+    ],
+    [
+      "HONORROLL",
+      1,
+      "What H school list recognizes students who earn especially high marks?"
+    ],
+    [
+      "HOODORNAMENT",
+      1,
+      "What H small decoration might sit at the front of a car above the grille?"
+    ],
+    [
+      "HORSESTALL",
+      1,
+      "What H walled space in a stable holds one large riding animal?"
+    ],
+    [
+      "HOSPITALBED",
+      1,
+      "What H bed for a patient may be raised at the head or foot by controls?"
+    ],
+    [
+      "HUMMINGBIRDFEEDER",
+      1,
+      "What H container with small openings can hold sweet liquid for birds that hover?"
+    ],
+    [
+      "HYMNBOOK",
+      1,
+      "What H book holds songs meant to be sung in a religious service?"
+    ],
+    [
+      "CALLIGRAPHY",
+      2,
+      "What C art focuses on making carefully shaped, decorative lettering by hand?"
+    ],
+    [
+      "CARBONCYCLE",
+      2,
+      "What C process includes carbon moving among air, oceans, soil, and living things?"
+    ],
+    [
+      "CENTRIPETALFORCE",
+      2,
+      "What C inward force keeps an object moving along a curved or circular path instead of straight ahead?"
+    ],
+    [
+      "CHROMATICSCALE",
+      2,
+      "What C scale moves by half steps and includes all twelve pitches in an octave?"
+    ],
+    [
+      "CITATION",
+      2,
+      "What C brief reference identifies where a writer got a quotation, image, or idea?"
+    ],
+    [
+      "CODEBOOK",
+      2,
+      "What C reference explains a set of labels or categories used to record survey responses?"
+    ],
+    [
+      "COLLECTIVENOUN",
+      2,
+      "What C type of noun names a group as a unit, like “flock” or “team”?"
+    ],
+    [
+      "COMPARATIVE",
+      2,
+      "What C form of an adjective is “taller” when it compares two people?"
+    ],
+    [
+      "CONCENTRICCIRCLES",
+      2,
+      "What C geometry term names rings that share one central point?"
+    ],
+    [
+      "CONJUNCTION",
+      2,
+      "What C part of speech joins words or groups of words, such as “and” or “but”?"
+    ],
+    [
+      "CONNOTATION",
+      2,
+      "What C term describes feelings or associations a word brings to mind beyond its literal meaning?"
+    ],
+    [
+      "CONSUMER",
+      2,
+      "What C organism in a food chain obtains energy by eating other organisms rather than making its own food?"
+    ],
+    [
+      "CONTINENTALSHELF",
+      2,
+      "What C shallow underwater area extends out from the edge of a continent before a steep drop?"
+    ],
+    [
+      "CONTRAST",
+      2,
+      "What C art term describes the difference between light and dark areas or other opposing features?"
+    ],
+    [
+      "COORDINATEGRID",
+      2,
+      "What C plane marked by perpendicular number lines lets you locate points by number pairs?"
+    ],
+    [
+      "CORDIAL",
+      2,
+      "What C adjective describes a greeting that is warm and friendly?"
+    ],
+    [
+      "COSINE",
+      2,
+      "What C trig ratio divides the length of the side next to an acute angle by the hypotenuse?"
+    ],
+    [
+      "COUNTERBALANCE",
+      2,
+      "What C weight or force offsets a different weight or force to keep something balanced?"
+    ],
+    [
+      "COUNTERMELODY",
+      2,
+      "What C secondary tune is heard alongside the primary melody?"
+    ],
+    [
+      "CUMULATIVEFREQUENCY",
+      2,
+      "What C running count includes everything in a data table up to and including the current group?"
     ]
   ]
 }
