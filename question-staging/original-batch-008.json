@@ -1911,6 +1911,166 @@
       "RUGPAD",
       1,
       "What R layer underneath a loose rug can help stop it sliding across the floor?"
+    ],
+    [
+      "SACKRACE",
+      0,
+      "What S race has you stand inside a bag and hop to the finish?"
+    ],
+    [
+      "SAILROPE",
+      0,
+      "What S line do you pull to hold the sail in the right spot?"
+    ],
+    [
+      "SALADSERVER",
+      1,
+      "What S large utensil lifts mixed greens out of a bowl onto a plate?"
+    ],
+    [
+      "SALTMINE",
+      1,
+      "What S underground place is dug to collect rock used for seasoning or melting ice?"
+    ],
+    [
+      "SANDCASTING",
+      2,
+      "What S process pours liquid metal into a mold made from tightly packed sand?"
+    ],
+    [
+      "SAUCER",
+      0,
+      "What S little round plate can sit under a cup of tea?"
+    ],
+    [
+      "SAWMILL",
+      1,
+      "What S building uses machines to turn logs into boards?"
+    ],
+    [
+      "SCAB",
+      0,
+      "What S dry spot can form over a scrape while the skin heals?"
+    ],
+    [
+      "SCALES",
+      1,
+      "What S small overlapping plates cover the skin of many fish?"
+    ],
+    [
+      "SCHOOLBUSSTOP",
+      0,
+      "What S spot do students wait at for the yellow bus to school??"
+    ],
+    [
+      "SCHOOLLUNCH",
+      0,
+      "What S meal can you get in the cafeteria instead of bringing food from home?"
+    ],
+    [
+      "SCREWCAP",
+      1,
+      "What S bottle cover comes off by turning because it fits on a set of threads?"
+    ],
+    [
+      "SCROLLBAR",
+      1,
+      "What S narrow slider lets you move down a long page on a computer screen?"
+    ],
+    [
+      "SCROLLSAW",
+      2,
+      "What S saw uses a thin blade that moves up and down to cut detailed curved shapes in wood?"
+    ],
+    [
+      "SEAFOAM",
+      0,
+      "What S white bubbles can waves leave at the edge of the ocean?"
+    ],
+    [
+      "SEASHELL",
+      0,
+      "What S hard shape washed onto a beach once covered a small animal?"
+    ],
+    [
+      "SECONDBASE",
+      1,
+      "What S baseball base do runners reach just after running from first?"
+    ],
+    [
+      "SEEDBED",
+      1,
+      "What S patch has its soil prepared so newly planted seeds can grow?"
+    ],
+    [
+      "SEEDCOAT",
+      1,
+      "What S thin outer layer protects what is inside a seed before it sprouts?"
+    ],
+    [
+      "SELFTIMER",
+      1,
+      "What S camera feature waits a little before taking the picture so you can join the group?"
+    ],
+    [
+      "SEMICOLON",
+      2,
+      "What S punctuation mark has a dot above a comma and can connect two closely related sentences?"
+    ],
+    [
+      "SEMITONE",
+      2,
+      "What S musical interval is the distance between neighboring keys on a piano?"
+    ],
+    [
+      "SEWINGBASKET",
+      0,
+      "What S basket might hold needles, buttons, and thread?"
+    ],
+    [
+      "SHADOWBOX",
+      1,
+      "What S deep frame lets you display objects that are too thick for an ordinary picture frame?"
+    ],
+    [
+      "SHAGRUG",
+      0,
+      "What S rug has long soft tufts that feel fuzzy around your toes?"
+    ],
+    [
+      "SHAMROCK",
+      1,
+      "What S small clover-like plant is known as a symbol of Ireland?"
+    ],
+    [
+      "SHEETPAN",
+      1,
+      "What S flat baking tray has a rim that keeps small drips from falling into the oven?"
+    ],
+    [
+      "SHELLAC",
+      2,
+      "What S wood finish is made from a resin produced by the lac insect?"
+    ],
+    [
+      "SHELVINGUNIT",
+      1,
+      "What S freestanding frame has several horizontal shelves stacked vertically for storage?"
+    ],
+    [
+      "SHINGLES",
+      1,
+      "What S overlapping pieces on a roof help rain run down without getting into the building?"
+    ],
+    [
+      "SHOESHINE",
+      1,
+      "What S treatment makes shoes glossy after someone rubs in polish?"
+    ],
+    [
+      "SHUTTERBUTTON",
+      1,
+      "What S camera control starts the action that records a photograph?"
     ]
   ]
 }
