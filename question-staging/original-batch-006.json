@@ -3780,6 +3780,321 @@
       "ARID",
       2,
       "What A adjective describes a climate where very little rain falls and the ground is often dry?"
+    ],
+    [
+      "CANCEL",
+      1,
+      "What C verb means to decide that a planned event will not take place?"
+    ],
+    [
+      "CASTER",
+      1,
+      "What six-letter C word means a small swiveling wheel under a cart?"
+    ],
+    [
+      "CHANGINGROOM",
+      1,
+      "What C private room in a clothing store lets you try things on?"
+    ],
+    [
+      "CHARGE",
+      1,
+      "What C word means to fill a battery with electric energy so it can work again?"
+    ],
+    [
+      "CHEERLEADER",
+      1,
+      "What C person leads cheers to get fans excited about a team?"
+    ],
+    [
+      "CHEF",
+      0,
+      "What four-letter C word names a person who cooks meals for a restaurant?"
+    ],
+    [
+      "CLEARANCE",
+      1,
+      "What C term on a shop sign can mean selling items cheaply to make room for new stock?"
+    ],
+    [
+      "CLERK",
+      1,
+      "What C worker can help customers at a counter and take payment?"
+    ],
+    [
+      "CLICK",
+      0,
+      "What five-letter C sound might a mouse button make when you press it?"
+    ],
+    [
+      "CLIPBOARD",
+      1,
+      "What C board has a clip at the top to hold papers while you write standing up?"
+    ],
+    [
+      "CLOUDY",
+      0,
+      "What C word describes the sky when you can hardly see any blue between clouds?"
+    ],
+    [
+      "COMBINE",
+      1,
+      "What C word means to bring two or more things together to make one mix or group?"
+    ],
+    [
+      "COMPARE",
+      1,
+      "What C word means to look at two things and notice what's the same or different?"
+    ],
+    [
+      "COMPETE",
+      1,
+      "What C word means to take part in a contest against other people?"
+    ],
+    [
+      "CONSIDER",
+      1,
+      "What C verb means to think carefully about a choice before deciding?"
+    ],
+    [
+      "CONSTRUCTION",
+      1,
+      "What C word means the work of building something, like a house or a bridge?"
+    ],
+    [
+      "CONTINUE",
+      1,
+      "What C verb means to keep doing something instead of stopping?"
+    ],
+    [
+      "CONVINCE",
+      1,
+      "What C verb means to make someone believe something by giving them reasons?"
+    ],
+    [
+      "COOPERATION",
+      1,
+      "What C word means working with other people so you can get something done together?"
+    ],
+    [
+      "COPY",
+      0,
+      "What C word means a second version that looks the same as the first?"
+    ],
+    [
+      "COUNTDOWN",
+      1,
+      "What C sequence goes backward toward zero before an event like a rocket launch?"
+    ],
+    [
+      "COURSE",
+      1,
+      "What C word can mean the route followed in a race?"
+    ],
+    [
+      "COURTESY",
+      1,
+      "What C word means showing good manners and consideration for other people?"
+    ],
+    [
+      "CRAWL",
+      0,
+      "What C word means to move on your hands and knees?"
+    ],
+    [
+      "CROP",
+      1,
+      "What C word means a plant grown to harvest, like corn in a field?"
+    ],
+    [
+      "CRUMPLE",
+      1,
+      "What C verb means to crush paper until it wrinkles and no longer lies flat?"
+    ],
+    [
+      "CRUST",
+      0,
+      "What five-letter C word means the harder outside part of a piece of bread?"
+    ],
+    [
+      "CURRENT",
+      1,
+      "What C word can mean water in a river moving in a certain direction?"
+    ],
+    [
+      "CUSHION",
+      0,
+      "What C soft pad can you sit on to make a hard chair more comfy?"
+    ],
+    [
+      "DAILY",
+      1,
+      "What D word means every day, like a cartoon printed in each day's newspaper?"
+    ],
+    [
+      "DAMAGE",
+      1,
+      "What D word means harm done to something, like the dents left by falling hail?"
+    ],
+    [
+      "DANCESTEP",
+      0,
+      "What D move might you practice so your feet follow a song's beat?"
+    ],
+    [
+      "DATE",
+      0,
+      "What four-letter D word tells which day something happens, like June 1?"
+    ],
+    [
+      "DAYLIGHT",
+      0,
+      "What D word means the natural light you can see between sunrise and sunset?"
+    ],
+    [
+      "DAZZLE",
+      1,
+      "What D word means to make someone blink or squint with a sudden bright light?"
+    ],
+    [
+      "DEAL",
+      1,
+      "What D verb means to pass out cards to the players before a card game?"
+    ],
+    [
+      "DECIDE",
+      1,
+      "What D verb means to choose what you will do after thinking about the choices?"
+    ],
+    [
+      "DEFENSE",
+      1,
+      "What D part of a team's play tries to stop the other side from scoring?"
+    ],
+    [
+      "DEFLECT",
+      1,
+      "What D word means to turn something aside from where it was headed, like a ball off a bat?"
+    ],
+    [
+      "DEMONSTRATE",
+      1,
+      "What D word means to show how something is done, like showing someone how to tie a knot?"
+    ],
+    [
+      "DENIM",
+      1,
+      "What D hard-wearing cotton cloth is often used to make blue jeans?"
+    ],
+    [
+      "DEPTH",
+      1,
+      "What D measurement tells how far down the bottom of a pool is?"
+    ],
+    [
+      "DESIGN",
+      1,
+      "What D verb means to plan how something will look or work before making it?"
+    ],
+    [
+      "DETAIL",
+      1,
+      "What D word means one small part or fact about something larger?"
+    ],
+    [
+      "DEVICE",
+      1,
+      "What D word means a tool or piece of equipment made for a purpose?"
+    ],
+    [
+      "DIFFER",
+      1,
+      "What D verb means to be unlike one another, as two flavors might be?"
+    ],
+    [
+      "DIM",
+      0,
+      "What three-letter D word means not very bright, like a light set low?"
+    ],
+    [
+      "DISC",
+      1,
+      "What four-letter D word means a round flat object, like the shape of a music CD?"
+    ],
+    [
+      "DISMISS",
+      1,
+      "What D verb means to tell a class that the lesson is over and they may leave?"
+    ],
+    [
+      "DISPLAY",
+      1,
+      "What D word means to set something out so that people can see it?"
+    ],
+    [
+      "DISTRACT",
+      1,
+      "What D verb means to take someone's attention away from what they were doing?"
+    ],
+    [
+      "DOLLAR",
+      0,
+      "What six-letter D word names the amount of money equal to one hundred cents?"
+    ],
+    [
+      "DOWNLOAD",
+      1,
+      "What D word means to copy a file from the internet onto your device?"
+    ],
+    [
+      "DRILL",
+      1,
+      "What D tool turns a pointed bit to make a hole in wood or metal?"
+    ],
+    [
+      "DURABLE",
+      1,
+      "What D adjective describes boots made to last a long time without wearing out?"
+    ],
+    [
+      "EARTHWORM",
+      0,
+      "What E long soft animal digs through soil and sometimes comes out after rain?"
+    ],
+    [
+      "EFFECT",
+      1,
+      "What E word means a result caused by something else, like a puddle caused by rain?"
+    ],
+    [
+      "EFFORT",
+      1,
+      "What E word means the energy you put into doing a difficult job?"
+    ],
+    [
+      "ENCOURAGE",
+      1,
+      "What E verb means to give someone confidence to keep trying?"
+    ],
+    [
+      "ERRAND",
+      1,
+      "What E short trip might you make to return a book or pick up a package?"
+    ],
+    [
+      "EVAPORATE",
+      1,
+      "What E word means to turn into a gas, like water that disappears from a drying puddle?"
+    ],
+    [
+      "EXPRESS",
+      1,
+      "What E word means to show your thoughts or feelings through words, pictures or actions?"
+    ],
+    [
+      "EYECONTACT",
+      1,
+      "What E kind of contact happens when people look at each other's eyes while talking?"
     ]
   ]
 }
