@@ -2410,6 +2410,251 @@
       "PURIFY",
       2,
       "What P verb means to remove unwanted substances, as when treatment makes water cleaner?"
+    ],
+    [
+      "X",
+      0,
+      "What letter makes a Z sound at the start of “xylophone”?"
+    ],
+    [
+      "XRAYFLUORESCENCE",
+      2,
+      "What two-word lab method uses X-rays and records the fluorescence from a sample to identify its chemical elements?"
+    ],
+    [
+      "XYLEM",
+      2,
+      "What five-letter X tissue makes up the wood laid down in a tree's annual growth rings?"
+    ],
+    [
+      "EGGROLL",
+      0,
+      "What E crunchy roll with vegetables inside might come with a Chinese takeout meal?"
+    ],
+    [
+      "JOGGER",
+      1,
+      "What J person runs at an easy pace to get exercise?"
+    ],
+    [
+      "JUICECARTON",
+      0,
+      "What J folded paper container can you pour orange juice from?"
+    ],
+    [
+      "KINDLING",
+      1,
+      "What K word means the small, dry pieces of wood used to help a fire start?"
+    ],
+    [
+      "KINSFOLK",
+      2,
+      "What K word means family members or relatives?"
+    ],
+    [
+      "KNOTTY",
+      1,
+      "What K word can describe a piece of wood filled with hard, round knots?"
+    ],
+    [
+      "NAMESAKE",
+      2,
+      "What N person or thing has the same name as someone it was named after?"
+    ],
+    [
+      "NARRATE",
+      1,
+      "What N verb means to tell the events of a story aloud?"
+    ],
+    [
+      "NATURALLIGHT",
+      2,
+      "What N light comes from the Sun or sky instead of lamps?"
+    ],
+    [
+      "NEGLIGIBLE",
+      2,
+      "What N adjective means so small that it hardly matters to the final result?"
+    ],
+    [
+      "NESTINGDOLLS",
+      1,
+      "What N hollow dolls fit inside each other from biggest to smallest?"
+    ],
+    [
+      "NEWSCAST",
+      1,
+      "What N radio or television program reports what is happening in the world?"
+    ],
+    [
+      "NICKNAME",
+      1,
+      "What N familiar name, like Liz for Elizabeth, might friends use instead of someone's full first name?"
+    ],
+    [
+      "NONMETAL",
+      2,
+      "What N kind of element includes oxygen and sulfur rather than iron or copper?"
+    ],
+    [
+      "NONPERISHABLE",
+      2,
+      "What N word on a food drive list describes items that keep for a long time without refrigeration?"
+    ],
+    [
+      "NORTHBOUND",
+      1,
+      "What N word on a highway sign tells you the traffic is heading toward the north?"
+    ],
+    [
+      "NUMERIC",
+      2,
+      "What N adjective describes data given in numbers rather than words?"
+    ],
+    [
+      "CHOMP",
+      0,
+      "What C word means to take a big bite and chew it noisily?"
+    ],
+    [
+      "COINFLIP",
+      1,
+      "What C action lets you pick between two choices by seeing whether heads or tails lands up?"
+    ],
+    [
+      "COME",
+      0,
+      "What C word finishes “Please ___ here and sit with us”?"
+    ],
+    [
+      "COOL",
+      0,
+      "What four-letter C word means a little cold, like shade on a summer day?"
+    ],
+    [
+      "COUNTER",
+      0,
+      "What C flat kitchen surface can you put a plate on while you make lunch?"
+    ],
+    [
+      "CRATE",
+      0,
+      "What C type of box can hold a lot of bottles for carrying?"
+    ],
+    [
+      "CREEP",
+      0,
+      "What C word means to move slowly and quietly, like a cat sneaking closer?"
+    ],
+    [
+      "CUDDLE",
+      0,
+      "What C word means to hold close with both arms, like holding a stuffed toy?"
+    ],
+    [
+      "CUT",
+      0,
+      "What three-letter C word means to split paper with scissors?"
+    ],
+    [
+      "DAIRY",
+      1,
+      "What D group of foods includes milk, yogurt and cheese?"
+    ],
+    [
+      "DELICIOUS",
+      0,
+      "What D word means very good to eat?"
+    ],
+    [
+      "DIP",
+      0,
+      "What D word means to put part of a chip into a bowl of sauce?"
+    ],
+    [
+      "DISHDRAINER",
+      1,
+      "What D rack beside a sink holds washed dishes while water drips off?"
+    ],
+    [
+      "DRAW",
+      0,
+      "What D word means to make a picture with a pencil?"
+    ],
+    [
+      "DRINK",
+      0,
+      "What D word means to take water into your mouth and swallow it?"
+    ],
+    [
+      "DRIVE",
+      0,
+      "What D word means to steer and control a car as it moves?"
+    ],
+    [
+      "DROP",
+      0,
+      "What D word means to let something fall out of your hand?"
+    ],
+    [
+      "EVER",
+      0,
+      "What E word finishes “Have you ___ seen a rainbow at night”?"
+    ],
+    [
+      "EXIT",
+      0,
+      "What four-letter E word might be on a sign that shows the way out?"
+    ],
+    [
+      "FARMLAND",
+      1,
+      "What F land is used for growing crops or raising farm animals?"
+    ],
+    [
+      "FAST",
+      0,
+      "What F word means moving quickly, like a car on a race track?"
+    ],
+    [
+      "FEW",
+      0,
+      "What F word means not many?"
+    ],
+    [
+      "FLIPPERS",
+      0,
+      "What F things can you wear on your feet to swim like a seal?"
+    ],
+    [
+      "FLUSH",
+      0,
+      "What F word means to make fresh water carry the waste out of a toilet?"
+    ],
+    [
+      "FOOTBALLFIELD",
+      0,
+      "What F field has goalposts and marked yard lines for football?"
+    ],
+    [
+      "FOOTPRINTS",
+      0,
+      "What F marks in the snow show where someone stepped?"
+    ],
+    [
+      "FORGET",
+      0,
+      "What F word means to stop remembering something, like a name you once knew?"
+    ],
+    [
+      "FRUITJUICE",
+      0,
+      "What F drink comes from squeezing things like oranges and grapes?"
+    ],
+    [
+      "FUZZY",
+      0,
+      "What F word describes a teddy bear covered with soft little hairs?"
     ]
   ]
 }
