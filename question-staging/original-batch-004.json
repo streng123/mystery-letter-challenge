@@ -3085,6 +3085,426 @@
       "XOUT",
       0,
       "What phrase means to cross out a wrong answer by drawing the letter after W?"
+    ],
+    [
+      "XRAYROOM",
+      0,
+      "What X room at the dentist has a machine that takes pictures inside your teeth?"
+    ],
+    [
+      "X",
+      0,
+      "Which letter makes the “ks” sound you hear at the end of fox?"
+    ],
+    [
+      "YAXIS",
+      2,
+      "What axis contains the point where x equals zero and y equals three?"
+    ],
+    [
+      "PAID",
+      0,
+      "What P word fits “I handed over two dollars and ___ for my snack”?"
+    ],
+    [
+      "PAINTED",
+      0,
+      "What P word fits “I ___ the wall green with a brush”?"
+    ],
+    [
+      "PEEKED",
+      0,
+      "What P word fits “I ___ through the crack to see into the other room”?"
+    ],
+    [
+      "PINCHED",
+      0,
+      "What P word fits “I ___ the dough between my thumb and finger”?"
+    ],
+    [
+      "PLACED",
+      0,
+      "What P word fits “I picked up the glass and ___ it on the table”?"
+    ],
+    [
+      "PLOWED",
+      0,
+      "What P word fits “The truck ___ the snow to the side of the road”?"
+    ],
+    [
+      "POPPED",
+      0,
+      "What P word fits “The balloon ___ with a loud bang”?"
+    ],
+    [
+      "POURED",
+      0,
+      "What P word fits “I ___ the juice from the pitcher into a glass”?"
+    ],
+    [
+      "PRACTICED",
+      0,
+      "What P word fits “I ___ my song daily so I could play it well”?"
+    ],
+    [
+      "PRETENDED",
+      0,
+      "What P word fits “For the play, I ___ to be a dragon”?"
+    ],
+    [
+      "PROMISED",
+      0,
+      "What P word fits “I ___ to return the book by Friday”?"
+    ],
+    [
+      "RACED",
+      0,
+      "What R word fits “We ___ to see who could reach the fence first”?"
+    ],
+    [
+      "RAKED",
+      0,
+      "What R word fits “Dad ___ the leaves into a tall pile”?"
+    ],
+    [
+      "REACHED",
+      0,
+      "What R word fits “I ___ up to get a book from the high shelf”?"
+    ],
+    [
+      "REMEMBERED",
+      0,
+      "What R word fits “I ___ my hat this time and did not forget it”?"
+    ],
+    [
+      "RENTED",
+      0,
+      "What R word means paid to borrow something, like a boat for one hour?"
+    ],
+    [
+      "RESTED",
+      0,
+      "What R word fits “I sat on the bench and ___ after running”?"
+    ],
+    [
+      "RHYMED",
+      0,
+      "What R word fits “Cat and hat ___ in the song”?"
+    ],
+    [
+      "RINSED",
+      0,
+      "What R word fits “I ___ the suds off my hands with clean water”?"
+    ],
+    [
+      "ROLLED",
+      0,
+      "What R word fits “The ball ___ down the ramp”?"
+    ],
+    [
+      "SAVED",
+      0,
+      "What S word fits “I put my money aside and ___ it for a toy”?"
+    ],
+    [
+      "SEALED",
+      0,
+      "What S word fits “I pressed the sticky flap down and ___ the envelope”?"
+    ],
+    [
+      "SHOOK",
+      0,
+      "What S word fits “I ___ the jar to hear the beans rattle”?"
+    ],
+    [
+      "SHOWED",
+      0,
+      "What S word fits “I ___ Grandma my picture so she could see it”?"
+    ],
+    [
+      "SLID",
+      0,
+      "What S word fits “The puck ___ smoothly across the ice”?"
+    ],
+    [
+      "SNIFFED",
+      0,
+      "What S word fits “The dog ___ my shoe to see how it smelled”?"
+    ],
+    [
+      "SNOWED",
+      0,
+      "What S word fits “It ___ last night, and now the ground is white”?"
+    ],
+    [
+      "STACKED",
+      0,
+      "What S word fits “I ___ the blocks one on top of another”?"
+    ],
+    [
+      "STAYED",
+      0,
+      "What S word fits “I ___ home on Saturday instead of going out”?"
+    ],
+    [
+      "SWEPT",
+      0,
+      "What S word fits “I ___ the crumbs into a pile with a broom”?"
+    ],
+    [
+      "SWUNG",
+      0,
+      "What S word fits “I sat on the swing and ___ back and forth”?"
+    ],
+    [
+      "TAPPED",
+      0,
+      "What T word fits “I lightly ___ my finger on the table to get attention”?"
+    ],
+    [
+      "TAUGHT",
+      0,
+      "What T word fits “My uncle ___ me how to fold a paper plane”?"
+    ],
+    [
+      "THANKED",
+      0,
+      "What T word fits “I ___ my aunt for helping with my homework”?"
+    ],
+    [
+      "TIED",
+      0,
+      "What T word fits “I ___ my laces in a bow before leaving”?"
+    ],
+    [
+      "TOSSED",
+      0,
+      "What T word fits “I gently ___ the ball to my friend”?"
+    ],
+    [
+      "TRACED",
+      0,
+      "What T word fits “I ___ the shape by drawing around it with a pencil”?"
+    ],
+    [
+      "TRADED",
+      0,
+      "What T word fits “I gave her my sticker for hers; we ___”?"
+    ],
+    [
+      "TREMBLED",
+      0,
+      "What T word means shook a little, like hands when someone feels scared?"
+    ],
+    [
+      "TRICKED",
+      0,
+      "What T word means fooled someone into thinking something that was not true?"
+    ],
+    [
+      "TRIED",
+      0,
+      "What T word fits “I ___ to lift the box, but it was too heavy”?"
+    ],
+    [
+      "TURNED",
+      0,
+      "What T word fits “I ___ around to face the door”?"
+    ],
+    [
+      "FIREWOODRACK",
+      1,
+      "What F stand holds cut logs off the ground until you need them for a fire?"
+    ],
+    [
+      "FLOORMAT",
+      1,
+      "What F item covers the ground just inside a door so people can wipe their shoes?"
+    ],
+    [
+      "FOAMBRUSH",
+      1,
+      "What F painting tool has a soft block instead of hairs at its tip?"
+    ],
+    [
+      "FOLDINGCHAIR",
+      1,
+      "What F seat has hinged parts so it can collapse flat when you store it?"
+    ],
+    [
+      "FOODBANK",
+      1,
+      "What F organization gathers and stores grocery donations for local pantries to hand out?"
+    ],
+    [
+      "FRONTPORCH",
+      1,
+      "What F outdoor area often has a roof and sits just outside the main entrance of a house?"
+    ],
+    [
+      "FROSTINGBAG",
+      1,
+      "What two-word F pouch can you squeeze to pipe a sweet topping onto a cake?"
+    ],
+    [
+      "GARDENBED",
+      1,
+      "What G patch of soil can be set aside for flowers or vegetables?"
+    ],
+    [
+      "GLASSPANE",
+      1,
+      "What G flat sheet in a window lets light through and blocks the wind?"
+    ],
+    [
+      "GRAVYBOAT",
+      1,
+      "What G dish has a spout for pouring sauce onto mashed potatoes?"
+    ],
+    [
+      "GROWTHCHART",
+      1,
+      "What G record can track how your height changes as you get older?"
+    ],
+    [
+      "HEADBOARD",
+      1,
+      "What H flat panel sits at the pillow end of a bed?"
+    ],
+    [
+      "HEATPUMP",
+      1,
+      "What H machine warms or cools a building by moving warmth from one place to another?"
+    ],
+    [
+      "HEELS",
+      1,
+      "What H parts of your feet are at the back, below your ankles?"
+    ],
+    [
+      "HINGEPIN",
+      1,
+      "What H metal rod joins the two leaves of a hinge and lets them swing?"
+    ],
+    [
+      "HORIZONTALBAR",
+      1,
+      "What H gym bar stays level as you hang from it?"
+    ],
+    [
+      "INDEXCARD",
+      1,
+      "What I stiff paper rectangle can hold one short note or vocabulary word?"
+    ],
+    [
+      "INFLATION",
+      1,
+      "What I term describes what’s happening when prices in general go up over time?"
+    ],
+    [
+      "INTERSECTION",
+      1,
+      "What I term means the place where two or more roads meet or cross?"
+    ],
+    [
+      "IRISHSEA",
+      1,
+      "What I sea lies between Ireland and Great Britain?"
+    ],
+    [
+      "JAMJAR",
+      1,
+      "What J glass container might hold a cooked fruit spread for toast?"
+    ],
+    [
+      "JOINTED",
+      1,
+      "What J word describes a wooden puppet whose parts can bend where they join?"
+    ],
+    [
+      "JOURNALENTRY",
+      1,
+      "What J written record could you add to a diary to describe what happened on a certain day?"
+    ],
+    [
+      "DIALTONE",
+      2,
+      "What D steady sound on a traditional landline tells you that it’s ready for you to dial?"
+    ],
+    [
+      "DOUBLEREED",
+      2,
+      "What D type of reed on an oboe has two pieces of cane that vibrate against each other?"
+    ],
+    [
+      "ELECTRICCHARGE",
+      2,
+      "What E property measured in coulombs can be positive or negative?"
+    ],
+    [
+      "ENDNOTE",
+      2,
+      "What E kind of reference note goes at the end of a book or section instead of the bottom of a page?"
+    ],
+    [
+      "EQUILATERALTRIANGLE",
+      2,
+      "What E triangle has all its side lengths equal?"
+    ],
+    [
+      "FIELDOFVIEW",
+      2,
+      "What F term describes how much of a scene you can see through a lens at one time?"
+    ],
+    [
+      "FIRSTPERSON",
+      2,
+      "What F point of view tells a story using “I” from the narrator’s own perspective?"
+    ],
+    [
+      "FORMLETTER",
+      2,
+      "What F written message uses the same template for many recipients?"
+    ],
+    [
+      "FUNDAMENTALFREQUENCY",
+      2,
+      "What F frequency is the lowest in a sound’s harmonic series?"
+    ],
+    [
+      "GASGIANT",
+      2,
+      "What G planet type includes Jupiter and Saturn, which consist largely of hydrogen and helium?"
+    ],
+    [
+      "GEARTOOTH",
+      2,
+      "What G projecting part of a cogwheel meshes with a matching space on another wheel?"
+    ],
+    [
+      "GEOMETRICMEAN",
+      2,
+      "What G mean of two positive numbers is the square root of their product?"
+    ],
+    [
+      "GEOTHERMALENERGY",
+      2,
+      "What G energy comes from natural heat inside the Earth?"
+    ],
+    [
+      "GIVENNAME",
+      2,
+      "What G name is assigned to a person as a personal name, separate from their family name?"
+    ],
+    [
+      "GRADEPOINTAVERAGE",
+      2,
+      "What G numerical summary combines school grades from different classes into one average?"
+    ],
+    [
+      "GRADUATEDCYLINDER",
+      2,
+      "What G tall laboratory container has markings for measuring liquid volume?"
     ]
   ]
 }
