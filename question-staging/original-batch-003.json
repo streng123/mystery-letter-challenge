@@ -4,7 +4,7 @@
     400,
     200
   ],
-  "status": "partial_reviewed",
+  "status": "editorial_reviewed",
   "rows": [
     [
       "CUBBY",
@@ -4320,6 +4320,691 @@
       "TYPE",
       0,
       "What T word means to press keys on a keyboard to spell words?"
+    ],
+    [
+      "NIGHTFALL",
+      1,
+      "What N word describes the time when daylight fades and the sky becomes dark?"
+    ],
+    [
+      "NIMBLE",
+      1,
+      "What N word describes someone who can move lightly and quickly?"
+    ],
+    [
+      "OWED",
+      1,
+      "What O word fits “I ___ Max five dollars after borrowing his money”?"
+    ],
+    [
+      "PLANNED",
+      1,
+      "What P word means you decided what to do before it happened?"
+    ],
+    [
+      "PLUCK",
+      1,
+      "What P word means to pull something off with your fingers, like a petal?"
+    ],
+    [
+      "SIMMER",
+      1,
+      "What cooking word means to heat a liquid until only small bubbles rise gently?"
+    ],
+    [
+      "THAWED",
+      1,
+      "What T word fits “The frozen berries ___ when I left them out”?"
+    ],
+    [
+      "TRUST",
+      1,
+      "What T word means to believe that someone will keep their promise?"
+    ],
+    [
+      "DAYCAMP",
+      1,
+      "At what kind of camp do children go home for the night instead of sleeping there?"
+    ],
+    [
+      "DEBATE",
+      1,
+      "What kind of discussion has opposing sides give reasons for and against a statement?"
+    ],
+    [
+      "DECLINE",
+      1,
+      "What D word means to politely say no to an invitation?"
+    ],
+    [
+      "DEHYDRATE",
+      1,
+      "What verb means to remove water from something, such as fruit being dried for a snack?"
+    ],
+    [
+      "DEPART",
+      1,
+      "What D word means to leave, as a train does when it pulls away from the station?"
+    ],
+    [
+      "DESCEND",
+      1,
+      "What D verb means to move downward rather than climb up?"
+    ],
+    [
+      "DESCRIBE",
+      1,
+      "What D word means to tell other people what something looks or feels like?"
+    ],
+    [
+      "DISCONNECT",
+      1,
+      "What word means to separate two things that were joined, like unplugging a cord?"
+    ],
+    [
+      "DISGUISE",
+      1,
+      "What word means clothing or makeup used so other people will not recognize you?"
+    ],
+    [
+      "DISMANTLE",
+      1,
+      "What D verb means to take a whole machine apart into its pieces?"
+    ],
+    [
+      "DISTURB",
+      1,
+      "What D verb means to interrupt someone who is sleeping or trying to concentrate?"
+    ],
+    [
+      "DITCH",
+      1,
+      "What narrow channel alongside a road collects rainwater?"
+    ],
+    [
+      "DOCKWORKER",
+      1,
+      "What person loads or unloads ships at a dock?"
+    ],
+    [
+      "DOCUMENTARY",
+      1,
+      "What kind of film tells about real people, events, or places rather than an invented story?"
+    ],
+    [
+      "DOGSLED",
+      1,
+      "What kind of sled travels over snow behind a team of dogs?"
+    ],
+    [
+      "DOUBLECHECK",
+      1,
+      "What two-word verb means to look again to make sure you did not make a mistake?"
+    ],
+    [
+      "DOUBLES",
+      1,
+      "What is a game of tennis called when two players on each side play as teams?"
+    ],
+    [
+      "DOWNSTREAM",
+      1,
+      "What direction do you go if you follow the current in a river instead of walking against it?"
+    ],
+    [
+      "DRAINAGE",
+      1,
+      "What term means the way excess water flows away from a place?"
+    ],
+    [
+      "DREAD",
+      1,
+      "What D word means to feel very afraid of something that is coming?"
+    ],
+    [
+      "DRILLBIT",
+      1,
+      "What replaceable part of a drill turns and cuts the actual hole?"
+    ],
+    [
+      "DRIVEWAY",
+      1,
+      "What short path leads from a road to a place where cars can park at a house?"
+    ],
+    [
+      "DROPLET",
+      1,
+      "What D word means a very small round drop of liquid?"
+    ],
+    [
+      "DUSTCOVER",
+      1,
+      "What sheet or case protects a musical instrument or machine from dust when it is not in use?"
+    ],
+    [
+      "DUSTER",
+      1,
+      "What tool with soft fibers picks up dust from shelves and other surfaces?"
+    ],
+    [
+      "DUTY",
+      1,
+      "What D word means a task you are responsible for doing?"
+    ],
+    [
+      "EARLYBIRD",
+      1,
+      "What two-word nickname is given to a person who regularly arrives or gets up very early?"
+    ],
+    [
+      "EARPIECE",
+      1,
+      "What small receiver can sit in one ear so a person can listen privately?"
+    ],
+    [
+      "EGGTOSS",
+      1,
+      "What party game has partners throw a raw egg back and forth and step farther apart after each catch?"
+    ],
+    [
+      "ELAPSEDTIME",
+      1,
+      "What term means how long from when something starts until it ends?"
+    ],
+    [
+      "ELBOWROOM",
+      1,
+      "What two-word term means enough space to move your arms without hitting anyone?"
+    ],
+    [
+      "ELECTRICIAN",
+      1,
+      "What worker installs and repairs wiring in houses and other buildings?"
+    ],
+    [
+      "EMERGE",
+      1,
+      "What E verb means to come out into view, like a butterfly leaving its chrysalis?"
+    ],
+    [
+      "EMPATHY",
+      1,
+      "What word means understanding how another person might feel in their situation?"
+    ],
+    [
+      "ENCLOSE",
+      1,
+      "What E verb means to put something inside a cover or a fence?"
+    ],
+    [
+      "ENDURANCE",
+      1,
+      "What E word describes the ability to keep going for a long time without getting too tired?"
+    ],
+    [
+      "ENROLL",
+      1,
+      "What E word means to sign up officially for a class?"
+    ],
+    [
+      "ENTERTAIN",
+      1,
+      "What E verb means to amuse people, for example by telling them a funny story?"
+    ],
+    [
+      "EQUALSIGN",
+      1,
+      "What symbol made of two short horizontal lines means the values on both sides are the same?"
+    ],
+    [
+      "ERODE",
+      1,
+      "What E verb describes what flowing water does when it slowly wears away rock or soil?"
+    ],
+    [
+      "ESCORT",
+      1,
+      "What E word means to go with someone in order to guide or protect them?"
+    ],
+    [
+      "ESTIMATE",
+      1,
+      "What E word means to work out an answer that is close enough without measuring it exactly?"
+    ],
+    [
+      "EVACUATE",
+      1,
+      "What E word means to leave a place and move somewhere safer during an emergency?"
+    ],
+    [
+      "EVALUATE",
+      1,
+      "What E word means to judge how well something works after checking it?"
+    ],
+    [
+      "EXCLUDE",
+      1,
+      "What E word means to leave something or someone out of a group?"
+    ],
+    [
+      "EXPAND",
+      1,
+      "What E word means to spread out and take up more space?"
+    ],
+    [
+      "EXPEDITION",
+      1,
+      "What E word means an organized journey taken for a special goal such as exploration?"
+    ],
+    [
+      "EXPERIMENT",
+      1,
+      "What kind of test can help show whether a scientific idea is correct?"
+    ],
+    [
+      "EXPERT",
+      1,
+      "What E word names a person who knows a great deal about one subject?"
+    ],
+    [
+      "EXPIRE",
+      1,
+      "What E verb means to reach the end of the time when a ticket or pass can be used?"
+    ],
+    [
+      "EXPLAIN",
+      1,
+      "What E verb means to make an idea clear so another person can understand it?"
+    ],
+    [
+      "EXPRESSWAY",
+      1,
+      "What kind of road is built for fast travel and typically has limited places to enter or leave?"
+    ],
+    [
+      "EXTEND",
+      1,
+      "What E word means to make something longer in time or in length?"
+    ],
+    [
+      "EXTERIOR",
+      1,
+      "What E word means the outer surface or outside part of a building?"
+    ],
+    [
+      "EYELINER",
+      1,
+      "What type of makeup draws a line near the edge of the eyelid?"
+    ],
+    [
+      "EYEWITNESS",
+      1,
+      "What word describes a person who saw an event happen rather than only hearing about it?"
+    ],
+    [
+      "FACTCHECK",
+      1,
+      "What two-word verb means to look up whether a claim is true before you repeat it?"
+    ],
+    [
+      "FADE",
+      1,
+      "What verb means to lose color gradually when left in bright sunlight?"
+    ],
+    [
+      "FANFARE",
+      1,
+      "What short, loud piece of music is played to announce an important person or event?"
+    ],
+    [
+      "FARMERSMARKET",
+      1,
+      "What market usually lets customers buy produce directly from the people who grew it?"
+    ],
+    [
+      "FASCINATED",
+      1,
+      "What F word means so interested that you want to keep watching or learning?"
+    ],
+    [
+      "FASTFORWARD",
+      1,
+      "What two-word command skips ahead quickly through a recording?"
+    ],
+    [
+      "FAULTY",
+      1,
+      "What F word describes a tool with a problem that keeps it from working correctly?"
+    ],
+    [
+      "FEE",
+      1,
+      "What word means the price charged for a service, rather than for a thing to take home?"
+    ],
+    [
+      "FEEBLE",
+      1,
+      "What word beginning with F means weak and lacking strength?"
+    ],
+    [
+      "FEEDBACK",
+      1,
+      "What F word means comments you get that can help you improve your work?"
+    ],
+    [
+      "FESTIVAL",
+      1,
+      "What F word names an event with performances, food, or games to celebrate a special occasion?"
+    ],
+    [
+      "FICTIONAL",
+      1,
+      "What word beginning with F describes a person in a book who was invented by its writer?"
+    ],
+    [
+      "FIELDGOAL",
+      1,
+      "In football, what scoring play sends a kicked ball through the uprights for three points?"
+    ],
+    [
+      "FIFTHS",
+      1,
+      "What plural name describes equal pieces when a whole is split into five of them?"
+    ],
+    [
+      "FILECABINET",
+      1,
+      "What piece of furniture with deep drawers holds folders full of papers?"
+    ],
+    [
+      "FILLET",
+      1,
+      "What word beginning with F means a piece of fish from which the bones have usually been removed?"
+    ],
+    [
+      "FILTERED",
+      1,
+      "What F word describes water that has passed through material that removes some unwanted particles?"
+    ],
+    [
+      "FIRMLY",
+      1,
+      "What F word means holding something tightly so it doesn't move?"
+    ],
+    [
+      "FITTINGROOM",
+      1,
+      "What small room in a store can you use to try on clothes?"
+    ],
+    [
+      "FIXABLE",
+      1,
+      "What F word means something broken can still be repaired?"
+    ],
+    [
+      "FLATBED",
+      1,
+      "What word names the open flat platform on a truck used to carry large loads?"
+    ],
+    [
+      "FLATTEN",
+      1,
+      "What F verb means to press a ball of dough until it becomes thin and flat?"
+    ],
+    [
+      "FLEXIBLE",
+      1,
+      "What F word describes a material that can bend without breaking?"
+    ],
+    [
+      "FLOWCHART",
+      1,
+      "What diagram uses boxes and arrows to show which step of a process comes next?"
+    ],
+    [
+      "FLOWERBED",
+      1,
+      "What section of a yard is prepared specifically for planting flowers?"
+    ],
+    [
+      "FLUENT",
+      1,
+      "What word describes someone who speaks a second language smoothly and easily?"
+    ],
+    [
+      "FOLKSONG",
+      1,
+      "What traditional song is often passed down by people who sing it from memory?"
+    ],
+    [
+      "FOODCOURT",
+      1,
+      "What area in a shopping center has several food counters and shared tables?"
+    ],
+    [
+      "FOOTWEAR",
+      1,
+      "What F word means things worn on your feet, like boots, shoes, and sandals?"
+    ],
+    [
+      "FORBID",
+      1,
+      "What F verb means to make a rule that something is not allowed?"
+    ],
+    [
+      "FOREVER",
+      1,
+      "What word means for all time, with no ending?"
+    ],
+    [
+      "FRAIL",
+      1,
+      "What F word describes a person or object that is weak and can easily be hurt or damaged?"
+    ],
+    [
+      "FRECKLED",
+      1,
+      "What term describes a face that has many little light-brown spots?"
+    ],
+    [
+      "FREEZINGRAIN",
+      1,
+      "What kind of rain turns to ice when its drops hit cold trees, sidewalks, or roads?"
+    ],
+    [
+      "FRIZZY",
+      1,
+      "What word beginning with F describes hair that sticks out in many little curls?"
+    ],
+    [
+      "FRONTDESK",
+      1,
+      "At a hotel, what counter can you go to for a room key or help with your stay?"
+    ],
+    [
+      "FRYINGPAN",
+      1,
+      "What wide shallow pan can be used to cook eggs on a stovetop?"
+    ],
+    [
+      "FULLMOON",
+      1,
+      "What phase of the Moon appears as a fully lit circle from Earth?"
+    ],
+    [
+      "FUMBLE",
+      1,
+      "What F word means to handle something clumsily or accidentally drop it while trying to hold it?"
+    ],
+    [
+      "FUNNELCAKE",
+      1,
+      "What fried fair snack is made by pouring batter in loops and dusting it with powdered sugar?"
+    ],
+    [
+      "FUTURETENSE",
+      1,
+      "Which two-word grammar term marks an action that has not happened yet?"
+    ],
+    [
+      "DEADHEADING",
+      2,
+      "What gardening term means cutting or pinching off faded flowers to keep a plant tidy or encourage more blooms?"
+    ],
+    [
+      "DEBRIS",
+      2,
+      "What word beginning with D names scattered pieces left after something breaks or is damaged?"
+    ],
+    [
+      "DECATHLON",
+      2,
+      "What track-and-field contest combines ten different events?"
+    ],
+    [
+      "DEFLECTION",
+      2,
+      "What word means a change in direction when an object hits or is pushed aside by something else?"
+    ],
+    [
+      "DELIBERATE",
+      2,
+      "What word beginning with D means done on purpose rather than by accident?"
+    ],
+    [
+      "DENTURE",
+      2,
+      "What removable replacement for missing teeth can be taken out for cleaning?"
+    ],
+    [
+      "DERAIL",
+      2,
+      "What D verb means to cause a railroad vehicle to come off its track?"
+    ],
+    [
+      "DESIGNATE",
+      2,
+      "What D verb means to choose or name someone for a particular job?"
+    ],
+    [
+      "DETERIORATE",
+      2,
+      "What verb beginning with D means to get worse bit by bit over time?"
+    ],
+    [
+      "DIFFERENTIATE",
+      2,
+      "What verb beginning with D means to tell the difference between two things?"
+    ],
+    [
+      "DISINFECT",
+      2,
+      "What D verb means to clean a surface with something that kills many of the germs on it?"
+    ],
+    [
+      "DISKDRIVE",
+      2,
+      "What computer device reads or writes data stored on a disk?"
+    ],
+    [
+      "DISLODGE",
+      2,
+      "What verb means to knock or move something out of the place where it was stuck?"
+    ],
+    [
+      "DISPATCHER",
+      2,
+      "What person receives requests for service and sends available drivers or crews to the right place?"
+    ],
+    [
+      "DISPENSE",
+      2,
+      "What verb means to give out a measured amount, as a machine does with soap?"
+    ],
+    [
+      "DISTILLATION",
+      2,
+      "What separation process boils a liquid and cools the vapor back into a liquid elsewhere?"
+    ],
+    [
+      "DIVERSION",
+      2,
+      "What word can mean something that deliberately draws attention away from what is really happening?"
+    ],
+    [
+      "DOORJAMB",
+      2,
+      "What vertical part of a door frame can hold the hinges or the latch plate?"
+    ],
+    [
+      "DORMER",
+      2,
+      "What small structure sticks out from a sloping roof to hold an upright window?"
+    ],
+    [
+      "DOWNCAST",
+      2,
+      "What adjective beginning with D means sad and discouraged, as if looking toward the ground?"
+    ],
+    [
+      "DOWNTIME",
+      2,
+      "What word means a period when a machine or service is not working?"
+    ],
+    [
+      "DRIPLINE",
+      2,
+      "What gardening term names the ground line directly under the outer edge of a tree's branches?"
+    ],
+    [
+      "ECONOMICAL",
+      2,
+      "What adjective describes something that uses money, fuel, or materials without much waste?"
+    ],
+    [
+      "ELECTIVE",
+      2,
+      "What subject can a student choose to take rather than being required to take it?"
+    ],
+    [
+      "ELECTROMAGNET",
+      2,
+      "What type of magnet uses a coil of wire and becomes magnetic when electric current flows through it?"
+    ],
+    [
+      "ELLIPSE",
+      2,
+      "What smooth closed curve has two fixed points whose distances to any point on the curve add to the same total?"
+    ],
+    [
+      "EMBELLISH",
+      2,
+      "What E verb means to add decoration to an object or extra details to a story?"
+    ],
+    [
+      "EMIGRATE",
+      2,
+      "What E verb means to leave one's home country to live in another one?"
+    ],
+    [
+      "ENSEMBLE",
+      2,
+      "What musical word beginning with E means a group of performers who play or sing together?"
+    ],
+    [
+      "ERRATIC",
+      2,
+      "What E adjective describes motion that changes speed or direction in a way that is hard to predict?"
+    ],
+    [
+      "FRICTIONLESS",
+      2,
+      "What adjective describes an ideal surface that offers no resistance to sliding?"
+    ],
+    [
+      "FUSE",
+      2,
+      "What safety device in a circuit stops the current when a thin metal part inside it melts?"
     ]
   ]
 }

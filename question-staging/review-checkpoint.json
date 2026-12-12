@@ -2,15 +2,15 @@
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
     "easy": 1200,
-    "medium": 1095,
-    "hard": 568
+    "medium": 1200,
+    "hard": 600
   },
   "reviewed": {
     "easy": 1200,
-    "medium": 1095,
-    "hard": 568
+    "medium": 1200,
+    "hard": 600
   },
-  "totalReviewed": 2863,
+  "totalReviewed": 3000,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -65,15 +65,15 @@
   },
   "nextCluesBatch003": {
     "currentBatch": 3,
-    "reviewedInBatch003": 863,
+    "reviewedInBatch003": 1000,
     "batch003Counts": [
       400,
-      295,
-      168
+      400,
+      200
     ],
-    "complete": false,
-    "mostRecentIncrement": 67,
-    "mostRecentBaseline": "465b02f0806c7012b57e4137af727507bf434c0e",
+    "complete": true,
+    "mostRecentIncrement": 137,
+    "mostRecentBaseline": "942f3726c73286b1407f6a2822790f259c8bd784",
     "editorialProcess": "Checked wording and age fit, and excluded candidate answers found in the existing app and earlier staged batches.",
     "validationCommand": "node scripts/validate-staging.cjs",
     "sourceNotes": {
@@ -101,6 +101,11 @@
       "CHROMOSPHERE": "https://science.nasa.gov/sun/facts/",
       "CENTIGRADE": "https://www.nist.gov/pml/special-publication-330/sp-330-appendix-1",
       "DISCHARGE": "https://www.usgs.gov/water-science-school/science/how-streamflow-measured"
-    }
+    },
+    "minimumDistinctAnswersPerInitial": [
+      3,
+      3,
+      3
+    ]
   }
 }
