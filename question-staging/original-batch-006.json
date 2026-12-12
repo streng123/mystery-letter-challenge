@@ -3220,6 +3220,276 @@
       "ZOOVET",
       1,
       "What Z animal doctor might care for a zoo's giraffe or penguin?"
+    ],
+    [
+      "ALERT",
+      1,
+      "What A word means awake and paying close attention to what happens?"
+    ],
+    [
+      "ALWAYS",
+      0,
+      "What A word means every time, like “I ___ wash my hands before lunch”?"
+    ],
+    [
+      "AMAZED",
+      0,
+      "What A word means very surprised by something wonderful, like a great magic trick?"
+    ],
+    [
+      "BALLERINA",
+      0,
+      "What B dancer might wear a tutu and dance on the tips of her toes?"
+    ],
+    [
+      "BALLPIT",
+      0,
+      "What B play area is filled with little plastic balls you can sit among?"
+    ],
+    [
+      "BANANABREAD",
+      0,
+      "What B baked loaf can be made with soft bananas mashed into its batter?"
+    ],
+    [
+      "BANDANA",
+      0,
+      "What B square of cloth can you tie on your head like a little scarf?"
+    ],
+    [
+      "BIRDSEED",
+      0,
+      "What B food can birds crack open with their beaks when they visit a feeder?"
+    ],
+    [
+      "BREAKROOM",
+      1,
+      "What B room at work do people use when they stop work for a rest?"
+    ],
+    [
+      "CHINSTRAP",
+      0,
+      "What C strap runs under your chin to keep a helmet on?"
+    ],
+    [
+      "CLASSLIST",
+      1,
+      "What C list has all the names of children in the same school class?"
+    ],
+    [
+      "COCOAPOWDER",
+      1,
+      "What C brown powder can make cakes or milk taste like chocolate?"
+    ],
+    [
+      "COOKBOOK",
+      0,
+      "What C book can tell you how to make pancakes, soup or cookies?"
+    ],
+    [
+      "CORNCHIPS",
+      0,
+      "What C crunchy chips might you scoop salsa up with?"
+    ],
+    [
+      "DOGFOOD",
+      0,
+      "What D food is made to give your dog the things it needs to grow?"
+    ],
+    [
+      "DOTTEDLINE",
+      0,
+      "What D line is made of dots instead of one long mark?"
+    ],
+    [
+      "DRESSSHOES",
+      0,
+      "What D shoes might you wear with fancy clothes to go to a wedding?"
+    ],
+    [
+      "ACCESSORY",
+      2,
+      "What A word means an optional extra that works with the main item, like a case for a phone?"
+    ],
+    [
+      "ACCOUNTBALANCE",
+      2,
+      "What A figure says how much money is in a particular account at a given time?"
+    ],
+    [
+      "ACCRUE",
+      2,
+      "What A verb means to build up over time, as when interest is added to savings?"
+    ],
+    [
+      "ADHESIVE",
+      2,
+      "What A substance keeps two surfaces stuck together after it sets?"
+    ],
+    [
+      "ADJOIN",
+      2,
+      "What A verb means to share a border, as two fields do when the same fence divides them?"
+    ],
+    [
+      "ADJOURN",
+      2,
+      "What A verb means to bring a meeting to an end or pause it until another time?"
+    ],
+    [
+      "ADLIB",
+      2,
+      "What A verb means to make up lines during a performance instead of following the script?"
+    ],
+    [
+      "AFTERTASTE",
+      2,
+      "What A flavor remains in your mouth a little while after you swallow?"
+    ],
+    [
+      "AIRRESISTANCE",
+      2,
+      "What A force pushes against a moving parachute and slows its fall?"
+    ],
+    [
+      "ARC",
+      2,
+      "What three-letter A word names a continuous curved part of a circle's edge?"
+    ],
+    [
+      "ARGUMENT",
+      2,
+      "What A noun can mean a set of reasons given to support a conclusion?"
+    ],
+    [
+      "ASPECTRATIO",
+      2,
+      "What A value compares a picture's width with its height, such as 16:9 for a wide screen?"
+    ],
+    [
+      "ASSEMBLYLINE",
+      2,
+      "What A factory setup moves products past one work station after another as parts are added?"
+    ],
+    [
+      "ATRIUM",
+      2,
+      "What A large open space in a building often extends upward through several floors?"
+    ],
+    [
+      "AUXILIARY",
+      2,
+      "What A adjective means providing extra support, like a backup pump used when the main pump is off?"
+    ],
+    [
+      "AXISLABEL",
+      2,
+      "What A text names the quantity along one side of a graph, like “days” or “temperature”?"
+    ],
+    [
+      "BACKLIGHT",
+      2,
+      "What B light behind a screen makes its picture visible without shining from the front?"
+    ],
+    [
+      "BACKSTORY",
+      2,
+      "What B set of earlier events explains why a character in a story behaves a certain way?"
+    ],
+    [
+      "BANDSAW",
+      2,
+      "What B machine cuts with a continuous loop blade running between wheels?"
+    ],
+    [
+      "BASIN",
+      2,
+      "What B landform is a low area surrounded by higher ground?"
+    ],
+    [
+      "BELTDRIVE",
+      2,
+      "What B drive uses a moving loop around two wheels to transfer rotation?"
+    ],
+    [
+      "BIDIRECTIONAL",
+      2,
+      "What B adjective means able to travel or send information in either direction?"
+    ],
+    [
+      "BINDINGAGENT",
+      2,
+      "What B ingredient keeps a mixture together, like beaten egg in a patty?"
+    ],
+    [
+      "BLANCH",
+      2,
+      "What B cooking method briefly dips vegetables in boiling water before cooling them quickly?"
+    ],
+    [
+      "BLOCKANDTACKLE",
+      2,
+      "What B set of pulleys and rope lets a person lift a load with less pulling force?"
+    ],
+    [
+      "BLUEPRINT",
+      2,
+      "What B detailed plan can show how to build something before work begins?"
+    ],
+    [
+      "BOLLARD",
+      2,
+      "What B short upright post can stop vehicles from driving into a pedestrian area?"
+    ],
+    [
+      "BOULDERING",
+      2,
+      "What B form of climbing uses short routes without a rope, often above a padded landing area?"
+    ],
+    [
+      "BRACE",
+      2,
+      "What B support keeps a structure from moving sideways or changing shape under load?"
+    ],
+    [
+      "BREADBOARD",
+      2,
+      "What B reusable board lets you connect electronic parts for a test circuit without soldering?"
+    ],
+    [
+      "BREAKAWAY",
+      2,
+      "What B move in hockey happens when an attacker gets past the defenders and skates in on the goalie alone?"
+    ],
+    [
+      "BROADBAND",
+      2,
+      "What B communications term describes signals or services that use a wide range of frequencies?"
+    ],
+    [
+      "BUFFER",
+      2,
+      "What B temporary storage area helps hold data until something is ready to read it?"
+    ],
+    [
+      "BULKHEAD",
+      2,
+      "What B wall divides one compartment of a ship from another?"
+    ],
+    [
+      "BUNSENBURNER",
+      2,
+      "What B laboratory burner can vary the air mixed with its fuel to change the flame?"
+    ],
+    [
+      "BUTTJOINT",
+      2,
+      "What B connection is made when the end of one piece of wood simply meets another piece with no overlap?"
+    ],
+    [
+      "BYPRODUCT",
+      2,
+      "What B useful material may be produced along with the main thing a factory intended to make?"
     ]
   ]
 }
