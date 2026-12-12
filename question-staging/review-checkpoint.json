@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 1409,
-    "medium": 1374,
-    "hard": 694
+    "easy": 1419,
+    "medium": 1380,
+    "hard": 698
   },
   "reviewed": {
-    "easy": 1409,
-    "medium": 1374,
-    "hard": 694
+    "easy": 1419,
+    "medium": 1380,
+    "hard": 698
   },
-  "totalReviewed": 3477,
+  "totalReviewed": 3497,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -116,14 +116,14 @@
       "XIPHOIDPROCESS": "https://pressbooks.nvcc.edu/ap1labmanual/chapter/axial-skeleton-lab/",
       "YIELDSTRENGTH": "https://courses.ems.psu.edu/matse81/node/2104"
     },
-    "reviewedInBatch004": 477,
+    "reviewedInBatch004": 497,
     "batch004Counts": [
-      209,
-      174,
-      94
+      219,
+      180,
+      98
     ],
     "complete": false,
-    "mostRecentIncrement": 36,
-    "mostRecentBaseline": "d25a1bac80fe0e9fded7e5f5e2c1ffeb26d0b7e1"
+    "mostRecentIncrement": 20,
+    "mostRecentBaseline": "54d0cfa312a4e2608d3c62a10ff9e82f62187807"
   }
 }

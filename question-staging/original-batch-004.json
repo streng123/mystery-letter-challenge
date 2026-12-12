@@ -2390,6 +2390,106 @@
       "SIMPLEINTEREST",
       2,
       "What S kind of interest is calculated on the starting amount without adding past interest to that amount?"
+    ],
+    [
+      "AGREED",
+      0,
+      "What A word fits “We both wanted pizza, so we ___ on dinner”?"
+    ],
+    [
+      "ARRIVED",
+      0,
+      "What A word fits “We finished driving and ___ at Grandma’s house”?"
+    ],
+    [
+      "BANDAGED",
+      0,
+      "What B word fits “Dad covered the scrape when he ___ my knee”?"
+    ],
+    [
+      "BLINKED",
+      0,
+      "What B word fits “Dust blew near my eyes and I ___ twice”?"
+    ],
+    [
+      "BOTHERED",
+      0,
+      "What B word fits “The loud buzzing ___ me while I tried to read”?"
+    ],
+    [
+      "CAMPED",
+      0,
+      "What C word fits “We set up a tent and ___ by the lake”?"
+    ],
+    [
+      "CLOSED",
+      0,
+      "What C word means shut, like the front door when nobody can walk through?"
+    ],
+    [
+      "CRUMPLED",
+      0,
+      "What C word fits “I squeezed the paper into a ball and ___ it”?"
+    ],
+    [
+      "DRIPPED",
+      0,
+      "What D word fits “Water ___ from the wet towel onto the floor”?"
+    ],
+    [
+      "DUNKED",
+      0,
+      "What D word fits “I ___ my cookie in milk before I took a bite”?"
+    ],
+    [
+      "EXHALED",
+      1,
+      "What E word fits “I let the air out of my lungs when I ___”?"
+    ],
+    [
+      "AIRVENT",
+      1,
+      "What A opening in a wall lets warm or cool air blow into a room?"
+    ],
+    [
+      "ATTICFAN",
+      1,
+      "What A device uses spinning blades to move hot air out of a space under the roof?"
+    ],
+    [
+      "KEYBOARDTRAY",
+      1,
+      "What K surface slides out under some desks to hold the keys you type on?"
+    ],
+    [
+      "XRAYDETECTOR",
+      1,
+      "What part of an X-ray machine senses the rays that pass through the person being pictured?"
+    ],
+    [
+      "NAILHEAD",
+      1,
+      "What N flat end of a nail do you tap with a hammer?"
+    ],
+    [
+      "BEARINGWALL",
+      2,
+      "What B wall carries the weight of a roof or floor as well as its own weight?"
+    ],
+    [
+      "JETTISON",
+      2,
+      "What J verb means to throw part of a cargo off a ship to lighten it?"
+    ],
+    [
+      "METERING",
+      2,
+      "What M term means measuring how much water, gas, or electricity is delivered?"
+    ],
+    [
+      "WINGSPAN",
+      2,
+      "What W measurement gives the distance from one fully extended wingtip to the other?"
     ]
   ]
 }
