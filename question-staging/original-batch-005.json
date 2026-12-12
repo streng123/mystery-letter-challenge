@@ -1650,6 +1650,261 @@
       "CUMULATIVEFREQUENCY",
       2,
       "What C running count includes everything in a data table up to and including the current group?"
+    ],
+    [
+      "APPLECORE",
+      0,
+      "What A part of a fruit holds the seeds after you eat around it?"
+    ],
+    [
+      "INTO",
+      0,
+      "What I word fits “The frog jumped ___ the pond from the grass”?"
+    ],
+    [
+      "YOUNGER",
+      0,
+      "What Y word describes a person who hasn’t lived as long as you have?"
+    ],
+    [
+      "ICEHUT",
+      1,
+      "What I small shelter sits on a frozen lake so people can fish through a hole?"
+    ],
+    [
+      "ICESTORM",
+      1,
+      "What I kind of storm coats trees and roads when falling rain freezes on them?"
+    ],
+    [
+      "INDOORPOOL",
+      1,
+      "What I place lets you swim under a roof even when it rains outside?"
+    ],
+    [
+      "INFRARED",
+      1,
+      "What I invisible light can some television remotes use to send signals?"
+    ],
+    [
+      "INSTANTCAMERA",
+      1,
+      "What I camera can give you a print within minutes without sending a file to a printer?"
+    ],
+    [
+      "INSECTNET",
+      1,
+      "What I fabric tool with a hoop can temporarily catch and then release butterflies?"
+    ],
+    [
+      "ISLANDHOPPING",
+      1,
+      "What I trip moves from one island to another, often several times?"
+    ],
+    [
+      "JAMSESSION",
+      1,
+      "What J informal gathering lets musicians play together without sticking to a set script?"
+    ],
+    [
+      "JELLYMOLD",
+      1,
+      "What J shaped container can be filled with a dessert that firms up as it cools?"
+    ],
+    [
+      "JERSEYNUMBER",
+      1,
+      "What J mark on an athlete’s shirt lets you tell players apart from a distance?"
+    ],
+    [
+      "JOBTITLE",
+      1,
+      "What J name tells you what someone does at work, such as baker or librarian?"
+    ],
+    [
+      "JUICER",
+      1,
+      "What J kitchen machine squeezes the liquid out of fruit?"
+    ],
+    [
+      "JUMPBALL",
+      1,
+      "What J basketball restart has an official toss the ball upward for players from opposite teams to tap?"
+    ],
+    [
+      "KAYAKPADDLE",
+      1,
+      "What K tool often has a blade on each end to move a narrow boat?"
+    ],
+    [
+      "KEEPINGSCORE",
+      1,
+      "What K two-word phrase means writing down the points players earn during a game?"
+    ],
+    [
+      "KEYBOARDKEY",
+      1,
+      "What K button can you press to type a single letter, number, or symbol?"
+    ],
+    [
+      "KITESPOOL",
+      1,
+      "What K part holds the flying toy’s string as you wind it in?"
+    ],
+    [
+      "KOIPOND",
+      1,
+      "What K garden pool is named for large patterned fish people keep in it?"
+    ],
+    [
+      "LABELMAKER",
+      1,
+      "What L small machine prints sticky tags for naming drawers or supplies?"
+    ],
+    [
+      "LACINGCARD",
+      1,
+      "What L card with holes around its edge helps kids practice threading a cord?"
+    ],
+    [
+      "LADDERRUNG",
+      1,
+      "What part of a ladder gives you a narrow place to put your foot as you climb?"
+    ],
+    [
+      "LANDMASS",
+      1,
+      "What L large unbroken area of dry ground rises above surrounding water?"
+    ],
+    [
+      "LASTNAME",
+      1,
+      "What L part of a name is also called a surname?"
+    ],
+    [
+      "LAUNDRYHAMPER",
+      1,
+      "What L tall container collects dirty clothes until they are washed?"
+    ],
+    [
+      "LEFTTURN",
+      1,
+      "What L change of direction is shown by an arrow pointing opposite your right hand?"
+    ],
+    [
+      "LESSTHAN",
+      1,
+      "What L two-word comparison says that three is smaller than five?"
+    ],
+    [
+      "LIBRARYCARD",
+      1,
+      "What L card with a number identifying you lets you borrow books?"
+    ],
+    [
+      "LIFEJACKET",
+      1,
+      "What L wearable vest helps keep someone afloat in water?"
+    ],
+    [
+      "LIFTTICKET",
+      1,
+      "What L pass lets a skier ride uphill to reach the top of a run?"
+    ],
+    [
+      "LINEDPAPER",
+      1,
+      "What L kind of paper has horizontal guides to keep handwriting straight?"
+    ],
+    [
+      "LIPREADING",
+      1,
+      "What L skill uses mouth movements to help understand what someone says when you cannot hear them?"
+    ],
+    [
+      "LOAFPAN",
+      1,
+      "What L baking tin often gives bread a rectangular shape with high sides?"
+    ],
+    [
+      "DEPENDENTVARIABLE",
+      2,
+      "What D part of an experiment is measured to see how it responds to an independent change?"
+    ],
+    [
+      "DEPRECIATION",
+      2,
+      "What D word describes a decrease in the value of equipment over time?"
+    ],
+    [
+      "DIALECT",
+      2,
+      "What D variety of a language has its own patterns of words or grammar used by a particular group?"
+    ],
+    [
+      "DIMENSIONLINE",
+      2,
+      "What D line on a technical drawing has arrows and shows how long or wide a feature is?"
+    ],
+    [
+      "DIRECTOBJECT",
+      2,
+      "What D part of a sentence receives the action of a verb, as “the ball” in “She kicked the ball”?"
+    ],
+    [
+      "DIRECTPROPORTION",
+      2,
+      "What D relationship keeps the ratio of two quantities constant, so doubling one doubles the other?"
+    ],
+    [
+      "DISSENT",
+      2,
+      "What D word means expressing disagreement with an official decision or a majority view?"
+    ],
+    [
+      "DOPPLEREFFECT",
+      2,
+      "What D effect makes the pitch of a siren seem to change as it passes a listener?"
+    ],
+    [
+      "DRAMATICIRONY",
+      2,
+      "What D story device gives an audience knowledge that a character onstage does not have?"
+    ],
+    [
+      "DUCTILE",
+      2,
+      "What D word describes a metal that can be drawn into a wire without breaking?"
+    ],
+    [
+      "ELASTICLIMIT",
+      2,
+      "What E point is the greatest stress a material can take and still spring back to its original shape?"
+    ],
+    [
+      "ELEVATIONPROFILE",
+      2,
+      "What E chart shows the ground getting higher or lower along a trail?"
+    ],
+    [
+      "ENDRHYME",
+      2,
+      "What E pattern repeats similar sounds at the ends of lines of poetry?"
+    ],
+    [
+      "ENERGYTRANSFER",
+      2,
+      "What E phrase describes energy passing from one object or system into another?"
+    ],
+    [
+      "EQUIVALENTFRACTION",
+      2,
+      "What E kind of fraction has the same value as another, such as two fourths compared with one half?"
+    ],
+    [
+      "EXTRAPOLATE",
+      2,
+      "What E math verb means using an existing trend to estimate a value beyond the data already observed?"
     ]
   ]
 }
