@@ -4000,6 +4000,786 @@
       "ISOSCELESTRIANGLE",
       2,
       "What I triangle has at least two sides of equal length?"
+    ],
+    [
+      "ASKED",
+      0,
+      "What A word fits “I ___ Dad where he put my shoes”?"
+    ],
+    [
+      "BAKED",
+      0,
+      "What B word fits “We ___ the dough in the oven until it became bread”?"
+    ],
+    [
+      "BARKED",
+      0,
+      "What B word fits “The dog ___ loudly when the doorbell rang”?"
+    ],
+    [
+      "BOUNCED",
+      0,
+      "What B word fits “The ball hit the floor and ___ back up”?"
+    ],
+    [
+      "BRUSHED",
+      0,
+      "What B word fits “I ___ my hair so it would look neat”?"
+    ],
+    [
+      "CHATTED",
+      0,
+      "What C word fits “We ___ about our day while we ate dinner”?"
+    ],
+    [
+      "CHEWED",
+      0,
+      "What C word fits “I ___ my toast before I swallowed it”?"
+    ],
+    [
+      "CHIRPED",
+      0,
+      "What C word fits “The little bird ___ from a branch”?"
+    ],
+    [
+      "CHOSE",
+      0,
+      "What C word fits “I ___ the green marker instead of the purple one”?"
+    ],
+    [
+      "COUNTED",
+      0,
+      "What C word fits “I ___ the pennies to see how many I had”?"
+    ],
+    [
+      "COUGHED",
+      0,
+      "What C word fits “I ___ into my elbow when my throat tickled”?"
+    ],
+    [
+      "COVERED",
+      0,
+      "What C word fits “I ___ my lap with a blanket”?"
+    ],
+    [
+      "CROWDED",
+      0,
+      "What C word describes a room packed with so many people it’s hard to walk?"
+    ],
+    [
+      "DANCED",
+      0,
+      "What D word fits “We ___ to our favorite song”?"
+    ],
+    [
+      "DECIDED",
+      0,
+      "What D word fits “After thinking, I ___ to wear my blue hat”?"
+    ],
+    [
+      "DECORATED",
+      0,
+      "What D word fits “We ___ the room with balloons for the party”?"
+    ],
+    [
+      "DELIVERED",
+      0,
+      "What D word fits “The mail carrier ___ a letter to our house”?"
+    ],
+    [
+      "DRESSED",
+      0,
+      "What D word fits “I got ___ by putting on a shirt and pants”?"
+    ],
+    [
+      "ECHOED",
+      0,
+      "What E word fits “My shout ___ inside the tunnel so I heard it twice”?"
+    ],
+    [
+      "ENJOYED",
+      0,
+      "What E word fits “We had fun, so we ___ the game”?"
+    ],
+    [
+      "EXPLAINED",
+      0,
+      "What E word fits “She ___ the rules so I knew how to play”?"
+    ],
+    [
+      "FANNED",
+      0,
+      "What F word fits “I ___ myself with a paper plate to cool down”?"
+    ],
+    [
+      "FIT",
+      0,
+      "What F word fits “The shirt was the right size and it ___ me”?"
+    ],
+    [
+      "FLOATED",
+      0,
+      "What F word fits “The leaf ___ on the pond rather than sinking”?"
+    ],
+    [
+      "FLOWED",
+      0,
+      "What F word fits “Water ___ out of the tap into the sink”?"
+    ],
+    [
+      "GLUED",
+      0,
+      "What G word fits “I ___ the two sheets so they would stick together”?"
+    ],
+    [
+      "GREETED",
+      0,
+      "What G word fits “I waved and said hello when I ___ my friends”?"
+    ],
+    [
+      "GROANED",
+      0,
+      "What G word fits “I ___ at the bad joke instead of laughing”?"
+    ],
+    [
+      "HELPED",
+      0,
+      "What H word fits “I ___ Dad carry the boxes to the car”?"
+    ],
+    [
+      "HUNTED",
+      0,
+      "What H word fits “We ___ for eggs hidden around the yard”?"
+    ],
+    [
+      "HELD",
+      0,
+      "What H word fits “I ___ Grandma’s hand while we crossed the street”?"
+    ],
+    [
+      "ITSELF",
+      0,
+      "What I word fits “The kitten cleaned ___ with its own tongue”?"
+    ],
+    [
+      "JUGGLED",
+      0,
+      "What J word fits “She ___ three balls and kept them moving in the air”?"
+    ],
+    [
+      "KISSED",
+      0,
+      "What K word fits “I ___ Grandma’s cheek with my lips”?"
+    ],
+    [
+      "LEAKED",
+      0,
+      "What L word fits “Water ___ slowly through a tiny hole in the bucket”?"
+    ],
+    [
+      "LICKED",
+      0,
+      "What L word fits “I ___ my ice cream cone with my tongue”?"
+    ],
+    [
+      "LINEDUP",
+      0,
+      "What L phrase fits “We ___ one behind another by the classroom door”?"
+    ],
+    [
+      "LIVED",
+      0,
+      "What L word fits “I ___ in that house when I was younger”?"
+    ],
+    [
+      "MARKED",
+      0,
+      "What M word fits “I ___ the page by putting a small star on it”?"
+    ],
+    [
+      "MIXED",
+      0,
+      "What M word fits “I ___ the flour and sugar together”?"
+    ],
+    [
+      "NEEDED",
+      0,
+      "What N word fits “I ___ a coat because it was so cold outside”?"
+    ],
+    [
+      "NUDGED",
+      0,
+      "What N word fits “I gently ___ my friend with my elbow”?"
+    ],
+    [
+      "PICKED",
+      0,
+      "What P word fits “I ___ an apple from the tree”?"
+    ],
+    [
+      "PINNED",
+      0,
+      "What P word fits “I used a pin and ___ the note to the board”?"
+    ],
+    [
+      "PLAYED",
+      0,
+      "What P word fits “We ___ a game of catch after school”?"
+    ],
+    [
+      "PUMPED",
+      0,
+      "What P word fits “I ___ air into the flat tire”?"
+    ],
+    [
+      "PUSHED",
+      0,
+      "What P word fits “I ___ the wagon away from me with my hands”?"
+    ],
+    [
+      "CHECKOUTDESK",
+      1,
+      "What C spot in a library is where a worker records which books you’re borrowing?"
+    ],
+    [
+      "CLIPONLIGHT",
+      1,
+      "What C lamp can grip the edge of a desk instead of sitting on a stand?"
+    ],
+    [
+      "COMICSTRIP",
+      1,
+      "What C series of pictures in a newspaper often tells a little story with speech bubbles?"
+    ],
+    [
+      "CONVEYORBELT",
+      1,
+      "What C moving loop can carry suitcases past you at baggage claim?"
+    ],
+    [
+      "COSTUMEDESIGN",
+      1,
+      "What C part of making a play involves choosing how the actors’ clothes should look?"
+    ],
+    [
+      "COUNTERTOP",
+      1,
+      "What C flat work surface in a kitchen is often above drawers or cabinets?"
+    ],
+    [
+      "COVERPAGE",
+      1,
+      "What C page at the start of a report shows its name and who wrote it?"
+    ],
+    [
+      "CROSSHATCHING",
+      1,
+      "What C drawing technique makes shadows with layers of short lines that cross one another?"
+    ],
+    [
+      "CUECARD",
+      1,
+      "What C card with short notes can help someone remember what to say during a speech?"
+    ],
+    [
+      "CURTAINROD",
+      1,
+      "What C bar stretches across a window above the fabric hung to cover it?"
+    ],
+    [
+      "CUTTINGBOARD",
+      1,
+      "What C flat kitchen surface keeps the counter from getting scratched while you chop food?"
+    ],
+    [
+      "DRESSINGROOM",
+      1,
+      "What D room might an actor use to get into a costume before going onstage?"
+    ],
+    [
+      "DRIPTRAY",
+      1,
+      "What D shallow pan under a coffee machine catches stray drops?"
+    ],
+    [
+      "DUSTMASK",
+      1,
+      "What D covering for your nose and mouth helps keep you from breathing dust?"
+    ],
+    [
+      "EARPLUGS",
+      1,
+      "What E two little pieces can you put in your ears to soften loud sound?"
+    ],
+    [
+      "ELEVATORBUTTON",
+      1,
+      "What E control do you press to call a lift to your floor?"
+    ],
+    [
+      "FABRICDYE",
+      1,
+      "What F coloring substance can soak into cloth and change its color?"
+    ],
+    [
+      "FENCEPOST",
+      1,
+      "What F upright support in the ground holds up the rails or wire along a property edge?"
+    ],
+    [
+      "FIELDGUIDE",
+      1,
+      "What F book helps you identify birds or plants while you’re out looking at them?"
+    ],
+    [
+      "FILEFOLDER",
+      1,
+      "What F folded cover with a tab can hold related papers in a cabinet?"
+    ],
+    [
+      "FILTERPAPER",
+      1,
+      "What F sheet lets water pass but traps some tiny solid bits, such as ground coffee?"
+    ],
+    [
+      "FIREESCAPE",
+      1,
+      "What F outside stairs can give people an extra way down from an upper floor in an emergency?"
+    ],
+    [
+      "FITTEDSHEET",
+      1,
+      "What F bed covering has elastic corners that hold it tightly to the mattress?"
+    ],
+    [
+      "FLIGHTPATH",
+      1,
+      "What F mapped route describes where a plane will travel through the air?"
+    ],
+    [
+      "FLOATINGDOCK",
+      1,
+      "What F platform by a shore rises and falls with the water level?"
+    ],
+    [
+      "FOLDINGSCREEN",
+      1,
+      "What F movable divider folds at hinges and can create a separate space in one room?"
+    ],
+    [
+      "FOOTREST",
+      1,
+      "What F low support lets you raise your feet while you sit at a desk or in a chair?"
+    ],
+    [
+      "FREESTANDING",
+      1,
+      "What F word describes a shelf unit that can stand without being attached to a wall?"
+    ],
+    [
+      "FRUITBOWL",
+      1,
+      "What F dish on a counter can hold apples and oranges ready to snack on?"
+    ],
+    [
+      "GAMEBOARD",
+      1,
+      "What G flat surface might have marked spaces for moving pieces in checkers or a similar game?"
+    ],
+    [
+      "GARDENSTAKE",
+      1,
+      "What G straight stick can you tie a young tomato plant to so it stays upright?"
+    ],
+    [
+      "GATEHINGE",
+      1,
+      "What G part lets a section of fence swing open as you go through it?"
+    ],
+    [
+      "GLASSCUTTER",
+      1,
+      "What G handheld tool makes a shallow score line so a pane can be snapped cleanly?"
+    ],
+    [
+      "GRADUATIONCAP",
+      1,
+      "What G square hat with a tassel is often worn when a student finishes school?"
+    ],
+    [
+      "GROCERYCART",
+      1,
+      "What G wheeled basket can you push around a supermarket while gathering food?"
+    ],
+    [
+      "GUTTERGUARD",
+      1,
+      "What G cover can help keep leaves out of the channel along a roof while letting rain through?"
+    ],
+    [
+      "HARDHAT",
+      1,
+      "What H rigid hat protects the head on many construction sites?"
+    ],
+    [
+      "HATSTAND",
+      1,
+      "What H freestanding furniture by a door has pegs for hats or coats?"
+    ],
+    [
+      "HEDGECLIPPERS",
+      1,
+      "What H garden tool has two long blades for cutting small twigs along the top of a hedge?"
+    ],
+    [
+      "HERBPLANTER",
+      1,
+      "What H container might grow small cooking plants like basil and mint on a windowsill?"
+    ],
+    [
+      "HOMETEAM",
+      1,
+      "What H group of players is playing on its own usual field rather than visiting?"
+    ],
+    [
+      "HONEYDIPPER",
+      1,
+      "What H grooved stick can pick up a sticky sweet liquid and drizzle it over toast?"
+    ],
+    [
+      "HOSPITALGOWN",
+      1,
+      "What H loose garment might a patient wear during an examination?"
+    ],
+    [
+      "HOTWATERBOTTLE",
+      1,
+      "What H rubber bottle can hold warm water to make a cold bed feel warmer?"
+    ],
+    [
+      "HOUSENUMBER",
+      1,
+      "What H number can a visitor read next to the front door to find the right address?"
+    ],
+    [
+      "HURDLES",
+      1,
+      "What H barriers are runners in some track races supposed to jump over?"
+    ],
+    [
+      "ICERINK",
+      1,
+      "What I area of smooth frozen water may be used for skating or hockey?"
+    ],
+    [
+      "IMAGINARYLINE",
+      1,
+      "What I kind of line, such as the equator, can be shown on a map but not painted on the ground?"
+    ],
+    [
+      "INKBOTTLE",
+      1,
+      "What I small glass container can hold a dark writing liquid for a dip pen?"
+    ],
+    [
+      "INSPECTOR",
+      1,
+      "What I person checks places or objects to see whether they follow rules or meet standards?"
+    ],
+    [
+      "INSTRUCTIONCARD",
+      1,
+      "What I small printed card might show the steps to start a game?"
+    ],
+    [
+      "INTERIORDOOR",
+      1,
+      "What I kind of door separates rooms inside a building rather than opening outdoors?"
+    ],
+    [
+      "INTERNATIONALFLIGHT",
+      1,
+      "What I flight crosses between countries instead of staying within one country?"
+    ],
+    [
+      "ISLANDCHAIN",
+      1,
+      "What I group of islands forms a line rather than a tight clump?"
+    ],
+    [
+      "JACKHANDLE",
+      1,
+      "What J lever can you pump to help lift a vehicle using a lifting tool?"
+    ],
+    [
+      "JAROPENER",
+      1,
+      "What J tool can grip a stubborn lid and give you more leverage to twist it?"
+    ],
+    [
+      "JAZZBAND",
+      1,
+      "What J group plays music that often includes improvised solos from instruments such as trumpet or saxophone?"
+    ],
+    [
+      "JETENGINE",
+      1,
+      "What J engine pushes hot gas backward to move a plane forward?"
+    ],
+    [
+      "JOINTPROJECT",
+      1,
+      "What J kind of school assignment is shared by two or more groups working together?"
+    ],
+    [
+      "KNIFEHANDLE",
+      1,
+      "What K part of a kitchen blade are you meant to hold?"
+    ],
+    [
+      "LAKESHORE",
+      1,
+      "What L strip of land is right beside the edge of a large inland body of water?"
+    ],
+    [
+      "LANDINGGEAR",
+      1,
+      "What L wheels and supports extend under many airplanes for taking off and coming down?"
+    ],
+    [
+      "LANES",
+      1,
+      "What L parallel strips on a running track give each runner a separate route?"
+    ],
+    [
+      "LAPCOUNTER",
+      1,
+      "What L device or sign records how many times racers have gone all the way around a track?"
+    ],
+    [
+      "LASERLEVEL",
+      1,
+      "What L tool shines a beam to help line pictures up at the same height?"
+    ],
+    [
+      "LAUNDRYDETERGENT",
+      1,
+      "What L cleaning product helps wash dirt out of clothes in a washing machine?"
+    ],
+    [
+      "LEMONJUICE",
+      1,
+      "What L sour liquid might be squeezed over fish or used in lemonade?"
+    ],
+    [
+      "LIFERING",
+      1,
+      "What L round floating aid can a lifeguard throw to someone struggling in the water?"
+    ],
+    [
+      "LIGHTSENSOR",
+      1,
+      "What L component can tell when it’s getting dark enough to turn on a lamp?"
+    ],
+    [
+      "LINEUP",
+      1,
+      "What L list names the players a coach picks to start a game?"
+    ],
+    [
+      "LITTERBOX",
+      1,
+      "What L tray of absorbent material is used as an indoor toilet for a cat?"
+    ],
+    [
+      "LIVESTREAM",
+      1,
+      "What L video can you watch over the internet while the event is happening?"
+    ],
+    [
+      "LOGBOOK",
+      1,
+      "What L notebook can keep a dated record of a boat’s trips?"
+    ],
+    [
+      "LONGJUMP",
+      1,
+      "What L track and field event asks athletes to leap as far forward as possible into sand?"
+    ],
+    [
+      "JOINERY",
+      2,
+      "What J woodworking skill focuses on creating connections between pieces of wood?"
+    ],
+    [
+      "JULIENNE",
+      2,
+      "What J cooking verb means to cut food into thin strips like matchsticks?"
+    ],
+    [
+      "JUNCTURE",
+      2,
+      "What J word names a critical point where a decision or change is about to happen?"
+    ],
+    [
+      "JUSTIFY",
+      2,
+      "What J formatting command spreads words so a paragraph meets both left and right margins?"
+    ],
+    [
+      "KNITSTITCH",
+      2,
+      "What K basic stitch is the counterpart to a purl in hand knitting?"
+    ],
+    [
+      "KNOWLEDGEBASE",
+      2,
+      "What K organized collection of written answers helps people look up common support questions?"
+    ],
+    [
+      "LAMINATEDGLASS",
+      2,
+      "What L safety glass holds together with a clear inner layer even after a pane cracks?"
+    ],
+    [
+      "LAPJOINT",
+      2,
+      "What L join connects two pieces by placing one partly on top of the other?"
+    ],
+    [
+      "LATERALTHINKING",
+      2,
+      "What L problem-solving approach seeks an indirect or unexpected angle instead of following the obvious steps?"
+    ],
+    [
+      "LIAISON",
+      2,
+      "What L person passes information between two groups that need to work together?"
+    ],
+    [
+      "LINEBREAK",
+      2,
+      "What L formatting mark starts a new line of text without necessarily ending a paragraph?"
+    ],
+    [
+      "LINEGRAPH",
+      2,
+      "What L graph uses connected points to show how a value like temperature changes over time?"
+    ],
+    [
+      "LITERARYDEVICE",
+      2,
+      "What L broad term covers techniques like irony, foreshadowing, and metaphor in writing?"
+    ],
+    [
+      "LOCALHISTORY",
+      2,
+      "What L branch of history focuses on the past of a particular town or region?"
+    ],
+    [
+      "LOGARITHMICSCALE",
+      2,
+      "What L type of scale lets equal steps represent multiplying by the same factor rather than adding the same amount?"
+    ],
+    [
+      "LOOKUPTABLE",
+      2,
+      "What L reference matches input values to stored answers instead of calculating each result from scratch?"
+    ],
+    [
+      "LOWTIDE",
+      2,
+      "What L stage of an ocean tide occurs when the water level reaches a local minimum?"
+    ],
+    [
+      "LUMINESCENCE",
+      2,
+      "What L process produces light without the material needing to glow from being very hot?"
+    ],
+    [
+      "LUNARPHASES",
+      2,
+      "What L changes in the visible lit portion of the Moon include crescent, quarter, and full?"
+    ],
+    [
+      "MAGNETICFIELD",
+      2,
+      "What M region around a magnet can exert force on another magnet?"
+    ],
+    [
+      "MANUSCRIPT",
+      2,
+      "What M original text might an author submit to an editor before the book is typeset?"
+    ],
+    [
+      "MAPPROJECTION",
+      2,
+      "What M mathematical method represents the Earth’s curved surface on a flat sheet?"
+    ],
+    [
+      "MASTERRECORDING",
+      2,
+      "What M main version of a finished recording serves as the source for copies?"
+    ],
+    [
+      "MECHANICALADVANTAGE",
+      2,
+      "What M ratio compares the force a machine puts out with the force put in?"
+    ],
+    [
+      "MECHANICALENERGY",
+      2,
+      "What M energy is the sum of kinetic energy and potential energy?"
+    ],
+    [
+      "MEDIANINCOME",
+      2,
+      "What M statistic is the midpoint of an income distribution, with half at or below it and half at or above it?"
+    ],
+    [
+      "MELODICCONTOUR",
+      2,
+      "What M outline describes how a melody’s pitches rise and fall?"
+    ],
+    [
+      "MEMOIR",
+      2,
+      "What M type of book recounts events from the writer’s own life and may focus on one period?"
+    ],
+    [
+      "METALLICBOND",
+      2,
+      "What M type of bond holds a metal together through the attraction of its ions and freely moving electrons?"
+    ],
+    [
+      "METRICPREFIX",
+      2,
+      "What M prefix type uses syllables like kilo- and milli- to scale a unit by powers of ten?"
+    ],
+    [
+      "MILEMARKER",
+      2,
+      "What M roadside sign records the distance along a route, often from a boundary?"
+    ],
+    [
+      "MOTIF",
+      2,
+      "What M brief theme or image keeps returning in a piece of music or literature?"
+    ],
+    [
+      "MOVABLETYPE",
+      2,
+      "What M printing system arranges separate reusable letters into lines for each page?"
+    ],
+    [
+      "MULTIPLES",
+      2,
+      "What M numbers result from multiplying a given whole number by different whole numbers?"
+    ],
+    [
+      "MUSICTHEORY",
+      2,
+      "What M subject studies the ways rhythm, scales, and chords work together?"
     ]
   ]
 }
