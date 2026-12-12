@@ -2275,6 +2275,141 @@
       "OVERTONE",
       2,
       "What O musical partial has a frequency above the fundamental and helps shape the sound you hear?"
+    ],
+    [
+      "KNEESOCK",
+      0,
+      "What K sock goes up your leg as far as your knee?"
+    ],
+    [
+      "KNITCAP",
+      0,
+      "What K soft hat made from loops of yarn can stretch over your head?"
+    ],
+    [
+      "PACKINGLIST",
+      1,
+      "What P list reminds you what to put in your suitcase before a trip?"
+    ],
+    [
+      "PALMPRINT",
+      1,
+      "What P mark can the flat inside part of your hand leave on a window?"
+    ],
+    [
+      "PARCEL",
+      1,
+      "What P word means a small package wrapped up to be mailed?"
+    ],
+    [
+      "PARKINGLOT",
+      0,
+      "What P place beside a store has painted spots where people can leave their cars?"
+    ],
+    [
+      "PAVEMENT",
+      1,
+      "What P hard surface covers a street or sidewalk so you don't walk through dirt?"
+    ],
+    [
+      "PERCENT",
+      1,
+      "What P word means out of a hundred, as you have 25 parts out of 100?"
+    ],
+    [
+      "PERFORATION",
+      2,
+      "What P line of small holes lets you tear a page from a notebook neatly?"
+    ],
+    [
+      "PIECEMEAL",
+      2,
+      "What P adverb means doing a big job bit by bit rather than all at once?"
+    ],
+    [
+      "PINBOARD",
+      1,
+      "What P board on a wall holds notes that you've attached with pushpins?"
+    ],
+    [
+      "PIVOT",
+      2,
+      "What P point stays in place when an object turns around it, like the pin of a hinge?"
+    ],
+    [
+      "PLAIN",
+      0,
+      "What P word describes a shirt with no drawings, stripes, or other marks?"
+    ],
+    [
+      "PLAYBACK",
+      1,
+      "What P action lets you listen again to a sound you just recorded?"
+    ],
+    [
+      "PLAYTIME",
+      0,
+      "What P time is set aside for fun instead of chores?"
+    ],
+    [
+      "POEM",
+      0,
+      "What four-letter P kind of writing often has short lines that end with rhymes?"
+    ],
+    [
+      "POSTAGE",
+      2,
+      "What P charge do you pay to have a letter delivered by mail?"
+    ],
+    [
+      "POSTCARD",
+      1,
+      "What P card often has a picture on one side and is mailed without an envelope?"
+    ],
+    [
+      "POSTERBOARD",
+      1,
+      "What P stiff sheet can hold a big school display or sign?"
+    ],
+    [
+      "POSTPONE",
+      2,
+      "What P verb means to move a planned event to a time later than originally scheduled?"
+    ],
+    [
+      "POTHOLE",
+      1,
+      "What P hole in a road might make a car jolt as its tire drops into it?"
+    ],
+    [
+      "POWERBUTTON",
+      1,
+      "What P control can turn a computer or TV on or off?"
+    ],
+    [
+      "PROP",
+      1,
+      "What P object on a stage can an actor pick up and use as part of a scene?"
+    ],
+    [
+      "PROPORTION",
+      2,
+      "What P word means an equation saying two ratios are equal, like 1/2 = 3/6?"
+    ],
+    [
+      "PUN",
+      2,
+      "What three-letter P word names a joke based on a double meaning or on words that sound alike?"
+    ],
+    [
+      "PUNCTUATE",
+      2,
+      "What P verb means to add marks such as commas and periods to make writing clear?"
+    ],
+    [
+      "PURIFY",
+      2,
+      "What P verb means to remove unwanted substances, as when treatment makes water cleaner?"
     ]
   ]
 }
