@@ -331,6 +331,196 @@
       "MUSHROOMCAP",
       1,
       "What M part of a mushroom spreads out above the stem like an umbrella?"
+    ],
+    [
+      "ANTTRAIL",
+      0,
+      "What A path do you see when ants walk in a line toward sugar??"
+    ],
+    [
+      "ANIMALDEN",
+      0,
+      "What A hidden home might a fox sleep in underground?"
+    ],
+    [
+      "APPLEORCHARD",
+      0,
+      "What A group of trees grows fruit with cores and seeds for picking?"
+    ],
+    [
+      "ARMSPAN",
+      1,
+      "What A measurement is the distance between your fingertips with both arms stretched out sideways?"
+    ],
+    [
+      "ASTERN",
+      2,
+      "What A word means behind a ship or toward its rear rather than its bow?"
+    ],
+    [
+      "ATTICSTAIRS",
+      0,
+      "What A staircase might go from the top floor to a space under the roof?"
+    ],
+    [
+      "BAMBOOPOLE",
+      1,
+      "What B tall hollow plant stem can dry to make a light garden pole?"
+    ],
+    [
+      "BARNLOFT",
+      1,
+      "What B high storage area above the animals can hold bundles of hay?"
+    ],
+    [
+      "BIRDCALL",
+      0,
+      "What B sound might you hear from a robin on a branch?"
+    ],
+    [
+      "BLACKBIRD",
+      1,
+      "What B common name fits several birds known for mostly dark feathers, like a red-winged one?"
+    ],
+    [
+      "BLINDSLAT",
+      1,
+      "What B narrow strip swivels along with others to let more light through a window covering?"
+    ],
+    [
+      "BOATRAMP",
+      1,
+      "What B sloped path lets a trailer roll far enough down to put a boat afloat?"
+    ],
+    [
+      "BRIDGEDECK",
+      2,
+      "What B surface of a bridge carries the people or vehicles using it?"
+    ],
+    [
+      "BROOMHANDLE",
+      0,
+      "What B long stick lets you push the bristles around without bending over?"
+    ],
+    [
+      "BULLDOZERBLADE",
+      2,
+      "What B broad plate on the front of a moving machine can push loose soil aside?"
+    ],
+    [
+      "CABINETKNOB",
+      0,
+      "What C round handle can you pull to open a cupboard?"
+    ],
+    [
+      "CATCOLLAR",
+      0,
+      "What C band with a bell might your kitten wear around its neck?"
+    ],
+    [
+      "CAVING",
+      1,
+      "What C outdoor activity explores natural tunnels and chambers underground?"
+    ],
+    [
+      "CEMENTMIXER",
+      1,
+      "What C machine turns a drum to blend the ingredients for a hard building material?"
+    ],
+    [
+      "CHAINLINK",
+      1,
+      "What C style of fence is made from woven wire and often forms diamond-shaped openings?"
+    ],
+    [
+      "CIRCLING",
+      0,
+      "What C is a bird doing when it flies round and round above a field?"
+    ],
+    [
+      "CLAYSOIL",
+      1,
+      "What C ground contains many tiny particles and often feels sticky when wet?"
+    ],
+    [
+      "CLEANOUT",
+      2,
+      "What C capped opening lets a worker reach into a drain pipe to remove a blockage?"
+    ],
+    [
+      "CLOTHESRACK",
+      0,
+      "What C frame can you hang shirts on where there is no closet?"
+    ],
+    [
+      "COASTAL",
+      1,
+      "What C adjective describes places near a sea or ocean?"
+    ],
+    [
+      "COATPEG",
+      0,
+      "What C little wooden rod on a wall can you hang your jacket on?"
+    ],
+    [
+      "COLDFRONT",
+      1,
+      "What C weather edge moves in where cold air advances under warmer air?"
+    ],
+    [
+      "CONCERTHALL",
+      1,
+      "What C building or room is designed for a large audience to hear live music?"
+    ],
+    [
+      "CONCHSHELL",
+      1,
+      "What C spiral shell may be pink inside and originally belonged to a large sea snail?"
+    ],
+    [
+      "COTTONPAD",
+      0,
+      "What C flat soft round can you use to wipe water off your face?"
+    ],
+    [
+      "CORNERFLAG",
+      1,
+      "What C small flag stands where two boundary lines meet at the edge of a soccer field?"
+    ],
+    [
+      "CRABPOT",
+      1,
+      "What C cage with bait is set underwater to catch crabs?"
+    ],
+    [
+      "CRABWALK",
+      0,
+      "What C silly walk has your hands and feet down and your belly facing up?"
+    ],
+    [
+      "CRANK",
+      1,
+      "What C handle starts a wheel turning when you move it around in a circle?"
+    ],
+    [
+      "CRAWLSPACE",
+      1,
+      "What C low area under a building lacks enough height for walking upright?"
+    ],
+    [
+      "CREWNECK",
+      1,
+      "What C style of shirt opening is round and fits close around the base of the neck?"
+    ],
+    [
+      "CURTAINRING",
+      0,
+      "What C round loop lets a curtain slide along a rod?"
+    ],
+    [
+      "CROSSWIND",
+      1,
+      "What C wind blows from the side across a path instead of along it?"
     ]
   ]
 }
