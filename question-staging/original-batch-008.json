@@ -3536,6 +3536,486 @@
       "PRACTICELAP",
       0,
       "What P lap means going around a track once to get ready for a race?"
+    ],
+    [
+      "WINDBREAKER",
+      1,
+      "What W jacket is made to block wind without being heavy like a winter coat?"
+    ],
+    [
+      "LAUNDRYBIN",
+      0,
+      "What L bin can you put dirty clothes in until wash day?"
+    ],
+    [
+      "TOWELBAR",
+      0,
+      "What T bar on a bathroom wall holds a towel flat so it can dry?"
+    ],
+    [
+      "ROBEHOOK",
+      0,
+      "What R hook outside the shower can hold what you slip on after a bath?"
+    ],
+    [
+      "BELTLOOP",
+      0,
+      "What B loop on your pants keeps your belt from sliding up or down?"
+    ],
+    [
+      "BELTBUCKLE",
+      0,
+      "What B piece at the front holds both ends of a belt together?"
+    ],
+    [
+      "SWEATSHIRT",
+      0,
+      "What S warm top made of thick soft cloth might you wear over a T-shirt?"
+    ],
+    [
+      "DRESSSHIRT",
+      1,
+      "What D collared top with buttons down the front often goes with a tie?"
+    ],
+    [
+      "NIGHTSHIRT",
+      1,
+      "What N long, loose shirt is made to sleep in?"
+    ],
+    [
+      "SHOWERMAT",
+      0,
+      "What S mat inside a shower helps keep wet feet from slipping?"
+    ],
+    [
+      "SHOWERHOSE",
+      1,
+      "What S bendy tube carries water to a spray head you can hold in your hand?"
+    ],
+    [
+      "SOAPPUMP",
+      0,
+      "What S pump gives you a bit of liquid soap when you push down?"
+    ],
+    [
+      "SOAPBAR",
+      0,
+      "What S solid block can people rub between wet hands to make suds?"
+    ],
+    [
+      "TOOTHPICK",
+      0,
+      "What T small stick can be used to get food out from between teeth?"
+    ],
+    [
+      "RINSECUP",
+      0,
+      "What R cup holds water to swish in your mouth after you brush?"
+    ],
+    [
+      "TUMBLER",
+      1,
+      "What T name is given to a drinking glass without a handle or a stem?"
+    ],
+    [
+      "COOLERBAG",
+      1,
+      "What C insulated bag keeps food and drinks cold on a trip?"
+    ],
+    [
+      "TOMATOPASTE",
+      1,
+      "What T ingredient is a thick concentrate made by cooking tomatoes down?"
+    ],
+    [
+      "LIMEWEDGE",
+      1,
+      "What L pointed piece of green citrus can you squeeze over a taco?"
+    ],
+    [
+      "CORNHUSK",
+      1,
+      "What C leaves form the wrapping you peel from an ear of corn?"
+    ],
+    [
+      "POTATOWEDGE",
+      1,
+      "What P thick potato piece has a point like a wedge and can be baked until crisp?"
+    ],
+    [
+      "RYEBREAD",
+      1,
+      "What R bread is made using flour from a grain often used in a Reuben sandwich?"
+    ],
+    [
+      "PIZZACRUST",
+      0,
+      "What P bread part of a pizza holds the sauce and other toppings?"
+    ],
+    [
+      "GARLICBREAD",
+      0,
+      "What G bread tastes of garlic butter and is often served with spaghetti?"
+    ],
+    [
+      "CHEESETOAST",
+      0,
+      "What C breakfast toast has a melted slice of cheese on top?"
+    ],
+    [
+      "CREAMCHEESE",
+      0,
+      "What C soft spread tastes creamy and often goes on a bagel?"
+    ],
+    [
+      "SHREDDEDCHEESE",
+      0,
+      "What S cheese in little strips might you sprinkle on tacos?"
+    ],
+    [
+      "HOTDOGBUN",
+      0,
+      "What H long roll opens up to hold a hot dog?"
+    ],
+    [
+      "CHICKENDRUMSTICK",
+      1,
+      "What C name is given to the lower part of a cooked chicken leg?"
+    ],
+    [
+      "TURKEYBACON",
+      1,
+      "What T breakfast strips are made from poultry instead of pork?"
+    ],
+    [
+      "SALTINE",
+      1,
+      "What S type of thin square cracker has tiny holes and grains of salt on top?"
+    ],
+    [
+      "FISHCRACKER",
+      0,
+      "What F crunchy snack is shaped like a fish?"
+    ],
+    [
+      "GRANOLABAR",
+      0,
+      "What G snack is a bar of oats pressed together, sometimes with raisins?"
+    ],
+    [
+      "RICECAKE",
+      1,
+      "What R light round snack is made by pressing puffed rice grains together?"
+    ],
+    [
+      "RICEBALL",
+      1,
+      "What R round snack can be formed by squeezing cooked sticky rice into a ball?"
+    ],
+    [
+      "POPCORNBALL",
+      0,
+      "What P round treat is made from popped kernels stuck together with syrup?"
+    ],
+    [
+      "CORNCHIP",
+      0,
+      "What C crisp snack made from corn can you dip into salsa?"
+    ],
+    [
+      "PIETIN",
+      1,
+      "What P shallow metal container with sloping sides holds a pie while it bakes?"
+    ],
+    [
+      "COOKIEDOUGH",
+      0,
+      "What C thick mixture is shaped into small rounds before baking cookies?"
+    ],
+    [
+      "BISCUITCUTTER",
+      1,
+      "What B round tool cuts circles of dough for little breads often served with gravy?"
+    ],
+    [
+      "BAMBOOSKEWER",
+      1,
+      "What B pointed stick made from a tall grass can hold pieces of fruit in a row?"
+    ],
+    [
+      "BASTINGBRUSH",
+      2,
+      "What B kitchen tool spreads drippings or sauce onto meat as it cooks?"
+    ],
+    [
+      "PANHANDLE",
+      0,
+      "What P part of a pan lets you lift it without touching the hot bottom?"
+    ],
+    [
+      "DISHBRUSH",
+      0,
+      "What D brush with a handle helps scrub food off plates?"
+    ],
+    [
+      "DISHPAN",
+      1,
+      "What D basin can you set in a sink and fill with suds to wash plates?"
+    ],
+    [
+      "SINKSTOPPER",
+      0,
+      "What S plug keeps the water from running down a sink drain?"
+    ],
+    [
+      "STOVEBURNER",
+      1,
+      "What S heating spot on a stove holds a pot while you cook?"
+    ],
+    [
+      "BURNERKNOB",
+      0,
+      "What B knob controls how much heat comes from one burner on a stove?"
+    ],
+    [
+      "STOVETOP",
+      1,
+      "What S flat area above the oven is where you cook in pots and pans?"
+    ],
+    [
+      "MICROWAVETRAY",
+      1,
+      "What M tray under the food often turns as the microwave heats your leftovers?"
+    ],
+    [
+      "SWEETENER",
+      1,
+      "What S ingredient can make tea taste sweet instead of bitter?"
+    ],
+    [
+      "WINDUPTOY",
+      0,
+      "What W toy starts moving after you turn its little key and let go?"
+    ],
+    [
+      "REMOTECAR",
+      0,
+      "What R toy car can you steer from far away with a controller?"
+    ],
+    [
+      "TRAINSET",
+      0,
+      "What T toy kit comes with tracks, little railcars, and an engine??"
+    ],
+    [
+      "DECKOFCARDS",
+      0,
+      "What D set of cards can you shuffle before playing Go Fish?"
+    ],
+    [
+      "CARDTABLE",
+      1,
+      "What C small folding table is often set up for four people playing cards?"
+    ],
+    [
+      "GAMERULE",
+      0,
+      "What G rule tells you what moves you can make while playing?"
+    ],
+    [
+      "PLAYMONEY",
+      0,
+      "What P pretend cash might you use to run a make-believe store?"
+    ],
+    [
+      "DOMINOTILE",
+      1,
+      "What D small rectangle has two halves marked like dice faces and is matched end to end?"
+    ],
+    [
+      "SAFETYGATE",
+      1,
+      "What S barrier across the stairs keeps a crawling baby from reaching the steps?"
+    ],
+    [
+      "CATDOOR",
+      0,
+      "What C small flap lets a cat pass through a closed door?"
+    ],
+    [
+      "CATWAND",
+      1,
+      "What C stick with a dangling string or feather can you wiggle for a cat to chase?"
+    ],
+    [
+      "DOGCOAT",
+      0,
+      "What D piece of clothing helps a short-haired dog stay warm on a cold walk?"
+    ],
+    [
+      "BEARCLAW",
+      1,
+      "What B pastry named for part of an animal's paw has a row of notches along one edge?"
+    ],
+    [
+      "DUCKBILL",
+      0,
+      "What D flat mouth part helps a duck grab food from water?"
+    ],
+    [
+      "CATWHISKERS",
+      0,
+      "What C long hairs fan out on both sides of a kitten's nose?"
+    ],
+    [
+      "EGGSHELLMEMBRANE",
+      2,
+      "What E thin layer can cling to the inside of a cracked eggshell?"
+    ],
+    [
+      "SOFTBOILEDEGG",
+      1,
+      "What S kind of egg is cooked in its shell in hot water but still has a runny yolk?"
+    ],
+    [
+      "HARDBOILEDEGG",
+      1,
+      "What H kind of egg is cooked in its shell in hot water until the yolk is firm?"
+    ],
+    [
+      "SCRAMBLEDEGG",
+      0,
+      "What S egg do you beat, then stir in a pan until soft lumps form??"
+    ],
+    [
+      "POACHEDEGG",
+      1,
+      "What P egg is cracked out of its shell and gently cooked in water?"
+    ],
+    [
+      "SLUGTRAIL",
+      0,
+      "What S shiny track might a shell-less creature leave when it crawls across a step?"
+    ],
+    [
+      "TOPSOIL",
+      1,
+      "What T fertile upper layer of earth is often where seedlings first put out roots?"
+    ],
+    [
+      "SUBSOIL",
+      2,
+      "What S layer lies underneath topsoil and often has less organic matter?"
+    ],
+    [
+      "WORMCASTING",
+      2,
+      "What W name is given to the nutrient-rich material an earthworm leaves after digesting soil and food?"
+    ],
+    [
+      "COMPOSTPILE",
+      1,
+      "What C heap of scraps and leaves can rot down into a rich garden soil additive?"
+    ],
+    [
+      "WORMBIN",
+      1,
+      "What W container holds worms that help break down food scraps into compost?"
+    ],
+    [
+      "TERMITEMOUND",
+      2,
+      "What T raised earthen nest can a colony of pale insects that look somewhat like ants build above ground?"
+    ],
+    [
+      "WASPNEST",
+      0,
+      "What W papery home can stinging insects with narrow waists build under a roof?"
+    ],
+    [
+      "WORKERBEE",
+      1,
+      "What W kind of bee gathers nectar and tends the hive rather than laying the queen's eggs?"
+    ],
+    [
+      "BIPEDS",
+      2,
+      "What B label applies to animals like humans and ostriches that normally walk on two legs?"
+    ],
+    [
+      "QUADRUPEDS",
+      2,
+      "What Q label applies to animals like dogs and horses that normally walk on four legs?"
+    ],
+    [
+      "LIVESTOCK",
+      1,
+      "What L word means farm animals such as cattle, pigs, and sheep kept by people?"
+    ],
+    [
+      "FEEDTROUGH",
+      1,
+      "What F long open container can cows line up beside to eat?"
+    ],
+    [
+      "GRAZING",
+      1,
+      "What G word names what cows do when they eat grass growing in a field?"
+    ],
+    [
+      "OKAPI",
+      2,
+      "What O relative of the giraffe has zebra-like stripes on its legs and lives in central African forests?"
+    ],
+    [
+      "CAPYBARA",
+      2,
+      "What C semiaquatic South American animal is the largest living rodent?"
+    ],
+    [
+      "WILDEBEEST",
+      2,
+      "What W antelope, also called a gnu, travels in huge herds across parts of Africa?"
+    ],
+    [
+      "BOBCAT",
+      1,
+      "What B North American wild cat gets its name from its short tail?"
+    ],
+    [
+      "SNOWLEOPARD",
+      2,
+      "What S spotted big cat with a thick gray coat lives high in the mountains of Central Asia?"
+    ],
+    [
+      "WOMBAT",
+      2,
+      "What W Australian marsupial digs burrows and is known for leaving cube-shaped droppings?"
+    ],
+    [
+      "ORANGUTAN",
+      2,
+      "What O great ape with reddish hair spends much of its life in trees on Borneo and Sumatra?"
+    ],
+    [
+      "GIBBON",
+      2,
+      "What G long-armed ape can swing by its hands from branch to branch and has no tail?"
+    ],
+    [
+      "MANDRILL",
+      2,
+      "What M monkey's adult males have blue ridges on either side of a bright red nose?"
+    ],
+    [
+      "HOWLERMONKEY",
+      2,
+      "What H American monkey is named for its booming calls that can carry through the forest?"
+    ],
+    [
+      "SPIDERMONKEY",
+      2,
+      "What S American monkey is named for its long, thin limbs and uses its tail to grip branches?"
     ]
   ]
 }
