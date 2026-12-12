@@ -635,6 +635,191 @@
       "YARROW",
       2,
       "Which flowering herb beginning with Y has feathery leaves and often has flat-topped clusters of small white flowers?"
+    ],
+    [
+      "CAKEPOP",
+      0,
+      "What little ball of cake is served on a stick like a lollipop?"
+    ],
+    [
+      "CANDLEWICK",
+      0,
+      "What string down the middle of a candle is lit to make the flame?"
+    ],
+    [
+      "CHALKDUST",
+      0,
+      "What white powder can puff out when a chalkboard eraser is tapped?"
+    ],
+    [
+      "CUPCAKELINER",
+      0,
+      "What fluted paper cup can you put in a pan so you can lift out one baked cupcake without it sticking?"
+    ],
+    [
+      "DANCEFLOOR",
+      0,
+      "What open part of a party room is set aside for people to move to music together?"
+    ],
+    [
+      "ELBOWPAD",
+      0,
+      "What kind of pad does a skater wear over the joint in the middle of an arm?"
+    ],
+    [
+      "FIRETRUCK",
+      0,
+      "What kind of truck brings firefighters and their hoses when a building is burning?"
+    ],
+    [
+      "FORKFUL",
+      0,
+      "What word means the amount of food you picked up on your fork in one bite?"
+    ],
+    [
+      "GINGERBREADMAN",
+      0,
+      "What spiced cookie is cut in the shape of a person and sometimes decorated with icing buttons?"
+    ],
+    [
+      "GRANDPA",
+      0,
+      "What friendly name ending in PA could you call your dads father?"
+    ],
+    [
+      "GUINEAPIG",
+      0,
+      "What small pet can squeak and has a plump furry body, but is not actually a pig?"
+    ],
+    [
+      "ICEPACK",
+      0,
+      "What cold pouch can you put in a lunch bag to help keep food chilled?"
+    ],
+    [
+      "INKBLOT",
+      1,
+      "What irregular stain can appear when a pen drops a puddle of ink onto paper?"
+    ],
+    [
+      "KARATEBELT",
+      0,
+      "What colored strip tied at the waist can show a student's level in karate?"
+    ],
+    [
+      "LAMPSHADE",
+      0,
+      "What cover sits around a lamp's bulb to soften or direct the light?"
+    ],
+    [
+      "NEWSPAPER",
+      0,
+      "What kind of paper can you unfold to read the news, check the weather, or look at the comics?"
+    ],
+    [
+      "NODDING",
+      0,
+      "What are you doing when you move your chin down and back up to show that you agree?"
+    ],
+    [
+      "OVENRACK",
+      0,
+      "What metal shelf inside the oven holds the pan above the bottom?"
+    ],
+    [
+      "PAINTPOT",
+      0,
+      "What little cup can hold the color you dip your paintbrush into?"
+    ],
+    [
+      "PARTYHAT",
+      0,
+      "What paper cone might you put on your head at a birthday party?"
+    ],
+    [
+      "RACETRACK",
+      0,
+      "What path do runners go around as they try to cross the finish line first?"
+    ],
+    [
+      "SINKHOLE",
+      1,
+      "What kind of hole can form when the ground sinks where rock beneath it has dissolved?"
+    ],
+    [
+      "SKIPPINGROPE",
+      0,
+      "What long cord with handles can you swing over your head and jump over again and again?"
+    ],
+    [
+      "SLEEPOVER",
+      0,
+      "What do you call a visit to a friend's house where you spend the night?"
+    ],
+    [
+      "SNOWANGEL",
+      0,
+      "What shape can you leave in the snow by lying on your back and sweeping your arms and legs?"
+    ],
+    [
+      "SPACESHIP",
+      0,
+      "What kind of vehicle is built to carry people beyond Earth?"
+    ],
+    [
+      "STICKFIGURE",
+      0,
+      "What drawing of a person uses straight lines for the arms and legs and a circle for the head?"
+    ],
+    [
+      "STORYTIME",
+      0,
+      "What part of a library visit is set aside for hearing a book read out loud?"
+    ],
+    [
+      "SUNHAT",
+      0,
+      "What hat has a wide brim to shade your face when it is bright outside?"
+    ],
+    [
+      "SWIMCAP",
+      0,
+      "What tight cover can a swimmer pull over their hair before getting into a pool?"
+    ],
+    [
+      "TOOLBELT",
+      0,
+      "What strap can a builder wear around their waist to carry a hammer and other equipment?"
+    ],
+    [
+      "UPSIDEDOWN",
+      0,
+      "What phrase beginning with U describes a picture hung with its top at the bottom?"
+    ],
+    [
+      "WAFFLEIRON",
+      0,
+      "What hinged kitchen tool cooks batter between two grids to make squares that can hold syrup?"
+    ],
+    [
+      "WINDCHIME",
+      0,
+      "What hanging set of tubes rings when the breeze blows them together?"
+    ],
+    [
+      "WOODPILE",
+      0,
+      "What stack of cut logs is ready to use as fuel in a fireplace?"
+    ],
+    [
+      "YARDGATE",
+      0,
+      "What part of a fence swings open so you can walk into the yard?"
+    ],
+    [
+      "YELLOWCARD",
+      0,
+      "In soccer, what colored card can a referee hold up to warn a player without sending them off yet?"
     ]
   ]
 }
