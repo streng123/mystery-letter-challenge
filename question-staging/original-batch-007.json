@@ -4050,6 +4050,261 @@
       "WORDS",
       0,
       "What W do you make when you arrange letters to spell something like cat?"
+    ],
+    [
+      "PETFOOD",
+      0,
+      "What P do you pour into your dog's bowl when it is hungry?"
+    ],
+    [
+      "PALETTEKNIFE",
+      2,
+      "What P flat-bladed art tool picks up, mixes, or spreads thick paint?"
+    ],
+    [
+      "PAYLOAD",
+      2,
+      "What P cargo might a space launch carry, such as a weather satellite?"
+    ],
+    [
+      "PHOTOSYNTHESIS",
+      2,
+      "What P process uses light energy to turn water and carbon dioxide into sugars in plants?"
+    ],
+    [
+      "PINHOLE",
+      1,
+      "What P tiny opening lets a very narrow beam of light into a simple box camera?"
+    ],
+    [
+      "PLAYOFF",
+      1,
+      "What P game or series decides a winner after the main part of a competition ends?"
+    ],
+    [
+      "POLARITY",
+      2,
+      "What P property distinguishes the positive and negative ends of an electrical connection?"
+    ],
+    [
+      "POLYGON",
+      1,
+      "What P flat shape is closed and has only straight sides?"
+    ],
+    [
+      "POLYMER",
+      2,
+      "What P material is made of molecules with many smaller units linked repeatedly in chains?"
+    ],
+    [
+      "POROUS",
+      2,
+      "What P adjective describes a material with tiny holes that may let water or air move through it?"
+    ],
+    [
+      "PRACTICAL",
+      1,
+      "What P adjective means useful and sensible for a real situation rather than just interesting as an idea?"
+    ],
+    [
+      "PREREQUISITE",
+      2,
+      "What P condition must be met before another activity can happen?"
+    ],
+    [
+      "PRICETAG",
+      1,
+      "What P small label on an item tells you how much you would pay for it?"
+    ],
+    [
+      "PRIORITY",
+      1,
+      "What P is something you put first because it is more important or urgent than other things?"
+    ],
+    [
+      "PUMP",
+      1,
+      "What P device moves water out of a low pool and up through a hose?"
+    ],
+    [
+      "PURL",
+      2,
+      "What P stitch makes a small bump on the side of the knitted fabric facing you?"
+    ],
+    [
+      "PUSHBUTTON",
+      1,
+      "What P type of control activates when you press it in instead of turning it?"
+    ],
+    [
+      "RACER",
+      0,
+      "What R person goes as fast as they can to try to win a race?"
+    ],
+    [
+      "RANGE",
+      1,
+      "What R in math is the difference between the highest and lowest numbers in a group?"
+    ],
+    [
+      "RARE",
+      1,
+      "What R adjective means something is not seen or found very often?"
+    ],
+    [
+      "RATIO",
+      2,
+      "What R is a comparison of two numbers using division, such as 3 to 2?"
+    ],
+    [
+      "REBATE",
+      2,
+      "What R is money paid back after a purchase, often once a claim is made?"
+    ],
+    [
+      "RECEIPT",
+      1,
+      "What R slip can a store give you to show what you paid for?"
+    ],
+    [
+      "REFLECT",
+      1,
+      "What R verb describes light bouncing off a mirror instead of passing through it?"
+    ],
+    [
+      "REFLEXANGLE",
+      2,
+      "What R angle measures more than 180 degrees but less than a full turn?"
+    ],
+    [
+      "REJECT",
+      1,
+      "What R verb means to say no to an offer or refuse to accept it?"
+    ],
+    [
+      "RELEASE",
+      1,
+      "What R means to let something go instead of keeping hold of it?"
+    ],
+    [
+      "RELOCATE",
+      2,
+      "What R verb means to move a home or business to a new place?"
+    ],
+    [
+      "REORDER",
+      1,
+      "What R means to change the sequence of items without adding or removing any?"
+    ],
+    [
+      "RESIDUE",
+      2,
+      "What R substance is left behind after another part is removed, as when a liquid dries?"
+    ],
+    [
+      "RESISTOR",
+      2,
+      "What R basic circuit part is used to limit current by opposing its flow?"
+    ],
+    [
+      "RESUME",
+      1,
+      "What R means to start doing something again after taking a break?"
+    ],
+    [
+      "RETENTION",
+      2,
+      "What R is the process or quality of holding on to something, such as water in soil?"
+    ],
+    [
+      "REVIEW",
+      1,
+      "What R means to look over something again to check it or prepare to use it?"
+    ],
+    [
+      "REWIND",
+      1,
+      "What R button on a tape player moves the tape backward?"
+    ],
+    [
+      "ROADWAY",
+      1,
+      "What R part of a street is where vehicles travel rather than where people walk?"
+    ],
+    [
+      "RODENT",
+      1,
+      "What R type of mammal includes mice, beavers, and squirrels?"
+    ],
+    [
+      "ROWING",
+      1,
+      "What R sport moves a boat with oars pulled through the water?"
+    ],
+    [
+      "ARMS",
+      0,
+      "What A parts are attached to your shoulders and help you give someone a hug?"
+    ],
+    [
+      "ARTWORK",
+      0,
+      "What A could you hang on the wall after drawing it?"
+    ],
+    [
+      "BIG",
+      0,
+      "What B word means large instead of little?"
+    ],
+    [
+      "CORD",
+      0,
+      "What C covered wire can connect a lamp to a wall plug?"
+    ],
+    [
+      "COUNT",
+      0,
+      "What C means to say numbers in order to find how many things there are?"
+    ],
+    [
+      "EFFICIENT",
+      2,
+      "What E describes a process that gets the desired result with little wasted effort, energy, or material?"
+    ],
+    [
+      "ELEVATIONVIEW",
+      2,
+      "What E architectural drawing shows the upright face of a building, not its floor plan?"
+    ],
+    [
+      "EXTRUSION",
+      2,
+      "What E process forces material through a shaped opening to create a long piece with that cross section?"
+    ],
+    [
+      "FACET",
+      2,
+      "What F flat face can be cut onto a gemstone to catch and reflect light?"
+    ],
+    [
+      "FADER",
+      2,
+      "What F sliding control changes the level of an audio channel?"
+    ],
+    [
+      "FAULTLINE",
+      2,
+      "What F line at the surface marks where a break in Earth's crust reaches it?"
+    ],
+    [
+      "FIXEDCOST",
+      2,
+      "What F business expense stays the same as production rises or falls over a relevant range?"
+    ],
+    [
+      "FLYWHEEL",
+      2,
+      "What F heavy rotating part stores energy and helps smooth changes in speed?"
     ]
   ]
 }
