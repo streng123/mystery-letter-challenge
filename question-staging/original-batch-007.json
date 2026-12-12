@@ -2320,6 +2320,261 @@
       "COPYEDITOR",
       2,
       "What C publishing worker checks grammar, style, and consistency before an article is printed?"
+    ],
+    [
+      "ADD",
+      0,
+      "What A means to put numbers together to find how many you have in all?"
+    ],
+    [
+      "ADULT",
+      0,
+      "What A word means a person who is all grown up?"
+    ],
+    [
+      "ALIKE",
+      0,
+      "What A describes twins who look almost the same as each other?"
+    ],
+    [
+      "ANSWER",
+      0,
+      "What A is something you say back after someone asks you a question?"
+    ],
+    [
+      "BAGGY",
+      0,
+      "What B describes pants that hang loose instead of fitting snugly?"
+    ],
+    [
+      "BARREL",
+      0,
+      "What B large round container has curved sides and can hold rainwater?"
+    ],
+    [
+      "BLUR",
+      0,
+      "What B can a picture look like if you move the camera while taking it?"
+    ],
+    [
+      "BREATH",
+      0,
+      "What B is the air you blow out when you puff up a balloon?"
+    ],
+    [
+      "BROWN",
+      0,
+      "What B color looks like tree bark or chocolate?"
+    ],
+    [
+      "BURP",
+      0,
+      "What B sound can you make when air comes up after a fizzy drink?"
+    ],
+    [
+      "CALM",
+      0,
+      "What C means quiet and not upset, like how you feel after taking slow breaths?"
+    ],
+    [
+      "CLUB",
+      1,
+      "What C group meets regularly because members share an interest like chess?"
+    ],
+    [
+      "COOKOUT",
+      0,
+      "What C meal might have food cooked on a grill for a group outside?"
+    ],
+    [
+      "CORK",
+      0,
+      "What C plug often goes into the top of a glass bottle to seal it?"
+    ],
+    [
+      "CRISP",
+      1,
+      "What C adjective describes an apple that breaks with a snap when you bite it?"
+    ],
+    [
+      "DINOSAUR",
+      0,
+      "What D long-gone animal might have a giant skeleton in a museum?"
+    ],
+    [
+      "DIVING",
+      1,
+      "What D sport has you leap from a board and land in water, often headfirst?"
+    ],
+    [
+      "DOCK",
+      0,
+      "What D platform can you stand on to tie up your boat?"
+    ],
+    [
+      "DOWNWARD",
+      0,
+      "What D means toward the floor instead of toward the ceiling?"
+    ],
+    [
+      "DROOL",
+      0,
+      "What D can drip from a baby's mouth before they learn to wipe their chin?"
+    ],
+    [
+      "DUMP",
+      0,
+      "What D means to tip everything from a bucket out at once?"
+    ],
+    [
+      "EARS",
+      0,
+      "What E parts of your head let you hear music?"
+    ],
+    [
+      "ELDEST",
+      1,
+      "What E word describes the oldest person among brothers and sisters?"
+    ],
+    [
+      "ELVES",
+      0,
+      "What E are the small helpers in stories about Santa making toys?"
+    ],
+    [
+      "ENTIRE",
+      1,
+      "What E adjective means all of something, like the whole loaf instead of one slice?"
+    ],
+    [
+      "EYELET",
+      1,
+      "What E small reinforced hole lets a lace or a cord pass through?"
+    ],
+    [
+      "FEET",
+      0,
+      "What F parts of your body go into socks?"
+    ],
+    [
+      "FIREWOOD",
+      0,
+      "What F pieces of wood can a grown-up put in a fireplace to burn?"
+    ],
+    [
+      "FLOPPY",
+      0,
+      "What F describes a puppy's ears if they hang down instead of standing up?"
+    ],
+    [
+      "FREEZE",
+      0,
+      "What F means to turn to ice when water gets cold enough?"
+    ],
+    [
+      "GALLON",
+      1,
+      "What G U.S. liquid measure contains four quarts?"
+    ],
+    [
+      "GECKO",
+      1,
+      "What G small lizard can often stick to a smooth wall with its toes?"
+    ],
+    [
+      "GILLS",
+      0,
+      "What G body parts does a fish use to breathe under water?"
+    ],
+    [
+      "GOBBLE",
+      0,
+      "What G means to eat something very quickly, like a dog gulping dinner?"
+    ],
+    [
+      "GOOEY",
+      0,
+      "What G describes a soft, sticky treat that clings to your fingers?"
+    ],
+    [
+      "GRASSY",
+      0,
+      "What G describes a field whose ground is covered in green grass?"
+    ],
+    [
+      "GRILL",
+      0,
+      "What G metal rack can food sit on while it cooks above a fire?"
+    ],
+    [
+      "GROAN",
+      0,
+      "What G low sound can you make when you hear a really bad joke?"
+    ],
+    [
+      "HAIL",
+      0,
+      "What H ice balls can fall from a storm cloud instead of raindrops?"
+    ],
+    [
+      "HALFWAY",
+      0,
+      "What H describes being right in the middle of the distance you need to travel?"
+    ],
+    [
+      "HALLWAY",
+      0,
+      "What H long passage lets you walk from one room to another?"
+    ],
+    [
+      "HANDFUL",
+      0,
+      "What H is as much of a snack as can fit in one hand?"
+    ],
+    [
+      "HANDMADE",
+      1,
+      "What H word describes a gift made by a person instead of by a factory machine?"
+    ],
+    [
+      "HARE",
+      1,
+      "What H animal looks like a large rabbit, but its young are born with fur??"
+    ],
+    [
+      "HELPER",
+      0,
+      "What H person gives you a hand with a job you are doing?"
+    ],
+    [
+      "HOBBY",
+      1,
+      "What H activity do you enjoy doing in your spare time, like drawing or collecting rocks?"
+    ],
+    [
+      "HONK",
+      0,
+      "What H sound does a car horn make?"
+    ],
+    [
+      "HOUSEKEY",
+      0,
+      "What H little piece of metal can unlock your front door?"
+    ],
+    [
+      "HOUSEPLANT",
+      0,
+      "What H green thing grows in a pot inside your home?"
+    ],
+    [
+      "HOVER",
+      1,
+      "What H verb means to stay in one place in the air without landing?"
+    ],
+    [
+      "HUMID",
+      1,
+      "What H adjective describes air that contains a lot of water vapor?"
     ]
   ]
 }
