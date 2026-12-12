@@ -3555,6 +3555,421 @@
       "NONCOUNTNOUN",
       2,
       "What N type of noun names something like sand that is not normally counted as separate units?"
+    ],
+    [
+      "TABLEOFCONTENTS",
+      1,
+      "What T list at the start of a book shows which pages the chapters begin on?"
+    ],
+    [
+      "TABLETCASE",
+      1,
+      "What T cover can protect a flat touchscreen device while you carry it in a bag?"
+    ],
+    [
+      "TACTILE",
+      1,
+      "What T word describes something that has to do with the way things feel to your skin?"
+    ],
+    [
+      "TALENTSHOW",
+      1,
+      "What T event gives people a stage to demonstrate things they can do, like singing or juggling?"
+    ],
+    [
+      "TAPESTRY",
+      1,
+      "What T large woven piece can hang on a wall like a picture?"
+    ],
+    [
+      "TARGETNUMBER",
+      1,
+      "What T number is the amount you are trying to reach in a math game?"
+    ],
+    [
+      "TASKLIST",
+      1,
+      "What T note keeps track of jobs you plan to complete?"
+    ],
+    [
+      "TEENAGER",
+      1,
+      "What T word names a person thirteen to nineteen years old?"
+    ],
+    [
+      "TELESCOPINGHANDLE",
+      1,
+      "What T handle on some suitcases has sections that slide into one another so it can get longer?"
+    ],
+    [
+      "TEMPERATURESCALE",
+      1,
+      "What T system, like Celsius or Fahrenheit, gives numbers to different degrees of warmth?"
+    ],
+    [
+      "TENFRAME",
+      1,
+      "What T counting board has two rows of five spaces for counters?"
+    ],
+    [
+      "TESTTUBE",
+      1,
+      "What T little round-bottomed glass container can hold a sample during a science lesson?"
+    ],
+    [
+      "THEATERCURTAIN",
+      1,
+      "What T heavy hanging cloth opens to show actors on a stage?"
+    ],
+    [
+      "THICKNESS",
+      1,
+      "What T measurement tells you how far apart the two broad faces of a sheet are?"
+    ],
+    [
+      "THREELEGGEDRACE",
+      1,
+      "What T contest ties one leg from each of two runners together so they have to move in step?"
+    ],
+    [
+      "THUMBHOLE",
+      1,
+      "What T opening lets your thumb stick through a sleeve edge while most of your hand stays covered?"
+    ],
+    [
+      "TIDETABLE",
+      1,
+      "What T reference shows when the water level at the shore is expected to rise highest or fall lowest?"
+    ],
+    [
+      "TILEGROUT",
+      1,
+      "What T material fills the little spaces between squares of ceramic on a floor?"
+    ],
+    [
+      "TIMEZONE",
+      1,
+      "What T large area uses the same clock setting, which can differ from the area to either side?"
+    ],
+    [
+      "TIMELIMIT",
+      1,
+      "What T rule gives you only a certain number of minutes to finish a test or game?"
+    ],
+    [
+      "TIMESLOT",
+      1,
+      "What T block of time can be reserved for an appointment?"
+    ],
+    [
+      "TIPTOES",
+      1,
+      "What T word names what you stand on when you raise your heels to look over something?"
+    ],
+    [
+      "TISSUEBOX",
+      1,
+      "What T container lets you pull out soft paper for blowing your nose, one piece at a time?"
+    ],
+    [
+      "TITLECARD",
+      1,
+      "What T screen in a video shows a short heading before the scene begins?"
+    ],
+    [
+      "TOBOGGAN",
+      1,
+      "What T long sled has a front that usually curves up and can carry several people downhill?"
+    ],
+    [
+      "TOGGLE",
+      1,
+      "What T verb means switch back and forth between two options, like on and off?"
+    ],
+    [
+      "TOILETPAPERROLL",
+      1,
+      "What T tube has a long strip of bathroom paper wound around it?"
+    ],
+    [
+      "TOOLSHED",
+      1,
+      "What T small building can store a rake, shovel, or mower away from rain?"
+    ],
+    [
+      "TOUCHSCREEN",
+      1,
+      "What T display lets you control a device by tapping or sliding a finger on it?"
+    ],
+    [
+      "TOURGUIDE",
+      1,
+      "What T person shows visitors around a place and explains what they are seeing?"
+    ],
+    [
+      "TRAILHEAD",
+      1,
+      "What T place may have a sign marking where hikers can start onto a path?"
+    ],
+    [
+      "TRANSFERTICKET",
+      1,
+      "What T bus pass might let you change to a second route without paying the full fare again?"
+    ],
+    [
+      "TRAPEZOID",
+      1,
+      "What T four-sided shape can have one pair of parallel sides and another pair that isn’t parallel?"
+    ],
+    [
+      "TRAYTABLE",
+      1,
+      "What T small folding surface on an airplane can hold a meal in front of your seat?"
+    ],
+    [
+      "TRIPOD",
+      1,
+      "What T stand with three legs can keep a camera steady off the ground?"
+    ],
+    [
+      "TRUCKSTOP",
+      1,
+      "What T place along a highway is designed for large vehicle drivers to refuel and rest?"
+    ],
+    [
+      "TURNTABLE",
+      1,
+      "What T spinning platform under a music record keeps it turning under the needle?"
+    ],
+    [
+      "FLATTIRE",
+      0,
+      "What F kind of wheel covering has lost its air and makes driving hard?"
+    ],
+    [
+      "FORKTINES",
+      0,
+      "What F points on an eating utensil can lift a bite of food?"
+    ],
+    [
+      "FRECKLES",
+      0,
+      "What F small brown dots can appear on skin, often across someone’s nose?"
+    ],
+    [
+      "FROZENPEAS",
+      0,
+      "What F small green vegetables can you save in a freezer until dinner?"
+    ],
+    [
+      "GARBAGEBAG",
+      0,
+      "What G bag do you tie shut before you carry your trash outside?"
+    ],
+    [
+      "GARDENPATH",
+      0,
+      "What G path lets you walk between plants without stepping where they grow?"
+    ],
+    [
+      "GLASSESCASE",
+      0,
+      "What G container protects your eyeglasses from scratches when you take them off?"
+    ],
+    [
+      "GOLFBALL",
+      0,
+      "What G ball has little dents and can be hit with a club?"
+    ],
+    [
+      "GOOSEEGG",
+      0,
+      "What G big oval thing with a shell can be laid by a honking bird?"
+    ],
+    [
+      "GREENBEANS",
+      0,
+      "What G long skinny vegetables can have small seeds inside the part you eat?"
+    ],
+    [
+      "GROCERYBAG",
+      0,
+      "What G bag holds things you bought at the food store?"
+    ],
+    [
+      "GUMDROP",
+      0,
+      "What G candy has a soft chewy center and often has sugar on the outside?"
+    ],
+    [
+      "GUMMYBEAR",
+      0,
+      "What G soft candy is shaped like a small animal with round ears?"
+    ],
+    [
+      "OBLIQUEVIEW",
+      2,
+      "What O view shows an object from an angle rather than looking straight at one face?"
+    ],
+    [
+      "OCCLUSION",
+      2,
+      "What O term in a picture means one object blocks the viewer’s sight of another?"
+    ],
+    [
+      "OCEANTRENCH",
+      2,
+      "What O feature is a long narrow depression deep beneath the surface of the sea?"
+    ],
+    [
+      "OBJECTIVITY",
+      2,
+      "What O quality means basing a judgment on evidence rather than personal preferences?"
+    ],
+    [
+      "PARTIALPRODUCT",
+      2,
+      "What P number is obtained in one step of long multiplication before adding the results of all steps?"
+    ],
+    [
+      "PASSIVEVOICE",
+      2,
+      "What P grammar form can describe a subject that receives an action, as in “the letter was mailed”?"
+    ],
+    [
+      "PENUMBRA",
+      2,
+      "What P outer region of a shadow receives light from only part of the source?"
+    ],
+    [
+      "PERCEPTION",
+      2,
+      "What P process involves making sense of information received through the senses?"
+    ],
+    [
+      "JAZZARRANGEMENT",
+      2,
+      "What J adaptation of a tune assigns parts to musicians and can leave room for improvised solos?"
+    ],
+    [
+      "RADIALSYMMETRY",
+      2,
+      "What R type of symmetry repeats a pattern around a center like the petals of a daisy?"
+    ],
+    [
+      "RATIONALNUMBER",
+      2,
+      "What R number can be written as a ratio of integers with a nonzero denominator?"
+    ],
+    [
+      "RHYMESCHEME",
+      2,
+      "What R letter pattern, such as ABAB, shows which lines in a poem have matching end sounds?"
+    ],
+    [
+      "RHYTHMSECTION",
+      2,
+      "What R group in a band often uses drums and bass to provide a steady pulse?"
+    ],
+    [
+      "SAMPLESIZE",
+      2,
+      "What S number tells how many people or measurements were included in a study’s sample?"
+    ],
+    [
+      "SCALENETRIANGLE",
+      2,
+      "What S triangle has three sides with different lengths?"
+    ],
+    [
+      "SCATTERPLOT",
+      2,
+      "What S graph shows paired values as separate points on two axes?"
+    ],
+    [
+      "SCIENTIFICNOTATION",
+      2,
+      "What S math form writes large or small numbers as one coefficient times a power of ten?"
+    ],
+    [
+      "TERRACOTTA",
+      2,
+      "What T clay material is commonly fired to produce an orange-brown pot?"
+    ],
+    [
+      "TEXTUALEVIDENCE",
+      2,
+      "What T details quoted or described from a passage can support your interpretation of it?"
+    ],
+    [
+      "TIEBREAKER",
+      2,
+      "What T extra question, play, or rule decides a winner after a draw?"
+    ],
+    [
+      "TIMESIGNATURE",
+      2,
+      "What T pair of numbers in music tells how beats are organized into measures?"
+    ],
+    [
+      "UNBALANCEDFORCE",
+      2,
+      "What U description fits forces on an object when they do not add up to zero?"
+    ],
+    [
+      "UNCERTAINTY",
+      2,
+      "What U term describes how imprecise or doubtful the result of a measurement is?"
+    ],
+    [
+      "UNDEREXPOSURE",
+      2,
+      "What U photography problem can make a photo very dark when too little light reaches the sensor?"
+    ],
+    [
+      "UNDERSTATEMENT",
+      2,
+      "What U figure of speech makes something sound less serious or important than it really is?"
+    ],
+    [
+      "VALENCEELECTRON",
+      2,
+      "What V outer electron can participate in the bonds that form between atoms?"
+    ],
+    [
+      "VECTORCOMPONENT",
+      2,
+      "What V part of a directed quantity describes its contribution along one chosen axis?"
+    ],
+    [
+      "VERBALIRONY",
+      2,
+      "What V figure of speech can use the words “nice weather” to mean the opposite during a downpour?"
+    ],
+    [
+      "VERDICT",
+      2,
+      "What V word names the conclusion a jury reaches on the matters it was asked to decide?"
+    ],
+    [
+      "WARMCOLORS",
+      2,
+      "What W group in color theory includes shades like orange and red rather than cool blues?"
+    ],
+    [
+      "WAXRESIST",
+      2,
+      "What W art method covers selected areas with wax that keeps a water-based color from sticking there?"
+    ],
+    [
+      "WEIGHTEDAVERAGE",
+      2,
+      "What W calculation makes some values count more than others when finding their mean?"
+    ],
+    [
+      "WHITEBALANCE",
+      2,
+      "What W camera adjustment can prevent white objects from looking blue or orange under different lighting?"
     ]
   ]
 }
