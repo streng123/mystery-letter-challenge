@@ -1730,6 +1730,391 @@
       "DONATE",
       1,
       "What D word means to give something to help a cause rather than selling it?"
+    ],
+    [
+      "EARRINGBACK",
+      1,
+      "What E piece goes behind your ear to keep a stud from slipping out?"
+    ],
+    [
+      "EMPHASIS",
+      2,
+      "What E name is given to the extra stress a speaker puts on a word to make it stand out?"
+    ],
+    [
+      "ENABLE",
+      2,
+      "What E verb means to make something possible or turn a feature on?"
+    ],
+    [
+      "ENDNOTES",
+      2,
+      "What E notes appear together at the end of a document rather than beneath individual pages?"
+    ],
+    [
+      "ENDPOINT",
+      1,
+      "What E dot marks where a line segment stops?"
+    ],
+    [
+      "EVERLASTING",
+      2,
+      "What E adjective means seeming to last forever?"
+    ],
+    [
+      "EXCEPT",
+      1,
+      "What E word goes in “All the crayons went in the box ___ the broken one”?"
+    ],
+    [
+      "EXTRACT",
+      2,
+      "What E verb means to remove something by pulling it out, such as a cork from a bottle?"
+    ],
+    [
+      "EYESHADOW",
+      1,
+      "What E kind of makeup adds color to the upper eyelids?"
+    ],
+    [
+      "GATEWAY",
+      1,
+      "What G word means an entrance through a fence, wall or arch?"
+    ],
+    [
+      "GEARLEVER",
+      1,
+      "What G handle can a driver move to choose a gear?"
+    ],
+    [
+      "GENRE",
+      2,
+      "What G word names a kind of writing or music grouped by style, such as mystery or jazz?"
+    ],
+    [
+      "GESTURE",
+      1,
+      "What G word means a motion you make to express something, like waving to say hello?"
+    ],
+    [
+      "GLIDE",
+      0,
+      "What five-letter G word means to move smoothly, like a sled over snow?"
+    ],
+    [
+      "GONG",
+      1,
+      "What G hanging metal disc makes a loud ringing sound when struck?"
+    ],
+    [
+      "GRADUALLY",
+      2,
+      "What G word means a little at a time rather than all at once?"
+    ],
+    [
+      "GROUCH",
+      1,
+      "What six-letter G word means a person who complains and often seems grumpy?"
+    ],
+    [
+      "GUIDELINE",
+      2,
+      "What G instruction recommends how something should be done without necessarily requiring it?"
+    ],
+    [
+      "GUMS",
+      0,
+      "What four-letter G word means the pink parts that hold your teeth in place?"
+    ],
+    [
+      "IMAGEFILE",
+      1,
+      "What I kind of file stores a picture rather than a recording of sound?"
+    ],
+    [
+      "IMAGINE",
+      0,
+      "What I word means to make a picture in your mind without seeing it?"
+    ],
+    [
+      "INDENT",
+      1,
+      "What I verb means to start the first line a little farther from the edge of the page?"
+    ],
+    [
+      "INGREDIENT",
+      1,
+      "What I word means something like flour or sugar that you put into a recipe?"
+    ],
+    [
+      "INNER",
+      1,
+      "What I adjective means nearer the center, like a circle drawn inside a larger circle?"
+    ],
+    [
+      "INPUT",
+      1,
+      "What I word names information that goes into a program before it gives you a result?"
+    ],
+    [
+      "INSPECT",
+      1,
+      "What I word means to look at something carefully, searching for problems?"
+    ],
+    [
+      "INSTALL",
+      1,
+      "What I word means to put something in place so it can be used, like new software?"
+    ],
+    [
+      "INSTRUCT",
+      1,
+      "What I word means to tell someone what to do or teach them how to do it?"
+    ],
+    [
+      "INSULATE",
+      2,
+      "What I verb means to cover something so that heat does not pass through it as easily?"
+    ],
+    [
+      "INTERSECT",
+      2,
+      "What I verb means to cross or meet, as two lines do at a single point?"
+    ],
+    [
+      "INTERVAL",
+      2,
+      "What I word means a stretch of time between two events, like the minutes between buses?"
+    ],
+    [
+      "INTERRUPT",
+      1,
+      "What I word means to start talking before the other person is done?"
+    ],
+    [
+      "INTRODUCE",
+      1,
+      "What I word means to tell two people each other's names when they first meet?"
+    ],
+    [
+      "ISLE",
+      2,
+      "What four-letter I word is another name for a small island?"
+    ],
+    [
+      "QUIZSHOW",
+      0,
+      "What Q TV show lets people win points by answering questions?"
+    ],
+    [
+      "UNDERBID",
+      2,
+      "What U verb means to offer a lower price for a job than a competing bidder does?"
+    ],
+    [
+      "UNDERCURRENT",
+      2,
+      "What U flow of water moves below the visible surface, sometimes in a different direction?"
+    ],
+    [
+      "UNDERFOOT",
+      1,
+      "What U word means underneath your feet, like leaves that crunch as you walk?"
+    ],
+    [
+      "UNEXPECTED",
+      1,
+      "What U adjective means surprising because nobody thought it would happen?"
+    ],
+    [
+      "UNIQUE",
+      1,
+      "What U word means one of a kind, with nothing else exactly like it?"
+    ],
+    [
+      "UNITCIRCLE",
+      2,
+      "What U circle in coordinate geometry is centered at the origin and has a radius of one?"
+    ],
+    [
+      "UNITCUBE",
+      1,
+      "What U solid has length, width and height all one unit long?"
+    ],
+    [
+      "UNMOVED",
+      2,
+      "What U word means not affected by an argument that was meant to change your mind?"
+    ],
+    [
+      "UNPAID",
+      1,
+      "What U word describes a bill that you still owe money on?"
+    ],
+    [
+      "UNSURE",
+      0,
+      "What U word means you don't know for certain?"
+    ],
+    [
+      "UNWIND",
+      1,
+      "What U word means to loosen something wound around a spool, like thread?"
+    ],
+    [
+      "UPLIFTING",
+      2,
+      "What U adjective describes a story that makes readers feel hopeful afterward?"
+    ],
+    [
+      "UPWARD",
+      0,
+      "What U word means moving toward a higher spot, like a balloon rising?"
+    ],
+    [
+      "VACANT",
+      1,
+      "What V word describes a parking space with no car in it?"
+    ],
+    [
+      "VALID",
+      2,
+      "What V adjective describes an argument whose conclusion follows from its premises?"
+    ],
+    [
+      "VANISH",
+      0,
+      "What V word means to go out of sight like a magician's coin?"
+    ],
+    [
+      "VARNISH",
+      2,
+      "What seven-letter V coating can dry clear and hard to protect a wooden table?"
+    ],
+    [
+      "VENTILATE",
+      2,
+      "What V verb means to let fresh air circulate, as by opening windows in a room?"
+    ],
+    [
+      "VERIFY",
+      2,
+      "What V verb means to check whether something is true or correct?"
+    ],
+    [
+      "VETO",
+      2,
+      "What V power lets an official reject a bill instead of allowing it to become law?"
+    ],
+    [
+      "VIBRANT",
+      1,
+      "What V adjective describes colors that are bright and strong rather than dull?"
+    ],
+    [
+      "VIBRATE",
+      1,
+      "What V word means to shake back and forth very quickly?"
+    ],
+    [
+      "VIEWPOINT",
+      2,
+      "What V word means the position or opinion from which someone considers an issue?"
+    ],
+    [
+      "VIGILANT",
+      2,
+      "What V adjective means staying alert for a problem rather than letting your attention wander?"
+    ],
+    [
+      "VIGOR",
+      2,
+      "What V noun means strong energy, as in tackling a job enthusiastically?"
+    ],
+    [
+      "VINEGAR",
+      1,
+      "What V sour liquid is often mixed with oil to make salad dressing?"
+    ],
+    [
+      "VISITOR",
+      0,
+      "What V person comes to your house and doesn't live there?"
+    ],
+    [
+      "VITAL",
+      2,
+      "What V adjective means extremely important, like clean water for survival?"
+    ],
+    [
+      "VOCABULARY",
+      1,
+      "What V word means the group of words a person knows and can use?"
+    ],
+    [
+      "VOW",
+      2,
+      "What V noun means a solemn promise, such as one made during a wedding?"
+    ],
+    [
+      "WATCHBAND",
+      0,
+      "What W strap holds a clock you wear onto your wrist?"
+    ],
+    [
+      "WARMFRONT",
+      2,
+      "What W weather boundary advances when warmer air moves into a region occupied by cooler air?"
+    ],
+    [
+      "WEATHERPROOF",
+      2,
+      "What W adjective means made to resist outdoor conditions such as wind and rain?"
+    ],
+    [
+      "WOODGRAIN",
+      2,
+      "What W pattern of thin lines shows the direction of fibers in a piece of wood?"
+    ],
+    [
+      "WORDORDER",
+      2,
+      "What W term describes the arrangement that makes “Dogs chase cats” mean something different from “Cats chase dogs”?"
+    ],
+    [
+      "WORKLOAD",
+      2,
+      "What W term describes the amount of work someone has to finish?"
+    ],
+    [
+      "XYLOPHONEBAR",
+      1,
+      "What X instrument part do players strike with a mallet, with longer ones generally giving lower notes?"
+    ],
+    [
+      "YOLKS",
+      0,
+      "What five-letter Y word names the yellow centers of two eggs?"
+    ],
+    [
+      "ZONE",
+      1,
+      "What Z word means an area set aside for a specific use, like loading delivery trucks?"
+    ],
+    [
+      "YEP",
+      0,
+      "What three-letter Y word is a casual way of saying yes?"
+    ],
+    [
+      "YELLOWLIGHT",
+      0,
+      "What Y traffic light tells drivers the red one is about to come on?"
+    ],
+    [
+      "YODELING",
+      2,
+      "What Y style of singing jumps quickly back and forth between a low and high voice?"
     ]
   ]
 }
