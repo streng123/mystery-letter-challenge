@@ -3490,6 +3490,296 @@
       "BYPRODUCT",
       2,
       "What B useful material may be produced along with the main thing a factory intended to make?"
+    ],
+    [
+      "ABOVEGROUND",
+      1,
+      "What A adjective describes a pool that stands on the surface instead of being set into a hole?"
+    ],
+    [
+      "ABSORB",
+      1,
+      "What A verb means to soak up liquid, as a sponge can do?"
+    ],
+    [
+      "ACCEPT",
+      1,
+      "What A verb means to agree to take something that has been offered?"
+    ],
+    [
+      "ACCURATE",
+      1,
+      "What A word describes a measurement that matches the real amount closely?"
+    ],
+    [
+      "ACHIEVE",
+      1,
+      "What A word means to reach a goal after working toward it?"
+    ],
+    [
+      "ACTIVE",
+      1,
+      "What A adjective describes someone who spends lots of time moving or exercising?"
+    ],
+    [
+      "ADMIRE",
+      1,
+      "What A word means to think highly of someone for what they did?"
+    ],
+    [
+      "ADVANCE",
+      1,
+      "What A word means to move forward, as a board-game piece might move three spaces?"
+    ],
+    [
+      "ADVICE",
+      1,
+      "What A word means ideas someone gives you about what to do?"
+    ],
+    [
+      "AIM",
+      0,
+      "What three-letter A word means to point toward a target?"
+    ],
+    [
+      "AIRBUBBLE",
+      0,
+      "What A pocket of air might rise to the top of a glass of water?"
+    ],
+    [
+      "AIRDUCT",
+      1,
+      "What A passage lets heated or cooled air move through a building?"
+    ],
+    [
+      "ALLOW",
+      1,
+      "What A word means to let someone do something rather than telling them not to?"
+    ],
+    [
+      "ALPHABETICAL",
+      1,
+      "What A adjective describes names arranged with A first, then B, then C, and so on?"
+    ],
+    [
+      "AMOUNT",
+      1,
+      "What A word means how much of something there is, like how much milk is in a jug?"
+    ],
+    [
+      "AMUSE",
+      1,
+      "What A verb means to entertain someone or make them laugh?"
+    ],
+    [
+      "ANGLE",
+      1,
+      "What A shape describes the opening between two rays that meet at the same point?"
+    ],
+    [
+      "ANNOUNCE",
+      1,
+      "What A word means to tell a group something publicly, such as naming a winner?"
+    ],
+    [
+      "ANTFARM",
+      0,
+      "What A clear box lets you watch ants dig little paths through the sand?"
+    ],
+    [
+      "APPEAR",
+      1,
+      "What A word means to come into view, like a rainbow as the clouds thin?"
+    ],
+    [
+      "AUDIOGUIDE",
+      1,
+      "What A recording gives a visitor spoken explanations about objects in a museum?"
+    ],
+    [
+      "AUTOMATICDOOR",
+      1,
+      "What A kind of door can open on its own when a sensor detects someone walking up?"
+    ],
+    [
+      "BACKPOCKET",
+      0,
+      "What B pocket is on the part of your pants you sit on?"
+    ],
+    [
+      "BALANCEPOINT",
+      1,
+      "What B spot is exactly where a ruler can rest across a finger without tipping?"
+    ],
+    [
+      "BANANAPEEL",
+      0,
+      "What B skin do you pull off a long yellow fruit before eating it?"
+    ],
+    [
+      "BANDROOM",
+      1,
+      "What B school room is set up for groups of students to practice music together?"
+    ],
+    [
+      "BANKTELLER",
+      1,
+      "What B worker at a counter can help you put money into an account?"
+    ],
+    [
+      "BARGAIN",
+      1,
+      "What B word can mean a good deal, such as a toy sold for less than usual?"
+    ],
+    [
+      "BASKETBALLCOURT",
+      1,
+      "What B playing area has a hoop at each end and lines marked on the floor?"
+    ],
+    [
+      "BEEKEEPER",
+      1,
+      "What B person cares for hives and may collect honey?"
+    ],
+    [
+      "BELLPEPPER",
+      1,
+      "What B vegetable is mild, often red or green, and has a hollow space inside?"
+    ],
+    [
+      "BEYOND",
+      1,
+      "What B word means farther than a point, like a field on the far side of a fence?"
+    ],
+    [
+      "BIKETRAILER",
+      1,
+      "What B cart can a bicycle pull to carry groceries or a small passenger?"
+    ],
+    [
+      "BLOWDRYER",
+      1,
+      "What B machine blows warm air so you can dry your hair faster?"
+    ],
+    [
+      "BOARDINGPASS",
+      1,
+      "What B ticket do you show before stepping onto a plane?"
+    ],
+    [
+      "BOLD",
+      1,
+      "What B adjective describes text drawn thicker than nearby words so it stands out?"
+    ],
+    [
+      "BOLT",
+      1,
+      "What B fastener has a threaded shaft and can be tightened with a nut?"
+    ],
+    [
+      "BOOKCLUB",
+      1,
+      "What B group meets to talk about the same story after everyone has read it?"
+    ],
+    [
+      "BOOKLIGHT",
+      0,
+      "What B tiny lamp can you clip on a cover to read at night?"
+    ],
+    [
+      "BOOKMOBILE",
+      1,
+      "What B vehicle brings books to places that are far from a library?"
+    ],
+    [
+      "BOOSTERSEAT",
+      1,
+      "What B seat lifts a smaller child so a car's seat belt fits properly?"
+    ],
+    [
+      "BOOTLACE",
+      0,
+      "What B string holds a boot snug around your foot?"
+    ],
+    [
+      "BORDER",
+      1,
+      "What B word means the line or edge separating two places or areas?"
+    ],
+    [
+      "BORROWER",
+      1,
+      "What B person takes something with permission and is expected to give it back?"
+    ],
+    [
+      "BRACELETCLASP",
+      1,
+      "What B fastener joins the two ends of a bracelet so it stays on?"
+    ],
+    [
+      "BRACKETS",
+      1,
+      "What B pair of square marks can appear around information added to a quotation?"
+    ],
+    [
+      "BRAKELIGHT",
+      1,
+      "What B red lamp at the back of a vehicle glows when the driver presses the brake pedal?"
+    ],
+    [
+      "BREADCRUST",
+      0,
+      "What B outer part of a bread slice is often darker than the soft middle?"
+    ],
+    [
+      "BREADROLL",
+      0,
+      "What B little round loaf can you split open and fill with butter?"
+    ],
+    [
+      "BREATHLESS",
+      1,
+      "What B word describes how you might feel when you need to catch your breath after running?"
+    ],
+    [
+      "BRIEFLY",
+      1,
+      "What B word means for only a short time rather than for a long time?"
+    ],
+    [
+      "BUBBLEWRAP",
+      1,
+      "What B clear packing material cushions fragile things with trapped pockets of air?"
+    ],
+    [
+      "BULK",
+      1,
+      "What B word can mean buying something in large quantities instead of a little at a time?"
+    ],
+    [
+      "BUSINESSCARD",
+      1,
+      "What B small card gives someone's work name and contact details?"
+    ],
+    [
+      "ANACHRONISM",
+      2,
+      "What A error puts something in the wrong time period, like a wristwatch shown on a Roman soldier?"
+    ],
+    [
+      "ANNOTATION",
+      2,
+      "What A note beside a passage can explain a word or record a reader’s observation?"
+    ],
+    [
+      "ARCHIVIST",
+      2,
+      "What A job involves organizing important historical records and making them available to researchers?"
+    ],
+    [
+      "ARID",
+      2,
+      "What A adjective describes a climate where very little rain falls and the ground is often dry?"
     ]
   ]
 }
