@@ -2740,6 +2740,756 @@
       "EATEN",
       0,
       "What word completes “The birds have ___ all the seeds”?"
+    ],
+    [
+      "EITHER",
+      0,
+      "What word fits “Pick ___ one of the two”?"
+    ],
+    [
+      "ELEVEN",
+      0,
+      "What number comes between ten and twelve?"
+    ],
+    [
+      "ENTER",
+      0,
+      "What E word means to go into a room?"
+    ],
+    [
+      "EXTRA",
+      0,
+      "What E word means one more than you need?"
+    ],
+    [
+      "FAIR",
+      0,
+      "What F word describes a game where the same rules apply to everyone?"
+    ],
+    [
+      "FASTEN",
+      0,
+      "What F word means to close or attach something so it stays shut?"
+    ],
+    [
+      "FILL",
+      0,
+      "What F word means to pour water into a cup until it is full?"
+    ],
+    [
+      "FLAT",
+      0,
+      "What F word describes a table top that does not curve?"
+    ],
+    [
+      "FLUFF",
+      0,
+      "What F word means to puff up a pillow?"
+    ],
+    [
+      "FOGGY",
+      0,
+      "What F word describes a day when fog makes it hard to see?"
+    ],
+    [
+      "FRESH",
+      0,
+      "What F word describes bread made just a short time ago?"
+    ],
+    [
+      "FROWN",
+      0,
+      "What F word names the unhappy face you make when your mouth turns down?"
+    ],
+    [
+      "FULL",
+      0,
+      "What F word describes a cup that cannot hold any more?"
+    ],
+    [
+      "FUNNY",
+      0,
+      "What F word describes a joke that makes you laugh?"
+    ],
+    [
+      "GENTLE",
+      0,
+      "What G word means soft and careful, not rough?"
+    ],
+    [
+      "GIVE",
+      0,
+      "What G word means to let someone else have something you hand them?"
+    ],
+    [
+      "GLAD",
+      0,
+      "What G word means you feel happy about something?"
+    ],
+    [
+      "GLOW",
+      0,
+      "What G word means to give off a little light in the dark?"
+    ],
+    [
+      "GRAB",
+      0,
+      "What G word means to take hold of something quickly?"
+    ],
+    [
+      "GUESS",
+      0,
+      "What G word means to try an answer even when you are not sure?"
+    ],
+    [
+      "GULP",
+      0,
+      "What G word means one big swallow of water?"
+    ],
+    [
+      "HABIT",
+      1,
+      "What H word means something you do often without thinking about it?"
+    ],
+    [
+      "HAIRCLIP",
+      0,
+      "What small clip can hold hair away from your eyes?"
+    ],
+    [
+      "HARDER",
+      0,
+      "If this puzzle takes more work than the last one, it is ___."
+    ],
+    [
+      "HARMLESS",
+      1,
+      "What H word describes something that cannot hurt you?"
+    ],
+    [
+      "HEADACHE",
+      0,
+      "What H word means a pain in your head?"
+    ],
+    [
+      "HEARD",
+      0,
+      "What H word fits “I ___ the doorbell ring”?"
+    ],
+    [
+      "HELPFUL",
+      0,
+      "What H word describes someone who is good at giving help?"
+    ],
+    [
+      "HIT",
+      0,
+      "What H word means to strike a ball with a bat?"
+    ],
+    [
+      "HONEST",
+      1,
+      "What word describes someone who usually tells the truth?"
+    ],
+    [
+      "HUG",
+      0,
+      "What do you call putting your arms around someone and holding them close?"
+    ],
+    [
+      "HUNGRY",
+      0,
+      "What H word means your body is ready for food?"
+    ],
+    [
+      "HURRY",
+      0,
+      "What H word means to move faster so you are not late?"
+    ],
+    [
+      "IDEA",
+      0,
+      "What I word names a new thought about what to make or do?"
+    ],
+    [
+      "ILL",
+      0,
+      "What I word means sick?"
+    ],
+    [
+      "INCH",
+      0,
+      "What short unit of length is marked on many rulers in the United States?"
+    ],
+    [
+      "INDOORS",
+      0,
+      "What I word means inside a building?"
+    ],
+    [
+      "INHALE",
+      1,
+      "What I word means to take air into your lungs?"
+    ],
+    [
+      "INVITE",
+      0,
+      "What I word means to ask someone to come to your party?"
+    ],
+    [
+      "IRONED",
+      1,
+      "What I word means made smooth by pressing with a warm iron?"
+    ],
+    [
+      "JEALOUS",
+      1,
+      "What J word can describe how you feel when you want what someone else got?"
+    ],
+    [
+      "JOIN",
+      0,
+      "What J word means to come and be part of a group?"
+    ],
+    [
+      "JOKE",
+      0,
+      "What do you call something funny you tell to make a friend laugh?"
+    ],
+    [
+      "JUICY",
+      0,
+      "What J word describes an orange full of juice?"
+    ],
+    [
+      "JUST",
+      0,
+      "What J word fits “I ___ missed the bus by a second”?"
+    ],
+    [
+      "AIRMAIL",
+      1,
+      "What word beginning with A is used on letters sent by airplane instead of by land or sea?"
+    ],
+    [
+      "ANCESTRY",
+      1,
+      "What word means the family line made up of the people you are descended from?"
+    ],
+    [
+      "APPOINTMENT",
+      1,
+      "What word means a meeting planned for a set time, such as a visit to the dentist next Tuesday?"
+    ],
+    [
+      "APPROXIMATE",
+      1,
+      "What adjective beginning with A means close to the actual amount but not exactly right?"
+    ],
+    [
+      "ARMWRESTLING",
+      1,
+      "What contest has two people keep one elbow on a table and try to push each other's hand down?"
+    ],
+    [
+      "AUCTION",
+      1,
+      "What kind of sale lets people offer different prices, with the highest offer usually winning?"
+    ],
+    [
+      "AUDIOBOOK",
+      1,
+      "What A word names a recorded book you can listen to instead of reading it?"
+    ],
+    [
+      "AVIARY",
+      1,
+      "What large enclosure gives captive birds enough room to fly around?"
+    ],
+    [
+      "BACKBOARD",
+      1,
+      "What board behind a basketball hoop can a ball bounce off before going through the basket?"
+    ],
+    [
+      "BACKSPACE",
+      1,
+      "What key usually deletes the character just to the left of the text cursor?"
+    ],
+    [
+      "BAGPIPE",
+      1,
+      "What instrument uses air stored in a bag to sound its pipes?"
+    ],
+    [
+      "BALE",
+      1,
+      "What term means a tightly packed bundle of straw or hay bound together for storage?"
+    ],
+    [
+      "BALLBEARING",
+      2,
+      "What mechanical part uses small rolling spheres between rings to let a shaft spin with less friction?"
+    ],
+    [
+      "BALLOTBOX",
+      1,
+      "What locked container holds the paper votes people cast in an election?"
+    ],
+    [
+      "BANDSTAND",
+      1,
+      "What raised platform in a park can musicians use for an outdoor concert?"
+    ],
+    [
+      "BARCODE",
+      1,
+      "What set of vertical black bars on a package lets a scanner identify the product?"
+    ],
+    [
+      "BARDS",
+      2,
+      "What historical term beginning with B describes poets who told or sang stories about heroes and events?"
+    ],
+    [
+      "BASELAYER",
+      1,
+      "What two-word name is given to the layer of clothing worn right next to your skin under warmer clothes?"
+    ],
+    [
+      "BASTE",
+      2,
+      "What cooking verb means to spoon or brush juices over meat as it roasts?"
+    ],
+    [
+      "BASTING",
+      2,
+      "What sewing term means joining fabric with long, loose stitches that will be removed later?"
+    ],
+    [
+      "BEAMING",
+      1,
+      "What B word means smiling brightly, as in “She was ___ with pride”?"
+    ],
+    [
+      "BENCHMARK",
+      2,
+      "What word starting with B names a standard that other performances or results can be compared against?"
+    ],
+    [
+      "BESIDE",
+      0,
+      "What B word means next to, as in “Sit ___ me”?"
+    ],
+    [
+      "BICENTENNIAL",
+      2,
+      "What word describes an anniversary that marks two hundred years?"
+    ],
+    [
+      "BIFOCALS",
+      2,
+      "What type of eyeglasses has one part of each lens for near objects and another for distant objects?"
+    ],
+    [
+      "BILLFOLD",
+      1,
+      "What word starting with B means a flat folding wallet for paper money?"
+    ],
+    [
+      "BLACKSMITH",
+      1,
+      "What worker heats metal and hammers it into shapes such as horseshoes?"
+    ],
+    [
+      "BLINDFOLD",
+      1,
+      "What cloth tied over someone's eyes stops them from seeing during a game?"
+    ],
+    [
+      "BLISTER",
+      1,
+      "What small pocket of fluid can form when a new shoe rubs the same spot on your heel?"
+    ],
+    [
+      "BLOCKADE",
+      2,
+      "What term describes blocking a port or route so people and goods cannot get through?"
+    ],
+    [
+      "BOOKBINDER",
+      1,
+      "What worker fastens the pages of a book and attaches the cover?"
+    ],
+    [
+      "BOOMERANG",
+      1,
+      "What curved object can return toward the person who throws it when thrown the right way?"
+    ],
+    [
+      "BORDERLINE",
+      1,
+      "What term beginning with B can describe a case that almost fits into either of two groups?"
+    ],
+    [
+      "BOUQUET",
+      1,
+      "What bundle of flowers is arranged to be given as a gift?"
+    ],
+    [
+      "BOWLER",
+      1,
+      "What do you call a person who rolls the ball toward the pins at a bowling alley?"
+    ],
+    [
+      "BOXCAR",
+      1,
+      "What kind of railroad car has walls and a roof to protect the cargo inside?"
+    ],
+    [
+      "BRAINTEASER",
+      1,
+      "What B word names a puzzle meant to test your thinking?"
+    ],
+    [
+      "BREADTH",
+      1,
+      "What B word means how wide something is from side to side?"
+    ],
+    [
+      "BREAKWATER",
+      2,
+      "What barrier is built offshore to take the force of waves before they reach a harbor?"
+    ],
+    [
+      "BRICKLAYER",
+      1,
+      "What worker builds walls one brick at a time with a layer of mortar between bricks?"
+    ],
+    [
+      "BRIDLE",
+      1,
+      "What straps around a horse's head help a rider guide it with the reins?"
+    ],
+    [
+      "BROADLEAF",
+      2,
+      "What adjective describes a plant that has wide, flat leaves rather than narrow needles?"
+    ],
+    [
+      "BROCHURE",
+      1,
+      "What kind of folded leaflet gives information about a place to visit or a service?"
+    ],
+    [
+      "BRUISE",
+      1,
+      "What dark patch can form after a bump damages tiny blood vessels without breaking the skin?"
+    ],
+    [
+      "BUDGET",
+      1,
+      "What word means a plan for how much money to save or spend?"
+    ],
+    [
+      "BULLFROG",
+      1,
+      "What large frog is named for a deep call said to sound like a bull?"
+    ],
+    [
+      "BULLY",
+      0,
+      "What B word means a person who keeps picking on others?"
+    ],
+    [
+      "BUMPERCAR",
+      1,
+      "What small electric ride at a fair is meant to bump into others gently?"
+    ],
+    [
+      "BUTTERMILK",
+      1,
+      "What slightly sour dairy liquid is often used instead of regular milk in some pancake recipes?"
+    ],
+    [
+      "CALMEST",
+      0,
+      "Which C word means most peaceful and least upset?"
+    ],
+    [
+      "CANDLESTICK",
+      1,
+      "What kind of stand has a socket to hold a candle upright?"
+    ],
+    [
+      "CAPELET",
+      2,
+      "What word beginning with C names a very short cape that covers just the shoulders?"
+    ],
+    [
+      "CAPSLOCK",
+      1,
+      "What computer key can you turn on to type capital letters without holding Shift?"
+    ],
+    [
+      "CAPTIVITY",
+      1,
+      "What word beginning with C means living under human care or confinement rather than in the wild?"
+    ],
+    [
+      "CARAFE",
+      2,
+      "What kind of open-topped glass container is often used to serve water at a restaurant?"
+    ],
+    [
+      "CARDIGAN",
+      1,
+      "What type of sweater opens in the front and often closes with buttons?"
+    ],
+    [
+      "CAREFREE",
+      1,
+      "What C word describes a person who isn't worried about anything right now?"
+    ],
+    [
+      "CARRYON",
+      1,
+      "What bag can go into an overhead bin or under the seat instead of being checked?"
+    ],
+    [
+      "CARTON",
+      0,
+      "What C word names a paper container many schools use to serve milk?"
+    ],
+    [
+      "CARVING",
+      1,
+      "What word means cutting shapes into wood or stone to make a design?"
+    ],
+    [
+      "CASING",
+      2,
+      "What general term names the outside shell that protects the working parts of a machine?"
+    ],
+    [
+      "CASSEROLE",
+      1,
+      "What word names an oven-baked meal with several ingredients cooked together in a deep dish?"
+    ],
+    [
+      "CASTOFF",
+      2,
+      "In knitting, what two-word term means to secure the last row so it will not unravel?"
+    ],
+    [
+      "CATTAIL",
+      1,
+      "What wetland plant has a brown, fuzzy seed head that looks a little like a cat's tail?"
+    ],
+    [
+      "CAUTION",
+      1,
+      "What C word means careful attention to possible danger or mistakes?"
+    ],
+    [
+      "CAVITY",
+      1,
+      "What word means a hole in a tooth caused by decay?"
+    ],
+    [
+      "CELLAR",
+      1,
+      "What room below ground is sometimes used to store food and drinks?"
+    ],
+    [
+      "CENTAUR",
+      1,
+      "What mythical creature has a human upper body joined to the body of a horse?"
+    ],
+    [
+      "CENTIGRADE",
+      2,
+      "What one-word name did people use for the Celsius scale before it was called Celsius?"
+    ],
+    [
+      "CHAMBERMUSIC",
+      2,
+      "What kind of classical music is written for a small group, with one player to each part?"
+    ],
+    [
+      "CHARADES",
+      1,
+      "What game has you act out a word without speaking while others try to guess it?"
+    ],
+    [
+      "CHECKBOOK",
+      1,
+      "What small booklet contains paper checks you can fill out to pay someone?"
+    ],
+    [
+      "CHECKPOINT",
+      1,
+      "What marked place along a route lets people stop to have their progress recorded or checked?"
+    ],
+    [
+      "CHEESECLOTH",
+      2,
+      "What thin woven fabric with open spaces can strain solids out of a liquid in a kitchen?"
+    ],
+    [
+      "CHESSCLOCK",
+      1,
+      "What two-sided timer tracks how much thinking time each chess player has left?"
+    ],
+    [
+      "CHINUP",
+      1,
+      "What exercise lifts your body to a bar using an underhand grip?"
+    ],
+    [
+      "CHISEL",
+      1,
+      "What wedge-edged tool can cut or shape wood when you push or tap it?"
+    ],
+    [
+      "CHROMOSPHERE",
+      2,
+      "What layer of the Sun's atmosphere lies immediately above the photosphere?"
+    ],
+    [
+      "CHUTNEY",
+      2,
+      "What thick condiment with a name starting with C is often made with cooked fruit, spices, and vinegar?"
+    ],
+    [
+      "CIDERPRESS",
+      1,
+      "What machine squeezes liquid out of crushed apples?"
+    ],
+    [
+      "CIPHER",
+      2,
+      "What word beginning with C names a system for changing a message so it can only be read with the right key?"
+    ],
+    [
+      "CLARIFY",
+      1,
+      "What C verb means to explain something so it becomes easier to understand?"
+    ],
+    [
+      "CLASP",
+      1,
+      "What little fastening piece connects the two ends of a necklace chain?"
+    ],
+    [
+      "CLASSIFY",
+      1,
+      "What C word means to sort items into groups that share certain features?"
+    ],
+    [
+      "CLEAT",
+      1,
+      "What metal fitting on a boat or dock has two arms around which you wrap a rope?"
+    ],
+    [
+      "CLICKER",
+      1,
+      "What small tool makes a sharp click that can mark a behavior when training a dog?"
+    ],
+    [
+      "CLOTHBOUND",
+      2,
+      "What adjective beginning with C describes a book whose hard cover is wrapped in woven fabric?"
+    ],
+    [
+      "CLOUDBURST",
+      1,
+      "What term beginning with C describes a sudden, very heavy fall of rain?"
+    ],
+    [
+      "CLUELESS",
+      1,
+      "What C word means you have no idea what is happening or what to do?"
+    ],
+    [
+      "CLUTTER",
+      1,
+      "What C word means a messy pile of too many objects in one space?"
+    ],
+    [
+      "COATOFARMS",
+      2,
+      "What design on a shield traditionally represents a person, a family, or an institution?"
+    ],
+    [
+      "COBBLER",
+      1,
+      "What worker repairs shoes, especially worn soles and heels?"
+    ],
+    [
+      "COILSPRING",
+      2,
+      "What spring is made of wire wound into a spiral around an open center?"
+    ],
+    [
+      "COLLISION",
+      1,
+      "What word means a crash caused by two objects running into each other?"
+    ],
+    [
+      "COMBINATIONLOCK",
+      1,
+      "What lock opens when you set the right group of numbers instead of using a key?"
+    ],
+    [
+      "COMFORTER",
+      1,
+      "What thick padded blanket can go on top of the sheets to keep a bed warm?"
+    ],
+    [
+      "COMMUTER",
+      1,
+      "What word means someone who regularly travels between home and work?"
+    ],
+    [
+      "CONTAINER",
+      0,
+      "What C word means a box or jar you can put things in?"
+    ],
+    [
+      "CROSSCURRENT",
+      2,
+      "What flow of water travels sideways across the path of a boat or across another current?"
+    ],
+    [
+      "CROUCH",
+      0,
+      "What C word means to bend your knees and get low to the ground?"
+    ],
+    [
+      "CRUISESHIP",
+      1,
+      "What kind of passenger ship takes people on a vacation and often stops at several ports?"
+    ],
+    [
+      "CUPBOARD",
+      0,
+      "Where behind a kitchen door can you put cups and plates away?"
+    ],
+    [
+      "CURBSIDE",
+      1,
+      "What word means right at the edge of a street next to the raised curb?"
+    ],
+    [
+      "CURD",
+      2,
+      "What is one of the solid lumps left behind when milk separates during cheesemaking called?"
+    ],
+    [
+      "CUSTOMMADE",
+      1,
+      "What two-word adjective means made to fit what one customer asked for, rather than bought ready to use?"
     ]
   ]
 }

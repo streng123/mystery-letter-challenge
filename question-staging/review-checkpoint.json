@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 1037,
-    "medium": 978,
-    "hard": 532
+    "easy": 1083,
+    "medium": 1057,
+    "hard": 557
   },
   "reviewed": {
-    "easy": 1037,
-    "medium": 978,
-    "hard": 532
+    "easy": 1083,
+    "medium": 1057,
+    "hard": 557
   },
-  "totalReviewed": 2547,
+  "totalReviewed": 2697,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -65,15 +65,15 @@
   },
   "nextCluesBatch003": {
     "currentBatch": 3,
-    "reviewedInBatch003": 547,
+    "reviewedInBatch003": 697,
     "batch003Counts": [
-      237,
-      178,
-      132
+      283,
+      257,
+      157
     ],
     "complete": false,
-    "mostRecentIncrement": 39,
-    "mostRecentBaseline": "07445f7a7ab34beefe116f55d7532185a1ac0900",
+    "mostRecentIncrement": 150,
+    "mostRecentBaseline": "553c9bc58a0fa09f6fcaf7015d6300e2908dff4e",
     "editorialProcess": "Checked wording and age fit, and excluded candidate answers found in the existing app and earlier staged batches.",
     "validationCommand": "node scripts/validate-staging.cjs",
     "sourceNotes": {
@@ -97,7 +97,9 @@
       "ZWIEBACK": "https://scrabble.m-w.com/wordplay/big-list-of-bread-words",
       "FANLIGHT": "https://npgallery.nps.gov/GetAsset/387eff9f-4d52-45dc-bd6f-d7267fc3fa11#page=76",
       "TACHYMETER": "https://www.seikowatches.com/instructions/html/SEIKO_8T61_8T63_8T67_EN/BONDSYsndwzmfd.html",
-      "QUARTO": "https://www.folger.edu/explore/shakespeare-in-print/publishing-shakespeare/"
+      "QUARTO": "https://www.folger.edu/explore/shakespeare-in-print/publishing-shakespeare/",
+      "CHROMOSPHERE": "https://science.nasa.gov/sun/facts/",
+      "CENTIGRADE": "https://www.nist.gov/pml/special-publication-330/sp-330-appendix-1"
     }
   }
 }
