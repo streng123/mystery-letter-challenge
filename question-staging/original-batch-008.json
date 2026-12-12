@@ -1221,6 +1221,271 @@
       "GUSH",
       1,
       "What G verb means to pour out fast in a large amount?"
+    ],
+    [
+      "HALL",
+      0,
+      "What H long part of a school can you walk down past many doors?"
+    ],
+    [
+      "HANDY",
+      0,
+      "What H means useful and easy to have nearby when you need it?"
+    ],
+    [
+      "HARM",
+      1,
+      "What H means to hurt someone or damage something rather than helping it?"
+    ],
+    [
+      "HARSH",
+      1,
+      "What H adjective can describe a bright light that is unpleasant to look at?"
+    ],
+    [
+      "HASTY",
+      1,
+      "What H describes a decision made too quickly without enough thought?"
+    ],
+    [
+      "HAUL",
+      1,
+      "What H verb means to move a heavy load by pulling it a distance?"
+    ],
+    [
+      "HAUNT",
+      1,
+      "What H verb means to visit a place over and over in a ghost story?"
+    ],
+    [
+      "HAZE",
+      1,
+      "What H thin layer in the air can make faraway hills look less clear?"
+    ],
+    [
+      "HEAL",
+      0,
+      "What H means to get better after a cut or scrape?"
+    ],
+    [
+      "HEIR",
+      2,
+      "What H person is entitled to receive property or a title when another person dies?"
+    ],
+    [
+      "HELLO",
+      0,
+      "What H might you say to greet someone you have just met?"
+    ],
+    [
+      "HEMMING",
+      2,
+      "What H sewing process turns an edge under and stitches it to make a neat finished border?"
+    ],
+    [
+      "HENCE",
+      2,
+      "What H word means as a result, linking a reason to what follows?"
+    ],
+    [
+      "HIDEOUT",
+      0,
+      "What H tucked-away place might you build behind a couch where nobody can see you?"
+    ],
+    [
+      "HIGHLAND",
+      1,
+      "What H is an area made up mainly of hills or mountains?"
+    ],
+    [
+      "HILLY",
+      0,
+      "What H describes a piece of land that goes up and down a lot?"
+    ],
+    [
+      "HOARSE",
+      1,
+      "What H describes a voice that sounds rough and strained after a lot of shouting?"
+    ],
+    [
+      "HOBBLE",
+      1,
+      "What H verb means to walk with uneven steps because one leg is sore?"
+    ],
+    [
+      "HOMEPAGE",
+      1,
+      "What H is the usual first page of a website, where visitors can find its main links?"
+    ],
+    [
+      "HOMESPUN",
+      2,
+      "What H traditionally describes yarn made by hand at home rather than in a mill?"
+    ],
+    [
+      "HOOT",
+      0,
+      "What H sound might an owl make from a tree after dark?"
+    ],
+    [
+      "HUDDLE",
+      1,
+      "What H is when teammates gather closely together to talk before the next play?"
+    ],
+    [
+      "HUE",
+      1,
+      "What H name describes whether a color looks red, blue, green, or another basic shade?"
+    ],
+    [
+      "HUMBLE",
+      2,
+      "What H adjective describes someone who does not act as if they are more important than others?"
+    ],
+    [
+      "HURRICANEEYE",
+      2,
+      "What H calm area can be at the center of a rotating tropical storm?"
+    ],
+    [
+      "HYDROLOGY",
+      2,
+      "What H science studies where water occurs, how it moves, and how it changes on Earth?"
+    ],
+    [
+      "ICECAP",
+      1,
+      "What I is a thick area of permanent ice covering land, such as on a high mountain?"
+    ],
+    [
+      "ICEDTEA",
+      0,
+      "What I cool drink is made from steeped leaves and served with ice?"
+    ],
+    [
+      "ICEPATCH",
+      0,
+      "What I slippery spot can form on a sidewalk after a puddle freezes?"
+    ],
+    [
+      "ICETONGS",
+      1,
+      "What I pinching tool lifts slippery cubes without touching them directly?"
+    ],
+    [
+      "IMPACT",
+      1,
+      "What I is the forceful meeting of two objects, such as a ball hitting a wall?"
+    ],
+    [
+      "INCUBATOR",
+      2,
+      "What I device keeps eggs at suitable conditions until they hatch?"
+    ],
+    [
+      "INSULATED",
+      1,
+      "What I word describes a lunch bag with a layer that slows warming or cooling?"
+    ],
+    [
+      "JERKY",
+      1,
+      "What J snack is usually made by drying strips of seasoned meat?"
+    ],
+    [
+      "JETLAG",
+      1,
+      "What J tired feeling can happen after flying across several time zones?"
+    ],
+    [
+      "JEWELBOX",
+      0,
+      "What J little box can keep rings and bracelets together?"
+    ],
+    [
+      "JUMPROPEHANDLES",
+      0,
+      "What J parts do you hold while swinging a rope over your head to jump?"
+    ],
+    [
+      "KEEPSAKEBOX",
+      0,
+      "What K box can hold little things you save to help you remember someone?"
+    ],
+    [
+      "KELPFOREST",
+      2,
+      "What K ocean habitat has tall brown algae growing thickly like underwater trees?"
+    ],
+    [
+      "KITCHENCABINET",
+      0,
+      "What K cupboard with doors can hold dishes near the sink?"
+    ],
+    [
+      "KITCHENCOUNTER",
+      0,
+      "What K flat place can you wipe after slicing bread by the sink?"
+    ],
+    [
+      "KNUCKLEBALL",
+      2,
+      "What K baseball pitch has so little spin that the ball may move unpredictably on the way to the plate?"
+    ],
+    [
+      "LABCOAT",
+      1,
+      "What L outer garment can help keep spills in a science room off a worker's clothes?"
+    ],
+    [
+      "LACROSSE",
+      2,
+      "What L team sport uses sticks with small nets to catch and throw a ball into a goal?"
+    ],
+    [
+      "LADDERBACK",
+      2,
+      "What L kind of chair back has crosspieces that look like rungs?"
+    ],
+    [
+      "LAMPHARP",
+      2,
+      "What L arch supports a lampshade above the light bulb in some table lamps?"
+    ],
+    [
+      "LAMPSWITCH",
+      0,
+      "What L knob or button turns the light on beside your bed?"
+    ],
+    [
+      "LEAFMOLD",
+      2,
+      "What L crumbly material forms as fallen leaves rot and can be added to soil?"
+    ],
+    [
+      "LEEK",
+      1,
+      "What L vegetable has a long white part and flat green tops and tastes like a mild onion?"
+    ],
+    [
+      "LETTEROPENER",
+      1,
+      "What L tool slides under an envelope flap to slit it without tearing the paper inside?"
+    ],
+    [
+      "LIGHTBULBSOCKET",
+      1,
+      "What L part of a lamp holds a bulb after you screw it into place?"
+    ],
+    [
+      "LINTROLLER",
+      1,
+      "What L sticky cylinder can pick up pet hairs when rolled over a shirt?"
+    ],
+    [
+      "LOLLIPOPSTICK",
+      0,
+      "What L handle do you hold while licking a round hard candy?"
     ]
   ]
 }
