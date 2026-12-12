@@ -2490,6 +2490,601 @@
       "WINGSPAN",
       2,
       "What W measurement gives the distance from one fully extended wingtip to the other?"
+    ],
+    [
+      "DROOPED",
+      0,
+      "What D word fits “The dry plant ___ until its leaves hung down”?"
+    ],
+    [
+      "DASHED",
+      0,
+      "What D word fits “We ___ to the bus so we wouldn’t miss it”?"
+    ],
+    [
+      "DUMPED",
+      0,
+      "What D word fits “I tipped the bucket and ___ out all the sand”?"
+    ],
+    [
+      "DREAMED",
+      0,
+      "What D word fits “While I slept, I ___ that I was flying”?"
+    ],
+    [
+      "DRAGGED",
+      0,
+      "What D word fits “I ___ the heavy box across the floor”?"
+    ],
+    [
+      "EMPTIED",
+      0,
+      "What E word fits “I took everything out when I ___ the bag”?"
+    ],
+    [
+      "ENDED",
+      0,
+      "What E word fits “We said goodbye when the party ___”?"
+    ],
+    [
+      "FELL",
+      0,
+      "What F word fits “I slipped on the ice and ___ down”?"
+    ],
+    [
+      "FISHED",
+      0,
+      "What F word fits “We ___ with a rod and line by the lake”?"
+    ],
+    [
+      "FASTENED",
+      0,
+      "What F word fits “I clicked the buckle shut when I ___ my seat belt”?"
+    ],
+    [
+      "FILLED",
+      0,
+      "What F word fits “I ___ the cup right to the top with water”?"
+    ],
+    [
+      "FLAPPED",
+      0,
+      "What F word fits “The bird ___ its wings and left the branch”?"
+    ],
+    [
+      "FLIPPED",
+      0,
+      "What F word fits “I ___ the pancake to cook its other side”?"
+    ],
+    [
+      "FOLDED",
+      0,
+      "What F word fits “I ___ the paper in half to make a card”?"
+    ],
+    [
+      "FROWNED",
+      0,
+      "What F word fits “I didn’t smile; I ___ when my balloon popped”?"
+    ],
+    [
+      "GAVE",
+      0,
+      "What G word fits “I ___ my friend a birthday present”?"
+    ],
+    [
+      "GIGGLED",
+      0,
+      "What G word fits “We ___ at the joke without making much noise”?"
+    ],
+    [
+      "GLOWED",
+      0,
+      "What G word fits “The little light ___ through the dark”?"
+    ],
+    [
+      "GUESSED",
+      0,
+      "What G word fits “I didn’t know the answer, so I ___”?"
+    ],
+    [
+      "GRABBED",
+      0,
+      "What G word fits “I reached over and ___ the ball before it rolled away”?"
+    ],
+    [
+      "GOBBLED",
+      0,
+      "What G word means ate really fast, like a hungry dog finishing dinner?"
+    ],
+    [
+      "GATHERED",
+      0,
+      "What G word fits “I picked up and ___ all the toys into one pile”?"
+    ],
+    [
+      "HAMMERED",
+      0,
+      "What H word fits “Dad ___ the nail into the wood”?"
+    ],
+    [
+      "HATCHED",
+      0,
+      "What H word fits “The chick ___, breaking out of its shell”?"
+    ],
+    [
+      "HIKED",
+      0,
+      "What H word fits “We ___ up the hill on a long dirt trail”?"
+    ],
+    [
+      "HUSHED",
+      0,
+      "What H word fits “The librarian ___ the kids who were talking loudly”?"
+    ],
+    [
+      "HOLDING",
+      0,
+      "What H word fits “My hands are ___ the bowl so it won’t fall”?"
+    ],
+    [
+      "ITCHED",
+      0,
+      "What I word fits “My bug bite ___, so I wanted to scratch it”?"
+    ],
+    [
+      "IMAGINED",
+      0,
+      "What I word fits “I pictured a flying dog when I ___ a silly pet”?"
+    ],
+    [
+      "INJURED",
+      0,
+      "What I word means hurt, like someone who fell and needs a bandage?"
+    ],
+    [
+      "JOKED",
+      0,
+      "What J word fits “He ___, saying he had a pet dinosaur”?"
+    ],
+    [
+      "JOGGED",
+      0,
+      "What J word means ran slowly and steadily?"
+    ],
+    [
+      "JUMBLED",
+      0,
+      "What J word describes letters that have been mixed up out of order?"
+    ],
+    [
+      "JUDGED",
+      0,
+      "What J word fits “The guests ___ the pie contest and picked a winner”?"
+    ],
+    [
+      "KINDLY",
+      0,
+      "What K word describes helping someone in a nice way?"
+    ],
+    [
+      "KNEELED",
+      0,
+      "What K word fits “I ___ on the rug to look under the couch”?"
+    ],
+    [
+      "KNITTED",
+      0,
+      "What K word fits “Grandma ___ a scarf from yarn using two long needles”?"
+    ],
+    [
+      "KNOCKKNOCK",
+      0,
+      "What two repeated words start a joke before the reply “Who’s there?”?"
+    ],
+    [
+      "LAUGHED",
+      0,
+      "What L word fits “I ___ out loud when I heard the funny joke”?"
+    ],
+    [
+      "LEARNED",
+      0,
+      "What L word fits “I ___ to tie my shoes when Dad showed me”?"
+    ],
+    [
+      "LENT",
+      0,
+      "What L word fits “I ___ her my book, and she gave it back later”?"
+    ],
+    [
+      "LETTUCELEAF",
+      0,
+      "What L salad piece could be a flat green layer on a burger?"
+    ],
+    [
+      "LIFTED",
+      0,
+      "What L word fits “I ___ the box up from the floor”?"
+    ],
+    [
+      "LISTENED",
+      0,
+      "What L word fits “I sat quietly and ___ to the story”?"
+    ],
+    [
+      "LOADED",
+      0,
+      "What L word fits “We ___ the car with bags before our trip”?"
+    ],
+    [
+      "LOCKED",
+      0,
+      "What L word fits “I used my key and ___ the door when I left”?"
+    ],
+    [
+      "LOOKED",
+      0,
+      "What L word fits “I turned toward the window and ___ outside”?"
+    ],
+    [
+      "MAILED",
+      0,
+      "What M word fits “I put a stamp on the letter and ___ it”?"
+    ],
+    [
+      "MATCHED",
+      0,
+      "What M word fits “The two socks were the same color, so they ___”?"
+    ],
+    [
+      "MEASURED",
+      0,
+      "What M word fits “I ___ the board with a ruler”?"
+    ],
+    [
+      "MENDED",
+      0,
+      "What M word fits “Grandma ___ the torn shirt by sewing it back together”?"
+    ],
+    [
+      "MISSED",
+      0,
+      "What M word fits “I ___ the ball when it flew right past me”?"
+    ],
+    [
+      "MOVED",
+      0,
+      "What M word fits “I ___ the chair from the kitchen to my room”?"
+    ],
+    [
+      "NAMED",
+      0,
+      "What N word fits “I chose what to call her and ___ the puppy Spot”?"
+    ],
+    [
+      "NAPPED",
+      0,
+      "What N word means slept for a short time during the day?"
+    ],
+    [
+      "NODDED",
+      0,
+      "What N word fits “I ___ my head up and down to say yes”?"
+    ],
+    [
+      "NOTICED",
+      0,
+      "What N word means saw or heard something and paid attention to it?"
+    ],
+    [
+      "NUMBERED",
+      0,
+      "What N word fits “I ___ the boxes one through five with a marker”?"
+    ],
+    [
+      "OBEYED",
+      0,
+      "What O word means did what the rules said to do?"
+    ],
+    [
+      "OPENED",
+      0,
+      "What O word fits “I ___ the door to let the dog in”?"
+    ],
+    [
+      "ORDERED",
+      0,
+      "What O word fits “I ___ fries by asking the server to bring them”?"
+    ],
+    [
+      "ACCENTMARK",
+      1,
+      "What A mark like the one above é can help you know how to pronounce a letter?"
+    ],
+    [
+      "AFTERNOONSHIFT",
+      1,
+      "What A block of work begins after noon and ends before the night shift?"
+    ],
+    [
+      "AIRFARE",
+      1,
+      "What A price do you pay to travel on an airplane?"
+    ],
+    [
+      "APRONSTRING",
+      1,
+      "What A tie helps keep a cooking apron from falling off?"
+    ],
+    [
+      "BACKPAGE",
+      1,
+      "What B page is on the outside of a newspaper farthest from the front?"
+    ],
+    [
+      "BARNDOOR",
+      1,
+      "What B large door opens to a farm building where hay or animals are kept?"
+    ],
+    [
+      "BASKETWEAVE",
+      1,
+      "What B pattern crosses strips alternately over and under each other like a woven container?"
+    ],
+    [
+      "BEESWAX",
+      1,
+      "What B material made by honeybees helps build the cells where honey is stored?"
+    ],
+    [
+      "BLINDS",
+      1,
+      "What B window covering has narrow slats you can tilt to control light?"
+    ],
+    [
+      "BOTTLEOPENER",
+      1,
+      "What B tool can lift off a metal cap from the top of a glass soda bottle?"
+    ],
+    [
+      "BREADBOX",
+      1,
+      "What B container on a kitchen counter is used for storing a loaf?"
+    ],
+    [
+      "CARDBOARD",
+      1,
+      "What C thick paper product is often used to make shipping boxes?"
+    ],
+    [
+      "CAUTIONTAPE",
+      1,
+      "What C long strip with warning words keeps people away from a work area?"
+    ],
+    [
+      "CHESTPOCKET",
+      1,
+      "What C pouch on a shirt is usually above the waist and near the heart?"
+    ],
+    [
+      "CLASSPHOTO",
+      1,
+      "What C picture shows all the students in a class posing together?"
+    ],
+    [
+      "COATLINING",
+      1,
+      "What C layer of fabric is sewn on the inside of a jacket?"
+    ],
+    [
+      "COATROOM",
+      1,
+      "What C room at a theater can hold visitors' jackets during a performance?"
+    ],
+    [
+      "DAILYROUTINE",
+      1,
+      "What D phrase describes a set of activities you normally do every day?"
+    ],
+    [
+      "DESSERTFORK",
+      1,
+      "What D eating tool with prongs might you use for a slice of cake?"
+    ],
+    [
+      "DOCKLINE",
+      1,
+      "What D rope can keep a boat tied securely to its landing place?"
+    ],
+    [
+      "DRINKINGFOUNTAIN",
+      1,
+      "What D public fixture makes an upward stream of water to sip?"
+    ],
+    [
+      "EASTERBASKET",
+      1,
+      "What E container can hold the decorated eggs you find on a spring holiday hunt?"
+    ],
+    [
+      "ELECTRICFAN",
+      1,
+      "What E machine moves air with blades turned by a motor?"
+    ],
+    [
+      "ENTRYWAY",
+      1,
+      "What E area just inside a front door might have a place to hang a coat?"
+    ],
+    [
+      "ERASABLEINK",
+      1,
+      "What E writing liquid can a matching eraser remove from paper?"
+    ],
+    [
+      "ESCAPEROOM",
+      1,
+      "What E group game asks you to solve clues and puzzles before time runs out?"
+    ],
+    [
+      "EXTENSIONCORD",
+      1,
+      "What E cable gives a lamp a connection to a wall outlet farther away?"
+    ],
+    [
+      "KITCHENSCALE",
+      1,
+      "What K device could you use to weigh flour for a recipe?"
+    ],
+    [
+      "XRAYAPRON",
+      1,
+      "What X piece of protective clothing may cover your chest when a dentist takes a tooth picture?"
+    ],
+    [
+      "ACTUALSIZE",
+      2,
+      "What A two-word scale label means an object is drawn at the same size as the real thing?"
+    ],
+    [
+      "ANNUALREPORT",
+      2,
+      "What A document sums up an organization’s financial results and activities from the past year?"
+    ],
+    [
+      "BACKBEAT",
+      2,
+      "What B musical accent emphasizes beats two and four in much rock music written in four-four time?"
+    ],
+    [
+      "BASEUNIT",
+      2,
+      "What B measurement unit, such as the meter in SI, is not defined as a product of other SI units?"
+    ],
+    [
+      "BILLABLEHOURS",
+      2,
+      "What B term means time spent working that a professional can charge to a client?"
+    ],
+    [
+      "BRASSSECTION",
+      2,
+      "What B group in a band includes instruments such as trumpet, trombone, and tuba?"
+    ],
+    [
+      "BURR",
+      2,
+      "What B rough ridge can remain along the edge of metal after it has been cut?"
+    ],
+    [
+      "CADENCE",
+      2,
+      "In music, what C pattern of notes or chords helps bring a phrase to a resting point?"
+    ],
+    [
+      "CANON",
+      2,
+      "What C musical form has one voice begin a melody and other voices enter later with the same tune?"
+    ],
+    [
+      "CAPILLARYACTION",
+      2,
+      "What C process draws water up through a narrow tube without pumping it?"
+    ],
+    [
+      "CENTERLINE",
+      2,
+      "What C line can mark the exact middle of a symmetrical drawing?"
+    ],
+    [
+      "CIRCUITBREAKER",
+      2,
+      "What C safety switch can cut off power automatically when too much electric current flows?"
+    ],
+    [
+      "CIVILENGINEER",
+      2,
+      "What C professional designs public structures such as roads, bridges, and water systems?"
+    ],
+    [
+      "COMPOSITEFIGURE",
+      2,
+      "What C geometry term describes one shape made by joining simpler shapes?"
+    ],
+    [
+      "CRANKSHAFT",
+      2,
+      "What C shaft in a piston engine turns as the pistons move up and down?"
+    ],
+    [
+      "CROSSSECTIONALAREA",
+      2,
+      "What C measurement is the area you see when you slice across a solid perpendicular to its length?"
+    ],
+    [
+      "DECLARATIVESENTENCE",
+      2,
+      "What D type of sentence states something instead of asking a question?"
+    ],
+    [
+      "DISSOLVEDOXYGEN",
+      2,
+      "What D measurement tells how much oxygen is present in water itself, not in bubbles?"
+    ],
+    [
+      "DRAFTINGTABLE",
+      2,
+      "What D work surface can tilt to help an architect draw precise plans?"
+    ],
+    [
+      "DRIVESHAFT",
+      2,
+      "What D rotating rod transfers power from the transmission toward the wheels of many vehicles?"
+    ],
+    [
+      "DUPLEMETER",
+      2,
+      "What D musical meter organizes the main beats in groups of two?"
+    ],
+    [
+      "ELECTRICMOTOR",
+      2,
+      "What E device converts electrical energy into motion to turn a part?"
+    ],
+    [
+      "ELEMENTARYPARTICLE",
+      2,
+      "What E term means a particle, such as an electron, with no known smaller parts?"
+    ],
+    [
+      "EMULSION",
+      2,
+      "What E mixture spreads tiny droplets of one liquid throughout another liquid that normally won’t mix with it?"
+    ],
+    [
+      "EXPANDEDFORM",
+      2,
+      "What E way of writing 325 shows each place value as 300 plus 20 plus 5?"
+    ],
+    [
+      "EXPRESSIONPEDAL",
+      2,
+      "What E foot control can a keyboard player rock forward to smoothly change the volume while playing?"
+    ],
+    [
+      "KNOCKOFF",
+      2,
+      "What K noun means an imitation product made to look like a different maker’s product?"
+    ],
+    [
+      "XOR",
+      2,
+      "What three-letter logic operation is true when exactly one of its two inputs is true?"
+    ],
+    [
+      "XOUT",
+      0,
+      "What phrase means to cross out a wrong answer by drawing the letter after W?"
     ]
   ]
 }
