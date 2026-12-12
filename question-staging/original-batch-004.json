@@ -1665,6 +1665,551 @@
       "OPENINTERVAL",
       2,
       "What kind of interval contains the numbers between its endpoints but excludes both endpoints?"
+    ],
+    [
+      "NEATLY",
+      0,
+      "What N word fits “I folded my shirt ___ so it fit in the drawer”?"
+    ],
+    [
+      "NIBBLED",
+      0,
+      "What N word means took little bites, like a mouse eating cheese?"
+    ],
+    [
+      "NINETYNINE",
+      0,
+      "What number comes just before one hundred?"
+    ],
+    [
+      "NECKTIE",
+      0,
+      "What N piece of clothing can you knot under a shirt collar?"
+    ],
+    [
+      "OOPS",
+      0,
+      "What O word might you say when you spill your milk by mistake?"
+    ],
+    [
+      "OUTGREW",
+      0,
+      "What O word fits “My feet got bigger, so I ___ my old shoes”?"
+    ],
+    [
+      "OVERCOOKED",
+      0,
+      "What O word describes pasta that cooked too long and got mushy?"
+    ],
+    [
+      "ORANGEJUICE",
+      0,
+      "What O drink do you get by squeezing a peeled fruit with juicy wedges?"
+    ],
+    [
+      "PLUGGED",
+      0,
+      "What P word fits “I ___ in the lamp so it would turn on”?"
+    ],
+    [
+      "POKED",
+      0,
+      "What P word fits “I ___ a hole in the play dough with my finger”?"
+    ],
+    [
+      "PACKED",
+      0,
+      "What P word fits “I ___ my lunch into my bag before school”?"
+    ],
+    [
+      "PINKYTOE",
+      0,
+      "What P name means the smallest toe on your foot?"
+    ],
+    [
+      "QUICKLY",
+      0,
+      "What Q word means doing something fast, not slowly?"
+    ],
+    [
+      "QUIETEST",
+      0,
+      "What Q word fits “This room makes the least noise, so it’s the ___”?"
+    ],
+    [
+      "QUIT",
+      0,
+      "What Q word means to stop doing something, like leaving a game?"
+    ],
+    [
+      "REHEAT",
+      0,
+      "What R word means to make cold leftovers hot again?"
+    ],
+    [
+      "RAINPUDDLE",
+      0,
+      "What R thing can you splash in after water falls from the sky?"
+    ],
+    [
+      "RIPPED",
+      0,
+      "What R word fits “I pulled at the paper until it ___ in two”?"
+    ],
+    [
+      "ROWINGBOAT",
+      0,
+      "What R boat do you move by pulling on oars?"
+    ],
+    [
+      "ROUNDTRIP",
+      0,
+      "What R trip takes you to a place and then back where you started?"
+    ],
+    [
+      "SHIVERED",
+      0,
+      "What S word fits “I shook because I was cold; I ___”?"
+    ],
+    [
+      "SNUG",
+      0,
+      "What four-letter S word means fitting close but still comfortable?"
+    ],
+    [
+      "SKIPPED",
+      0,
+      "What S word fits “I ___ rope on the playground yesterday”?"
+    ],
+    [
+      "SCOOPED",
+      0,
+      "What S word fits “I ___ ice cream out of the tub”?"
+    ],
+    [
+      "SLOWDOWN",
+      0,
+      "What two-word phrase starting with S tells someone to go less fast?"
+    ],
+    [
+      "STOMPED",
+      0,
+      "What S word fits “I ___ my feet so they hit the floor hard”?"
+    ],
+    [
+      "SIPPED",
+      0,
+      "What S word fits “I ___ my drink a little at a time”?"
+    ],
+    [
+      "TUGGED",
+      0,
+      "What T word fits “I ___ on the door handle to pull it open”?"
+    ],
+    [
+      "TOOT",
+      0,
+      "What four-letter T sound does a toy horn make in a comic?"
+    ],
+    [
+      "TRIMMED",
+      0,
+      "What T word fits “We ___ the paper to make the edges neat”?"
+    ],
+    [
+      "TUCKED",
+      0,
+      "What T word fits “I ___ my shirt into my pants”?"
+    ],
+    [
+      "TIPPED",
+      0,
+      "What T word fits “I ___ the bowl sideways to pour out the water”?"
+    ],
+    [
+      "UNWRAPPED",
+      0,
+      "What U word fits “I took the paper off when I ___ my gift”?"
+    ],
+    [
+      "UNBUTTON",
+      0,
+      "What U word means to undo the buttons on your coat?"
+    ],
+    [
+      "UNPACKED",
+      0,
+      "What U word fits “I took everything out when I ___ my backpack”?"
+    ],
+    [
+      "UNCLIP",
+      0,
+      "What U word means to undo the clip that holds two things together?"
+    ],
+    [
+      "UNTANGLED",
+      0,
+      "What U word fits “I got all the knots out when I ___ my hair”?"
+    ],
+    [
+      "VANILLAICECREAM",
+      0,
+      "What V frozen treat is the plain white scoop in a banana split?"
+    ],
+    [
+      "VEGGIES",
+      0,
+      "What V nickname means foods like carrots, peas, and broccoli?"
+    ],
+    [
+      "YAWNED",
+      0,
+      "What Y word fits “I was sleepy, so I opened my mouth wide and ___”?"
+    ],
+    [
+      "YELPED",
+      0,
+      "What Y word means gave one short, sharp cry, like a surprised puppy?"
+    ],
+    [
+      "YESTERDAYMORNING",
+      0,
+      "What Y phrase means the morning of the day before today?"
+    ],
+    [
+      "HAYLOFT",
+      1,
+      "What H space above a barn floor is used to store hay?"
+    ],
+    [
+      "HOOFPRINT",
+      1,
+      "What H mark can a horse’s foot leave in mud?"
+    ],
+    [
+      "INKCARTRIDGE",
+      1,
+      "What I printer part contains the liquid ink that gets put onto the paper?"
+    ],
+    [
+      "IRONGRATE",
+      1,
+      "What I metal grid can hold a pot over a fireplace?"
+    ],
+    [
+      "JARLID",
+      1,
+      "What J cover twists onto a glass jar to keep things from spilling?"
+    ],
+    [
+      "JETBRIDGE",
+      1,
+      "What J covered walkway connects an airport gate to an airplane door?"
+    ],
+    [
+      "JUMPSHOT",
+      1,
+      "What kind of basketball shot do you take while your feet are off the ground?"
+    ],
+    [
+      "LEAFBAG",
+      1,
+      "What L bag might you fill with dry leaves after raking a yard?"
+    ],
+    [
+      "LUGGAGETAG",
+      1,
+      "What L label fastened to a suitcase can show who it belongs to?"
+    ],
+    [
+      "LETTERCARRIER",
+      1,
+      "What L job brings envelopes and packages from the post office to people's homes?"
+    ],
+    [
+      "MAPKEY",
+      1,
+      "What M box explains what the colors and symbols on a map stand for?"
+    ],
+    [
+      "MINUTEHAND",
+      1,
+      "What M part of an analog clock usually goes all the way around once an hour?"
+    ],
+    [
+      "MUSICALNOTE",
+      1,
+      "What M mark on sheet music can tell you what pitch to sing?"
+    ],
+    [
+      "NORTHWEST",
+      1,
+      "What compass direction is halfway between north and west?"
+    ],
+    [
+      "NIGHTSHIFT",
+      1,
+      "What N work period might start after dinner and end the next morning?"
+    ],
+    [
+      "OILCAN",
+      1,
+      "What O container with a narrow spout can put drops of lubricant on a hinge?"
+    ],
+    [
+      "ORANGEGROVE",
+      1,
+      "What O place is planted with many orange trees for growing fruit?"
+    ],
+    [
+      "OATMILK",
+      1,
+      "What O drink can be made by soaking and blending rolled breakfast grains in water?"
+    ],
+    [
+      "PADDLEBOAT",
+      1,
+      "What P boat might you rent at a park and move by pedaling?"
+    ],
+    [
+      "PARKBENCH",
+      1,
+      "What P seat lets several people rest beside a path in a public green space?"
+    ],
+    [
+      "QUILTBLOCK",
+      1,
+      "What Q term names one sewn square that will become part of a patchwork blanket?"
+    ],
+    [
+      "QUIZBOWL",
+      1,
+      "What Q school contest has teams answer questions aloud, often using buzzers?"
+    ],
+    [
+      "READINGLAMP",
+      1,
+      "What R light can you aim at your book without lighting the whole room?"
+    ],
+    [
+      "SANDBAR",
+      1,
+      "What S ridge of sand in a river can sometimes stick above the water?"
+    ],
+    [
+      "SHOEHORN",
+      1,
+      "What S curved tool fits behind your heel to help your foot slide into a shoe?"
+    ],
+    [
+      "SLIPCOVER",
+      1,
+      "What S removable cloth cover fits over a sofa to protect its fabric?"
+    ],
+    [
+      "THREADSPOOL",
+      1,
+      "What T small cylinder holds the thread you unwind to sew a button?"
+    ],
+    [
+      "TICKETSTUB",
+      1,
+      "What T piece might you keep after someone tears the end off your paper ticket?"
+    ],
+    [
+      "TRASHLINER",
+      1,
+      "What T bag fits inside a wastebasket to keep its sides clean?"
+    ],
+    [
+      "UNLISTED",
+      1,
+      "What U word describes a telephone number that isn’t printed in a public directory?"
+    ],
+    [
+      "UPROOTED",
+      1,
+      "What U word describes a tree pulled out of the ground with its roots?"
+    ],
+    [
+      "VACANTLOT",
+      1,
+      "What V piece of land in a neighborhood is empty and has no building on it?"
+    ],
+    [
+      "VALVEHANDLE",
+      1,
+      "What V part can you turn to start or stop the water flowing through a pipe?"
+    ],
+    [
+      "VENDINGMACHINE",
+      1,
+      "What V machine can sell you a snack without a cashier?"
+    ],
+    [
+      "ZEBRAPRINT",
+      1,
+      "What Z two-word fabric design copies the stripes on a black-and-white animal?"
+    ],
+    [
+      "ZEROBALANCE",
+      1,
+      "What Z phrase means an account has no money left in it?"
+    ],
+    [
+      "ABSOLUTEVALUE",
+      2,
+      "What math term means a number’s distance from zero on a number line?"
+    ],
+    [
+      "HORIZONTALAXIS",
+      2,
+      "Which H axis runs from left to right across a standard coordinate grid?"
+    ],
+    [
+      "IMPROPERFRACTION",
+      2,
+      "What I fraction has a numerator that is at least as large as its positive denominator?"
+    ],
+    [
+      "JOINTPROBABILITY",
+      2,
+      "What J probability measures the chance that two specified events both happen?"
+    ],
+    [
+      "JUNCTIONBOX",
+      2,
+      "What J enclosed box protects the place where electrical wires are connected?"
+    ],
+    [
+      "KILOMETER",
+      2,
+      "What metric length unit equals one thousand meters?"
+    ],
+    [
+      "LINEARPAIR",
+      2,
+      "What L pair of adjacent angles has nonshared sides that form a straight line?"
+    ],
+    [
+      "LOWERBOUND",
+      2,
+      "What L bound is a number no larger than any value in a given set?"
+    ],
+    [
+      "MIXEDNUMBER",
+      2,
+      "What M form combines a whole number and a proper fraction, such as two and a half?"
+    ],
+    [
+      "MULTIPLECHOICE",
+      2,
+      "What M test format asks you to select an answer from several given options?"
+    ],
+    [
+      "NETFORCE",
+      2,
+      "What N force is the vector sum of all the forces on an object?"
+    ],
+    [
+      "ORDEROFOPERATIONS",
+      2,
+      "What O rules tell you which parts of an arithmetic expression to calculate first?"
+    ],
+    [
+      "OBTUSEANGLE",
+      2,
+      "What O angle is bigger than a right angle but smaller than a straight angle?"
+    ],
+    [
+      "PROPERFRACTION",
+      2,
+      "What P fraction has a positive numerator smaller than its positive denominator?"
+    ],
+    [
+      "POINTSLOPEFORM",
+      2,
+      "What P form writes a line equation as y minus y-one equals m times x minus x-one?"
+    ],
+    [
+      "QUADRANTS",
+      2,
+      "What Q regions are the four parts into which the axes split a coordinate plane?"
+    ],
+    [
+      "REFERENCEPOINT",
+      2,
+      "What R fixed point can you use as a starting location to describe an object's position?"
+    ],
+    [
+      "RIGHTTRIANGLE",
+      2,
+      "What R triangle contains exactly one ninety-degree angle?"
+    ],
+    [
+      "SCALEFACTOR",
+      2,
+      "What S multiplier changes all lengths of a figure by the same proportion?"
+    ],
+    [
+      "SECTORAREA",
+      2,
+      "What S quantity measures the surface inside a wedge bounded by two radii and an arc?"
+    ],
+    [
+      "TRANSVERSEWAVE",
+      2,
+      "What T wave vibrates at right angles to its direction of travel?"
+    ],
+    [
+      "TANGENTLINE",
+      2,
+      "What T line has the same direction as a smooth curve at a specific point?"
+    ],
+    [
+      "TRIANGULARPRISM",
+      2,
+      "What T solid has two parallel triangular faces joined by three side faces?"
+    ],
+    [
+      "UNDEFINEDSLOPE",
+      2,
+      "What U description fits the slope of a vertical line, since its horizontal change is zero?"
+    ],
+    [
+      "UNITVECTOR",
+      2,
+      "What U vector has a magnitude of exactly one?"
+    ],
+    [
+      "UNIQUEPRIMEFACTORIZATION",
+      2,
+      "What U property means a whole number greater than one has only one prime factorization, apart from order?"
+    ],
+    [
+      "VERTICALANGLE",
+      2,
+      "What V angle lies directly opposite a given angle when two lines cross?"
+    ],
+    [
+      "VARIABLETERM",
+      2,
+      "What V term in an expression includes a letter that stands for a number?"
+    ],
+    [
+      "VOLUMEFLOWRATE",
+      2,
+      "What V rate measures the volume of fluid crossing a surface per unit of time?"
+    ],
+    [
+      "ZEROPRODUCTPROPERTY",
+      2,
+      "What Z property says that if two real numbers multiply to zero, at least one is zero?"
+    ],
+    [
+      "ZEROPOLYNOMIAL",
+      2,
+      "What Z polynomial has all of its coefficients equal to zero?"
     ]
   ]
 }
