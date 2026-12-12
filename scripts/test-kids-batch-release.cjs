@@ -20,40 +20,47 @@ const server=http.createServer((req,res)=>{
     const page=await context.newPage(), errors=[];
     page.on('pageerror',err=>errors.push(err.message));
     await page.goto('http://127.0.0.1:'+server.address().port+prefix);
-    assert.equal(await page.locator('.revision').textContent(),'v1.8.6');
+    assert.equal(await page.locator('.revision').textContent(),'v1.8.7');
     await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
-    for (const batch of [1,2]) {
-    const check=await page.evaluate(batch=>{
-      const release=batch===1?reviewedKidsBatch001:reviewedKidsBatch002;
-      const exact=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
-      const original=new Set(kidsBank.flatMap(r=>r.slice(1)).filter(Boolean));
-      const added=new Set(release.flatMap(r=>r.slice(1)).filter(Boolean));
-      const tiers=[0,0,0];
-      let inKids=0,inAdult=0;
-      for(const row of release){
-        const l=row[0][0], d=row.slice(1).findIndex(Boolean);
-        if(d<0||row.slice(1).filter(Boolean).length!==1||original.has(row[d+1]))throw Error('Invalid release row');
-        if(clueIndex.kids[l].some(r=>exact(r,row)))inKids++;
-        if(clueIndex.adult[l].some(r=>exact(r,row)))inAdult++;
-        tiers[d]++;
+    const result=await page.evaluate(()=>{
+      const pairs=(rows,tier)=>rows.filter(row=>row[tier]).map(row=>JSON.stringify([row[0],row[tier]])).sort();
+      const source=kidsBank.concat(reviewedKidsBatch001,reviewedKidsBatch002);
+      const effective=Object.values(clueIndex.kids).flat();
+      const expected=pairs(source,1);
+      const originals=new Set(), replacements=new Set();
+      for(const [answer,clue,newAnswer,newClue] of kidsEasyEdits){
+        const original=JSON.stringify([answer,clue]), replacement=JSON.stringify([newAnswer,newClue]);
+        if(expected.filter(pair=>pair===original).length!==1)throw Error('Expected exactly one source: '+original);
+        const index=expected.indexOf(original);
+        expected[index]=replacement;
+        originals.add(original);
+        replacements.add(replacement);
       }
-      const all={...clueIndex.kids};
-      for(const l of Object.keys(all))clueIndex.kids[l]=all[l].filter(r=>r.slice(1).some(q=>added.has(q)));
-      for(let d=0;d<3;d++)for(const l of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'){
-        const g=make(l+(l==='A'?'B':'A'),'Test',d), answers=new Set([g.clues[0].answer]);
-        if(!added.has(g.clues[0].text))throw Error('Expected a release clue');
-        for(let n=0;n<2;n++){
-          if(!swapClue(g,0)||answers.has(g.clues[0].answer)||!added.has(g.clues[0].text))throw Error('Missing two distinct swaps');
-          answers.add(g.clues[0].answer);
+      const easy=pairs(effective,1);
+      if(JSON.stringify(expected.sort())!==JSON.stringify(easy))throw Error('Unexpected effective Easy rows');
+      for(const pair of originals)if(easy.includes(pair))throw Error('Stale Easy pair: '+pair);
+      for(const pair of replacements)if(easy.filter(p=>p===pair).length!==1)throw Error('Replacement multiplicity: '+pair);
+      for(const tier of [2,3]){
+        if(JSON.stringify(pairs(source,tier))!==JSON.stringify(pairs(effective,tier)))throw Error('Changed upper tier');
+      }
+      const xAnswers=[...new Set(clueIndex.kids.X.filter(r=>r[1]).map(r=>r[0]))].sort();
+      for(const letter of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'){
+        if(new Set(clueIndex.kids[letter].filter(r=>r[1]).map(r=>r[0])).size<6)throw Error('Thin Easy coverage: '+letter);
+        for(let d=0;d<3;d++){
+          const game=make(letter+(letter==='A'?'B':'A'),'Test',d);
+          const seen=new Set([game.clues[0].answer]);
+          for(let swap=0;swap<2;swap++){
+            if(!swapClue(game,0)||seen.has(game.clues[0].answer))throw Error('Swap failure: '+letter);
+            seen.add(game.clues[0].answer);
+          }
         }
       }
-      Object.assign(clueIndex.kids,all);
-      return {inKids,inAdult,tiers,unique:added.size};
-    },batch);
-    assert.deepEqual(check,{inKids:1000,inAdult:0,tiers:[400,400,200],unique:1000});
-    }
-    const snapshot=require('../question-staging/original-batch-002.json').rows;
-    const newClues=new Map(snapshot.map(([answer,,question])=>[question,answer]));
+      return {counts:[1,2,3].map(t=>pairs(effective,t).length), originals:originals.size,
+        replacements:replacements.size, renamed:kidsEasyEdits.filter(r=>r[0]!==r[2]).length,xAnswers};
+    });
+    assert.deepEqual(result,{counts:[1137,1137,737],originals:121,replacements:121,renamed:37,
+      xAnswers:['X','XL','XMAS','XOXO','XRAY','XYLOPHONE']});
+    const newClues=new Map(await page.evaluate(()=>kidsEasyEdits.map(([,,answer,question])=>[question,answer])));
     await page.getByRole('button',{name:'New challenge'}).click();
     let solved;
     for(let attempt=0;attempt<12 && !solved;attempt++){
@@ -69,27 +76,29 @@ const server=http.createServer((req,res)=>{
         assert.match(await clue.locator('[role="status"]').textContent(),/Correct/);
         solved={i,answer};break;
       }
-      if(!solved)await page.click('#new');
+      if(!solved){await page.click('#new');await page.click('#startPremium');}
     }
-    assert.ok(solved,'Generate should serve a batch-two clue from the full Kids pool');
+    assert.ok(solved,'Generate should serve an edited Easy clue from the full Kids pool');
     await context.setOffline(true);
     await page.reload();
-    assert.equal(await page.evaluate(()=>reviewedKidsBatch002.length),1000);
+    assert.equal(await page.evaluate(()=>kidsEasyEdits.length),121);
     await page.locator('#resumeGame').click();
     const saved=page.locator('#play .clue').nth(solved.i);
     assert.equal((await saved.locator('input').inputValue()).toUpperCase(),solved.answer);
     assert.match(await saved.locator('[role="status"]').textContent(),/Correct/);
-    const fallback=await browser.newContext({serviceWorkers:'block'});
-    const fallbackPage=await fallback.newPage();
-    await fallbackPage.route('**/kids-clues-002.js*',route=>route.abort());
-    await fallbackPage.goto(page.url());
-    assert.equal(await fallbackPage.evaluate(()=>typeof reviewedKidsBatch002),'undefined');
-    await fallbackPage.click('#startPremium');
-    await fallbackPage.click('#generate');
-    assert.ok(await fallbackPage.locator('#play .clue').count()>0);
-    await fallback.close();
+    for(const [asset,variable] of [['kids-easy-edits','kidsEasyEdits'],['kids-clues-002','reviewedKidsBatch002']]){
+      const fallback=await browser.newContext({serviceWorkers:'block'});
+      const fallbackPage=await fallback.newPage();
+      await fallbackPage.route('**/'+asset+'.js*',route=>route.abort());
+      await fallbackPage.goto(page.url());
+      assert.equal(await fallbackPage.evaluate('typeof '+variable),'undefined');
+      await fallbackPage.click('#startPremium');
+      await fallbackPage.click('#generate');
+      assert.ok(await fallbackPage.locator('#play .clue').count()>0);
+      await fallback.close();
+    }
     assert.deepEqual(errors,[]);
-    console.log('Passed: 2,000 Kids clues in correct tiers, adult isolation, puzzle generation and two swaps across A–Z, mobile UI, new clue accepted, offline saved-game resume, missing-batch fallback.');
+    console.log('Passed: exact effective Easy overlay, unchanged upper tiers, puzzle generation and two swaps across A–Z, mobile UI, new clue accepted, offline saved-game resume, missing-overlay fallback.');
   }finally{
     await browser?.close();
     await new Promise(resolve=>server.close(resolve));
