@@ -1360,6 +1360,146 @@
       "TWINBED",
       1,
       "What T bed size is narrower than a full and usually sleeps just one person?"
+    ],
+    [
+      "QUIETTIME",
+      0,
+      "What Q part of the day is for resting or reading without making noise?"
+    ],
+    [
+      "QUICKBREAD",
+      1,
+      "What Q type of bread, such as banana bread, rises with baking powder or soda instead of yeast?"
+    ],
+    [
+      "YOYOSTRING",
+      0,
+      "What Y string lets a toy come back to your hand after it spins down?"
+    ],
+    [
+      "ZOOHABITAT",
+      1,
+      "What Z space at a zoo is made to suit a particular type of animal?"
+    ],
+    [
+      "ZINCORE",
+      2,
+      "What Z type of rock is mined because it contains enough zinc to recover?"
+    ],
+    [
+      "XRAYSPECTRUM",
+      2,
+      "What X graph shows how many X-ray photons arrive at different energies?"
+    ],
+    [
+      "XYLOPHONEMALLET",
+      1,
+      "What X beater has a rounded head you use to strike the wooden bars of a xylophone?"
+    ],
+    [
+      "AIRPUMP",
+      0,
+      "What A tool can push air into a flat bike tire?"
+    ],
+    [
+      "ANGLEBRACKET",
+      1,
+      "What A bent piece of metal can help hold up a shelf against a wall?"
+    ],
+    [
+      "ANTICLOCKWISE",
+      1,
+      "What A direction is the reverse of the way a clock's hands move?"
+    ],
+    [
+      "ANCHORPOINT",
+      2,
+      "What A fixed spot lets the end of a tensioned cable be securely attached?"
+    ],
+    [
+      "ENVELOPEFLAP",
+      0,
+      "What E piece do you fold down to close the envelope around your letter?"
+    ],
+    [
+      "EARRINGHOOK",
+      0,
+      "What E bent wire holds a dangling earring in place?"
+    ],
+    [
+      "EXCLAMATIONPOINT",
+      1,
+      "What E mark ends a sentence spoken with excitement or surprise?"
+    ],
+    [
+      "EXPANSIONJOINT",
+      2,
+      "What E gap between sections of a bridge lets them grow longer in warm weather?"
+    ],
+    [
+      "HOPPING",
+      0,
+      "What H are you doing if you keep jumping on one foot?"
+    ],
+    [
+      "HANDBRAKE",
+      1,
+      "What H brake can a driver set to stop a parked car from rolling away?"
+    ],
+    [
+      "HAIRPINBEND",
+      2,
+      "What H turn on a road almost doubles back on itself in a tight U shape?"
+    ],
+    [
+      "MATCHUP",
+      1,
+      "What M means to pair each item with the one that belongs with it?"
+    ],
+    [
+      "NEARBY",
+      0,
+      "What N means close enough to get to without going far?"
+    ],
+    [
+      "NONEQUIVALENT",
+      2,
+      "What N adjective describes two fractions that represent different values?"
+    ],
+    [
+      "EVERYWHERE",
+      0,
+      "What E means in all places, like blocks scattered all around a room?"
+    ],
+    [
+      "OUTLOUD",
+      0,
+      "What O words describe reading so someone else can hear you?"
+    ],
+    [
+      "VETOFFICE",
+      0,
+      "What V place do you take your dog for a checkup from an animal doctor?"
+    ],
+    [
+      "VOICEBOX",
+      1,
+      "What V part of your throat contains the folds that vibrate when you speak?"
+    ],
+    [
+      "VOLLEYBALLNET",
+      1,
+      "What V barrier stretches across a court where players bump and set a ball?"
+    ],
+    [
+      "VIOLINBRIDGE",
+      1,
+      "What V small wooden piece holds the strings above the front of a violin?"
+    ],
+    [
+      "VOTERREGISTRATION",
+      2,
+      "What V process puts an eligible person's name on the official list for an election?"
     ]
   ]
 }
