@@ -1985,6 +1985,491 @@
       "PERCOLATION",
       2,
       "What term beginning with P means the passage of water downward through small openings in soil or rock?"
+    ],
+    [
+      "CHICKPEA",
+      1,
+      "What round tan bean is the main ingredient in most hummus?"
+    ],
+    [
+      "CHOCOLATECHIP",
+      0,
+      "What small pointy drop of chocolate can you stir into cookie dough before baking?"
+    ],
+    [
+      "CINNAMONROLL",
+      0,
+      "What sweet bun is wound in a spiral with cinnamon and sugar between the layers?"
+    ],
+    [
+      "CLACK",
+      1,
+      "What word beginning with C describes the sharp sound made when two hard wooden blocks hit together?"
+    ],
+    [
+      "CLAYPOT",
+      0,
+      "What flower container is made from wet earth that hardens after baking?"
+    ],
+    [
+      "CLEANUP",
+      0,
+      "What do you call the work of putting things away and picking up the mess after a party?"
+    ],
+    [
+      "COCKPIT",
+      1,
+      "What part of an airplane contains the controls and seats for the pilots?"
+    ],
+    [
+      "COCOABEAN",
+      1,
+      "What seed from a tropical tree is roasted and ground as a step in making chocolate?"
+    ],
+    [
+      "COLORWHEEL",
+      1,
+      "What circle shows colors in order so you can see, for instance, that blue and orange are opposite?"
+    ],
+    [
+      "COMPASSROSE",
+      1,
+      "What decoration on a map usually has points labeled N, E, S, and W to show directions?"
+    ],
+    [
+      "CONCERTGOER",
+      1,
+      "What word beginning with C means someone who goes to see a live music performance?"
+    ],
+    [
+      "COOKIECUTTER",
+      0,
+      "What hollow shape with a thin edge can you press into rolled dough to make star cookies?"
+    ],
+    [
+      "COOLER",
+      0,
+      "What insulated box can you fill with ice to keep picnic drinks cold?"
+    ],
+    [
+      "CORKSCREW",
+      1,
+      "What spiral tool twists into a stopper so you can pull it out of a bottle?"
+    ],
+    [
+      "CORNERKICK",
+      1,
+      "What restart in soccer is taken near the corner flag after the defending team last touched the ball before it crossed its own goal line without a goal?"
+    ],
+    [
+      "COUPON",
+      1,
+      "What ticket or printed code can reduce the price you pay for an item?"
+    ],
+    [
+      "CROSSWALK",
+      0,
+      "What marked part of a street is meant for people to walk from one sidewalk to the other?"
+    ],
+    [
+      "CRUMBTRAY",
+      1,
+      "What sliding part can you empty to remove bits of bread from the bottom of a toaster?"
+    ],
+    [
+      "CUPFUL",
+      0,
+      "What word means an amount that would fill a cup?"
+    ],
+    [
+      "CUTOUT",
+      1,
+      "What word beginning with C means a paper figure removed by cutting along its outline?"
+    ],
+    [
+      "DASHBOARD",
+      1,
+      "What whole panel across the front of a car interior holds the gauges, warning lights, and air vents?"
+    ],
+    [
+      "DAYDREAM",
+      0,
+      "What do we call a pretend adventure you picture in your mind while you are awake?"
+    ],
+    [
+      "DESERTISLAND",
+      1,
+      "What phrase describes a lonely island with no people living on it, even if it has plenty of trees?"
+    ],
+    [
+      "DESKCHAIR",
+      0,
+      "What seat at a work table is often built to swivel or roll on small wheels?"
+    ],
+    [
+      "DIMPLES",
+      0,
+      "What little dents can show up in someone's cheeks when they smile?"
+    ],
+    [
+      "DINNERTIME",
+      0,
+      "What is the time when a family usually sits down for the evening meal called?"
+    ],
+    [
+      "DOCKYARD",
+      1,
+      "What area by the water has workshops and docks for building and repairing ships?"
+    ],
+    [
+      "DOLLARCOIN",
+      1,
+      "What piece of U.S. money is worth 100 cents and is made of metal rather than paper?"
+    ],
+    [
+      "DOWNFEATHER",
+      1,
+      "What soft fluffy kind of feather under a bird's outside feathers helps trap warm air?"
+    ],
+    [
+      "DOZEN",
+      0,
+      "What word means a group of twelve, such as a full carton of eggs?"
+    ],
+    [
+      "DRAINBOARD",
+      1,
+      "What sloping surface next to a sink lets water run off freshly washed dishes?"
+    ],
+    [
+      "DRIFTNET",
+      2,
+      "What kind of long fishing net is set to float with a current rather than being anchored to the seabed?"
+    ],
+    [
+      "DRUMROLL",
+      0,
+      "What fast repeated drum sound might you hear just before a prize winner is named?"
+    ],
+    [
+      "DRYERVENT",
+      1,
+      "What duct lets warm, damp air from a clothes dryer escape outdoors?"
+    ],
+    [
+      "DUSTDEVIL",
+      1,
+      "What small whirlwind can raise a spinning column of dry dirt on a sunny day, even when there is no thunderstorm?"
+    ],
+    [
+      "EARPHONE",
+      0,
+      "What little speaker can you put in or over your ear to hear music without playing it aloud?"
+    ],
+    [
+      "EASYCHAIR",
+      0,
+      "What kind of soft chair with arms can you sink into when you want to relax?"
+    ],
+    [
+      "EGGWHITE",
+      0,
+      "What part of a fried egg surrounds the yolk and becomes white as it cooks?"
+    ],
+    [
+      "EIGHTY",
+      0,
+      "What number do you get when you count ten, twenty, and keep going until you have counted eight tens?"
+    ],
+    [
+      "ELECTRICTRAIN",
+      1,
+      "What kind of train gets its power from electricity rather than burning fuel in an engine on board?"
+    ],
+    [
+      "EMAIL",
+      0,
+      "What kind of message goes straight from your computer to another person's online mailbox?"
+    ],
+    [
+      "EMERGENCYEXIT",
+      1,
+      "What specially marked way out can you use if you need to leave a building quickly for safety?"
+    ],
+    [
+      "EVENNUMBER",
+      0,
+      "What kind of number can be split into two equal groups with nothing left over?"
+    ],
+    [
+      "EXCLAMATIONMARK",
+      1,
+      "What punctuation mark has a vertical stroke and a dot underneath for showing excitement or emphasis?"
+    ],
+    [
+      "FACEPAINT",
+      0,
+      "What paint can a grown-up use to draw whiskers and a cat nose on your cheeks at a party?"
+    ],
+    [
+      "FAIRYTALE",
+      0,
+      "What kind of story often begins 'Once upon a time' and may have magic or talking animals?"
+    ],
+    [
+      "FANBELT",
+      2,
+      "What kind of V-shaped strap on some older vehicles carries the engine's motion to the cooling fan?"
+    ],
+    [
+      "FANLIGHT",
+      2,
+      "What word beginning with F names a semicircular window above a door, often divided into panes that spread out like a fan?"
+    ],
+    [
+      "FERRYBOAT",
+      0,
+      "What kind of boat goes back and forth on the same route to take people or vehicles across water?"
+    ],
+    [
+      "FIFTEEN",
+      0,
+      "What number is five more than ten?"
+    ],
+    [
+      "FIGUREEIGHT",
+      1,
+      "What ice-skating path has two loops that cross in the middle and looks like a number lying flat on the ice?"
+    ],
+    [
+      "FILLING",
+      1,
+      "What do bakers call the food, such as cooked apples, packed between the top and bottom crusts of a pie?"
+    ],
+    [
+      "FIREALARM",
+      0,
+      "What system can make a loud bell or siren sound to warn people that there may be a fire?"
+    ],
+    [
+      "FIRESTATION",
+      0,
+      "What building keeps the fire trucks and is where firefighters wait for calls?"
+    ],
+    [
+      "FISHINGROD",
+      0,
+      "What long bendy pole holds a line you can cast out into the water to catch fish?"
+    ],
+    [
+      "FISTBUMP",
+      0,
+      "What greeting happens when two people gently tap their closed fists together?"
+    ],
+    [
+      "FIZZ",
+      0,
+      "What word starting with F names the bubbles and hissing sound you get when you open a can of soda?"
+    ],
+    [
+      "FLAGSHIP",
+      2,
+      "What word now means the most important example in a group and originally named the ship carrying a fleet commander?"
+    ],
+    [
+      "FLASHCARD",
+      0,
+      "What small card can show a math problem on one side and its answer on the other?"
+    ],
+    [
+      "FLATWARE",
+      1,
+      "What word beginning with F means the knives, forks, and spoons laid out for a meal?"
+    ],
+    [
+      "FLEAMARKET",
+      1,
+      "What type of market has stalls where vendors often sell secondhand tools, books, and collectibles?"
+    ],
+    [
+      "FLIPBOOK",
+      1,
+      "What book makes a drawing appear to move when you flick quickly through its pages?"
+    ],
+    [
+      "FLOORPLAN",
+      1,
+      "What kind of drawing shows a home's rooms, doors, and walls as if you were looking straight down from above?"
+    ],
+    [
+      "FLOWERPOT",
+      0,
+      "What container can you fill with soil to grow a daisy on a windowsill?"
+    ],
+    [
+      "FOGLIGHT",
+      1,
+      "What type of lamp on a vehicle is aimed low and wide to help when fog makes it hard to see?"
+    ],
+    [
+      "FORAGE",
+      1,
+      "What verb means to search for wild food, like looking for berries in the woods?"
+    ],
+    [
+      "FRETFUL",
+      2,
+      "What word beginning with F describes someone who is restless, upset, and ready to complain?"
+    ],
+    [
+      "FRIEDRICE",
+      0,
+      "What dish is cooked by stirring already-cooked rice in a hot pan, often with peas and eggs?"
+    ],
+    [
+      "FROGSPAWN",
+      1,
+      "What jellylike clump of eggs laid by a frog can hatch into tadpoles?"
+    ],
+    [
+      "FROSTBITE",
+      2,
+      "What injury happens when skin or underlying tissue freezes after exposure to severe cold?"
+    ],
+    [
+      "GARDENHOSE",
+      0,
+      "What long flexible tube can deliver water to plants from an outdoor faucet?"
+    ],
+    [
+      "GARDENGNOME",
+      0,
+      "What little garden statue often looks like a bearded person with a tall pointed hat?"
+    ],
+    [
+      "GARGLE",
+      1,
+      "What verb means to make liquid bubble at the back of your throat without swallowing it?"
+    ],
+    [
+      "GERMINATE",
+      1,
+      "What verb means that a seed has begun to grow and send out a tiny root or shoot?"
+    ],
+    [
+      "GIFTWRAP",
+      0,
+      "What decorated paper can cover a present so no one can see what is inside?"
+    ],
+    [
+      "GINGERSNAP",
+      1,
+      "What thin, crisp cookie made with ginger takes the second half of its name from the sound it makes when broken?"
+    ],
+    [
+      "GLASSBLOWER",
+      2,
+      "What person shapes hot glass by blowing air through a hollow pipe?"
+    ],
+    [
+      "GLOVEBOX",
+      1,
+      "What little lidded storage space in a car's dashboard is named for an item you wear on your hands?"
+    ],
+    [
+      "GOLFCART",
+      0,
+      "What small motorized vehicle carries golfers and their clubs around the course?"
+    ],
+    [
+      "GOOSEBUMPS",
+      0,
+      "What little bumps can rise on your skin when you are cold or scared?"
+    ],
+    [
+      "GRANDSTAND",
+      1,
+      "What large section of seats with raised rows lets spectators watch a race or a sports game?"
+    ],
+    [
+      "GRASSCLIPPINGS",
+      1,
+      "What name is given to short pieces of grass left behind when a lawn is mowed?"
+    ],
+    [
+      "GRAVEYARDSHIFT",
+      2,
+      "What informal name is given to the work shift that usually starts late at night and ends in the morning?"
+    ],
+    [
+      "GRIDDLE",
+      1,
+      "What large flat cooking surface can a cook use to make several pancakes at once?"
+    ],
+    [
+      "GRIPTAPE",
+      1,
+      "What rough sticky-backed sheet goes on top of a skateboard to keep your shoes from slipping?"
+    ],
+    [
+      "GROCER",
+      1,
+      "What word beginning with G names a person who owns or operates a grocery store?"
+    ],
+    [
+      "GRUB",
+      1,
+      "What word beginning with G names a pale, soft-bodied young beetle you might find in soil?"
+    ],
+    [
+      "GYMBAG",
+      0,
+      "What bag might you pack your workout clothes and spare sneakers in before going to the gym?"
+    ],
+    [
+      "ANAGRAMS",
+      1,
+      "What plural term describes words such as LISTEN and SILENT, which use the same letters in a different order?"
+    ],
+    [
+      "ARITHMETIC",
+      1,
+      "What branch of math covers adding, subtracting, multiplying, and dividing numbers?"
+    ],
+    [
+      "QUOTABLE",
+      1,
+      "What adjective describes a line from a book or speech that is worth repeating in exactly the same words?"
+    ],
+    [
+      "JALOUSIE",
+      2,
+      "What word beginning with J names a window whose horizontal glass slats all tilt open together like a blind?"
+    ],
+    [
+      "JAMBOREE",
+      1,
+      "What word beginning with J means a large festive gathering, such as a big meeting of Scouts?"
+    ],
+    [
+      "JIBING",
+      2,
+      "In sailing, what maneuver beginning with J turns the back of the boat through the wind so the sail swings to the other side?"
+    ],
+    [
+      "TACHYMETER",
+      2,
+      "What scale on some stopwatches or watches can convert the time for a known distance into speed?"
+    ],
+    [
+      "TERRACING",
+      2,
+      "What method makes a steep hillside into a series of level steps to plant crops and slow runoff?"
+    ],
+    [
+      "TIEBEAM",
+      2,
+      "What horizontal beam holds opposite walls or rafters from spreading apart?"
     ]
   ]
 }

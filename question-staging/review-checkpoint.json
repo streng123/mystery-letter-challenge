@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 954,
-    "medium": 925,
-    "hard": 517
+    "easy": 992,
+    "medium": 971,
+    "hard": 530
   },
   "reviewed": {
-    "easy": 954,
-    "medium": 925,
-    "hard": 517
+    "easy": 992,
+    "medium": 971,
+    "hard": 530
   },
-  "totalReviewed": 2396,
+  "totalReviewed": 2493,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -65,15 +65,15 @@
   },
   "nextCluesBatch003": {
     "currentBatch": 3,
-    "reviewedInBatch003": 396,
+    "reviewedInBatch003": 493,
     "batch003Counts": [
-      154,
-      125,
-      117
+      192,
+      171,
+      130
     ],
     "complete": false,
-    "mostRecentIncrement": 39,
-    "mostRecentBaseline": "d7453597d0d1ea9b480bd83e416b01fcf37aec1f",
+    "mostRecentIncrement": 97,
+    "mostRecentBaseline": "c5a27bbdcaca7ba9f4dd73f7f552f4b845690cb5",
     "editorialProcess": "Checked wording and age fit, and excluded candidate answers found in the existing app and earlier staged batches.",
     "validationCommand": "node scripts/validate-staging.cjs",
     "sourceNotes": {
@@ -94,7 +94,9 @@
       "XHEIGHT": "https://www.adobe.com/studio/print/pdf/typographic_terms.pdf#page=5",
       "HOLDFAST": "https://repository.library.noaa.gov/view/noaa/39075/noaa_39075_DS7.pdf#page=15",
       "QUARTZITE": "https://www.nps.gov/subjects/geology/gri-glossary-of-geologic-terms.htm",
-      "ZWIEBACK": "https://scrabble.m-w.com/wordplay/big-list-of-bread-words"
+      "ZWIEBACK": "https://scrabble.m-w.com/wordplay/big-list-of-bread-words",
+      "FANLIGHT": "https://npgallery.nps.gov/GetAsset/387eff9f-4d52-45dc-bd6f-d7267fc3fa11#page=76",
+      "TACHYMETER": "https://www.seikowatches.com/instructions/html/SEIKO_8T61_8T63_8T67_EN/BONDSYsndwzmfd.html"
     }
   }
 }
