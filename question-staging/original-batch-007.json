@@ -2795,6 +2795,266 @@
       "OWNER",
       0,
       "What O is the person a pet or toy belongs to?"
+    ],
+    [
+      "RAFFLE",
+      1,
+      "What R drawing uses numbered tickets to pick a prize winner by chance?"
+    ],
+    [
+      "RAIL",
+      0,
+      "What R metal bar does a train wheel roll along?"
+    ],
+    [
+      "RANCH",
+      1,
+      "What R large farm may have wide areas where cattle or horses graze?"
+    ],
+    [
+      "RECALL",
+      1,
+      "What R verb means to bring a detail to mind after it seemed forgotten?"
+    ],
+    [
+      "RECENT",
+      1,
+      "What R adjective means not long ago, like news from earlier this week?"
+    ],
+    [
+      "RECORD",
+      1,
+      "What R flat round disc holds sounds that a needle can play?"
+    ],
+    [
+      "RECTANGLE",
+      0,
+      "What R shape looks like most doors, taller than it is wide with square corners??"
+    ],
+    [
+      "REEF",
+      1,
+      "What R natural ridge may be built by coral and lie just under the sea?"
+    ],
+    [
+      "RELAX",
+      0,
+      "What R means to rest until you feel less tense or worried?"
+    ],
+    [
+      "REMIND",
+      0,
+      "What R means to help someone remember something, like telling them about lunch time?"
+    ],
+    [
+      "REOPEN",
+      0,
+      "What R means to open a store again after it was closed?"
+    ],
+    [
+      "REPAIR",
+      0,
+      "What R means to fix a broken toy so it works again?"
+    ],
+    [
+      "REPEAT",
+      0,
+      "What R means to say the same words over again?"
+    ],
+    [
+      "REPORT",
+      1,
+      "What R piece of writing gives facts you found out about a subject?"
+    ],
+    [
+      "REUSE",
+      1,
+      "What R means to use an object again instead of throwing it away?"
+    ],
+    [
+      "RIDDLE",
+      1,
+      "What R question can be a puzzle because it has a surprising answer?"
+    ],
+    [
+      "RIDER",
+      0,
+      "What R person sits on a horse to make a trip?"
+    ],
+    [
+      "ROBE",
+      0,
+      "What R loose garment ties shut and can go over your pajamas?"
+    ],
+    [
+      "RUBBER",
+      0,
+      "What R stretchy material is in the grips on some pencils and in many balls?"
+    ],
+    [
+      "RUGGED",
+      1,
+      "What R adjective describes land with lots of steep, rough ground that's hard to cross?"
+    ],
+    [
+      "SACK",
+      0,
+      "What S big bag could you fill with potatoes from a garden?"
+    ],
+    [
+      "SALTY",
+      0,
+      "What S taste do you notice if you lick a pretzel with white crystals?"
+    ],
+    [
+      "SCENT",
+      1,
+      "What S is the smell a dog may follow even after an animal has left?"
+    ],
+    [
+      "SCRAPE",
+      0,
+      "What S can you get when your knee rubs hard against a sidewalk?"
+    ],
+    [
+      "SCRIBBLE",
+      0,
+      "What S tangle of fast lines can you make by moving a crayon wildly?"
+    ],
+    [
+      "SERVE",
+      1,
+      "What S hit starts the play when a tennis player sends the ball over the net?"
+    ],
+    [
+      "SHAKY",
+      0,
+      "What S describes a hand that won't stay still while holding a cup?"
+    ],
+    [
+      "SHALLOW",
+      1,
+      "What S means there is not much distance from the surface of water to the bottom?"
+    ],
+    [
+      "SHARK",
+      0,
+      "What S fish may have a tall fin and rows of sharp teeth?"
+    ],
+    [
+      "SHEET",
+      0,
+      "What S thin piece of cloth can go directly on top of your mattress?"
+    ],
+    [
+      "SHRED",
+      1,
+      "What S means to tear or cut something into very thin strips?"
+    ],
+    [
+      "SHRUG",
+      0,
+      "What S do you do when you lift both shoulders to show you don't know?"
+    ],
+    [
+      "SHUT",
+      0,
+      "What S means to push a door closed?"
+    ],
+    [
+      "SIGH",
+      0,
+      "What S long breath can you let out when you feel tired or relieved?"
+    ],
+    [
+      "SILENT",
+      0,
+      "What S describes a room where nobody is making any noise?"
+    ],
+    [
+      "SKATE",
+      0,
+      "What S shoe lets you glide on the ice on a metal blade?"
+    ],
+    [
+      "SKETCH",
+      1,
+      "What S quick drawing shows the main shapes without all the fine details?"
+    ],
+    [
+      "SKIRT",
+      0,
+      "What S piece of clothing hangs from the waist without separate legs?"
+    ],
+    [
+      "SMEAR",
+      1,
+      "What S means to rub something wet so it spreads in a messy patch?"
+    ],
+    [
+      "SNEAK",
+      0,
+      "What S means to move quietly and try not to be noticed?"
+    ],
+    [
+      "SNIFF",
+      0,
+      "What S means to take a short breath in through your nose to smell?"
+    ],
+    [
+      "SNIP",
+      0,
+      "What S quick little cut can you make with scissors?"
+    ],
+    [
+      "SNORE",
+      0,
+      "What S rough sound might a person make while they sleep?"
+    ],
+    [
+      "SNORT",
+      1,
+      "What S sudden loud breath through the nose can you hear a horse make?"
+    ],
+    [
+      "SOON",
+      0,
+      "What S means before long, but not right now?"
+    ],
+    [
+      "SPARK",
+      0,
+      "What S tiny bright bit can jump away from a campfire for a moment?"
+    ],
+    [
+      "SPLIT",
+      0,
+      "What S means to divide a cookie into two pieces to share?"
+    ],
+    [
+      "STAIN",
+      0,
+      "What S mark may stay on your shirt after juice dries?"
+    ],
+    [
+      "STIR",
+      0,
+      "What S means to move a spoon around in a bowl to mix things?"
+    ],
+    [
+      "STOMP",
+      0,
+      "What S means to put your foot down hard and loud?"
+    ],
+    [
+      "STOP",
+      0,
+      "What S means to come to a halt and not keep moving?"
+    ],
+    [
+      "SWIRL",
+      0,
+      "What S means to move in a twisting circle, like water going down a drain?"
     ]
   ]
 }
