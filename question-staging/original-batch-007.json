@@ -525,6 +525,231 @@
       "HOPSCOTCHGRID",
       1,
       "What H set of numbered squares do players jump on using one foot or both?"
+    ],
+    [
+      "ARTTABLE",
+      0,
+      "What A table at school is set up with paint, crayons, and paper?"
+    ],
+    [
+      "BOARDWALK",
+      1,
+      "What B raised wooden path lets you walk over mud or dunes without stepping on them?"
+    ],
+    [
+      "BABYSIT",
+      1,
+      "What B verb means to look after someone else's kids for a short time?"
+    ],
+    [
+      "CARDSTOCK",
+      1,
+      "What C paper is thicker and stiffer than sheets used in an ordinary notebook?"
+    ],
+    [
+      "DOUBLEKNOT",
+      0,
+      "What D knot do you make by tying your shoelace bows together once more?"
+    ],
+    [
+      "DRYERDOOR",
+      0,
+      "What D part do you swing open to take your warm clothes out?"
+    ],
+    [
+      "DRIVINGRANGE",
+      1,
+      "What D practice area lets golfers hit balls a long way without playing a full round?"
+    ],
+    [
+      "DEWPOINT",
+      2,
+      "What D temperature is where cooling moist air at constant pressure makes it saturated?"
+    ],
+    [
+      "DRYPOINT",
+      2,
+      "What D printmaking method scratches grooves directly into a plate instead of using acid?"
+    ],
+    [
+      "EARWARMERS",
+      0,
+      "What E fuzzy covers keep your ears from feeling cold in winter?"
+    ],
+    [
+      "EDITORSNOTE",
+      1,
+      "What E short explanation from a publication's editor can appear beside an article to explain a correction?"
+    ],
+    [
+      "ELECTROPLATING",
+      2,
+      "What E process uses a current to put a thin metal layer on an object?"
+    ],
+    [
+      "EASEIN",
+      2,
+      "What E animation technique gradually speeds an object up at the start of its motion?"
+    ],
+    [
+      "FLYSCREEN",
+      1,
+      "What F mesh covers a window opening and allows air in but keeps insects out?"
+    ],
+    [
+      "FIELDMARK",
+      2,
+      "What F visible feature, such as a wing stripe, helps a bird watcher tell species apart?"
+    ],
+    [
+      "FRETBOARD",
+      2,
+      "What F part of a guitar has raised strips where players change notes by pressing strings?"
+    ],
+    [
+      "FULLBLEED",
+      2,
+      "What F printing term means that color or a picture reaches right to the trimmed edge?"
+    ],
+    [
+      "FOILPAN",
+      0,
+      "What F shiny, thin baking pan can be bent with your hands?"
+    ],
+    [
+      "FERRYDOCK",
+      1,
+      "What F platform beside water lets riders board a boat that crosses back and forth?"
+    ],
+    [
+      "GIFTBOW",
+      0,
+      "What G looped ribbon can you stick on top of a wrapped present?"
+    ],
+    [
+      "GOLFTEE",
+      1,
+      "What G small peg can support a ball before the first golf shot on a hole?"
+    ],
+    [
+      "GREATCIRCLE",
+      2,
+      "What G circle on a globe divides it into two equal halves with the same center as the globe?"
+    ],
+    [
+      "HIGHLIGHTER",
+      1,
+      "What H pen marks over printed words with bright color so you notice them later?"
+    ],
+    [
+      "HOOPSTRESS",
+      2,
+      "What H stress acts around the circumference of a pipe with pressure inside it?"
+    ],
+    [
+      "INSIDEPOCKET",
+      0,
+      "What I pocket can you only reach from inside your jacket?"
+    ],
+    [
+      "INFLATABLE",
+      1,
+      "What I adjective describes a raft designed to be filled with air?"
+    ],
+    [
+      "ISOMETRY",
+      2,
+      "What I math transformation preserves the distance between every pair of points?"
+    ],
+    [
+      "INTERLINEAR",
+      2,
+      "What I adjective describes a translation printed between the lines of the original text?"
+    ],
+    [
+      "JUICESTAIN",
+      0,
+      "What J mark can a spilled fruit drink leave on your shirt?"
+    ],
+    [
+      "JOINTACCOUNT",
+      1,
+      "What J bank account can two owners both use and manage?"
+    ],
+    [
+      "KITCHENWINDOW",
+      0,
+      "What K window might you open near the sink where you wash dishes?"
+    ],
+    [
+      "KITCHENISLAND",
+      1,
+      "What K counter in the middle of a cooking room can you walk around on all sides?"
+    ],
+    [
+      "KILOJOULE",
+      2,
+      "What K energy unit equals 1,000 joules?"
+    ],
+    [
+      "KNOCKOUTROUND",
+      2,
+      "What K stage of a tournament eliminates losing teams rather than giving them more group games?"
+    ],
+    [
+      "LAPDESK",
+      0,
+      "What L flat board lets you write on paper while you sit without a table?"
+    ],
+    [
+      "LAUNDRYPILE",
+      0,
+      "What L heap of clothes is waiting to be washed?"
+    ],
+    [
+      "LASTQUARTER",
+      2,
+      "What L moon phase comes about a week before new moon and shows half the visible disk lit?"
+    ],
+    [
+      "MAPSCALE",
+      1,
+      "What M part of a map tells how far a centimeter on paper represents on the ground?"
+    ],
+    [
+      "METERSTICK",
+      1,
+      "What M ruler is 100 centimeters long?"
+    ],
+    [
+      "MONOPHONIC",
+      2,
+      "What M adjective describes music with a single melody and no independent harmony lines?"
+    ],
+    [
+      "MIRRORIMAGE",
+      2,
+      "What M describes a shape obtained by reflecting the original across a line?"
+    ],
+    [
+      "NAMEBADGE",
+      0,
+      "What N tag on your shirt tells other people what to call you?"
+    ],
+    [
+      "NEWSPRINT",
+      1,
+      "What N inexpensive paper do printers often use for daily newspapers?"
+    ],
+    [
+      "NORMALVECTOR",
+      2,
+      "What N vector points perpendicular to a plane or surface?"
+    ],
+    [
+      "NONLINEAR",
+      2,
+      "What N adjective describes a graph or relation that's not represented by a single straight line?"
     ]
   ]
 }
