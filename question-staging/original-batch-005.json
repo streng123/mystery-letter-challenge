@@ -2025,6 +2025,566 @@
       "FERROUS",
       2,
       "What F adjective means containing iron as a substantial component?"
+    ],
+    [
+      "ABLE",
+      0,
+      "What A word fits “Now she is ___ to ride a bike without help”?"
+    ],
+    [
+      "ACTED",
+      0,
+      "What A word fits “We ___ out a story by pretending to be its characters”?"
+    ],
+    [
+      "AFTERWARD",
+      0,
+      "What A word means later, after something else is finished?"
+    ],
+    [
+      "AUNTIE",
+      0,
+      "What A nickname might you call your mom’s sister?"
+    ],
+    [
+      "BACKDOOR",
+      0,
+      "What B door leads out of a house to the yard behind it?"
+    ],
+    [
+      "BANANASLICE",
+      0,
+      "What B piece is cut from a long yellow fruit?"
+    ],
+    [
+      "BANGS",
+      0,
+      "What B hairs hang down over someone’s forehead after being cut short?"
+    ],
+    [
+      "BARNCAT",
+      0,
+      "What B pet purrs and might sleep in the building where farm animals are kept?"
+    ],
+    [
+      "BATHINGSUIT",
+      0,
+      "What B clothes might you wear into a pool for a swim?"
+    ],
+    [
+      "BEDSHEET",
+      0,
+      "What B large flat cloth can cover the mattress where you sleep?"
+    ],
+    [
+      "BEDTIMESTORY",
+      0,
+      "What B story might someone read to you before turning out the light?"
+    ],
+    [
+      "BELLROPE",
+      0,
+      "What B cord can you pull to make a bell ring?"
+    ],
+    [
+      "BIRTHDAYCANDLE",
+      0,
+      "What B little thing can you make a wish and blow out on your cake?"
+    ],
+    [
+      "BLANKPAGE",
+      0,
+      "What B kind of page has nothing printed or drawn on it?"
+    ],
+    [
+      "BLISTERS",
+      0,
+      "What B small bubbles can form on your feet if your shoes rub?"
+    ],
+    [
+      "BLUEBERRIES",
+      0,
+      "What B little round fruits can turn pancake batter purple when you stir them in?"
+    ],
+    [
+      "BLUEJEANS",
+      0,
+      "What B pants get their name from the color of their tough denim cloth?"
+    ],
+    [
+      "BOARDBOOK",
+      0,
+      "What B kind of book has stiff thick pages that small children can turn easily?"
+    ],
+    [
+      "BOILEDEGG",
+      0,
+      "What B egg was cooked inside its shell in bubbling water?"
+    ],
+    [
+      "BRAIDED",
+      0,
+      "What B word describes hair woven together in long sections?"
+    ],
+    [
+      "BREADDOUGH",
+      0,
+      "What B soft mixture do you knead before baking a loaf?"
+    ],
+    [
+      "BREAKFASTCEREAL",
+      0,
+      "What B food can you pour into a morning bowl with milk?"
+    ],
+    [
+      "BRICKWALL",
+      0,
+      "What B wall is made from rows of hard red blocks?"
+    ],
+    [
+      "BROWNSUGAR",
+      0,
+      "What B sweet baking ingredient looks tan and often comes out in soft clumps?"
+    ],
+    [
+      "BURPED",
+      0,
+      "What B word fits “I ___ after drinking soda and made a noise”?"
+    ],
+    [
+      "BUTTONED",
+      0,
+      "What B word fits “I ___ my shirt by pushing each button through its hole”?"
+    ],
+    [
+      "BUZZED",
+      0,
+      "What B word fits “The bee ___ past my ear with a low humming sound”?"
+    ],
+    [
+      "CANDLEFLAME",
+      0,
+      "What C tiny fire can you see above the wick?"
+    ],
+    [
+      "CARSEAT",
+      0,
+      "What C seat can you buckle a little child into for a ride?"
+    ],
+    [
+      "CATFOOD",
+      0,
+      "What C meal from a bag is made to feed a pet that purrs?"
+    ],
+    [
+      "CATNIP",
+      0,
+      "What C plant can make some pet cats roll around and play?"
+    ],
+    [
+      "CHEESEBURGER",
+      0,
+      "What C sandwich has a cooked patty with a layer of cheese on top?"
+    ],
+    [
+      "CHERRYPIT",
+      0,
+      "What C hard seed sits in the middle of a small red fruit?"
+    ],
+    [
+      "CHILDHOOD",
+      0,
+      "What C word names the time when you are growing up as a kid?"
+    ],
+    [
+      "CHIPPING",
+      0,
+      "What C word fits “The paint is ___ off the wall in little flakes”?"
+    ],
+    [
+      "CHOCOLATEMILK",
+      0,
+      "What C cold drink tastes like cocoa mixed into milk?"
+    ],
+    [
+      "CINNAMONTOAST",
+      0,
+      "What C toast might have sugar and a warm brown spice sprinkled on top?"
+    ],
+    [
+      "CLAWMARKS",
+      0,
+      "What C scratches might a pet leave on wood by using its sharp nails?"
+    ],
+    [
+      "CLIMBED",
+      0,
+      "What C word fits “I ___ to the top of the ladder”?"
+    ],
+    [
+      "CLOCKFACE",
+      0,
+      "What C part of a clock has the numbers where the hands point?"
+    ],
+    [
+      "COINJAR",
+      0,
+      "What C glass container can you put pennies and nickels into to save them?"
+    ],
+    [
+      "COLORIN",
+      0,
+      "What C two-word phrase means fill a picture between the lines with crayons?"
+    ],
+    [
+      "COMBED",
+      0,
+      "What C word fits “I ___ my hair until the tangles were gone”?"
+    ],
+    [
+      "COMFY",
+      0,
+      "What C short word describes pillows that are nice to rest on?"
+    ],
+    [
+      "COOKED",
+      0,
+      "What C word fits “We heated food on the stove and ___ dinner”?"
+    ],
+    [
+      "CORNCOB",
+      0,
+      "What C center part holds rows of yellow kernels?"
+    ],
+    [
+      "CRACKED",
+      0,
+      "What C word describes a plate with a small split but still in one piece?"
+    ],
+    [
+      "CRAWLED",
+      0,
+      "What C word fits “The baby ___ over the rug on hands and knees”?"
+    ],
+    [
+      "CRAYONBOX",
+      0,
+      "What C container holds wax sticks for coloring?"
+    ],
+    [
+      "CROCHETHOOK",
+      0,
+      "What C tool has a curved tip for pulling loops of yarn?"
+    ],
+    [
+      "CUTOUTS",
+      0,
+      "What C shapes were made by cutting them from a piece of paper?"
+    ],
+    [
+      "OBSERVATION",
+      1,
+      "What O scientific note records something you actually saw instead of guessing what happened?"
+    ],
+    [
+      "OFFBEAT",
+      1,
+      "What O beat falls between the main pulses you tap your foot to in music?"
+    ],
+    [
+      "OFFSHOREWIND",
+      1,
+      "What O wind blows from the land out across the water?"
+    ],
+    [
+      "OILPAINT",
+      1,
+      "What O thick paint uses oil to carry the color and often dries slowly?"
+    ],
+    [
+      "OILSTAIN",
+      1,
+      "What O dark mark may be left after a car drips a slippery fluid onto a driveway?"
+    ],
+    [
+      "OLIVEOIL",
+      1,
+      "What O liquid is pressed from small fruit that can be green or black and grows on trees?"
+    ],
+    [
+      "ONRAMP",
+      1,
+      "What O joining road lets a driver enter a highway rather than leave it?"
+    ],
+    [
+      "OPENINGNIGHT",
+      1,
+      "What O performance is the first evening a new play is shown to the public?"
+    ],
+    [
+      "OPERATINGMANUAL",
+      1,
+      "What O guide might explain what the controls on a new machine are for?"
+    ],
+    [
+      "OPINION",
+      1,
+      "What O personal belief may differ from what someone else thinks about the same event?"
+    ],
+    [
+      "OPPOSITESIDES",
+      1,
+      "What O name fits the two edges of a rectangle that don’t meet?"
+    ],
+    [
+      "ORALREPORT",
+      1,
+      "What O presentation is spoken to the class instead of handed in for reading?"
+    ],
+    [
+      "ORDERFORM",
+      1,
+      "What O sheet lets you list things you want to buy and how many of each?"
+    ],
+    [
+      "ORGANIZER",
+      1,
+      "What O box or tray has sections to keep different things from getting mixed together?"
+    ],
+    [
+      "OUTDOORCLASSROOM",
+      1,
+      "What O learning area has seats or worktables outside rather than in a building?"
+    ],
+    [
+      "OUTNUMBER",
+      1,
+      "What O verb means to have more members than another group?"
+    ],
+    [
+      "OUTPUT",
+      1,
+      "What O word means the result that comes out of a process or a computer?"
+    ],
+    [
+      "RADIALPATTERN",
+      1,
+      "What R pattern repeats outward from a center like the spokes of a wheel?"
+    ],
+    [
+      "RAFTING",
+      1,
+      "What R activity involves traveling on water in a flat floating craft, sometimes through rapids?"
+    ],
+    [
+      "RAINGAUGE",
+      1,
+      "What R measuring tool collects water to tell how much rain has fallen?"
+    ],
+    [
+      "RAKETEETH",
+      1,
+      "What R long pieces catch leaves as you pull a garden tool across the lawn?"
+    ],
+    [
+      "REARVIEWMIRROR",
+      1,
+      "What R car mirror shows what is behind the driver without turning around?"
+    ],
+    [
+      "RECESSBELL",
+      1,
+      "What R sound in a school might tell children when the play break starts or ends?"
+    ],
+    [
+      "RECIPEBOX",
+      1,
+      "What R container holds cards listing ingredients and steps for making dishes?"
+    ],
+    [
+      "RECORDPLAYER",
+      1,
+      "What R machine has a spinning platform and a needle that reads music from a grooved disk?"
+    ],
+    [
+      "RECTANGULARPRISM",
+      1,
+      "What three-dimensional solid has six rectangular faces, like a cereal box?"
+    ],
+    [
+      "RECYCLINGBIN",
+      1,
+      "What R container can hold empty bottles and paper so their materials can be used again?"
+    ],
+    [
+      "REFLECTOR",
+      1,
+      "What R part on a bicycle can bounce light back toward the source so the rider is easier to see?"
+    ],
+    [
+      "REMOTECONTROL",
+      1,
+      "What R handheld device can change a TV’s settings from across the room?"
+    ],
+    [
+      "RENEWABLEENERGY",
+      1,
+      "What R energy comes from sources such as sunshine and wind that are naturally replenished?"
+    ],
+    [
+      "REPAIRSHOP",
+      1,
+      "What R business works on things that are broken so they can be used again?"
+    ],
+    [
+      "REPEATSIGN",
+      1,
+      "What R mark in printed music tells someone to play an earlier part again?"
+    ],
+    [
+      "RESTAREA",
+      1,
+      "What R roadside place lets travelers stop to use a restroom or take a break?"
+    ],
+    [
+      "RETELL",
+      1,
+      "What R verb means to tell an existing story again in your own words?"
+    ],
+    [
+      "REVIEWER",
+      1,
+      "What R person writes what they thought of a book, movie, or restaurant to help others decide?"
+    ],
+    [
+      "RIBBONCUTTING",
+      1,
+      "What R ceremony marks an opening by cutting a band stretched across an entrance?"
+    ],
+    [
+      "RIDESHARE",
+      1,
+      "What R service matches people who want a ride with a driver, often using an app?"
+    ],
+    [
+      "RINKSIDE",
+      1,
+      "What R location is directly beside an area set up for skating?"
+    ],
+    [
+      "ROOTVEGETABLE",
+      1,
+      "What R type of crop includes carrots and radishes, where the part you eat grew underground?"
+    ],
+    [
+      "ROPELADDER",
+      1,
+      "What R climbing device has sides made from two lengths of cord rather than rigid wood?"
+    ],
+    [
+      "ROWHOUSES",
+      1,
+      "What R homes form a line and often share the walls between neighbors?"
+    ],
+    [
+      "RUBBERSOLE",
+      1,
+      "What R shoe bottom is made from a flexible material that can give your feet grip?"
+    ],
+    [
+      "RULEBOOK",
+      1,
+      "What R book tells you what is allowed in a game and how you win?"
+    ],
+    [
+      "RUNNINGTOTAL",
+      1,
+      "What R number is updated every time a new number is added?"
+    ],
+    [
+      "RUSTPROOF",
+      1,
+      "What R word describes a metal object made so it can resist forming reddish flakes?"
+    ],
+    [
+      "FILMGRAIN",
+      2,
+      "What F speckled texture can be visible in an image made on photographic film?"
+    ],
+    [
+      "FINALDRAFT",
+      2,
+      "What F version of a piece of writing is the one prepared to submit after the last revision?"
+    ],
+    [
+      "FIRSTEDITION",
+      2,
+      "What F version is the initial one of a book made available to readers?"
+    ],
+    [
+      "FLIGHTSIMULATOR",
+      2,
+      "What F device lets pilots practice with a simulated cockpit and surroundings without actually taking off?"
+    ],
+    [
+      "FLUIDDYNAMICS",
+      2,
+      "What F branch of science focuses on how liquids and gases flow?"
+    ],
+    [
+      "FOCALLENGTH",
+      2,
+      "What F distance runs from the center of a simple converging lens to where it brings parallel rays together?"
+    ],
+    [
+      "FOLLOWTHROUGH",
+      2,
+      "What F portion of a sports swing continues after you’ve already hit the ball?"
+    ],
+    [
+      "FORMALREGISTER",
+      2,
+      "What F speech style uses careful word choices for situations such as a ceremony or official letter?"
+    ],
+    [
+      "FRACTIONBAR",
+      2,
+      "What F line separates the numerator and denominator in a written fractional number?"
+    ],
+    [
+      "FRAMERATE",
+      2,
+      "What F measure tells how many individual images a video shows each second?"
+    ],
+    [
+      "FREEZINGPOINT",
+      2,
+      "What F temperature marks where a liquid turns solid when cooled under given conditions?"
+    ],
+    [
+      "FREIGHTTRAIN",
+      2,
+      "What F train is built to move cargo rather than passengers?"
+    ],
+    [
+      "FREQUENCYTABLE",
+      2,
+      "What F list of counts shows how often each value or category appears?"
+    ],
+    [
+      "FRONTELEVATION",
+      2,
+      "What F architectural drawing shows the front of a building straight on without perspective?"
+    ],
+    [
+      "FUNCTIONNOTATION",
+      2,
+      "What F math writing uses forms such as f(x) to name a function's value at an input?"
+    ],
+    [
+      "FURROW",
+      2,
+      "What F narrow trench can be made in a field to plant seeds?"
     ]
   ]
 }
