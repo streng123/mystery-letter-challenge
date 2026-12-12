@@ -3055,6 +3055,286 @@
       "SWIRL",
       0,
       "What S means to move in a twisting circle, like water going down a drain?"
+    ],
+    [
+      "PANTS",
+      0,
+      "What P piece of clothing has two legs and ends near your ankles?"
+    ],
+    [
+      "PATH",
+      0,
+      "What P narrow way can you follow on foot through the woods?"
+    ],
+    [
+      "PAY",
+      0,
+      "What P means to give a store money for something you buy?"
+    ],
+    [
+      "PEA",
+      0,
+      "What P little green round food grows inside a pod with others like it?"
+    ],
+    [
+      "PEEL",
+      0,
+      "What P means to take off the outside of a fruit before eating it?"
+    ],
+    [
+      "PICNIC",
+      0,
+      "What P meal can you eat outside on a blanket instead of at a table?"
+    ],
+    [
+      "PIPE",
+      0,
+      "What P long round tube carries water to a sink?"
+    ],
+    [
+      "PLACE",
+      0,
+      "What P word means to put something carefully in a spot?"
+    ],
+    [
+      "PLANE",
+      0,
+      "What P flying machine has wings and can carry you far above the ground?"
+    ],
+    [
+      "PLANK",
+      0,
+      "What P long flat piece of wood can you walk across like a little bridge?"
+    ],
+    [
+      "POINT",
+      0,
+      "What P means to hold out a finger toward something to show where it is?"
+    ],
+    [
+      "POOL",
+      0,
+      "What P place can you swim in without going to a lake or ocean?"
+    ],
+    [
+      "PORCH",
+      0,
+      "What P covered area by a door can you stand on before going inside?"
+    ],
+    [
+      "POSE",
+      0,
+      "What P means to stand still in a certain way for a picture?"
+    ],
+    [
+      "POUCH",
+      0,
+      "What P pocket on a mother kangaroo holds its baby?"
+    ],
+    [
+      "PUCK",
+      0,
+      "What P flat black disk do hockey players push across the ice?"
+    ],
+    [
+      "PURR",
+      0,
+      "What P soft sound can a happy cat make?"
+    ],
+    [
+      "PAIL",
+      0,
+      "What P bucket can you carry to the beach to fill with sand?"
+    ],
+    [
+      "PEAK",
+      1,
+      "What P point is the very top of a mountain?"
+    ],
+    [
+      "PELT",
+      1,
+      "What P is the skin of an animal with its fur still on it?"
+    ],
+    [
+      "PLOT",
+      1,
+      "What P is the order of events and actions that makes up a story?"
+    ],
+    [
+      "POD",
+      1,
+      "What P is a group of dolphins that swim and travel together?"
+    ],
+    [
+      "POLAR",
+      1,
+      "What P adjective describes the regions close to Earth's North and South Poles?"
+    ],
+    [
+      "POUND",
+      1,
+      "What P unit of weight equals 16 ounces in the U.S. customary system?"
+    ],
+    [
+      "PRAISE",
+      1,
+      "What P means to say that somebody did something well?"
+    ],
+    [
+      "PULP",
+      1,
+      "What P soft pieces from inside an orange might be left in its juice?"
+    ],
+    [
+      "PUNT",
+      1,
+      "What P kick is made by dropping a held football and hitting it before it touches the ground?"
+    ],
+    [
+      "QUICKTHINKING",
+      1,
+      "What Q skill means finding a useful answer right away when something unexpected happens?"
+    ],
+    [
+      "TALL",
+      0,
+      "What T describes someone whose head is far off the ground compared with others?"
+    ],
+    [
+      "TAME",
+      1,
+      "What T adjective describes an animal that is used to people and is not wild?"
+    ],
+    [
+      "TART",
+      1,
+      "What T taste is sharply sour, like an unsweetened cranberry?"
+    ],
+    [
+      "TASTY",
+      0,
+      "What T word describes food that tastes good?"
+    ],
+    [
+      "TEDDY",
+      0,
+      "What T stuffed bear can you hug when you get into bed?"
+    ],
+    [
+      "TEETH",
+      0,
+      "What T hard parts inside your mouth do you use to chew?"
+    ],
+    [
+      "TELL",
+      0,
+      "What T means to say something to someone so they know about it?"
+    ],
+    [
+      "TEST",
+      0,
+      "What T set of school questions lets your teacher see what you learned?"
+    ],
+    [
+      "THROW",
+      0,
+      "What T means to send a ball through the air from your hand?"
+    ],
+    [
+      "THUMP",
+      0,
+      "What T low sound can a heavy book make when it hits the floor??"
+    ],
+    [
+      "TICKET",
+      0,
+      "What T paper shows you paid to go and see a movie??"
+    ],
+    [
+      "TILE",
+      0,
+      "What T small flat piece laid beside others can cover a bathroom floor?"
+    ],
+    [
+      "TIN",
+      1,
+      "What T soft metal with symbol Sn can coat steel to protect it from rust?"
+    ],
+    [
+      "TOFFEE",
+      1,
+      "What T candy can be made by heating sugar and butter until it sets hard?"
+    ],
+    [
+      "TOKEN",
+      1,
+      "What T small piece, often like a coin, can stand in for money at an arcade?"
+    ],
+    [
+      "TOOL",
+      0,
+      "What T word fits a hammer or saw you use to get a job done?"
+    ],
+    [
+      "TOPPLE",
+      1,
+      "What T verb means to tip over and fall down, like the first domino in a row?"
+    ],
+    [
+      "TOTAL",
+      1,
+      "What T number do you get after adding all the prices together?"
+    ],
+    [
+      "TOWER",
+      0,
+      "What T tall structure can you build by stacking blocks on top of each other?"
+    ],
+    [
+      "TRACK",
+      1,
+      "What T curved course do runners race around at a school sports event?"
+    ],
+    [
+      "TRADE",
+      0,
+      "What T means to give a friend your sticker in return for one of theirs?"
+    ],
+    [
+      "TRASH",
+      0,
+      "What T is stuff you no longer want and put in the garbage?"
+    ],
+    [
+      "TUCK",
+      0,
+      "What T means to push your shirt ends inside your pants to keep them neat?"
+    ],
+    [
+      "TUG",
+      0,
+      "What T means to pull on a rope with a short, hard pull?"
+    ],
+    [
+      "TULIP",
+      0,
+      "What T flower grows from a bulb and has petals shaped like a cup?"
+    ],
+    [
+      "TUMBLE",
+      0,
+      "What T means to fall while turning over, like a toy down the stairs?"
+    ],
+    [
+      "TUSK",
+      1,
+      "What T long tooth grows out of the mouth of an elephant or a walrus?"
+    ],
+    [
+      "TWIST",
+      0,
+      "What T means to turn one end of a straw while holding the other??"
     ]
   ]
 }
