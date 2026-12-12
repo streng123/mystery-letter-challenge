@@ -4755,6 +4755,246 @@
       "EXHAUST",
       2,
       "What E gas leaves a combustion engine after the fuel burns?"
+    ],
+    [
+      "FOOD",
+      0,
+      "What F do you chew and swallow to give your body energy?"
+    ],
+    [
+      "FOLDER",
+      0,
+      "What F folded cover holds papers together without stapling them?"
+    ],
+    [
+      "ICECREAM",
+      0,
+      "What I sweet frozen dessert comes in flavors like chocolate and strawberry?"
+    ],
+    [
+      "LITTLE",
+      0,
+      "What L describes a tiny cup made for a doll?"
+    ],
+    [
+      "PAN",
+      0,
+      "What P flat pot with a handle can you use to fry an egg?"
+    ],
+    [
+      "CANDID",
+      2,
+      "What C describes a photograph taken without asking the subject to pose?"
+    ],
+    [
+      "COHERENCE",
+      2,
+      "What C quality makes the parts of a paragraph fit together into a clear whole?"
+    ],
+    [
+      "COMPONENT",
+      2,
+      "What C piece forms part of a larger machine or system?"
+    ],
+    [
+      "CONVERGE",
+      2,
+      "What C means to approach the same spot, as two lines may do in the distance?"
+    ],
+    [
+      "CROSSREFERENCE",
+      2,
+      "What C note sends you to another part of the same book for related information?"
+    ],
+    [
+      "CURRICULUM",
+      2,
+      "What C is the planned set of subjects and material taught by a school or course?"
+    ],
+    [
+      "DECIPHER",
+      2,
+      "What D verb means to figure out the meaning of a code or hard-to-read writing?"
+    ],
+    [
+      "DECLUTTER",
+      1,
+      "What D means to clear out unneeded items so a crowded space is easier to use?"
+    ],
+    [
+      "DEFORM",
+      2,
+      "What D verb means to change an object's shape through pressure, heat, or another force?"
+    ],
+    [
+      "DIGIT",
+      1,
+      "What D is a single symbol such as 7 used to write a number like 72?"
+    ],
+    [
+      "DISTORTION",
+      2,
+      "What D is an unwanted change in the shape of an image or the sound of a recording?"
+    ],
+    [
+      "PERCH",
+      1,
+      "What P narrow branch or bar gives a bird a place to stand?"
+    ],
+    [
+      "STAMPEDENVELOPE",
+      1,
+      "What S already has postage attached so it can carry a letter in the mail?"
+    ],
+    [
+      "WETPAINTSIGN",
+      1,
+      "What W warning tells you not to touch a recently painted bench or wall?"
+    ],
+    [
+      "WHEELCHAIRRAMP",
+      1,
+      "What W smooth sloping surface helps someone on wheels go around a set of stairs?"
+    ],
+    [
+      "FANMAIL",
+      1,
+      "What F messages are written to a performer by people who enjoy their work?"
+    ],
+    [
+      "RACENUMBER",
+      1,
+      "What R digits on a runner's chest identify them to officials and spectators?"
+    ],
+    [
+      "RAINCHECK",
+      1,
+      "What R slip can a shop give you to get today's sale price when an item comes back in stock?"
+    ],
+    [
+      "RALLY",
+      1,
+      "What R is a series of shots back and forth in tennis before a point ends?"
+    ],
+    [
+      "RENEWAL",
+      1,
+      "What R happens when you extend a library loan or membership so it lasts longer?"
+    ],
+    [
+      "REPACK",
+      1,
+      "What R verb means to arrange and put items back in a bag again?"
+    ],
+    [
+      "ROUNDABOUT",
+      1,
+      "What R circular road junction makes vehicles go around a center before taking an exit?"
+    ],
+    [
+      "ROUTEMAP",
+      1,
+      "What R chart can show the streets a bus follows and the stops where it picks up riders?"
+    ],
+    [
+      "RUNNERUP",
+      1,
+      "What R competitor comes in second, just behind the winner?"
+    ],
+    [
+      "BILLBOARD",
+      1,
+      "What B large sign by a road often shows an ad people can read as they drive by?"
+    ],
+    [
+      "BLISTERPACK",
+      1,
+      "What B clear plastic package has a shaped bubble holding each item in place?"
+    ],
+    [
+      "BRUSHSTROKE",
+      1,
+      "What B streak of paint is left by one movement of a brush?"
+    ],
+    [
+      "BUFFERZONE",
+      2,
+      "What B strip of land separates two areas to reduce how much one affects the other?"
+    ],
+    [
+      "BEZEL",
+      2,
+      "What B border holds the face or glass in place on a watch?"
+    ],
+    [
+      "BINAURAL",
+      2,
+      "What B adjective refers to hearing or recording using both ears?"
+    ],
+    [
+      "BONDING",
+      2,
+      "What B joins surfaces using an adhesive rather than a screw or nail?"
+    ],
+    [
+      "BOOKSIGNATURE",
+      2,
+      "What B group of folded pages is gathered with others before the book is bound?"
+    ],
+    [
+      "BUSINESSCYCLE",
+      2,
+      "What B recurring pattern describes times when overall economic activity expands and then contracts?"
+    ],
+    [
+      "BACKLIT",
+      2,
+      "What B adjective describes an object lit mainly from behind so it can look like a dark outline?"
+    ],
+    [
+      "BAROMETRIC",
+      2,
+      "What B adjective describes pressure readings taken from a device measuring the weight of air above it?"
+    ],
+    [
+      "STRAINGAUGE",
+      2,
+      "What S sensor measures tiny deformation through a change in electrical resistance?"
+    ],
+    [
+      "THERMOCOUPLE",
+      2,
+      "What T temperature sensor uses the voltage created by a junction of two different metals?"
+    ],
+    [
+      "CUPCAKEWRAPPER",
+      0,
+      "What C paper wrapper do you peel away before eating a tiny cake?"
+    ],
+    [
+      "SUGARJAR",
+      0,
+      "What S glass jar can hold the sweet grains you stir into tea?"
+    ],
+    [
+      "GLOVECOMPARTMENT",
+      1,
+      "What G small storage space inside a car opens from the dashboard?"
+    ],
+    [
+      "MAPCASE",
+      1,
+      "What M clear cover keeps a paper map dry but lets a hiker read it?"
+    ],
+    [
+      "BUSFARE",
+      1,
+      "What B amount do you pay to ride to another stop on a city bus?"
+    ],
+    [
+      "BELLJAR",
+      2,
+      "What B glass dome with an open base can enclose an object on a flat plate for a science experiment?"
     ]
   ]
 }
