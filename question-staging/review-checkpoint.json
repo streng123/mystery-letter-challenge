@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 896,
-    "medium": 874,
+    "easy": 931,
+    "medium": 883,
     "hard": 461
   },
   "reviewed": {
-    "easy": 896,
-    "medium": 874,
+    "easy": 931,
+    "medium": 883,
     "hard": 461
   },
-  "totalReviewed": 2231,
+  "totalReviewed": 2275,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -65,15 +65,15 @@
   },
   "nextCluesBatch003": {
     "currentBatch": 3,
-    "reviewedInBatch003": 231,
+    "reviewedInBatch003": 275,
     "batch003Counts": [
-      96,
-      74,
+      131,
+      83,
       61
     ],
     "complete": false,
-    "mostRecentIncrement": 68,
-    "mostRecentBaseline": "bd2d4aff8169706112accb94115105291da124cc",
+    "mostRecentIncrement": 44,
+    "mostRecentBaseline": "05605bff5cef630642c96d2f18637aa2ef4aa32d",
     "editorialProcess": "Checked wording and age fit, and excluded candidate answers found in the existing app and earlier staged batches.",
     "validationCommand": "node scripts/validate-staging.cjs",
     "sourceNotes": {
@@ -87,7 +87,8 @@
       "YARROW": "https://www.fs.usda.gov/pnw/pubs/pnw_gtr513.pdf#page=27",
       "XRAYDIFFRACTION": "https://als.lbl.gov/science/research-techniques/",
       "DRAWDOWN": "https://wi.water.usgs.gov/glpf/cn_pmp_wls.html",
-      "YARDARM": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/shiploading-picture-dictionary.html"
+      "YARDARM": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/shiploading-picture-dictionary.html",
+      "ZEBRASHARK": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/zebra-shark"
     }
   }
 }
