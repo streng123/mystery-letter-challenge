@@ -1170,6 +1170,376 @@
       "FUSSY",
       0,
       "What F word describes someone who is hard to please?"
+    ],
+    [
+      "GAGGLE",
+      1,
+      "What G word names a group of geese when they are together on land?"
+    ],
+    [
+      "GAINFUL",
+      2,
+      "What G adjective describes work that pays money rather than being done without wages?"
+    ],
+    [
+      "GAMEPLAN",
+      1,
+      "What two-word name means a plan of what to do, based on the choices a team expects to face?"
+    ],
+    [
+      "GAPS",
+      0,
+      "What G word means open spaces between things?"
+    ],
+    [
+      "GARDENING",
+      0,
+      "What are you doing when you plant flowers and care for them in your yard?"
+    ],
+    [
+      "GASP",
+      0,
+      "What G word means to take a quick breath in because you are surprised?"
+    ],
+    [
+      "GATHER",
+      0,
+      "What G word means to bring things together in one place?"
+    ],
+    [
+      "GEL",
+      1,
+      "What G word names a soft, thick material that is like jelly?"
+    ],
+    [
+      "GENEALOGY",
+      2,
+      "What field studies a person's family lines and how their ancestors were related?"
+    ],
+    [
+      "GENERALIZE",
+      2,
+      "What G verb means to draw a broad rule from one or more specific examples?"
+    ],
+    [
+      "GENERATION",
+      1,
+      "What G word is used for a group of people of about the same age, such as parents compared with their children?"
+    ],
+    [
+      "GENUINE",
+      1,
+      "What G word means real rather than a copy or imitation?"
+    ],
+    [
+      "GET",
+      0,
+      "What G word fits “I will go ___ the mail and bring it back”?"
+    ],
+    [
+      "GIDDY",
+      1,
+      "What G adjective describes someone so excited they feel silly or a little dizzy?"
+    ],
+    [
+      "GIFTED",
+      1,
+      "What G word means naturally good at an activity, such as playing a musical instrument?"
+    ],
+    [
+      "GINGERLY",
+      2,
+      "What G word means carefully and gently, as when you pick up something that might crack?"
+    ],
+    [
+      "GIVEAWAY",
+      1,
+      "What G word means a prize or item that someone hands out for free?"
+    ],
+    [
+      "GLANCE",
+      1,
+      "What G verb means to look at something very quickly?"
+    ],
+    [
+      "GLARE",
+      1,
+      "What G word means a bright light reflected into your eyes that makes it hard to see?"
+    ],
+    [
+      "GLASSWARE",
+      1,
+      "What G word refers to a group of objects made of glass, such as cups and bowls?"
+    ],
+    [
+      "GLAZED",
+      1,
+      "What G word describes a baked doughnut with a thin shiny layer of sugar on it?"
+    ],
+    [
+      "GLISTEN",
+      1,
+      "What G verb means to shine softly, as wet pavement does in light?"
+    ],
+    [
+      "GLITCH",
+      1,
+      "What G word means a small fault that makes a machine or computer work incorrectly for a moment?"
+    ],
+    [
+      "GLITTER",
+      0,
+      "What shiny little bits can be sprinkled onto a craft picture?"
+    ],
+    [
+      "GOBLET",
+      1,
+      "What drinking glass or cup has a stem and a flat foot at the bottom?"
+    ],
+    [
+      "GOING",
+      0,
+      "What G word fits “We are ___ to the library now”?"
+    ],
+    [
+      "GONE",
+      0,
+      "What G word means no longer there, as in “All the cookies are ___”?"
+    ],
+    [
+      "GOSSIP",
+      1,
+      "What G word means talk about other people's private news that may not be true?"
+    ],
+    [
+      "GRACEFUL",
+      1,
+      "What G adjective describes a dancer whose movements are smooth and easy to watch?"
+    ],
+    [
+      "GRAINY",
+      1,
+      "What G word describes a photograph that looks like it is made of lots of tiny dots instead of being smooth?"
+    ],
+    [
+      "GRAND",
+      1,
+      "What G adjective means large and impressive, like a fancy staircase in a palace?"
+    ],
+    [
+      "GRANNY",
+      0,
+      "What G word is a friendly name a child can call their grandmother?"
+    ],
+    [
+      "GRANTED",
+      1,
+      "What G word fits “The coach ___ us a short break after we asked”?"
+    ],
+    [
+      "GRAPPLE",
+      2,
+      "What G verb goes before “with” when you struggle to understand a difficult problem?"
+    ],
+    [
+      "GRATEFUL",
+      1,
+      "What G adjective means thankful for something someone did for you?"
+    ],
+    [
+      "GREEDY",
+      0,
+      "What G word means wanting more than your fair share?"
+    ],
+    [
+      "GREW",
+      0,
+      "What G word fits “The little plant ___ taller last week”?"
+    ],
+    [
+      "GRIMACE",
+      2,
+      "What G word names a face someone makes to show pain or dislike?"
+    ],
+    [
+      "GRIND",
+      1,
+      "What G verb describes crushing coffee beans into a powder?"
+    ],
+    [
+      "GRIP",
+      0,
+      "What G word means to hold something tightly?"
+    ],
+    [
+      "GRIT",
+      1,
+      "What G word means tiny rough pieces of sand or stone?"
+    ],
+    [
+      "GROUNDHOG",
+      1,
+      "What animal is said in a holiday tradition to look for its shadow?"
+    ],
+    [
+      "GRUFF",
+      2,
+      "What G adjective describes a voice that sounds low and rough or a manner that seems unfriendly?"
+    ],
+    [
+      "GRUMBLE",
+      1,
+      "What G word means to complain in a low, muttering voice?"
+    ],
+    [
+      "GUARD",
+      0,
+      "What G word means to watch over something and keep it safe?"
+    ],
+    [
+      "GUARDRAIL",
+      1,
+      "What long barrier along the edge of a road can help keep cars from leaving it?"
+    ],
+    [
+      "GUIDE",
+      0,
+      "What G word names someone who shows you the way around a new place?"
+    ],
+    [
+      "GUILTY",
+      1,
+      "What G word describes being responsible for breaking a rule, instead of being innocent?"
+    ],
+    [
+      "GUSTY",
+      1,
+      "What G adjective means the wind comes in sudden strong bursts?"
+    ],
+    [
+      "GYM",
+      0,
+      "What G word is a short name for a room where you exercise?"
+    ],
+    [
+      "QUOTAS",
+      2,
+      "What Q word in the plural means set numbers that a group is expected or allowed to reach?"
+    ],
+    [
+      "QWERTY",
+      1,
+      "What keyboard layout takes its name from the first six letters across the top row?"
+    ],
+    [
+      "WADING",
+      0,
+      "What are you doing when you walk through water that is not deep?"
+    ],
+    [
+      "WAG",
+      0,
+      "What W word means to move a tail from side to side?"
+    ],
+    [
+      "WATERPROOF",
+      1,
+      "What W adjective describes a jacket that keeps water from soaking through to your clothes?"
+    ],
+    [
+      "WHISPERED",
+      0,
+      "What W word means spoke so softly that only someone nearby could hear?"
+    ],
+    [
+      "WHITESPACE",
+      2,
+      "What is the empty area around text or pictures that helps separate items in a design?"
+    ],
+    [
+      "WICKER",
+      2,
+      "What W word names furniture or baskets made by weaving narrow pieces of a flexible material?"
+    ],
+    [
+      "WIGGLE",
+      0,
+      "What W word means to move in little motions from side to side?"
+    ],
+    [
+      "WINDBREAK",
+      1,
+      "What row of shrubs or trees is planted to slow the wind across a field?"
+    ],
+    [
+      "WINDSHIELDWIPER",
+      1,
+      "What long rubber blade moves rain off the front window of a car?"
+    ],
+    [
+      "WONDER",
+      0,
+      "What W word means to be curious and think about the possible answer?"
+    ],
+    [
+      "WORN",
+      0,
+      "What W word describes old shoes that have become thin after long use?"
+    ],
+    [
+      "WRINKLED",
+      0,
+      "What W word describes a shirt full of little folds from sitting in a heap?"
+    ],
+    [
+      "XIPHOIDPROCESS",
+      2,
+      "What two-word name starting with X refers to the small lowest part of the breastbone?"
+    ],
+    [
+      "YARDSIGN",
+      0,
+      "What sign stuck in the ground by a house is named for where it stands?"
+    ],
+    [
+      "YARNOVER",
+      2,
+      "What knitting move wraps yarn over the needle to create an extra loop and often a small hole?"
+    ],
+    [
+      "YEARLY",
+      0,
+      "What Y word means happening once a year?"
+    ],
+    [
+      "YIELDSTRENGTH",
+      2,
+      "What two-word term means the stress at which a material starts to change shape permanently?"
+    ],
+    [
+      "YOGAPOSE",
+      1,
+      "What two-word name is given to a position such as Tree, held during a yoga practice?"
+    ],
+    [
+      "YOUTH",
+      1,
+      "What Y word can mean the period between childhood and adulthood?"
+    ],
+    [
+      "ZILLION",
+      1,
+      "What playful Z word means an extremely large number without saying exactly how many?"
+    ],
+    [
+      "ZONEDHEATING",
+      2,
+      "What two-word term means a system that can keep separate rooms or areas at different temperatures?"
+    ],
+    [
+      "ZOOMLENS",
+      2,
+      "What kind of camera lens can change how close or far away a subject looks without the camera moving?"
     ]
   ]
 }

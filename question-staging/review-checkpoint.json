@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 1314,
-    "medium": 1286,
-    "hard": 633
+    "easy": 1338,
+    "medium": 1321,
+    "hard": 648
   },
   "reviewed": {
-    "easy": 1314,
-    "medium": 1286,
-    "hard": 633
+    "easy": 1338,
+    "medium": 1321,
+    "hard": 648
   },
-  "totalReviewed": 3233,
+  "totalReviewed": 3307,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -112,15 +112,18 @@
     "currentBatch": 4,
     "baseCommit": "95fb18b3775f2dfe968084ec10780420ca4d7ed3",
     "validationCommand": "node scripts/validate-staging.cjs",
-    "sourceNotes": {},
-    "reviewedInBatch004": 233,
+    "sourceNotes": {
+      "XIPHOIDPROCESS": "https://pressbooks.nvcc.edu/ap1labmanual/chapter/axial-skeleton-lab/",
+      "YIELDSTRENGTH": "https://courses.ems.psu.edu/matse81/node/2104"
+    },
+    "reviewedInBatch004": 307,
     "batch004Counts": [
-      114,
-      86,
-      33
+      138,
+      121,
+      48
     ],
     "complete": false,
-    "mostRecentIncrement": 197,
-    "mostRecentBaseline": "05d3c014a32c2138fbb0cdadc7073208d5aa5de7"
+    "mostRecentIncrement": 74,
+    "mostRecentBaseline": "d769565f98e78617eb9a324213d3a6148b525a92"
   }
 }
