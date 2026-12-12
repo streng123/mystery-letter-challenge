@@ -2115,6 +2115,166 @@
       "YODELING",
       2,
       "What Y style of singing jumps quickly back and forth between a low and high voice?"
+    ],
+    [
+      "ABBREVIATE",
+      2,
+      "What A verb means to shorten a written word, as when “avenue” becomes “Ave.”?"
+    ],
+    [
+      "ACCENTCOLOR",
+      2,
+      "What A color is used in small amounts to draw attention against a room's main colors?"
+    ],
+    [
+      "ACCORD",
+      2,
+      "What A noun means a formal agreement reached between two groups?"
+    ],
+    [
+      "ADDEND",
+      2,
+      "What A math term describes each of 2 and 3 in the equation 2 + 3 = 5?"
+    ],
+    [
+      "ADJUSTABLE",
+      1,
+      "What A adjective describes a shelf you can move up or down to fit taller things?"
+    ],
+    [
+      "AERIALVIEW",
+      2,
+      "What A term means a picture of the land taken from above, as from an airplane?"
+    ],
+    [
+      "ALLOCATE",
+      2,
+      "What A verb means to set aside a specific share for a purpose?"
+    ],
+    [
+      "ANALOGY",
+      2,
+      "What A comparison explains a relationship by using a similar one, like comparing a heart to a pump?"
+    ],
+    [
+      "ANGLEBISECTOR",
+      2,
+      "What A ray divides an angle into two parts that have the same measure?"
+    ],
+    [
+      "ARTICULATE",
+      2,
+      "What A verb means to express an idea clearly using carefully chosen words?"
+    ],
+    [
+      "ASCEND",
+      1,
+      "What A verb means to move upward, such as when hikers make their way up a hill?"
+    ],
+    [
+      "AUDIBLE",
+      1,
+      "What A adjective means loud enough to hear, even if the sound is faint?"
+    ],
+    [
+      "AUGMENT",
+      2,
+      "What A verb means to increase something by adding to it?"
+    ],
+    [
+      "AUTHENTIC",
+      2,
+      "What A word describes an object that is genuine and not a copy?"
+    ],
+    [
+      "BACKFLOW",
+      2,
+      "What B term describes liquid moving through a pipe in the reverse of its intended direction?"
+    ],
+    [
+      "BACKSLASH",
+      2,
+      "What nine-letter B mark is written as \\, leaning the opposite way from /?"
+    ],
+    [
+      "BASELINE",
+      2,
+      "What B starting measurement gives you something to compare later results to?"
+    ],
+    [
+      "BEDROCK",
+      2,
+      "What B solid rock layer lies beneath loose soil and stones?"
+    ],
+    [
+      "BOUNDARYLINE",
+      1,
+      "What B mark on a map separates one piece of land from another?"
+    ],
+    [
+      "BOXPLOT",
+      2,
+      "What B graph displays a median and quartiles using a rectangle and lines called whiskers?"
+    ],
+    [
+      "JARGON",
+      2,
+      "What J noun means specialized words used by a group that outsiders may not understand?"
+    ],
+    [
+      "JUXTAPOSE",
+      2,
+      "What J verb means to put two things side by side so people notice their contrast?"
+    ],
+    [
+      "ODOMETER",
+      2,
+      "What O gauge records the total distance a vehicle has traveled?"
+    ],
+    [
+      "OMISSION",
+      2,
+      "What O noun means something that has been left out, like a name missing from a list?"
+    ],
+    [
+      "ONSET",
+      2,
+      "What O word means the beginning of something such as a storm or an illness?"
+    ],
+    [
+      "ORTHOGRAPHY",
+      2,
+      "What O term names a language’s system for writing words with conventional spelling?"
+    ],
+    [
+      "OUTCOME",
+      1,
+      "What O word means what happened in the end, like heads or tails after a coin toss?"
+    ],
+    [
+      "OUTLIER",
+      2,
+      "What O value lies much farther from the rest of a data set, like 90 among 10, 11 and 12?"
+    ],
+    [
+      "OVERDUE",
+      1,
+      "What O adjective describes a library book kept past its return date?"
+    ],
+    [
+      "OVEREXPOSURE",
+      2,
+      "What O mistake in photography happens when too much light reaches the image sensor and bright areas lose detail?"
+    ],
+    [
+      "OVERLAP",
+      1,
+      "What O word means part of one thing lies over part of another, like two circles that share some space?"
+    ],
+    [
+      "OVERTONE",
+      2,
+      "What O musical partial has a frequency above the fundamental and helps shape the sound you hear?"
     ]
   ]
 }
