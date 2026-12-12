@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 2122,
-    "medium": 2054,
-    "hard": 1044
+    "easy": 2156,
+    "medium": 2093,
+    "hard": 1066
   },
   "reviewed": {
-    "easy": 2122,
-    "medium": 2054,
-    "hard": 1044
+    "easy": 2156,
+    "medium": 2093,
+    "hard": 1066
   },
-  "totalReviewed": 5220,
+  "totalReviewed": 5315,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -165,14 +165,14 @@
     "currentBatch": 6,
     "baseCommit": "2edd489d30a9ca1ff8af6686867acab8f9407115",
     "validationCommand": "node scripts/validate-staging.cjs",
-    "reviewedInBatch006": 220,
+    "reviewedInBatch006": 315,
     "batch006Counts": [
-      122,
-      54,
-      44
+      156,
+      93,
+      66
     ],
-    "mostRecentIncrement": 106,
-    "mostRecentBaseline": "edecb65f6ce3243c52f6202bda07a6112094dcc6",
+    "mostRecentIncrement": 95,
+    "mostRecentBaseline": "e63ebaaaea915c79a28117148a43431032e9c1c3",
     "complete": false
   }
 }

@@ -1105,6 +1105,481 @@
       "NONSTOP",
       1,
       "What N word on a ticket tells you the bus won't make any stops on the way?"
+    ],
+    [
+      "TALE",
+      0,
+      "What four-letter T word means a story, like one about a talking bear?"
+    ],
+    [
+      "TEAR",
+      0,
+      "What T drop rolls down your cheek when you cry?"
+    ],
+    [
+      "TEEN",
+      0,
+      "What four-letter T word describes someone aged between thirteen and nineteen?"
+    ],
+    [
+      "THANK",
+      0,
+      "What T word means to show you are glad someone helped you?"
+    ],
+    [
+      "THEIRS",
+      0,
+      "What T word finishes “The bikes belong to those kids, so they're ___”?"
+    ],
+    [
+      "THIN",
+      0,
+      "What four-letter T word describes cloth that isn't thick?"
+    ],
+    [
+      "THUD",
+      0,
+      "What four-letter T word sounds like a big book dropping on the floor?"
+    ],
+    [
+      "TILT",
+      0,
+      "What T word means to tip one side higher than the other?"
+    ],
+    [
+      "TIMER",
+      0,
+      "What T device can beep after the five minutes you set are up?"
+    ],
+    [
+      "TOUGH",
+      1,
+      "What T word can mean hard to chew, like a piece of very dry meat?"
+    ],
+    [
+      "TOW",
+      0,
+      "What three-letter T word means to pull another vehicle behind yours?"
+    ],
+    [
+      "TRAIL",
+      0,
+      "What T word means a narrow path people can follow through the woods?"
+    ],
+    [
+      "TRICK",
+      0,
+      "What T word can name something a magician does to fool the crowd?"
+    ],
+    [
+      "TRIM",
+      0,
+      "What T word means to cut a small amount off the ends of your hair?"
+    ],
+    [
+      "TRIP",
+      0,
+      "What T word means to stumble after your foot hits something on the ground?"
+    ],
+    [
+      "TURN",
+      0,
+      "What T word means to move so you're facing another direction?"
+    ],
+    [
+      "VALVE",
+      1,
+      "What V part of a pipe lets you shut off the flow of water?"
+    ],
+    [
+      "VISIT",
+      0,
+      "What V word means to go see someone for a short time?"
+    ],
+    [
+      "VOICE",
+      0,
+      "What V word names the sound you make when you talk or sing?"
+    ],
+    [
+      "WAIT",
+      0,
+      "What four-letter W word finishes “Please ___ here until the bus comes”?"
+    ],
+    [
+      "WARM",
+      0,
+      "What W word means a little hot, like a towel fresh from the dryer?"
+    ],
+    [
+      "WASH",
+      0,
+      "What W word means to clean something with water and soap?"
+    ],
+    [
+      "WASTE",
+      1,
+      "What W word means to use up more of something than you need?"
+    ],
+    [
+      "WEAR",
+      0,
+      "What W word finishes “I ___ boots when I go out in the snow”?"
+    ],
+    [
+      "WEEK",
+      0,
+      "What W word names a group of seven days?"
+    ],
+    [
+      "WEIGH",
+      1,
+      "What W word means to use a scale to find how heavy something is?"
+    ],
+    [
+      "WET",
+      0,
+      "What three-letter W word describes a raincoat covered in water?"
+    ],
+    [
+      "WHOLE",
+      0,
+      "What W word means all of something, like a pie with no pieces missing?"
+    ],
+    [
+      "WILD",
+      0,
+      "What W word describes animals that live on their own, not as people's pets?"
+    ],
+    [
+      "WILTED",
+      1,
+      "What W word describes plant leaves that have drooped because they need water?"
+    ],
+    [
+      "WIPE",
+      0,
+      "What W word means to rub something clean with a cloth?"
+    ],
+    [
+      "WOBBLE",
+      0,
+      "What W word means to rock unsteadily from side to side?"
+    ],
+    [
+      "WOODEN",
+      0,
+      "What W word describes a chair made out of wood instead of metal?"
+    ],
+    [
+      "WRAP",
+      0,
+      "What W word means to cover a present with paper?"
+    ],
+    [
+      "WRITE",
+      0,
+      "What W word means to make letters or words with a pen?"
+    ],
+    [
+      "WRONG",
+      0,
+      "What W word means not correct, like an answer you need to try again?"
+    ],
+    [
+      "YEASTDOUGH",
+      1,
+      "What Y mixture for bread rises before baking because a living ingredient makes bubbles of gas?"
+    ],
+    [
+      "ZIPUP",
+      0,
+      "What Z phrase means to close a coat by pulling its zipper up?"
+    ],
+    [
+      "ZUCCHINIBREAD",
+      1,
+      "What Z baked loaf has a green summer squash grated into its batter?"
+    ],
+    [
+      "QUARTERTURN",
+      1,
+      "What Q movement turns an object 90 degrees, one fourth of a full spin?"
+    ],
+    [
+      "QUESTIONSTEM",
+      2,
+      "What Q part of a multiple-choice item contains the prompt before the answer options?"
+    ],
+    [
+      "QUILTBACKING",
+      2,
+      "What Q layer of fabric covers the bottom of a quilt beneath the filling?"
+    ],
+    [
+      "RADIANTHEAT",
+      2,
+      "What R type of heat can warm your face from a fireplace even before the air around you warms?"
+    ],
+    [
+      "RECAP",
+      1,
+      "What R word means a short summary of what has already happened?"
+    ],
+    [
+      "REFRACT",
+      2,
+      "What R verb describes what light does when it bends as it passes into a different material?"
+    ],
+    [
+      "REGROUPING",
+      1,
+      "What R math step trades ten ones for a ten, or one ten for ten ones?"
+    ],
+    [
+      "REPLACEMENTPART",
+      2,
+      "What R piece is installed in place of a broken part so a machine can work again?"
+    ],
+    [
+      "RESTART",
+      1,
+      "What R word means to start a computer again after it has stopped?"
+    ],
+    [
+      "RIGHTALIGN",
+      2,
+      "What R text setting places the ends of the lines against the same right margin?"
+    ],
+    [
+      "RINGTONE",
+      1,
+      "What R tune can a phone play to tell you someone is calling?"
+    ],
+    [
+      "RULING",
+      2,
+      "What R noun means an official decision by a judge on a disputed issue?"
+    ],
+    [
+      "SANDTIMER",
+      1,
+      "What S device shows time passing as tiny grains move through a narrow opening?"
+    ],
+    [
+      "SEALANT",
+      2,
+      "What S substance fills gaps around windows to keep water or air from leaking through?"
+    ],
+    [
+      "SECONDHAND",
+      1,
+      "What S word describes a book bought from a shop after someone else owned it?"
+    ],
+    [
+      "SENSORYDETAIL",
+      2,
+      "What S type of description in a story lets a reader imagine a smell, sound, taste, touch, or sight?"
+    ],
+    [
+      "SILENTLETTER",
+      1,
+      "What S term describes the K in “knee” because you do not hear it when you say the word?"
+    ],
+    [
+      "SLIDESHOW",
+      1,
+      "What S presentation shows a set of pictures or pages one at a time?"
+    ],
+    [
+      "SOLE",
+      1,
+      "What S part of a shoe rests against the ground when you stand?"
+    ],
+    [
+      "SOLUBILITY",
+      2,
+      "What S property measures how much of a substance can dissolve in a liquid under given conditions?"
+    ],
+    [
+      "SOURDOUGHSTARTER",
+      2,
+      "What S mix of flour and water contains microorganisms that help bread dough rise?"
+    ],
+    [
+      "SPACING",
+      1,
+      "What S word means the gaps between things, like the gaps between seeds planted in a row?"
+    ],
+    [
+      "SPEEDLIMIT",
+      1,
+      "What S rule tells a driver the fastest speed allowed on a road?"
+    ],
+    [
+      "SQUAREFOOT",
+      1,
+      "What S unit measures the area of a tile one foot long and one foot wide?"
+    ],
+    [
+      "STANDINGWAVE",
+      2,
+      "What S wave pattern has fixed points that stay still while other parts vibrate?"
+    ],
+    [
+      "STATEMENT",
+      1,
+      "What S kind of sentence tells something rather than asking a question?"
+    ],
+    [
+      "SUBZERO",
+      1,
+      "What S word describes a temperature colder than zero on a thermometer?"
+    ],
+    [
+      "SUNSCREEN",
+      1,
+      "What S product applied to skin helps protect it from ultraviolet rays?"
+    ],
+    [
+      "SUPERSCRIPT",
+      2,
+      "What S term names a little raised character like the 2 in x²?"
+    ],
+    [
+      "SWIMLANE",
+      1,
+      "What S strip in a pool lies between two floating ropes so racers can swim straight?"
+    ],
+    [
+      "TIMETABLE",
+      1,
+      "What T chart can show the hours when buses or trains stop at each station?"
+    ],
+    [
+      "TINT",
+      1,
+      "What T art word names a lighter version of a color made by adding white?"
+    ],
+    [
+      "TOLLROAD",
+      1,
+      "What T road charges people a fee to drive on it?"
+    ],
+    [
+      "TRACKLIST",
+      2,
+      "What T list gives the songs on an album in the order they are played?"
+    ],
+    [
+      "TRANSPARENT",
+      1,
+      "What T word describes a material you can see clearly through, like clean glass?"
+    ],
+    [
+      "TREBLE",
+      2,
+      "What T musical word refers to sounds at the higher end of the available pitches?"
+    ],
+    [
+      "TRIAD",
+      2,
+      "What T musical term names a three-note chord often built from a root, a third and a fifth?"
+    ],
+    [
+      "TUNINGPEG",
+      1,
+      "What T part of a guitar do you twist to make a string tighter or looser?"
+    ],
+    [
+      "TWILIGHT",
+      1,
+      "What T time is still dimly lit before sunrise or after sunset?"
+    ],
+    [
+      "UNDERLINE",
+      1,
+      "What U action can you take with a ruler and pencil to emphasize a word on a page?"
+    ],
+    [
+      "UNDERSIDE",
+      1,
+      "What U word means the bottom surface, like the part of a table you see when lying below it?"
+    ],
+    [
+      "UNITPRICE",
+      2,
+      "What U amount tells how much you pay per ounce or other standard amount so you can compare package sizes?"
+    ],
+    [
+      "URBAN",
+      1,
+      "What U adjective means having to do with a city rather than the countryside?"
+    ],
+    [
+      "USAGE",
+      2,
+      "What U dictionary term describes the way people typically use a word, such as in informal speech?"
+    ],
+    [
+      "VALLEYFLOOR",
+      1,
+      "What V term names the low ground between the slopes of a valley?"
+    ],
+    [
+      "VARIABLECOST",
+      2,
+      "What V type of cost changes when a business makes or sells more items?"
+    ],
+    [
+      "VERTICAL",
+      1,
+      "What V direction goes straight up and down rather than from side to side?"
+    ],
+    [
+      "VIDEOCALL",
+      1,
+      "What V type of conversation lets both people see each other live through their devices?"
+    ],
+    [
+      "VOCALRANGE",
+      2,
+      "What V span of notes goes from the lowest to the highest pitch a singer can produce?"
+    ],
+    [
+      "END",
+      0,
+      "What three-letter E word names the part where a story stops?"
+    ],
+    [
+      "EVE",
+      1,
+      "What E word means the day or evening before a holiday, like December 24?"
+    ],
+    [
+      "EVERY",
+      0,
+      "What E word finishes “I water the plant ___ day, without missing a day”?"
+    ],
+    [
+      "EXACT",
+      1,
+      "What E word means perfectly correct, like a count of 13 when there really are 13?"
+    ],
+    [
+      "YOGURTDRINK",
+      1,
+      "What Y drink is made from cultured milk and is thinner than the version you eat with a spoon?"
+    ],
+    [
+      "ZOOLOGIST",
+      2,
+      "What Z scientist studies animals, including their behavior and how their bodies work?"
+    ],
+    [
+      "ZOOMLEVEL",
+      2,
+      "What Z setting, often shown as a percent, controls how large a document looks on screen?"
     ]
   ]
 }
