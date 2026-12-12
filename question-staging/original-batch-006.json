@@ -4180,6 +4180,141 @@
       "FUELGAUGE",
       1,
       "What F display shows how much fuel is left in a vehicle's tank?"
+    ],
+    [
+      "XRAYMACHINE",
+      0,
+      "What X machine takes pictures using rays instead of the light from a flash?"
+    ],
+    [
+      "GARDENHOE",
+      1,
+      "What G tool has a flat blade on a handle for breaking soil and removing weeds?"
+    ],
+    [
+      "GEARS",
+      1,
+      "What G wheels have teeth that link together so one wheel can turn another?"
+    ],
+    [
+      "GELPEN",
+      1,
+      "What G writing tool uses a thick colored ink that can be bright or glittery?"
+    ],
+    [
+      "GENERATE",
+      1,
+      "What G word means make or produce something, like a windmill producing power?"
+    ],
+    [
+      "GETUP",
+      0,
+      "What G phrase means to rise from bed after the alarm goes off?"
+    ],
+    [
+      "GNAW",
+      1,
+      "What G verb means to chew something hard over and over, like a dog working on a bone?"
+    ],
+    [
+      "GOAL",
+      0,
+      "What four-letter G word names something you try to do, like learning to swim?"
+    ],
+    [
+      "GOALIE",
+      0,
+      "What G player in soccer tries to stop the ball from going into the net?"
+    ],
+    [
+      "GRADEBOOK",
+      1,
+      "What G book records the grades students get on their schoolwork?"
+    ],
+    [
+      "GRANDMA",
+      0,
+      "What G name might you use for your parent's mom?"
+    ],
+    [
+      "GRAPEJELLY",
+      0,
+      "What G purple spread might you put on bread with peanut butter?"
+    ],
+    [
+      "GREETING",
+      1,
+      "What G word means something you say to welcome someone, like “Good morning”?"
+    ],
+    [
+      "GROUND",
+      0,
+      "What G surface do you stand on outdoors?"
+    ],
+    [
+      "GROW",
+      0,
+      "What G word means to become bigger or taller as time passes?"
+    ],
+    [
+      "GROWNUP",
+      0,
+      "What G word means a person who is old enough to be an adult?"
+    ],
+    [
+      "GUEST",
+      0,
+      "What G person is invited to someone's home or party?"
+    ],
+    [
+      "GUM",
+      0,
+      "What three-letter G candy can you chew for a while without swallowing?"
+    ],
+    [
+      "HAD",
+      0,
+      "What three-letter H word finishes “I ___ a snack before we left yesterday”?"
+    ],
+    [
+      "HANG",
+      0,
+      "What H word means to let something dangle, like a coat on a hook?"
+    ],
+    [
+      "HARDCOVER",
+      1,
+      "What H kind of book has a stiff front and back instead of bendable paper covers?"
+    ],
+    [
+      "HAS",
+      0,
+      "What three-letter H word finishes “My friend ___ two cats at her house”?"
+    ],
+    [
+      "HEIGHT",
+      1,
+      "What H measurement tells how tall an object or person is?"
+    ],
+    [
+      "HIKER",
+      0,
+      "What H person walks for fun along a trail through the woods?"
+    ],
+    [
+      "HIRE",
+      1,
+      "What H verb means to pay someone to do a job for you?"
+    ],
+    [
+      "HOMEGAME",
+      1,
+      "What H match does a team play in its own town or stadium?"
+    ],
+    [
+      "HOP",
+      0,
+      "What three-letter H word means to make a small jump, often on one foot?"
     ]
   ]
 }

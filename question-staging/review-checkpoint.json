@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 2319,
-    "medium": 2316,
+    "easy": 2335,
+    "medium": 2327,
     "hard": 1200
   },
   "reviewed": {
-    "easy": 2319,
-    "medium": 2316,
+    "easy": 2335,
+    "medium": 2327,
     "hard": 1200
   },
-  "totalReviewed": 5835,
+  "totalReviewed": 5862,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -165,14 +165,14 @@
     "currentBatch": 6,
     "baseCommit": "2edd489d30a9ca1ff8af6686867acab8f9407115",
     "validationCommand": "node scripts/validate-staging.cjs",
-    "reviewedInBatch006": 835,
+    "reviewedInBatch006": 862,
     "batch006Counts": [
-      319,
-      316,
+      335,
+      327,
       200
     ],
-    "mostRecentIncrement": 17,
-    "mostRecentBaseline": "ed346a730310a5e9de75006afbb784c7959c0ad3",
+    "mostRecentIncrement": 27,
+    "mostRecentBaseline": "b3cc561d40484d8eb7b16643524682c3b9fdd301",
     "complete": false,
     "sameAnswerReview": {
       "X": "Tests recognition of the printed initial and the unusual spoken Z sound in xylophone; earlier X tasks test a missing alphabet position, end-of-word ks, treasure signs, or game notation.",
@@ -187,9 +187,7 @@
       "XYLEM": "https://research.fs.usda.gov/treesearch/38087"
     },
     "remainingCoverageToMinimum": {
-      "easy": {
-        "X": 1
-      },
+      "easy": {},
       "medium": {},
       "hard": {}
     }
