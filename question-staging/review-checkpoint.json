@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 2256,
-    "medium": 2182,
-    "hard": 1149
+    "easy": 2271,
+    "medium": 2196,
+    "hard": 1155
   },
   "reviewed": {
-    "easy": 2256,
-    "medium": 2182,
-    "hard": 1149
+    "easy": 2271,
+    "medium": 2196,
+    "hard": 1155
   },
-  "totalReviewed": 5587,
+  "totalReviewed": 5622,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -165,22 +165,34 @@
     "currentBatch": 6,
     "baseCommit": "2edd489d30a9ca1ff8af6686867acab8f9407115",
     "validationCommand": "node scripts/validate-staging.cjs",
-    "reviewedInBatch006": 587,
+    "reviewedInBatch006": 622,
     "batch006Counts": [
-      256,
-      182,
-      149
+      271,
+      196,
+      155
     ],
-    "mostRecentIncrement": 57,
-    "mostRecentBaseline": "9080c49c049d31caecf5ac062612dfb0d5050d4e",
+    "mostRecentIncrement": 35,
+    "mostRecentBaseline": "ddf6423bba5c44ff14f959606de707722e15d124",
     "complete": false,
     "sameAnswerReview": {
       "X": "Tests recognition of the printed initial and the unusual spoken Z sound in xylophone; earlier X tasks test a missing alphabet position, end-of-word ks, treasure signs, or game notation.",
-      "XYLEM": "Tests identification of wood tissue from annual growth rings; earlier XYLEM questions test transport of water, including dyed water."
+      "XYLEM": "Tests identification of wood tissue from annual growth rings; earlier XYLEM questions test transport of water, including dyed water.",
+      "QUEEN": "Tests chess piece rather than royalty or the egg-laying bee.",
+      "QUARTER": "Third period of basketball after halftime, not the coin, time, or fraction.",
+      "ZIP": "Verb meaning move fast; earlier clue names a clothes fastener.",
+      "XAXIS": "Tests a reflection that changes the sign of y while holding x constant, not naming the horizontal axis or plotting a point already on it."
     },
     "sourceNotes": {
       "XRAYFLUORESCENCE": "https://www.nasa.gov/centers-and-facilities/white-sands/chemical-analysis/",
       "XYLEM": "https://research.fs.usda.gov/treesearch/38087"
+    },
+    "remainingCoverageToMinimum": {
+      "easy": {
+        "X": 1,
+        "Z": 1
+      },
+      "medium": {},
+      "hard": {}
     }
   }
 }

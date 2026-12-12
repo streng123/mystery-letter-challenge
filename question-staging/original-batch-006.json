@@ -2940,6 +2940,181 @@
       "XKEY",
       0,
       "What two-word key name fits the key between Z and C on a US keyboard?"
+    ],
+    [
+      "QUEEN",
+      0,
+      "What Q chess piece begins beside the king and can travel many squares at once?"
+    ],
+    [
+      "QUARTER",
+      0,
+      "What Q word finishes “The third ___ of the basketball game starts after halftime”?"
+    ],
+    [
+      "ZIP",
+      0,
+      "What three-letter Z word means to move fast, like “Watch that bike ___ past”?"
+    ],
+    [
+      "XAXIS",
+      2,
+      "Which axis acts as a mirror when reflecting a point at (2, 3) to (2, −3)?"
+    ],
+    [
+      "XRAYFILM",
+      1,
+      "What X sheet used in older machines could hold an image of bones once developed?"
+    ],
+    [
+      "XYGRAPH",
+      1,
+      "What graph’s name uses both axis labels, X and Y, before the word “graph”?"
+    ],
+    [
+      "YARDMARKER",
+      1,
+      "What Y sign beside a football field shows how many yards a spot is from the goal line?"
+    ],
+    [
+      "YIELDING",
+      2,
+      "What Y adjective describes something that gives way under pressure rather than staying rigid?"
+    ],
+    [
+      "YOUTHLEAGUE",
+      1,
+      "What Y sports league is organized for children or teenagers instead of grown-ups?"
+    ],
+    [
+      "ZINCALLOY",
+      2,
+      "What Z term describes a metal mixture with zinc as its main ingredient?"
+    ],
+    [
+      "ZUCCHINISEED",
+      1,
+      "What Z seed can grow into a plant that makes a long green summer squash?"
+    ],
+    [
+      "ANY",
+      0,
+      "What A word finishes “Do you have ___ crayons I can borrow”?"
+    ],
+    [
+      "ARE",
+      0,
+      "What three-letter A word finishes “We ___ ready to go”?"
+    ],
+    [
+      "ARISE",
+      2,
+      "What A verb means to come up or begin to exist, as when a new problem appears?"
+    ],
+    [
+      "ASK",
+      0,
+      "What three-letter A word means to say a question out loud?"
+    ],
+    [
+      "BAIL",
+      2,
+      "What B verb means to scoop water out of a boat so it stays afloat?"
+    ],
+    [
+      "BAN",
+      1,
+      "What three-letter B verb means to decide that something is not allowed?"
+    ],
+    [
+      "BEACHBAG",
+      0,
+      "What B bag might carry towels and sunscreen when you're going to the beach?"
+    ],
+    [
+      "BEDFRAME",
+      1,
+      "What B structure keeps a bed mattress off the floor?"
+    ],
+    [
+      "BEEP",
+      0,
+      "What four-letter B sound often tells you the microwave is done?"
+    ],
+    [
+      "BEGINNER",
+      1,
+      "What B person is just starting to learn a new skill?"
+    ],
+    [
+      "BESTFRIEND",
+      0,
+      "What B two-word name means the friend you feel closest to?"
+    ],
+    [
+      "BIKEBELL",
+      0,
+      "What B little bell can you ring while riding your bike?"
+    ],
+    [
+      "BIRTHDAYCARD",
+      0,
+      "What B card might have candles on it and wish someone a happy day?"
+    ],
+    [
+      "BLEND",
+      1,
+      "What B word means to mix ingredients so that they combine smoothly?"
+    ],
+    [
+      "BLOT",
+      1,
+      "What B verb means to dab up spilled liquid with a cloth instead of rubbing it?"
+    ],
+    [
+      "BOBBER",
+      1,
+      "What B float on a fishing line can dip under when a fish bites?"
+    ],
+    [
+      "BOWLINGBALL",
+      0,
+      "What B heavy ball do you roll down a lane to knock over pins?"
+    ],
+    [
+      "BRAKE",
+      1,
+      "What B part slows a vehicle down when you press a pedal or squeeze a lever?"
+    ],
+    [
+      "BRING",
+      0,
+      "What B word finishes “Please ___ your jacket with you to the picnic”?"
+    ],
+    [
+      "BUNDLE",
+      0,
+      "What B word means a group of things tied together, like sticks tied with string?"
+    ],
+    [
+      "BUTTERKNIFE",
+      0,
+      "What B dull knife can you use to spread softened butter across toast?"
+    ],
+    [
+      "JUICEPRESS",
+      1,
+      "What J tool squeezes the liquid out of fruit, like a halved orange?"
+    ],
+    [
+      "JUNIORTEAM",
+      1,
+      "What J team is usually organized for younger players than the senior team?"
+    ],
+    [
+      "YOKED",
+      2,
+      "What Y word describes two oxen joined by a crossbar so they can pull together?"
     ]
   ]
 }
