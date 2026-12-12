@@ -1635,6 +1635,171 @@
       "ELECTRONBEAM",
       2,
       "What E narrow stream of moving charged particles is used to form images in some microscopes?"
+    ],
+    [
+      "FANBLADE",
+      1,
+      "What F flat piece pushes air as a fan spins?"
+    ],
+    [
+      "FANTASY",
+      1,
+      "What F kind of story can include magic and creatures like dragons?"
+    ],
+    [
+      "FIRING",
+      2,
+      "What F step turns shaped clay hard by heating it in a kiln?"
+    ],
+    [
+      "FORKED",
+      1,
+      "What F word describes a trail that splits into branches?"
+    ],
+    [
+      "GIVEBACK",
+      0,
+      "What G means to return something you borrowed from a friend?"
+    ],
+    [
+      "GRAVITYWELL",
+      2,
+      "What G is an area of deep gravitational potential centered on a large mass like a planet?"
+    ],
+    [
+      "GRAYSCALE",
+      2,
+      "What G kind of image uses shades between black and white instead of hues?"
+    ],
+    [
+      "GREENBELT",
+      2,
+      "What G area of open land around a city is kept from being built on to limit outward growth?"
+    ],
+    [
+      "HANDSTAND",
+      0,
+      "What H move balances your body upside down on your hands?"
+    ],
+    [
+      "HOMETOWN",
+      1,
+      "What H place is the town you grew up in?"
+    ],
+    [
+      "HEADCOUNT",
+      1,
+      "What H total do you get when you count each person in the room?"
+    ],
+    [
+      "HAIRLINE",
+      1,
+      "What H is the edge where the hair on your head meets your forehead?"
+    ],
+    [
+      "HEATSINK",
+      2,
+      "What H metal part with fins draws heat away from an electronic component?"
+    ],
+    [
+      "IRONON",
+      1,
+      "What I kind of patch sticks to cloth after an adult heats it with an iron?"
+    ],
+    [
+      "INVERTER",
+      2,
+      "What I electrical device changes direct current from a battery into alternating current?"
+    ],
+    [
+      "JEANJACKET",
+      0,
+      "What J jacket is made from the same blue cloth as a pair of jeans?"
+    ],
+    [
+      "KETTLELID",
+      1,
+      "What K cover fits over the hole where you put water into a kettle?"
+    ],
+    [
+      "KEYWAY",
+      2,
+      "What K slot cut into a shaft takes a metal key so a gear turns with the shaft?"
+    ],
+    [
+      "LIFEGUARDCHAIR",
+      1,
+      "What L tall seat gives the pool watcher a clear view of all the swimmers?"
+    ],
+    [
+      "LINTFILTER",
+      1,
+      "What L screen catches little fibers that come off your clothes in a dryer?"
+    ],
+    [
+      "LEAFSPRING",
+      2,
+      "What L vehicle suspension part uses flat curved strips of metal that bend under a load?"
+    ],
+    [
+      "MAKESURE",
+      0,
+      "What M phrase means to check something so you know it really happened?"
+    ],
+    [
+      "MARBLEBAG",
+      0,
+      "What M little bag carries the glass balls you roll in a game?"
+    ],
+    [
+      "MOUTHPIECE",
+      1,
+      "What M part do you blow into when you play a trumpet?"
+    ],
+    [
+      "MORPHOLOGY",
+      2,
+      "What M branch of linguistics studies word structure, including roots, prefixes, and suffixes?"
+    ],
+    [
+      "NAILFILE",
+      0,
+      "What N rough strip can you rub on a fingernail to smooth its edge?"
+    ],
+    [
+      "NEEDLENOSEPLIERS",
+      1,
+      "What N gripping tool has long thin jaws that can reach into tight spaces?"
+    ],
+    [
+      "MOAN",
+      0,
+      "What M sound might you make if you are sad or in pain?"
+    ],
+    [
+      "MARCH",
+      0,
+      "What M way of walking goes to a steady beat in a parade?"
+    ],
+    [
+      "NOD",
+      0,
+      "What N motion moves your head up and down to say yes?"
+    ],
+    [
+      "NORMAL",
+      1,
+      "What N means usual or expected instead of out of the ordinary?"
+    ],
+    [
+      "NOMINATE",
+      1,
+      "What N verb means to suggest someone as a candidate for an award or job?"
+    ],
+    [
+      "NATURALFREQUENCY",
+      2,
+      "What N rate of vibration does a system tend to oscillate at after a brief disturbance?"
     ]
   ]
 }
