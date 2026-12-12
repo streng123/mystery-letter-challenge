@@ -20,7 +20,7 @@ const server=http.createServer((req,res)=>{
     const page=await context.newPage(), errors=[];
     page.on('pageerror',err=>errors.push(err.message));
     await page.goto('http://127.0.0.1:'+server.address().port+prefix);
-    assert.equal(await page.locator('.revision').textContent(),'v1.8.7');
+    assert.equal(await page.locator('.revision').textContent(),'v1.8.8');
     await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
     const result=await page.evaluate(()=>{
       const pairs=(rows,tier)=>rows.filter(row=>row[tier]).map(row=>JSON.stringify([row[0],row[tier]])).sort();
@@ -28,20 +28,27 @@ const server=http.createServer((req,res)=>{
       const effective=Object.values(clueIndex.kids).flat();
       const expected=pairs(source,1);
       const originals=new Set(), replacements=new Set();
-      for(const [answer,clue,newAnswer,newClue] of kidsEasyEdits){
+      for(const [answer,clue,newAnswer,newClue,,mediumKey] of kidsEasyEdits){
         const original=JSON.stringify([answer,clue]), replacement=JSON.stringify([newAnswer,newClue]);
-        if(expected.filter(pair=>pair===original).length!==1)throw Error('Expected exactly one source: '+original);
+        if(source.filter(r=>r[0]===answer && r[1]===clue && (!mediumKey || r[2]===mediumKey)).length!==1)throw Error('Expected exactly one source: '+original);
         const index=expected.indexOf(original);
         expected[index]=replacement;
-        originals.add(original);
+        originals.add(JSON.stringify([answer,clue,mediumKey]));
         replacements.add(replacement);
       }
       const easy=pairs(effective,1);
       if(JSON.stringify(expected.sort())!==JSON.stringify(easy))throw Error('Unexpected effective Easy rows');
-      for(const pair of originals)if(easy.includes(pair))throw Error('Stale Easy pair: '+pair);
+      if(new Set(easy).size!==easy.length)throw Error('Duplicate Easy pair');
       for(const pair of replacements)if(easy.filter(p=>p===pair).length!==1)throw Error('Replacement multiplicity: '+pair);
+      if(kidsMediumPromotions.length!==26)throw Error('Missing promotions');
+      const promoted=kidsMediumPromotions.map(([a,q])=>[a,null,q,null]);
+      for(const [,,answer,text,aliases=[]] of kidsEasyEdits){
+        for(const alias of aliases){
+          if(alias[0]!==answer[0] || !acceptsAnswer({answer,text},alias,0))throw Error('Invalid alternative '+alias);
+        }
+      }
       for(const tier of [2,3]){
-        if(JSON.stringify(pairs(source,tier))!==JSON.stringify(pairs(effective,tier)))throw Error('Changed upper tier');
+        if(JSON.stringify(pairs(source.concat(promoted),tier))!==JSON.stringify(pairs(effective,tier)))throw Error('Changed upper tier');
       }
       const xAnswers=[...new Set(clueIndex.kids.X.filter(r=>r[1]).map(r=>r[0]))].sort();
       for(const letter of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'){
@@ -58,7 +65,7 @@ const server=http.createServer((req,res)=>{
       return {counts:[1,2,3].map(t=>pairs(effective,t).length), originals:originals.size,
         replacements:replacements.size, renamed:kidsEasyEdits.filter(r=>r[0]!==r[2]).length,xAnswers};
     });
-    assert.deepEqual(result,{counts:[1137,1137,737],originals:121,replacements:121,renamed:37,
+    assert.deepEqual(result,{counts:[1137,1163,737],originals:461,replacements:461,renamed:63,
       xAnswers:['X','XL','XMAS','XOXO','XRAY','XYLOPHONE']});
     const newClues=new Map(await page.evaluate(()=>kidsEasyEdits.map(([,,answer,question])=>[question,answer])));
     await page.getByRole('button',{name:'New challenge'}).click();
@@ -81,7 +88,7 @@ const server=http.createServer((req,res)=>{
     assert.ok(solved,'Generate should serve an edited Easy clue from the full Kids pool');
     await context.setOffline(true);
     await page.reload();
-    assert.equal(await page.evaluate(()=>kidsEasyEdits.length),121);
+    assert.equal(await page.evaluate(()=>kidsEasyEdits.length),461);
     await page.locator('#resumeGame').click();
     const saved=page.locator('#play .clue').nth(solved.i);
     assert.equal((await saved.locator('input').inputValue()).toUpperCase(),solved.answer);
@@ -98,7 +105,7 @@ const server=http.createServer((req,res)=>{
       await fallback.close();
     }
     assert.deepEqual(errors,[]);
-    console.log('Passed: exact effective Easy overlay, unchanged upper tiers, puzzle generation and two swaps across A–Z, mobile UI, new clue accepted, offline saved-game resume, missing-overlay fallback.');
+    console.log('Passed: exact effective Easy overlay, 26 Medium promotions and unchanged Hard, puzzle generation and two swaps across A–Z, mobile UI, new clue accepted, offline saved-game resume, missing-overlay fallback.');
   }finally{
     await browser?.close();
     await new Promise(resolve=>server.close(resolve));
