@@ -1540,6 +1540,131 @@
       "ZOOMLENS",
       2,
       "What kind of camera lens can change how close or far away a subject looks without the camera moving?"
+    ],
+    [
+      "HUGGED",
+      0,
+      "What H word fits “I wrapped my arms around Dad and ___ him”?"
+    ],
+    [
+      "HOPPED",
+      0,
+      "What H word fits “The bunny ___ over a puddle”?"
+    ],
+    [
+      "INCHES",
+      0,
+      "What are the small numbered units on a twelve-inch ruler called?"
+    ],
+    [
+      "JUMPED",
+      0,
+      "What J word fits “I bent my knees and ___ over the crack”?"
+    ],
+    [
+      "JELLYBEANS",
+      0,
+      "What J candies are shaped like little beans and come in many colors?"
+    ],
+    [
+      "KIDDO",
+      0,
+      "What K nickname sounds like “kid” with an “oh” sound added?"
+    ],
+    [
+      "KNOCKED",
+      0,
+      "What K word fits “I raised my hand to the door and ___ twice”?"
+    ],
+    [
+      "LIPBALM",
+      0,
+      "What L stick can you rub on dry lips?"
+    ],
+    [
+      "LAPPED",
+      0,
+      "What L word fits “The kitten ___ up water with its tongue”?"
+    ],
+    [
+      "MOPPED",
+      0,
+      "What M word fits “We ___ the muddy floor until it was clean”?"
+    ],
+    [
+      "MIXINGBOWL",
+      0,
+      "In what M dish do you stir flour and eggs to make batter?"
+    ],
+    [
+      "HANDPUPPET",
+      1,
+      "What kind of puppet fits over one hand and moves when your fingers move?"
+    ],
+    [
+      "ICECHEST",
+      1,
+      "What I container with a lid and thick walls keeps picnic food cold?"
+    ],
+    [
+      "JIGSAWPIECES",
+      1,
+      "What J objects with tabs and notches fit together to make one puzzle picture?"
+    ],
+    [
+      "LAMINATE",
+      1,
+      "What L verb means to seal a paper sign between clear layers of plastic?"
+    ],
+    [
+      "MASKINGTAPE",
+      1,
+      "What M paper tape peels off after you paint a straight edge?"
+    ],
+    [
+      "OPERATINGROOM",
+      1,
+      "What O room is specially equipped for a doctor to perform surgery?"
+    ],
+    [
+      "PAPERPUNCH",
+      1,
+      "What P desk tool cuts round holes so paper will fit in a ring binder?"
+    ],
+    [
+      "RUBBERBAND",
+      1,
+      "What stretchy R loop can hold rolled papers together?"
+    ],
+    [
+      "HYPHENATION",
+      2,
+      "What H word means deciding where to use a hyphen in a written word?"
+    ],
+    [
+      "INCLINEDPLANE",
+      2,
+      "What simple machine is a sloping surface that helps move a load to a different height?"
+    ],
+    [
+      "KNEEJOINT",
+      2,
+      "What joint connects the thighbone and shinbone and lets the leg bend?"
+    ],
+    [
+      "LINESEGMENT",
+      2,
+      "What part of a straight line has two endpoints?"
+    ],
+    [
+      "NOUNPHRASE",
+      2,
+      "What two-word grammar term describes a group like “those three tall trees”?"
+    ],
+    [
+      "OPENINTERVAL",
+      2,
+      "What kind of interval contains the numbers between its endpoints but excludes both endpoints?"
     ]
   ]
 }
