@@ -130,6 +130,171 @@
       "ZONEDEFENSE",
       2,
       "What Z sports strategy assigns each defender an area rather than a specific opposing player?"
+    ],
+    [
+      "BELOW",
+      0,
+      "What B word means under, like the drawer ___ the desk?"
+    ],
+    [
+      "BOTTLETOP",
+      0,
+      "What two-word B part do you twist off to open your water bottle?"
+    ],
+    [
+      "BUILDER",
+      0,
+      "What B worker is paid to put up buildings like houses?"
+    ],
+    [
+      "CHEESESLICE",
+      0,
+      "What C piece made from milk can you lay flat inside a sandwich?"
+    ],
+    [
+      "COOKIEJAR",
+      0,
+      "What C container with a lid might hold the chocolate-chip treats you baked?"
+    ],
+    [
+      "COZY",
+      0,
+      "What C word describes feeling warm and comfortable under a blanket?"
+    ],
+    [
+      "CROSSING",
+      0,
+      "What C word fits “We are ___ the road at the white lines”?"
+    ],
+    [
+      "DAYTIME",
+      0,
+      "What D part of a day comes when the sky is usually light?"
+    ],
+    [
+      "EARFLAP",
+      0,
+      "What E piece hanging from a winter hat covers one ear?"
+    ],
+    [
+      "ELBOWS",
+      0,
+      "What E parts bend in the middle of your arms?"
+    ],
+    [
+      "FALLCOLORS",
+      0,
+      "What F phrase means the reds and golds that leaves show before they drop?"
+    ],
+    [
+      "FOOTSTEP",
+      0,
+      "What F sound might you hear when someone takes one step upstairs?"
+    ],
+    [
+      "FRONTPAGE",
+      0,
+      "What F page is the first one you see on a newspaper?"
+    ],
+    [
+      "GAIT",
+      2,
+      "What G word means a person’s manner or pattern of walking?"
+    ],
+    [
+      "GALVANIZEDSTEEL",
+      2,
+      "What G metal is steel protected from rust by a coating of zinc?"
+    ],
+    [
+      "GENERALIZATION",
+      2,
+      "What G kind of statement extends a pattern or conclusion beyond the specific examples you saw?"
+    ],
+    [
+      "GEOMETRICSEQUENCE",
+      2,
+      "What G sequence gets each new term by multiplying the preceding one by a fixed number?"
+    ],
+    [
+      "GRIDREFERENCE",
+      2,
+      "What G letters or numbers point to one specific square or place on a map?"
+    ],
+    [
+      "GUITARTAB",
+      2,
+      "What G music notation places fret numbers on lines representing a guitar’s strings?"
+    ],
+    [
+      "ABACUSBEAD",
+      1,
+      "What A sliding piece helps you count on a frame with rows of rods?"
+    ],
+    [
+      "ACTIVITYSHEET",
+      1,
+      "What A classroom page gives you puzzles or exercises to complete?"
+    ],
+    [
+      "ADDITIONFACT",
+      1,
+      "What A simple number sentence shows the sum of two numbers, like one plus two equals three?"
+    ],
+    [
+      "AFTERSCHOOLCLUB",
+      1,
+      "What A group meets for activities once a school day’s lessons are done?"
+    ],
+    [
+      "AIRFILTER",
+      1,
+      "What A part can trap dust as air passes into a fan or machine?"
+    ],
+    [
+      "AISLESEAT",
+      1,
+      "What A spot on a plane lets you stand up directly into the walkway?"
+    ],
+    [
+      "ALARMCLOCK",
+      1,
+      "What A timekeeper can make a sound at a set hour to wake you up?"
+    ],
+    [
+      "ALBUMCOVER",
+      1,
+      "What A art or photograph appears on the outside of a music recording’s packaging?"
+    ],
+    [
+      "ALPHABETICALORDER",
+      1,
+      "What A way of sorting words starts with A and goes through Z?"
+    ],
+    [
+      "ANSWERKEY",
+      1,
+      "What A page lists the correct answers to a quiz so you can check your work?"
+    ],
+    [
+      "ANIMALTRACKS",
+      1,
+      "What A marks in mud can tell you which creatures walked by?"
+    ],
+    [
+      "APARTMENTBUILDING",
+      1,
+      "What A building contains several separate homes people can rent?"
+    ],
+    [
+      "ARTSUPPLIES",
+      1,
+      "What A collection could include the paint, pencils, and paper you need to make a picture?"
+    ],
+    [
+      "AUTOFOCUS",
+      1,
+      "What A camera setting sharpens the image without you turning a focus ring by hand?"
     ]
   ]
 }
