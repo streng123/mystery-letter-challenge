@@ -2585,6 +2585,506 @@
       "FURROW",
       2,
       "What F narrow trench can be made in a field to plant seeds?"
+    ],
+    [
+      "JAMMED",
+      0,
+      "What J word fits “The drawer ___ and would not open”?"
+    ],
+    [
+      "JELLYDONUT",
+      0,
+      "What J round pastry has sweet fruit filling inside?"
+    ],
+    [
+      "JUMPY",
+      0,
+      "What J word means you jump at a little sound because you feel nervous?"
+    ],
+    [
+      "DAISYPETALS",
+      0,
+      "What D white parts spread out from the yellow middle of a common lawn flower?"
+    ],
+    [
+      "DARKBLUE",
+      0,
+      "What D two-word color is a deep blue like the sky just before night?"
+    ],
+    [
+      "DEEPEND",
+      0,
+      "What D part of a swimming pool has the most water below you?"
+    ],
+    [
+      "DIAPERBAG",
+      0,
+      "What D bag holds supplies for changing a baby away from home?"
+    ],
+    [
+      "DIAPERS",
+      0,
+      "What D soft underclothes do babies wear before using the toilet?"
+    ],
+    [
+      "DINNERROLL",
+      0,
+      "What D little loaf of bread can you eat with your evening meal?"
+    ],
+    [
+      "DISHSOAP",
+      0,
+      "What D liquid makes bubbles when you wash plates by hand?"
+    ],
+    [
+      "DOGCOLLAR",
+      0,
+      "What D band can go around the neck of a pet that barks?"
+    ],
+    [
+      "DOGTAG",
+      0,
+      "What D piece of metal may hang at a dog’s neck with its name?"
+    ],
+    [
+      "DOUBLED",
+      0,
+      "What D word means you made something twice as much as it was before?"
+    ],
+    [
+      "DREW",
+      0,
+      "What D word fits “I ___ a cat with a marker”?"
+    ],
+    [
+      "DRINKINGSTRAW",
+      0,
+      "What D tube can you sip lemonade through?"
+    ],
+    [
+      "DRUMBEAT",
+      0,
+      "What D sound from a drum can help dancers keep a steady pace?"
+    ],
+    [
+      "DUGOUT",
+      0,
+      "What D place do baseball players sit while they wait to take a turn?"
+    ],
+    [
+      "EARBUDS",
+      0,
+      "What E tiny speakers can you put in your ears to hear music?"
+    ],
+    [
+      "EGGCUP",
+      0,
+      "What E tiny stand stops a boiled egg from rolling while you eat it?"
+    ],
+    [
+      "EGGYOLK",
+      0,
+      "What E bright yellow part of an egg can be in the center?"
+    ],
+    [
+      "EYEGLASSES",
+      0,
+      "What E thing can you wear on your nose to see things more clearly?"
+    ],
+    [
+      "EYEPATCH",
+      0,
+      "What E cover might a pretend pirate wear over just one eye?"
+    ],
+    [
+      "PACKAGING",
+      1,
+      "What P material wraps or contains an item to protect it during shipping?"
+    ],
+    [
+      "PADDEDENVELOPE",
+      1,
+      "What P paper cover has soft lining to protect things you send through the mail?"
+    ],
+    [
+      "PAGENUMBER",
+      1,
+      "What P mark tells you which numbered sheet of a book you are reading?"
+    ],
+    [
+      "PANFLUTE",
+      1,
+      "What P musical instrument is a row of tubes of different lengths that you blow across?"
+    ],
+    [
+      "PAPERLANTERN",
+      1,
+      "What P light cover is made from thin paper stretched over a frame?"
+    ],
+    [
+      "PARADEFLOAT",
+      1,
+      "What P decorated platform can roll down the street carrying riders or displays?"
+    ],
+    [
+      "PARALLELLINES",
+      1,
+      "What P lines point in the same direction and stay the same distance apart?"
+    ],
+    [
+      "PARENTHESES",
+      1,
+      "What P pair of curved marks can go around extra words in a sentence?"
+    ],
+    [
+      "PARKINGSPACE",
+      1,
+      "What P marked area gives one driver a place to leave a car?"
+    ],
+    [
+      "PARTICIPANT",
+      1,
+      "What P word names someone who takes part in a game, class, or event?"
+    ],
+    [
+      "PATHLIGHT",
+      1,
+      "What P low light beside a sidewalk helps you see where to walk after dark?"
+    ],
+    [
+      "PENCILLEAD",
+      1,
+      "What P material in the center of many pencils is actually made partly of graphite?"
+    ],
+    [
+      "PHOTOALBUM",
+      1,
+      "What P book keeps many pictures together to look at later?"
+    ],
+    [
+      "PIANOPEDAL",
+      1,
+      "What P foot control below the keyboard can change how long notes ring?"
+    ],
+    [
+      "PICTUREFRAME",
+      1,
+      "What P border holds a picture and gives it an edge for hanging on a wall?"
+    ],
+    [
+      "PIECHART",
+      1,
+      "What P circle graph divides a whole into slices to compare different parts?"
+    ],
+    [
+      "PIGPEN",
+      1,
+      "What P fenced space can hold a farm animal that says oink?"
+    ],
+    [
+      "PITCHERMOUND",
+      1,
+      "What P raised spot in baseball is where the player stands to throw the ball toward the batter?"
+    ],
+    [
+      "PLANETARIUM",
+      1,
+      "What P domed theater can project pictures of the night sky overhead?"
+    ],
+    [
+      "PLANTPOT",
+      1,
+      "What P container holds soil and provides space for a plant’s roots?"
+    ],
+    [
+      "PLASTICBOTTLE",
+      1,
+      "What P kind of drink bottle is light and can often bend when squeezed?"
+    ],
+    [
+      "PLAYGROUNDSLIDE",
+      1,
+      "What P piece of park equipment lets you sit at the top and glide down?"
+    ],
+    [
+      "PLEATEDSKIRT",
+      1,
+      "What P clothing has neat folds pressed into it from the waist downward?"
+    ],
+    [
+      "PLUSSIGN",
+      1,
+      "What P math symbol tells you to add two numbers together?"
+    ],
+    [
+      "POINTOFVIEW",
+      1,
+      "What P story term tells whose eyes and thoughts guide what the reader learns?"
+    ],
+    [
+      "PONDWEED",
+      1,
+      "What P common name for some water plants tells where you might see them growing?"
+    ],
+    [
+      "POPQUIZ",
+      1,
+      "What P short test is given without warning?"
+    ],
+    [
+      "PORTABLESPEAKER",
+      1,
+      "What P device plays sounds out loud and can be carried easily from place to place?"
+    ],
+    [
+      "POTHOLDER",
+      1,
+      "What P thick pad protects your hand when you grip something hot from the oven?"
+    ],
+    [
+      "POUNDCAKE",
+      1,
+      "What P dense cake is traditionally named for using a pound of each main ingredient?"
+    ],
+    [
+      "PRACTICETEST",
+      1,
+      "What P set of trial questions lets you see how ready you are for a real exam?"
+    ],
+    [
+      "PRESSBOX",
+      1,
+      "What P area in a sports stadium is set aside for people reporting the game?"
+    ],
+    [
+      "PRIZERIBBON",
+      1,
+      "What P colored strip of fabric might be given to a contest winner to wear?"
+    ],
+    [
+      "PROJECTORSCREEN",
+      1,
+      "What P flat white surface can display pictures cast from across a room?"
+    ],
+    [
+      "PROPELLER",
+      1,
+      "What P spinning blades can push a boat through water or pull a plane through air?"
+    ],
+    [
+      "PUPPETSHOW",
+      1,
+      "What P performance tells a story by moving pretend people or animals?"
+    ],
+    [
+      "PUSHPIN",
+      1,
+      "What P small tack with a wide colored head can hold a note on a board?"
+    ],
+    [
+      "PUZZLEBOX",
+      1,
+      "What P container has a trick or pattern you must figure out before it opens?"
+    ],
+    [
+      "WALKINGSTICK",
+      1,
+      "What W stick can help someone keep their balance while hiking?"
+    ],
+    [
+      "WALKWAY",
+      1,
+      "What W path is built mainly for people on foot?"
+    ],
+    [
+      "WALLPAPER",
+      1,
+      "What W material can cover a wall with a design printed on sheets?"
+    ],
+    [
+      "WALLSHELF",
+      1,
+      "What W flat ledge sticks out from a wall to hold things off the ground?"
+    ],
+    [
+      "WARMUP",
+      1,
+      "What W set of easy movements helps get the body ready for harder exercise?"
+    ],
+    [
+      "WASHINGMACHINE",
+      1,
+      "What W appliance uses water and a turning drum to clean clothes?"
+    ],
+    [
+      "WATERTOWER",
+      1,
+      "What W tall structure holds a tank supplying water to buildings below?"
+    ],
+    [
+      "WATERWHEEL",
+      1,
+      "What W spinning device is turned by water flowing over its blades?"
+    ],
+    [
+      "WEATHERMAP",
+      1,
+      "What W kind of map can use pictures of clouds and sunshine to show conditions across a region?"
+    ],
+    [
+      "WEATHERSTATION",
+      1,
+      "What W place with instruments measures outdoor conditions such as rain and wind?"
+    ],
+    [
+      "WEBPAGE",
+      1,
+      "What W single page can you open at an address on the internet?"
+    ],
+    [
+      "WETLANDS",
+      1,
+      "What W areas of land are often covered by shallow water or soaked for part of the year?"
+    ],
+    [
+      "WIDTH",
+      1,
+      "What W measurement tells how far across an object is from side to side?"
+    ],
+    [
+      "WINDOWFRAME",
+      1,
+      "What W border holds a window’s glass and moving parts in place?"
+    ],
+    [
+      "WINDOWSHADE",
+      1,
+      "What W hanging cover can be rolled down to block light coming through a window?"
+    ],
+    [
+      "WINDSHIELD",
+      1,
+      "What W front sheet of glass protects people inside a moving car?"
+    ],
+    [
+      "WOODCHIPS",
+      1,
+      "What W small pieces from cut or chipped trees can cover the soil around plants?"
+    ],
+    [
+      "WORDSEARCH",
+      1,
+      "What W puzzle hides words inside rows and columns of letters?"
+    ],
+    [
+      "WORKSHEET",
+      1,
+      "What W sheet has questions or problems for you to work through on paper?"
+    ],
+    [
+      "WORLDMAP",
+      1,
+      "What W drawing shows where all continents and oceans are in relation to each other?"
+    ],
+    [
+      "WRAPPINGPAPER",
+      1,
+      "What W patterned sheet can be folded around a present to hide what is inside?"
+    ],
+    [
+      "HALFTONE",
+      2,
+      "What H printing effect uses tiny dots of varying size or spacing to create lighter and darker patches?"
+    ],
+    [
+      "HEADERROW",
+      2,
+      "What H row at the top of a data table names what each column contains?"
+    ],
+    [
+      "HEATCAPACITY",
+      2,
+      "What H property measures how much thermal energy is needed to raise an entire object’s temperature by one degree?"
+    ],
+    [
+      "HELICAL",
+      2,
+      "What H adjective describes a curve that coils around an axis like the wire in a spring?"
+    ],
+    [
+      "HEXAGONALPRISM",
+      2,
+      "What H solid has two matching six-sided bases connected by six lateral faces?"
+    ],
+    [
+      "HOMOGENEOUSMIXTURE",
+      2,
+      "What H type of mixture has a uniform composition throughout, like completely dissolved salt in water?"
+    ],
+    [
+      "HORIZONLINE",
+      2,
+      "What H line in a perspective drawing marks the eye level, where distant level ground appears to meet the sky?"
+    ],
+    [
+      "HORTICULTURE",
+      2,
+      "What H field deals with growing and caring for crops such as fruits, vegetables, and ornamental plants?"
+    ],
+    [
+      "IMPROVISATION",
+      2,
+      "What I performance skill means creating music or dialogue as you go instead of following a prepared script?"
+    ],
+    [
+      "INFLECTION",
+      2,
+      "What I change to a word can show grammar, such as adding an ending to show past tense?"
+    ],
+    [
+      "INTERDEPENDENCE",
+      2,
+      "What I term describes two groups needing help from each other rather than just one relying on the other?"
+    ],
+    [
+      "INTERDISCIPLINARY",
+      2,
+      "What I adjective describes work that combines ideas or methods from multiple school subjects?"
+    ],
+    [
+      "INTERPOLATE",
+      2,
+      "What I math verb means estimating an unknown number that lies between known data points?"
+    ],
+    [
+      "INTERROGATIVE",
+      2,
+      "What I type of sentence asks a question instead of making a statement?"
+    ],
+    [
+      "INVERSEPROPORTION",
+      2,
+      "What I relationship keeps a product constant, so doubling one amount halves the other?"
+    ],
+    [
+      "INVERTEDIMAGE",
+      2,
+      "What I image appears upside down compared with the object that makes it?"
+    ],
+    [
+      "IONICBOND",
+      2,
+      "What I chemical bond comes from attraction between oppositely charged ions?"
+    ],
+    [
+      "IRREGULARVERB",
+      2,
+      "What I verb does not form its past tense by adding the usual ending, as in “go” and “went”?"
+    ],
+    [
+      "ITERATION",
+      2,
+      "What I word means one repetition of the same steps in a process?"
     ]
   ]
 }

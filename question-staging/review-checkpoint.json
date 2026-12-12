@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 1787,
-    "medium": 1838,
-    "hard": 891
+    "easy": 1809,
+    "medium": 1897,
+    "hard": 910
   },
   "reviewed": {
-    "easy": 1787,
-    "medium": 1838,
-    "hard": 891
+    "easy": 1809,
+    "medium": 1897,
+    "hard": 910
   },
-  "totalReviewed": 4516,
+  "totalReviewed": 4616,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -136,14 +136,14 @@
     "currentBatch": 5,
     "baseCommit": "d5b08283042dd6ab699c596e256e25f668604263",
     "validationCommand": "node scripts/validate-staging.cjs",
-    "reviewedInBatch005": 516,
+    "reviewedInBatch005": 616,
     "batch005Counts": [
-      187,
-      238,
-      91
+      209,
+      297,
+      110
     ],
-    "mostRecentIncrement": 112,
-    "mostRecentBaseline": "ec1c262ea8baec16b91198140eb319947d71bf9f",
+    "mostRecentIncrement": 100,
+    "mostRecentBaseline": "d40b8a125de45e08bc1abc6aff3683e3fa94e9d3",
     "complete": false,
     "sourceNotes": {
       "XERIC": "https://water.usgs.gov/fisp/docs/OFR20081217.pdf#page=53",
