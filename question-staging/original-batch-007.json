@@ -1175,6 +1175,191 @@
       "LONGDIVISION",
       1,
       "What L written method divides bigger numbers one place at a time?"
+    ],
+    [
+      "APPLESLICE",
+      0,
+      "What A thin piece of fruit do you get when you cut up an apple?"
+    ],
+    [
+      "ARMHOLE",
+      0,
+      "What A opening lets your arm through a top with no sleeves?"
+    ],
+    [
+      "ARTLESSON",
+      1,
+      "What A class might teach you how to mix paint or draw from life?"
+    ],
+    [
+      "AERIALPHOTO",
+      1,
+      "What A picture shows a place as seen from a plane above it?"
+    ],
+    [
+      "CARPETTILE",
+      1,
+      "What C square of fabric flooring can be lifted and replaced on its own?"
+    ],
+    [
+      "CENTIMETER",
+      1,
+      "What C unit of length is one hundredth of a meter?"
+    ],
+    [
+      "DOORCHAIN",
+      1,
+      "What D small chain keeps a door from opening more than a crack?"
+    ],
+    [
+      "KITEHANDLE",
+      0,
+      "What K handle holds the line for your flying toy?"
+    ],
+    [
+      "KICKTURN",
+      2,
+      "What K skateboard move changes direction by lifting the front wheels and pivoting on the back wheels?"
+    ],
+    [
+      "JOULEHEATING",
+      2,
+      "What J process turns electrical energy into heat when current flows through a resistor?"
+    ],
+    [
+      "JUSTINTONATION",
+      2,
+      "What J tuning system uses simple whole-number ratios between the frequencies of notes?"
+    ],
+    [
+      "JELLYSANDWICH",
+      0,
+      "What J snack has sweet fruit spread between two pieces of bread?"
+    ],
+    [
+      "JUMPCUT",
+      2,
+      "What J film edit skips ahead within a shot, so the subject seems to shift suddenly?"
+    ],
+    [
+      "LOWERCASE",
+      1,
+      "What L describes the small letter a as opposed to capital A?"
+    ],
+    [
+      "LUNCHROOM",
+      0,
+      "What L room at school do you go to when it is time to eat?"
+    ],
+    [
+      "LOCKSMITH",
+      1,
+      "What L worker can repair a broken lock or make a new key?"
+    ],
+    [
+      "LAMPHOLDER",
+      1,
+      "What L fitting in a lamp holds the lightbulb and connects it to power?"
+    ],
+    [
+      "LITHOGRAPHY",
+      2,
+      "What L printing technique relies on oil-based ink and water not mixing on a flat surface?"
+    ],
+    [
+      "LEASHCLIP",
+      0,
+      "What L little clasp hooks the end of a leash onto a dog's collar?"
+    ],
+    [
+      "LETTERBOX",
+      0,
+      "What L box can the mail carrier put envelopes in?"
+    ],
+    [
+      "LAMPBASE",
+      0,
+      "What L part holds a lamp steady so it won't tip over?"
+    ],
+    [
+      "MOPBUCKET",
+      0,
+      "What M pail holds water when you wash a dirty floor?"
+    ],
+    [
+      "MULTIPACK",
+      1,
+      "What M package groups several of the same product, like bottles of water, together for sale?"
+    ],
+    [
+      "NECKPILLOW",
+      0,
+      "What N U-shaped pillow can support your head when you nap in a seat?"
+    ],
+    [
+      "NARROWS",
+      1,
+      "What N part of a river is squeezed between banks that come close together?"
+    ],
+    [
+      "NOTEWORTHY",
+      1,
+      "What N adjective describes an event that's important enough to draw attention?"
+    ],
+    [
+      "OUTBOX",
+      1,
+      "What O tray holds finished letters waiting to be sent from an office?"
+    ],
+    [
+      "OVERTAKE",
+      1,
+      "What O verb means to catch up with something ahead of you and pass it?"
+    ],
+    [
+      "QUEENBED",
+      1,
+      "What Q bed size is wider than a full bed but narrower than a king?"
+    ],
+    [
+      "SECONDHELPING",
+      0,
+      "What S can you ask for after you eat everything on your dinner plate?"
+    ],
+    [
+      "SWEATBAND",
+      1,
+      "What S fabric band on an athlete's head stops drops from getting in their eyes?"
+    ],
+    [
+      "SLEEVEHEM",
+      1,
+      "What S finished edge stops the bottom of a sleeve from unraveling?"
+    ],
+    [
+      "STEAMIRON",
+      1,
+      "What S hot tool smooths wrinkles from clothes with help from heated water vapor?"
+    ],
+    [
+      "SILLPLATE",
+      2,
+      "What S horizontal timber is fastened directly on top of a foundation wall under the floor framing?"
+    ],
+    [
+      "TOASTERLEVER",
+      0,
+      "What T handle do you press down to start browning your bread?"
+    ],
+    [
+      "TRIPLEJUMP",
+      1,
+      "What T field event uses a hop, then a step, then a jump into sand?"
+    ],
+    [
+      "TWINBED",
+      1,
+      "What T bed size is narrower than a full and usually sleeps just one person?"
     ]
   ]
 }
