@@ -191,6 +191,146 @@
       "DUTCHOVEN",
       1,
       "What D heavy pot with a snug lid can cook a stew slowly in an oven?"
+    ],
+    [
+      "DINNERPLATE",
+      0,
+      "What D round dish can hold the food in your main meal?"
+    ],
+    [
+      "DOUGHNUTHOLE",
+      0,
+      "What D little round treat can be cut from the center of a doughnut??"
+    ],
+    [
+      "EGGSLICER",
+      1,
+      "What E hinged kitchen tool uses parallel wires to cut a boiled egg into even slices?"
+    ],
+    [
+      "FISHCAKE",
+      1,
+      "What F small patty can be made from cooked fish mixed with potatoes and then fried?"
+    ],
+    [
+      "FOODCOLORING",
+      0,
+      "What F drops can you mix into white icing to turn it blue?"
+    ],
+    [
+      "FOODMILL",
+      2,
+      "What F hand-cranked tool pushes cooked food through a perforated disk to make a smooth mash?"
+    ],
+    [
+      "FRUITLEATHER",
+      1,
+      "What F chewy snack is made by spreading fruit purée thin and drying it?"
+    ],
+    [
+      "FRUITSTAND",
+      0,
+      "What F small stall might sell freshly picked apples by the side of the road?"
+    ],
+    [
+      "FUDGE",
+      0,
+      "What F soft chewy candy often comes in little chocolate squares?"
+    ],
+    [
+      "GARLICCLOVE",
+      1,
+      "What G is one of the pieces you can pull apart from a whole bulb in the kitchen?"
+    ],
+    [
+      "GARLICPRESS",
+      1,
+      "What G hinged tool squeezes a garlic clove through small holes to crush it?"
+    ],
+    [
+      "GELATIN",
+      2,
+      "What G protein made from collagen can set a liquid dessert into a wobbly gel?"
+    ],
+    [
+      "GLASSBOTTLE",
+      0,
+      "What G see-through container with a small neck can break if you drop it?"
+    ],
+    [
+      "GRAPEVINE",
+      1,
+      "What G climbing plant grows bunches of round fruit used to make raisins?"
+    ],
+    [
+      "GREENBEAN",
+      0,
+      "What G long green vegetable has small seeds in a pod you can eat?"
+    ],
+    [
+      "GROCERYLIST",
+      0,
+      "What G list helps you remember which foods to buy at the store?"
+    ],
+    [
+      "HAZELNUT",
+      1,
+      "What H round nut grows on a hazel shrub and appears in some chocolate spreads?"
+    ],
+    [
+      "HERBGARDEN",
+      0,
+      "What H patch outside might grow mint, basil, and other leaves used in cooking?"
+    ],
+    [
+      "ICINGBAG",
+      1,
+      "What I soft cone lets you squeeze a narrow line of frosting onto a cake?"
+    ],
+    [
+      "IRONSKILLET",
+      1,
+      "What I heavy pan is made of a metal that holds heat well when cooking?"
+    ],
+    [
+      "LEAFLETTUCE",
+      1,
+      "What L type of lettuce grows loose leaves instead of forming a tightly packed ball?"
+    ],
+    [
+      "LEMONWEDGE",
+      0,
+      "What L slice shaped like a triangle can you squeeze over a plate of fish?"
+    ],
+    [
+      "MARINADE",
+      2,
+      "What M seasoned liquid is used to soak food before cooking it to add flavor?"
+    ],
+    [
+      "MEATLOAF",
+      0,
+      "What M dinner is sliced from a thick baked shape made with ground meat?"
+    ],
+    [
+      "MELONBALLER",
+      1,
+      "What M small round scoop turns soft melon flesh into little balls?"
+    ],
+    [
+      "MINTLEAF",
+      0,
+      "What M green leaf can smell like cool toothpaste when you rub it?"
+    ],
+    [
+      "MUFFINTIN",
+      0,
+      "What M baking pan holds several small breakfast cakes in separate cups?"
+    ],
+    [
+      "MUSHROOMCAP",
+      1,
+      "What M part of a mushroom spreads out above the stem like an umbrella?"
     ]
   ]
 }
