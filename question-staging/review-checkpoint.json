@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 1867,
-    "medium": 1966,
-    "hard": 981
+    "easy": 2000,
+    "medium": 2000,
+    "hard": 1000
   },
   "reviewed": {
-    "easy": 1867,
-    "medium": 1966,
-    "hard": 981
+    "easy": 2000,
+    "medium": 2000,
+    "hard": 1000
   },
-  "totalReviewed": 4814,
+  "totalReviewed": 5000,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -136,15 +136,15 @@
     "currentBatch": 5,
     "baseCommit": "d5b08283042dd6ab699c596e256e25f668604263",
     "validationCommand": "node scripts/validate-staging.cjs",
-    "reviewedInBatch005": 814,
+    "reviewedInBatch005": 1000,
     "batch005Counts": [
-      267,
-      366,
-      181
+      400,
+      400,
+      200
     ],
-    "mostRecentIncrement": 21,
-    "mostRecentBaseline": "20e3154d3eef92ebdeaa72cda645022076d649e1",
-    "complete": false,
+    "mostRecentIncrement": 186,
+    "mostRecentBaseline": "27589c13a0b7d3f5705e00d6d1a2ba04104859c6",
+    "complete": true,
     "sourceNotes": {
       "XERIC": "https://water.usgs.gov/fisp/docs/OFR20081217.pdf#page=53",
       "XBAND": "https://oig.nasa.gov/wp-content/uploads/2024/02/ig-17-012.pdf#page=15",
@@ -154,6 +154,11 @@
       "YARNWEIGHT": "https://craftyarncouncil.com/standards/yarn-weight-system",
       "XBRACE": "https://www.engr.psu.edu/AE/THESIS/portfolios/2010/jrt5027/Struc_Depth_Study.pdf#page=19"
     },
-    "editorialNote": "Rare-initial review: compared older X, XRAY, and XAXIS clues; the new tasks test alphabet sequence, a vet image of a swallowed object rather than bones, and plotting a point with y = 0 rather than naming the horizontal line from its appearance. No duplicate answers within batch 005."
+    "editorialNote": "Rare-initial review: compared older X, XRAY, and XAXIS clues; the new tasks test alphabet sequence, a vet image of a swallowed object rather than bones, and plotting a point with y = 0 rather than naming the horizontal line from its appearance. No duplicate answers within batch 005.",
+    "minimumDistinctAnswersPerInitial": [
+      3,
+      3,
+      3
+    ]
   }
 }

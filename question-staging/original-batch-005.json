@@ -4,7 +4,7 @@
     400,
     200
   ],
-  "status": "partial_reviewed",
+  "status": "editorial_reviewed",
   "rows": [
     [
       "AIRPLANEWING",
@@ -4075,6 +4075,936 @@
       "LOVELY",
       0,
       "What L word means very nice or beautiful?"
+    ],
+    [
+      "ADDS",
+      0,
+      "Which four-letter A word finishes “She ___ one more block to the tower”?"
+    ],
+    [
+      "BANDS",
+      0,
+      "What five-letter B word means groups of people who play music together?"
+    ],
+    [
+      "BLEACHERS",
+      0,
+      "What B rows of benches do fans sit on to watch a game at school?"
+    ],
+    [
+      "BOWTIES",
+      0,
+      "What B ties have two loops and are worn at the neck with a suit?"
+    ],
+    [
+      "CLANK",
+      0,
+      "What five-letter C sound has an A in the middle, like two metal pots banging?"
+    ],
+    [
+      "CLOTHES",
+      0,
+      "What C word means all the things you wear, such as shirts and socks?"
+    ],
+    [
+      "COLDS",
+      0,
+      "What C illnesses often cause sneezes and stuffy noses?"
+    ],
+    [
+      "COST",
+      0,
+      "Which C word finishes “How much does this apple ___?”"
+    ],
+    [
+      "COZIER",
+      0,
+      "What C word means more snug and warm, like a bed with an extra blanket?"
+    ],
+    [
+      "DABS",
+      0,
+      "What four-letter D word means tiny spots of paint you put on with a brush?"
+    ],
+    [
+      "FASTER",
+      0,
+      "What F word tells how a runner moves when she picks up speed?"
+    ],
+    [
+      "FEWEST",
+      0,
+      "What F word means the smallest number, as in “Who has the ___ marbles”?"
+    ],
+    [
+      "GRINS",
+      0,
+      "What five-letter G word means big smiles that sometimes show teeth?"
+    ],
+    [
+      "HIGHEST",
+      0,
+      "What H word describes the shelf that's above all the rest?"
+    ],
+    [
+      "HOLDS",
+      0,
+      "What five-letter H word finishes “This glass ___ more water than that one”?"
+    ],
+    [
+      "KINDEST",
+      0,
+      "What K word describes the most caring and helpful person in a group?"
+    ],
+    [
+      "LASTS",
+      0,
+      "Which L word finishes “The show ___ an hour from start to finish”?"
+    ],
+    [
+      "LOUDER",
+      0,
+      "What L word means easier to hear because the sound is stronger?"
+    ],
+    [
+      "LOVES",
+      0,
+      "Which L word finishes “She doesn't just like swimming. She ___ it”?"
+    ],
+    [
+      "LOWEST",
+      0,
+      "What L word describes the branch that's closest to the ground?"
+    ],
+    [
+      "MASHED",
+      0,
+      "What M word describes cooked potatoes after you've pressed them until smooth?"
+    ],
+    [
+      "NEARER",
+      0,
+      "What N word means closer to you, not farther away?"
+    ],
+    [
+      "NODS",
+      0,
+      "Which N word finishes “He ___ his head to show he agrees”?"
+    ],
+    [
+      "ODDSOCK",
+      0,
+      "What O kind of sock has no matching sock to go with it?"
+    ],
+    [
+      "OLDEST",
+      0,
+      "What O word describes the person in your class who was born first?"
+    ],
+    [
+      "PEELS",
+      0,
+      "What P word finishes “She ___ the banana before she eats it”?"
+    ],
+    [
+      "QUICKEST",
+      0,
+      "What Q word means taking the shortest time to do something?"
+    ],
+    [
+      "RAISE",
+      0,
+      "What five-letter R word finishes “Please ___ your hand if you have a question”?"
+    ],
+    [
+      "RANG",
+      0,
+      "Which R word finishes “Yesterday the school bell ___ at noon”?"
+    ],
+    [
+      "ROARED",
+      0,
+      "Which six-letter R word finishes “The lion opened its mouth and ___ loudly”?"
+    ],
+    [
+      "SEEM",
+      0,
+      "Which S word finishes “The clouds ___ close, but they're far away”?"
+    ],
+    [
+      "SORTED",
+      0,
+      "Which S word finishes “We ___ the crayons into groups by color”?"
+    ],
+    [
+      "SUCH",
+      0,
+      "Which S word finishes “It was ___ a hot day that we went swimming”?"
+    ],
+    [
+      "TALLER",
+      0,
+      "What T word means not as short, like a tree next to a bush?"
+    ],
+    [
+      "TASTED",
+      0,
+      "Which T word finishes “I ___ the soup to check whether it needed salt”?"
+    ],
+    [
+      "TORE",
+      0,
+      "Which T word finishes “I pulled hard and ___ the paper in half”?"
+    ],
+    [
+      "WAVED",
+      0,
+      "Which W word finishes “I ___ goodbye and went inside”?"
+    ],
+    [
+      "WEAKER",
+      0,
+      "What W word means less strong than before?"
+    ],
+    [
+      "WIDER",
+      0,
+      "What W word means more space across, like a highway beside a narrow lane?"
+    ],
+    [
+      "WINKED",
+      0,
+      "Which W word finishes “Dad quickly shut one eye and ___ at me”?"
+    ],
+    [
+      "WOKE",
+      0,
+      "Which four-letter W word finishes “Yesterday we ___ up when the alarm went off”?"
+    ],
+    [
+      "PLURALNOUN",
+      2,
+      "What P type of noun is “children,” since it names more than one child?"
+    ],
+    [
+      "BOTTOMLINE",
+      2,
+      "What B phrase means the final result of money earned minus money spent, and also the key point?"
+    ],
+    [
+      "MULTIPLICATIVEIDENTITY",
+      2,
+      "What M math term describes 1 because multiplying a number by it leaves that number unchanged?"
+    ],
+    [
+      "DEPENDENTCLAUSE",
+      2,
+      "What D kind of clause is “because we missed the bus,” which needs a main clause?"
+    ],
+    [
+      "REFLEXIVEPRONOUN",
+      2,
+      "What R kind of pronoun is “herself” in “She made herself a sandwich”?"
+    ],
+    [
+      "PITCHCLASS",
+      2,
+      "What P term groups notes like all the Cs together regardless of which octave they are in?"
+    ],
+    [
+      "POLYRHYTHM",
+      2,
+      "What P term describes two different rhythms, such as three evenly spaced beats against two, played at once?"
+    ],
+    [
+      "PERCUSSIVE",
+      2,
+      "What P adjective describes a sound like a sharp drum tap rather than a held note?"
+    ],
+    [
+      "AFTER",
+      0,
+      "Which A word finishes “First we ate lunch, and ___ that we went outside”?"
+    ],
+    [
+      "APART",
+      0,
+      "What A word means not together, like two chairs on opposite sides of the room?"
+    ],
+    [
+      "BALLOON",
+      0,
+      "What B party decoration gets bigger when you blow air into it?"
+    ],
+    [
+      "BASE",
+      0,
+      "What four-letter B spot do you run to first after hitting a baseball?"
+    ],
+    [
+      "BEND",
+      0,
+      "What four-letter B word means to move your knees so your legs aren't straight?"
+    ],
+    [
+      "BIN",
+      0,
+      "What three-letter B word means a container for things like empty cans to recycle?"
+    ],
+    [
+      "BLEW",
+      0,
+      "Which B word finishes “Yesterday the wind ___ my hat off”?"
+    ],
+    [
+      "BLOCK",
+      0,
+      "What B word means a toy piece you can stack to build a tower?"
+    ],
+    [
+      "BLUSH",
+      0,
+      "Which B word finishes “I felt shy and started to ___, turning pink”?"
+    ],
+    [
+      "BOARD",
+      0,
+      "What B word means a long, flat piece of wood?"
+    ],
+    [
+      "BOIL",
+      0,
+      "What B word means to bubble all over, like water heated in a pot?"
+    ],
+    [
+      "BRAID",
+      0,
+      "What do we call hair made by crossing three bunches over one another?"
+    ],
+    [
+      "BROOMSTICK",
+      0,
+      "What do we call the long handle of a broom?"
+    ],
+    [
+      "BUBBLES",
+      0,
+      "What B shapes float away when you blow through a soapy wand?"
+    ],
+    [
+      "BUN",
+      0,
+      "What three-letter B word means the round bread around a burger?"
+    ],
+    [
+      "BIKELANE",
+      0,
+      "What B lane on a road is marked for people riding bikes?"
+    ],
+    [
+      "BLANKETFORT",
+      0,
+      "What B hideout can you make by stretching blankets over chairs?"
+    ],
+    [
+      "CAKEPAN",
+      0,
+      "What C pan can you pour batter into before baking a birthday cake?"
+    ],
+    [
+      "CAMPCHAIR",
+      0,
+      "What C folding seat might you bring to sit by a campfire?"
+    ],
+    [
+      "COATBUTTON",
+      0,
+      "What C round piece slides through a hole to close your coat?"
+    ],
+    [
+      "COATHANGER",
+      0,
+      "What ten-letter C item with a hook holds a jacket on a closet rod?"
+    ],
+    [
+      "CUPLID",
+      0,
+      "What C cover snaps on top of a cup to help keep drinks from spilling?"
+    ],
+    [
+      "DOGBED",
+      0,
+      "What D spot is made soft for your puppy to sleep on?"
+    ],
+    [
+      "DOGDOOR",
+      0,
+      "What D flap can a puppy go through to get outside by itself?"
+    ],
+    [
+      "DUCKPOND",
+      0,
+      "What D pond is named for the birds that swim there and quack?"
+    ],
+    [
+      "EYEHOLE",
+      0,
+      "What E opening in a mask lets you see out?"
+    ],
+    [
+      "FARMGATE",
+      0,
+      "What F gate can a farmer close to keep cows in a field?"
+    ],
+    [
+      "FINGERPAINT",
+      0,
+      "What F paint can you spread on paper with your hands instead of a brush?"
+    ],
+    [
+      "FISHNET",
+      0,
+      "What F tool with lots of little holes could lift a fish out of water?"
+    ],
+    [
+      "GARDENGATE",
+      0,
+      "What G gate in a fence lets you get to your rows of vegetables?"
+    ],
+    [
+      "HAIRBAND",
+      0,
+      "What H loop sits on top of your head to keep loose hair back?"
+    ],
+    [
+      "HENHOUSE",
+      0,
+      "What H house gives hens a place to rest at night?"
+    ],
+    [
+      "HIKINGBOOT",
+      0,
+      "What H boot helps protect your foot on a rocky walking trail?"
+    ],
+    [
+      "HOTCOCOA",
+      0,
+      "What eight-letter H drink is made with cocoa powder and tastes good with marshmallows?"
+    ],
+    [
+      "ICEBUCKET",
+      0,
+      "What I bucket can you fill with cubes to keep a drink cold?"
+    ],
+    [
+      "ICEPOP",
+      0,
+      "What six-letter I treat on a stick is made by freezing juice or flavored water?"
+    ],
+    [
+      "LAMPCORD",
+      0,
+      "What L cord do you plug in when you want the lamp to work?"
+    ],
+    [
+      "LIBRARYBOOK",
+      0,
+      "What L book can you check out with a card instead of buying it?"
+    ],
+    [
+      "LUNCHTRAY",
+      0,
+      "What L tray helps you carry your school meal from the counter to your table?"
+    ],
+    [
+      "MAPLELEAF",
+      0,
+      "What M leaf comes from a tree whose sap is used to make sweet syrup?"
+    ],
+    [
+      "MARKERCAP",
+      0,
+      "What M cover keeps a felt-tip marker from drying out?"
+    ],
+    [
+      "MOONROCK",
+      0,
+      "What M rock might an astronaut bring back from the moon?"
+    ],
+    [
+      "MORE",
+      0,
+      "What M word means a bigger amount, not less?"
+    ],
+    [
+      "NOSEBLEED",
+      0,
+      "What N word means blood is coming out of your nose?"
+    ],
+    [
+      "OVENLIGHT",
+      0,
+      "What O light lets you see the cookies baking without opening the oven?"
+    ],
+    [
+      "PAINTCAN",
+      0,
+      "What P metal container has a lid you pry off to get paint?"
+    ],
+    [
+      "PAINTTRAY",
+      0,
+      "What P shallow pan holds paint while you dip a roller in it?"
+    ],
+    [
+      "PANTSLEG",
+      0,
+      "What P part of your pants covers just one leg?"
+    ],
+    [
+      "PAPERFAN",
+      0,
+      "What P fan can you fold from a sheet and wave to cool off?"
+    ],
+    [
+      "PAPERPLANE",
+      0,
+      "What P toy with folded wings can you make from a sheet and then throw?"
+    ],
+    [
+      "PAPERPLATE",
+      0,
+      "What P dish made from stiff paper can you eat cake off at a party?"
+    ],
+    [
+      "PENCILBOX",
+      0,
+      "What P hard case can hold your school pencils and erasers?"
+    ],
+    [
+      "PENCILTIP",
+      0,
+      "What P part touches the page when you write with a pencil?"
+    ],
+    [
+      "PETSTORE",
+      0,
+      "What P shop sells things like hamster food and leashes?"
+    ],
+    [
+      "PLAYROOM",
+      0,
+      "What P room in a house is set up for games and toys?"
+    ],
+    [
+      "POOLNOODLE",
+      0,
+      "What P long foam stick can float with you in the water?"
+    ],
+    [
+      "PRIZEBOX",
+      0,
+      "What P box holds little rewards you can pick from after doing well?"
+    ],
+    [
+      "PUMPKINPIE",
+      0,
+      "What P pie has an orange filling and is often served at Thanksgiving?"
+    ],
+    [
+      "RAINBARREL",
+      0,
+      "What R barrel collects water that drips off a roof when it rains?"
+    ],
+    [
+      "ROPEBRIDGE",
+      0,
+      "What R bridge can hang across a stream and sway when you walk on it?"
+    ],
+    [
+      "ROPESWING",
+      0,
+      "What R swing can you make by tying a strong rope to a tree branch?"
+    ],
+    [
+      "SAUCEPAN",
+      0,
+      "What S small pot with a long handle can you use to heat sauce?"
+    ],
+    [
+      "SCHOOLBELL",
+      0,
+      "What S bell rings to tell students a class has started or ended?"
+    ],
+    [
+      "SCHOOLBAG",
+      0,
+      "What S bag do you take to school to carry books and homework?"
+    ],
+    [
+      "SHOERACK",
+      0,
+      "What eight-letter S stand has shelves for putting pairs of shoes away?"
+    ],
+    [
+      "SKATES",
+      0,
+      "What six-letter S word names shoes with metal blades you wear on ice?"
+    ],
+    [
+      "SLEDDOG",
+      0,
+      "What S dog can help pull a sled over snow?"
+    ],
+    [
+      "SNOWBALL",
+      0,
+      "What S round thing can you make by squeezing snow in your gloves?"
+    ],
+    [
+      "SNOWBOOT",
+      0,
+      "What S boot helps keep your foot warm and dry in deep snow?"
+    ],
+    [
+      "SNOWFORT",
+      0,
+      "What S hideout with walls can you make after a big snowfall?"
+    ],
+    [
+      "SOUPSPOON",
+      0,
+      "What S spoon is round and deep enough for eating soup?"
+    ],
+    [
+      "SPRAYBOTTLE",
+      0,
+      "What S bottle lets you squeeze a trigger to mist water on plants?"
+    ],
+    [
+      "STAGECURTAIN",
+      0,
+      "What S curtain opens to let you see the actors in a play?"
+    ],
+    [
+      "STAIRRAIL",
+      0,
+      "What S rail can you grip to stay steady as you walk down steps?"
+    ],
+    [
+      "STARMAP",
+      0,
+      "What S chart shows where groups of stars are in the night sky?"
+    ],
+    [
+      "STRAWBERRYJAM",
+      0,
+      "What S spread for toast is made with the same red berries as strawberry shortcake?"
+    ],
+    [
+      "SWEATER",
+      0,
+      "What S warm top might you pull on over a T-shirt on a cold day?"
+    ],
+    [
+      "SWINGSET",
+      0,
+      "What S playground frame can hold several swings?"
+    ],
+    [
+      "TAILFEATHER",
+      0,
+      "What T feather grows at the back of a bird instead of on its wing?"
+    ],
+    [
+      "TENTPOLE",
+      0,
+      "What T long stick holds the roof of a tent up?"
+    ],
+    [
+      "TOWELHOOK",
+      0,
+      "What T hook holds a towel up so it can dry?"
+    ],
+    [
+      "TOYBIN",
+      0,
+      "What T open container can you toss your toys into after playing?"
+    ],
+    [
+      "TOYTRAIN",
+      0,
+      "What T plaything can roll along little tracks on the floor?"
+    ],
+    [
+      "TRAINCAR",
+      0,
+      "What T car rolls on rails and connects to other cars?"
+    ],
+    [
+      "TRAINTRACK",
+      0,
+      "What T pair of metal rails guides a train's wheels?"
+    ],
+    [
+      "TRASHBAG",
+      0,
+      "What T bag can you use to line the trash can?"
+    ],
+    [
+      "TREESHADE",
+      0,
+      "What T cool spot under branches can you sit in on a sunny day?"
+    ],
+    [
+      "WALLHOOK",
+      0,
+      "What W hook on a wall can hold a bag off the ground?"
+    ],
+    [
+      "WATERGLASS",
+      0,
+      "What W glass can you fill at the sink when you're thirsty?"
+    ],
+    [
+      "WATERPARK",
+      0,
+      "What W park has splash areas and slides that you ride into pools?"
+    ],
+    [
+      "WINDOWBOX",
+      0,
+      "What W box under an outside window can you grow flowers in?"
+    ],
+    [
+      "WINDOWSEAT",
+      0,
+      "What W spot on a bus lets you see right out the window?"
+    ],
+    [
+      "ACUTEANGLE",
+      1,
+      "What A kind of angle would fit inside the square corner of a piece of paper?"
+    ],
+    [
+      "ADJECTIVEPHRASE",
+      2,
+      "In “very bright stars,” what kind of phrase is “very bright,” which describes the stars?"
+    ],
+    [
+      "ADVERBOFTIME",
+      2,
+      "What kind of adverb is “yesterday,” since it tells when something happened?"
+    ],
+    [
+      "ARRAYMODEL",
+      1,
+      "What A model uses rows and columns of dots to show a problem like 4 times 3?"
+    ],
+    [
+      "AUXILIARYVERB",
+      2,
+      "What A term names “has” in “She has finished,” where it helps the main verb?"
+    ],
+    [
+      "BODYPARAGRAPH",
+      2,
+      "What B part of an essay develops a main point between the introduction and conclusion?"
+    ],
+    [
+      "BUSROUTE",
+      1,
+      "What B term names the path from the first bus stop to the last?"
+    ],
+    [
+      "CARDINALNUMBER",
+      2,
+      "What C kind of number tells how many items there are rather than their order?"
+    ],
+    [
+      "CENTRALIDEA",
+      1,
+      "What C phrase means the one main point that details in a passage help explain?"
+    ],
+    [
+      "CHORDPROGRESSION",
+      2,
+      "What C term names the sequence of chords that accompanies a melody?"
+    ],
+    [
+      "CLOUDCOVER",
+      1,
+      "What C weather term describes the share of sky blocked from view by clouds?"
+    ],
+    [
+      "COLDPACK",
+      1,
+      "What C bag can you chill and wrap in a cloth to cool a sore ankle?"
+    ],
+    [
+      "COMMUTATIVEPROPERTY",
+      2,
+      "What C property explains why swapping 4 and 7 in 4 × 7 leaves the product unchanged?"
+    ],
+    [
+      "COMPOUNDWORD",
+      1,
+      "What C kind of word joins two smaller words, like “tooth” and “brush”?"
+    ],
+    [
+      "COMPUTERMOUSE",
+      1,
+      "What C hand-held device moves a pointer when you slide it across a desk?"
+    ],
+    [
+      "CONJUGATION",
+      2,
+      "What C term names the change to a verb in forms like “walk,” “walks,” and “walked”?"
+    ],
+    [
+      "CONSONANTBLEND",
+      2,
+      "What C name fits “st” in “stop,” where both consonant sounds can still be heard?"
+    ],
+    [
+      "CONTEXTCLUE",
+      1,
+      "What C clue from the words around an unfamiliar word helps you guess its meaning?"
+    ],
+    [
+      "COOLCOLORS",
+      1,
+      "What C group in art includes blues and greens that can make a scene feel chilly?"
+    ],
+    [
+      "CUBICINCH",
+      1,
+      "What C unit measures the space inside a cube that's one inch on each side?"
+    ],
+    [
+      "DATASET",
+      1,
+      "What D term names a collection of related facts, like temperatures measured over a week?"
+    ],
+    [
+      "DIFFERENCEOFOPINION",
+      2,
+      "What D phrase describes a disagreement because two people see an issue differently?"
+    ],
+    [
+      "DIRECTQUOTE",
+      2,
+      "What D phrase names a speaker's exact words copied between quotation marks?"
+    ],
+    [
+      "DIVISIONFACT",
+      1,
+      "What D number fact is shown by 12 ÷ 3 = 4?"
+    ],
+    [
+      "DRUMHEAD",
+      1,
+      "What D tight surface on top of a drum vibrates when you strike it?"
+    ],
+    [
+      "DRYINGRACK",
+      1,
+      "What D stand lets air flow around wet clothes without using a machine?"
+    ],
+    [
+      "FAMILYNAME",
+      1,
+      "What F name often appears last on a form and is shared by relatives?"
+    ],
+    [
+      "FOOTPEDAL",
+      1,
+      "What F part can you press with your foot to open some trash cans without touching the lid?"
+    ],
+    [
+      "FOURTHS",
+      1,
+      "What F word names the equal pieces when a pie is divided into four shares?"
+    ],
+    [
+      "FULLSENTENCE",
+      1,
+      "What F term describes “The bell rang,” in contrast to a fragment like “The bell”?"
+    ],
+    [
+      "GASCAP",
+      1,
+      "What G cap can you unscrew before putting fuel into a car?"
+    ],
+    [
+      "GLASSJAR",
+      1,
+      "What G container for jam has a lid and lets you see its contents?"
+    ],
+    [
+      "GROWTHRING",
+      1,
+      "What G circle found in a cut tree trunk often shows one year's wood growth?"
+    ],
+    [
+      "HANDLENS",
+      1,
+      "What two-word H tool has a curved glass piece that makes small things look bigger?"
+    ],
+    [
+      "HIDDENPICTURE",
+      1,
+      "What H puzzle asks you to find shapes cleverly tucked inside a larger drawing?"
+    ],
+    [
+      "HOLEPUNCH",
+      1,
+      "What H tool can make a round opening in a sheet so it fits on a binder ring?"
+    ],
+    [
+      "HORIZONTALLINE",
+      1,
+      "What H line goes straight across, parallel to a flat floor?"
+    ],
+    [
+      "ICEFISHING",
+      1,
+      "What I outdoor activity involves lowering a fishing line through a hole in a frozen lake?"
+    ],
+    [
+      "INSIDEVOICE",
+      1,
+      "What I phrase means the quieter voice you use indoors so you don't disturb others?"
+    ],
+    [
+      "KICKBOARD",
+      1,
+      "What K float can you hold in front of you in the pool while practicing your kicks?"
+    ],
+    [
+      "LETTERGRADE",
+      1,
+      "What L grade uses a symbol like A or B in place of a score out of 100?"
+    ],
+    [
+      "LIGHTSOURCE",
+      1,
+      "What L phrase describes anything that gives off light, like a lamp or the Sun?"
+    ],
+    [
+      "LIQUIDWATER",
+      1,
+      "What L form of water pours easily, unlike ice?"
+    ],
+    [
+      "LOGSPLITTER",
+      1,
+      "What L tool drives a wedge into a thick log to make smaller pieces?"
+    ],
+    [
+      "LONGVOWEL",
+      1,
+      "What L kind of vowel sound says its letter's name, like the A in “cake”?"
     ]
   ]
 }
