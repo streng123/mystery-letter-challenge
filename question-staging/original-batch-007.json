@@ -2145,6 +2145,181 @@
       "COVERUP",
       0,
       "What C means to hide a mark by putting something over it?"
+    ],
+    [
+      "DOT",
+      0,
+      "What D tiny round mark goes above the small letter i?"
+    ],
+    [
+      "DANGLE",
+      1,
+      "What D verb means to hang loosely so the bottom end can swing?"
+    ],
+    [
+      "DARKROOM",
+      1,
+      "What D room keeps out ordinary light while someone handles photographic film?"
+    ],
+    [
+      "DOODLE",
+      1,
+      "What D quick drawing might you make in a notebook without planning it?"
+    ],
+    [
+      "EXHAUSTFAN",
+      1,
+      "What E device moves warm or stale air out of a kitchen or bathroom?"
+    ],
+    [
+      "EXPRESSION",
+      1,
+      "What E math term names a group like 3 + 5 without an equals sign?"
+    ],
+    [
+      "FINISHLINE",
+      0,
+      "What F mark do you run across at the very end of a race?"
+    ],
+    [
+      "FREEZERBAG",
+      0,
+      "What F bag holds food in the coldest part of a fridge?"
+    ],
+    [
+      "FLATTER",
+      1,
+      "What F verb means to praise someone more than they deserve to win their favor?"
+    ],
+    [
+      "FIRSTDRAFT",
+      1,
+      "What F is the earliest complete version of a piece of writing before it is revised?"
+    ],
+    [
+      "GENTLY",
+      0,
+      "What G means to touch a pet softly instead of squeezing hard?"
+    ],
+    [
+      "GUESTPASS",
+      1,
+      "What G card can let a visitor enter a gym even if they are not a member?"
+    ],
+    [
+      "GRAINLINE",
+      2,
+      "What G mark on a sewing pattern shows how to line it up with the fabric threads?"
+    ],
+    [
+      "GROUNDFAULT",
+      2,
+      "What G electrical fault lets current reach ground by a path that was not intended?"
+    ],
+    [
+      "HALFMILE",
+      1,
+      "What H distance do you travel when you cover 2,640 feet?"
+    ],
+    [
+      "HANDOUT",
+      1,
+      "What H is a printed sheet the teacher gives students to use during a lesson?"
+    ],
+    [
+      "INGREDIENTLIST",
+      1,
+      "What I section on a food package names what went into making it?"
+    ],
+    [
+      "INSTRUCTIONS",
+      1,
+      "What I written steps tell you how to put a model together?"
+    ],
+    [
+      "INDIRECT",
+      1,
+      "What I adjective describes a route that goes by other places instead of heading straight to its destination?"
+    ],
+    [
+      "INCOME",
+      1,
+      "What I money does a person receive from work or other sources over a period of time?"
+    ],
+    [
+      "JOGGING",
+      1,
+      "What J activity has you run at an easy, steady pace rather than sprinting?"
+    ],
+    [
+      "JEWELER",
+      1,
+      "What J worker might repair a broken necklace clasp or resize a ring?"
+    ],
+    [
+      "JURY",
+      1,
+      "What J group listens to evidence in a trial before reaching a verdict?"
+    ],
+    [
+      "KEYLESS",
+      1,
+      "What K adjective describes a lock you open with a code instead of a metal key?"
+    ],
+    [
+      "CUPCAKETRAY",
+      0,
+      "What C baking tray has round cups for making small cakes?"
+    ],
+    [
+      "ZIPPERED",
+      0,
+      "What Z describes a jacket pocket that closes with little teeth instead of buttons?"
+    ],
+    [
+      "XRAYTUBE",
+      1,
+      "What X part inside a medical imaging machine makes the rays rather than detecting them?"
+    ],
+    [
+      "ABRUPT",
+      1,
+      "What A adjective describes a sudden stop that happens without warning?"
+    ],
+    [
+      "AGREEMENT",
+      1,
+      "What A is a decision that two or more people say yes to?"
+    ],
+    [
+      "ANIMALTRACK",
+      1,
+      "What A mark left in snow can tell you an animal recently passed by?"
+    ],
+    [
+      "APPLAUSE",
+      1,
+      "What A sound does a crowd make by clapping to show they liked a show?"
+    ],
+    [
+      "BANKDEPOSIT",
+      1,
+      "What B happens when you put money into a bank account instead of taking it out?"
+    ],
+    [
+      "CARPOOLLANE",
+      1,
+      "What C lane can be reserved for cars carrying a minimum number of people?"
+    ],
+    [
+      "CLOSEUP",
+      1,
+      "What C tightly framed picture makes details on a person's face easy to see?"
+    ],
+    [
+      "COPYEDITOR",
+      2,
+      "What C publishing worker checks grammar, style, and consistency before an article is printed?"
     ]
   ]
 }
