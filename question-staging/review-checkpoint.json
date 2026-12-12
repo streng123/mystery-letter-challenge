@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 881,
-    "medium": 848,
-    "hard": 434
+    "easy": 896,
+    "medium": 874,
+    "hard": 461
   },
   "reviewed": {
-    "easy": 881,
-    "medium": 848,
-    "hard": 434
+    "easy": 896,
+    "medium": 874,
+    "hard": 461
   },
-  "totalReviewed": 2163,
+  "totalReviewed": 2231,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -65,15 +65,15 @@
   },
   "nextCluesBatch003": {
     "currentBatch": 3,
-    "reviewedInBatch003": 163,
+    "reviewedInBatch003": 231,
     "batch003Counts": [
-      81,
-      48,
-      34
+      96,
+      74,
+      61
     ],
     "complete": false,
-    "mostRecentIncrement": 37,
-    "mostRecentBaseline": "f40914de617975c397e32708a1042d56d10830de",
+    "mostRecentIncrement": 68,
+    "mostRecentBaseline": "bd2d4aff8169706112accb94115105291da124cc",
     "editorialProcess": "Checked wording and age fit, and excluded candidate answers found in the existing app and earlier staged batches.",
     "validationCommand": "node scripts/validate-staging.cjs",
     "sourceNotes": {
@@ -84,7 +84,10 @@
       "XYLOGRAPH": "https://www.collinsdictionary.com/dictionary/english/xylograph",
       "FOMITE": "https://www.cdc.gov/infection-control/hcp/environmental-control/glossary.html",
       "TESSERA": "https://www.metmuseum.org/art/collection/search/708072",
-      "YARROW": "https://www.fs.usda.gov/pnw/pubs/pnw_gtr513.pdf#page=27"
+      "YARROW": "https://www.fs.usda.gov/pnw/pubs/pnw_gtr513.pdf#page=27",
+      "XRAYDIFFRACTION": "https://als.lbl.gov/science/research-techniques/",
+      "DRAWDOWN": "https://wi.water.usgs.gov/glpf/cn_pmp_wls.html",
+      "YARDARM": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/shiploading-picture-dictionary.html"
     }
   }
 }

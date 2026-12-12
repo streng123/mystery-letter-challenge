@@ -820,6 +820,346 @@
       "YELLOWCARD",
       0,
       "In soccer, what colored card can a referee hold up to warn a player without sending them off yet?"
+    ],
+    [
+      "BEARHUG",
+      0,
+      "What name is given to a big, extra-tight hug?"
+    ],
+    [
+      "BREADCRUMBS",
+      0,
+      "What tiny bits can fall when you slice a crusty loaf?"
+    ],
+    [
+      "CORKBOARD",
+      1,
+      "What board made from soft tree bark holds notices in place with pushpins?"
+    ],
+    [
+      "DRAINPIPE",
+      1,
+      "What kind of pipe carries used water away from a sink?"
+    ],
+    [
+      "HIGHCHAIR",
+      0,
+      "What special seat brings a baby up to table height for a meal?"
+    ],
+    [
+      "JOT",
+      1,
+      "What three-letter verb means to write a quick note so you won't forget it?"
+    ],
+    [
+      "OBJECT",
+      0,
+      "Which word beginning with O means a thing you can see or touch, like a toy or a spoon?"
+    ],
+    [
+      "OVERCOAT",
+      0,
+      "What type of heavy coat takes its name from being worn over your other clothes?"
+    ],
+    [
+      "OVERFLOW",
+      1,
+      "What one-word verb means to spill over the edge after a container gets too full?"
+    ],
+    [
+      "OVERNIGHT",
+      0,
+      "What word describes a trip where you leave one day and stay away until morning?"
+    ],
+    [
+      "OUTSIDE",
+      0,
+      "Which word starting with O means you are not inside a room or a building?"
+    ],
+    [
+      "UNDERESTIMATE",
+      1,
+      "What verb describes guessing that a jar has 20 marbles when it really has 50?"
+    ],
+    [
+      "UNROLL",
+      0,
+      "What single word means to spread a rolled-up poster out flat?"
+    ],
+    [
+      "VELVETY",
+      1,
+      "What adjective means smooth and soft to the touch like the fabric used for some theater curtains?"
+    ],
+    [
+      "VERANDA",
+      1,
+      "What word starting with V means a roofed porch running along the outside of a house?"
+    ],
+    [
+      "VIDEOCHAT",
+      0,
+      "What kind of call lets you see each other's faces on a screen while you talk?"
+    ],
+    [
+      "VILLAGER",
+      1,
+      "What word means a person who lives in a village rather than a visitor?"
+    ],
+    [
+      "VIOLINBOW",
+      0,
+      "What two-word name starts with the instrument and ends with the tool you draw across its strings to play a long note?"
+    ],
+    [
+      "YEARROUND",
+      1,
+      "What two-word term means a place stays open in every season, not just the summer?"
+    ],
+    [
+      "YIP",
+      0,
+      "What short sharp sound made by a small dog rhymes with 'zip'?"
+    ],
+    [
+      "ZESTFUL",
+      1,
+      "Which word starting with Z means full of enjoyment and energy?"
+    ],
+    [
+      "AILERON",
+      2,
+      "What hinged part at the outer back edge of an airplane wing helps tilt the plane from side to side?"
+    ],
+    [
+      "BACKSTITCH",
+      2,
+      "What stitch goes back to the end of the previous stitch at each step to make a solid line of sewing?"
+    ],
+    [
+      "BASSCLEF",
+      1,
+      "What music symbol with two dots around the F line is used for many low notes?"
+    ],
+    [
+      "BEVEL",
+      2,
+      "What word beginning with B means a sloped edge cut across a corner, instead of a sharp right angle?"
+    ],
+    [
+      "BLOODVESSEL",
+      1,
+      "What general term covers arteries, veins, and capillaries?"
+    ],
+    [
+      "CARDINALPOINTS",
+      2,
+      "What two-word term refers to north, south, east, and west as a group?"
+    ],
+    [
+      "CODA",
+      2,
+      "What term names a closing musical section that follows the main part of a piece?"
+    ],
+    [
+      "DRAWDOWN",
+      2,
+      "What term beginning with D means the drop in water level in a well while water is being pumped out?"
+    ],
+    [
+      "DECIMALPOINT",
+      1,
+      "What small mark separates whole numbers from tenths in a number such as 3.5?"
+    ],
+    [
+      "EYESTRAIN",
+      1,
+      "What word means tired or sore eyes after you spend a long time looking at a screen or a book?"
+    ],
+    [
+      "FARMSTAND",
+      0,
+      "What roadside stand sells fruits and vegetables straight from a farm?"
+    ],
+    [
+      "FIBEROPTICS",
+      2,
+      "What technology sends information as pulses of light through long, thin strands of glass or plastic?"
+    ],
+    [
+      "GARNISH",
+      1,
+      "What word beginning with G names a small decoration, such as parsley on top of soup, placed on food just before serving?"
+    ],
+    [
+      "GLYPH",
+      2,
+      "What word beginning with G means a written or carved sign, such as one figure in an ancient script?"
+    ],
+    [
+      "GROOVE",
+      1,
+      "What word beginning with G names a narrow channel cut into a surface, such as the spiral track in a record?"
+    ],
+    [
+      "HANDSAW",
+      0,
+      "What saw do you move back and forth using your arm instead of an electric motor?"
+    ],
+    [
+      "HARDWOOD",
+      2,
+      "What general name is given to wood from trees such as oak and maple rather than pine and fir?"
+    ],
+    [
+      "HATCHWAY",
+      2,
+      "What word names the opening that lets you climb down a ladder through the deck of a ship?"
+    ],
+    [
+      "INKWELL",
+      1,
+      "What small container did people once dip a metal pen nib into when writing at a desk?"
+    ],
+    [
+      "KEYSIGNATURE",
+      2,
+      "What group of sharps or flats is written at the beginning of a line of music to show which pitches are usually changed?"
+    ],
+    [
+      "LEDGER",
+      2,
+      "What kind of book has separate accounts where a business records amounts it earns or spends?"
+    ],
+    [
+      "LENSFLARE",
+      2,
+      "What effect creates extra spots or streaks in a photograph when a bright light shines into the camera lens?"
+    ],
+    [
+      "MOLDING",
+      2,
+      "What narrow strip of decorative wood or plaster can cover the line where a wall meets a ceiling?"
+    ],
+    [
+      "MUDROOM",
+      1,
+      "What room near an entry has space to take off wet boots before walking into the rest of a house?"
+    ],
+    [
+      "NEWSREEL",
+      2,
+      "What short film about real recent events used to play in a theater before a movie?"
+    ],
+    [
+      "NOZZLE",
+      1,
+      "What fitting on the end of a hose narrows or shapes the spray?"
+    ],
+    [
+      "OBSERVATORY",
+      1,
+      "What building is equipped with telescopes and built for studying objects in the sky?"
+    ],
+    [
+      "OPACITY",
+      2,
+      "What word beginning with O measures how much a material blocks light from passing through it?"
+    ],
+    [
+      "PHONEBOOK",
+      1,
+      "What printed directory listed names and telephone numbers before people commonly searched for them online?"
+    ],
+    [
+      "PRYBAR",
+      1,
+      "What stiff metal lever can you wedge under a board to lift it or pull apart nailed pieces?"
+    ],
+    [
+      "RANGEFINDER",
+      2,
+      "What instrument can tell a surveyor how far they are from a distant landmark?"
+    ],
+    [
+      "REBUS",
+      2,
+      "What puzzle uses pictures or letters for their sounds, such as a picture of an eye standing for the word 'I'?"
+    ],
+    [
+      "RIMSHOT",
+      2,
+      "What drum sound is produced by hitting the drumhead and rim with the same stick at the same time?"
+    ],
+    [
+      "SCRAPBOOK",
+      0,
+      "What book can you fill with photos, tickets, and keepsakes by sticking them to its pages?"
+    ],
+    [
+      "SHEETMUSIC",
+      1,
+      "What printed pages show a musician the notes and rhythms to play?"
+    ],
+    [
+      "SOUNDPROOFING",
+      2,
+      "What term names the use of barriers or construction to reduce sound passing from one room to another?"
+    ],
+    [
+      "THERMOSTAT",
+      1,
+      "What device senses the temperature and turns a heater on or off to keep a room near the chosen setting?"
+    ],
+    [
+      "TRUCKBED",
+      1,
+      "What is the open cargo area behind the cab of a pickup called?"
+    ],
+    [
+      "UNDERPASS",
+      1,
+      "What passage lets a person or vehicle go beneath a road instead of having to cross at the same level?"
+    ],
+    [
+      "UNLEAVENED",
+      2,
+      "What adjective describes bread made without yeast, baking powder, or another ingredient that would make it rise?"
+    ],
+    [
+      "VACUUMSEAL",
+      2,
+      "What two-word term describes a closure made after air is drawn out of a package so very little air remains inside?"
+    ],
+    [
+      "WATERMARK",
+      2,
+      "What faint design built into a sheet of paper can be seen by holding the sheet up to the light?"
+    ],
+    [
+      "WHETSTONE",
+      2,
+      "What type of stone has a surface for sharpening a blade by rubbing the edge across it?"
+    ],
+    [
+      "XRAYDIFFRACTION",
+      2,
+      "What technique uses the pattern made when X-rays scatter from a crystal to study the arrangement of its atoms?"
+    ],
+    [
+      "YARDARM",
+      2,
+      "What do sailors call either outer end of a horizontal spar that crosses a mast to hold a square sail?"
+    ],
+    [
+      "YESTERYEAR",
+      2,
+      "What literary word beginning with Y refers to a time long past, not just the previous calendar year?"
+    ],
+    [
+      "XSHAPED",
+      0,
+      "Two craft sticks cross on a slant and look like the letter between W and Y. What word ending in shaped describes them?"
     ]
   ]
 }
