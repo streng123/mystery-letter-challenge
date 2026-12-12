@@ -3056,6 +3056,486 @@
       "MOUTHFUL",
       0,
       "What M word means as much food as fits in your mouth??"
+    ],
+    [
+      "SPAREKEY",
+      0,
+      "What S key can you use if you lose your usual key?"
+    ],
+    [
+      "GUESTROOM",
+      0,
+      "What G room has a bed for a visitor staying the night?"
+    ],
+    [
+      "SIDEYARD",
+      0,
+      "What S yard runs along the wall between your front and back yards??"
+    ],
+    [
+      "FLOWERBOX",
+      0,
+      "What F box under a window can hold soil and blooming plants?"
+    ],
+    [
+      "GATESPRING",
+      1,
+      "What G spring pulls a gate shut again after you walk through it?"
+    ],
+    [
+      "FENCERAIL",
+      1,
+      "What F board runs from post to post across a wooden fence?"
+    ],
+    [
+      "POTTINGBENCH",
+      1,
+      "What P outdoor work surface gives a gardener room to fill plant pots with soil?"
+    ],
+    [
+      "BULBPLANTER",
+      1,
+      "What B garden tool lifts a plug of soil to make a hole for a tulip bulb?"
+    ],
+    [
+      "SEEDTRAY",
+      1,
+      "What S shallow tray holds rows of small cells for starting plants before moving them to pots?"
+    ],
+    [
+      "SEEDLEAF",
+      2,
+      "What S common name is given to a cotyledon, a leaf that begins forming inside a seed?"
+    ],
+    [
+      "LATERALROOT",
+      2,
+      "What L root branches sideways off another root instead of forming the main root itself?"
+    ],
+    [
+      "ROOTHAIR",
+      2,
+      "What R tiny extension along a young root helps take up water and minerals from the soil?"
+    ],
+    [
+      "PETIOLE",
+      2,
+      "What P stalk attaches a leaf blade to a plant stem?"
+    ],
+    [
+      "LEAFBUD",
+      1,
+      "What L bud will open to grow leaves rather than petals?"
+    ],
+    [
+      "LEAFLITTER",
+      1,
+      "What L layer of fallen leaves on the forest floor can shelter worms and small bugs?"
+    ],
+    [
+      "MOSSY",
+      0,
+      "What M word describes a shady rock covered in soft green moss?"
+    ],
+    [
+      "TREEHOLLOW",
+      0,
+      "What T space inside a trunk can be a den for an owl or squirrel?"
+    ],
+    [
+      "WOODSHAVINGS",
+      1,
+      "What W curly strips fall away when a carpenter planes a board smooth?"
+    ],
+    [
+      "SAWDUST",
+      0,
+      "What S powder made of tiny wood bits falls while someone cuts a board?"
+    ],
+    [
+      "GLUEGUN",
+      1,
+      "What G tool warms a solid stick of glue and squeezes it out through a nozzle?"
+    ],
+    [
+      "GLUEDOT",
+      1,
+      "What G tiny spot of sticky material on a backing sheet can attach a paper decoration without liquid glue?"
+    ],
+    [
+      "BOXFLAP",
+      0,
+      "What B part of a box folds down to help close the top?"
+    ],
+    [
+      "PAPERSTRIP",
+      0,
+      "What P long, narrow piece of a sheet makes one paper chain loop??"
+    ],
+    [
+      "PARTYHORN",
+      0,
+      "What P horn do kids blow to make noise at a birthday party?"
+    ],
+    [
+      "PARTYFAVOR",
+      1,
+      "What P small gift does a host give each guest to take home from a celebration?"
+    ],
+    [
+      "THANKYOUCARD",
+      0,
+      "What T card can you send someone to tell them you're glad for their help?"
+    ],
+    [
+      "BIRTHDAYWISH",
+      0,
+      "What B wish might you make before you blow out the candles on your cake?"
+    ],
+    [
+      "BIRTHDAYBANNER",
+      0,
+      "What B banner with “Happy Birthday” on it can hang above a party table?"
+    ],
+    [
+      "WELCOMESIGN",
+      0,
+      "What W sign near a door can greet people as they come in?"
+    ],
+    [
+      "ADDRESSLABEL",
+      1,
+      "What A sticker shows the street and town where a package should be delivered?"
+    ],
+    [
+      "FANNYPACK",
+      1,
+      "What F small zippered bag clips around your waist so your hands stay free?"
+    ],
+    [
+      "TOTEBAG",
+      0,
+      "What T bag with two handles can you carry your library books home in?"
+    ],
+    [
+      "POCKETWATCH",
+      1,
+      "What P small clock is carried on a chain in a pocket rather than worn on your wrist?"
+    ],
+    [
+      "WATCHFACE",
+      1,
+      "What W front part of an analog watch displays the numbers and hands?"
+    ],
+    [
+      "ALARMBELL",
+      0,
+      "What A bell rings loudly to warn you there's trouble?"
+    ],
+    [
+      "DOORCHIME",
+      1,
+      "What D device makes a short tune when a visitor presses the button at an entrance?"
+    ],
+    [
+      "STORMDOOR",
+      1,
+      "What S outer door protects your main front door from wind and rain?"
+    ],
+    [
+      "SCREENEDPORCH",
+      1,
+      "What S porch has mesh walls that let you sit outdoors without letting most bugs in?"
+    ],
+    [
+      "CLOTHESROD",
+      1,
+      "What C rod runs across a closet so you can hang clothes from it?"
+    ],
+    [
+      "STEPSTOOL",
+      0,
+      "What S low stool helps you reach the sink to wash your hands?"
+    ],
+    [
+      "STEPLADDER",
+      0,
+      "What S ladder can stand by itself when you open its legs?"
+    ],
+    [
+      "PEPPERMILL",
+      1,
+      "What P utensil grinds whole peppercorns when you turn its handle?"
+    ],
+    [
+      "MILKBOTTLE",
+      0,
+      "What M bottle might a milk delivery leave outside a door?"
+    ],
+    [
+      "BREADCLIP",
+      1,
+      "What B small plastic piece slides around the twisted neck of a bread bag to close it?"
+    ],
+    [
+      "BREAKTIME",
+      0,
+      "What B time lets you rest for a bit before going back to work??"
+    ],
+    [
+      "PETBED",
+      0,
+      "What P bed can your dog or cat curl up in to sleep?"
+    ],
+    [
+      "TUMMYTIME",
+      1,
+      "What T play time lets an awake baby practice lifting their head while lying on their front?"
+    ],
+    [
+      "WAKEUP",
+      0,
+      "What W phrase means to stop sleeping and open your eyes?"
+    ],
+    [
+      "GETDRESSED",
+      0,
+      "What G phrase tells you to put your clothes on before school?"
+    ],
+    [
+      "HOLDHANDS",
+      0,
+      "What H phrase tells you to take someone's hand and keep it in yours?"
+    ],
+    [
+      "HANDSHAKE",
+      0,
+      "What H greeting do two people make by clasping and shaking right hands?"
+    ],
+    [
+      "LITTLETOE",
+      0,
+      "What L toe is the smallest one on the outside edge of your foot?"
+    ],
+    [
+      "CHEEKBONE",
+      0,
+      "What C bone can you feel at the top of your cheek under your eye?"
+    ],
+    [
+      "EYECOLOR",
+      0,
+      "What E feature are you naming when you say your eyes are brown?"
+    ],
+    [
+      "EYECHART",
+      1,
+      "What E chart uses rows of shrinking letters during a vision check?"
+    ],
+    [
+      "BOOKDROP",
+      1,
+      "What B opening lets you return books even when the library is locked?"
+    ],
+    [
+      "PAGECORNER",
+      0,
+      "What P part of a page sits where the top and side edges meet?"
+    ],
+    [
+      "DRYERASEMARKER",
+      1,
+      "What D pen lets you write on a whiteboard and wipe off the ink when dry?"
+    ],
+    [
+      "GLITTERPEN",
+      0,
+      "What G pen makes letters that sparkle?"
+    ],
+    [
+      "WASHABLEMARKER",
+      0,
+      "What W marker has ink that's made to wash out of clothes?"
+    ],
+    [
+      "BALLPOINTPEN",
+      1,
+      "What B writing tool rolls a tiny metal ball at its tip to spread ink?"
+    ],
+    [
+      "SHEETPROTECTOR",
+      1,
+      "What S clear sleeve holds a whole piece of paper so it won't get dirty in a binder?"
+    ],
+    [
+      "FOLDLINE",
+      0,
+      "What F line on a paper craft shows where to bend the paper?"
+    ],
+    [
+      "SAFETYSCISSORS",
+      0,
+      "What S scissors have rounded ends for kids to use?"
+    ],
+    [
+      "SCOUTBADGE",
+      0,
+      "What S badge might you earn for learning a skill with your Scout group?"
+    ],
+    [
+      "AWARDRIBBON",
+      0,
+      "What A ribbon might you get for winning a race at school?"
+    ],
+    [
+      "SPORTSMANSHIP",
+      1,
+      "What S word means being fair and respectful while playing, even when your team loses?"
+    ],
+    [
+      "SCORECARD",
+      1,
+      "What S card can you write each player's golf strokes on?"
+    ],
+    [
+      "SCRIMMAGE",
+      2,
+      "What S informal game lets teammates practice against each other before real competition?"
+    ],
+    [
+      "PICKUPGAME",
+      1,
+      "What P informal game starts when people at a court decide to play without a prearranged league or roster?"
+    ],
+    [
+      "SUDDENDEATH",
+      2,
+      "What S kind of overtime ends as soon as one team scores?"
+    ],
+    [
+      "TIMEKEEPER",
+      1,
+      "What T person tracks when a match starts, pauses, or ends?"
+    ],
+    [
+      "SHOTCLOCK",
+      1,
+      "What S clock tells a basketball team how long it has to attempt a shot?"
+    ],
+    [
+      "LINEJUDGE",
+      2,
+      "What L official calls whether balls land inside or outside the court in tennis?"
+    ],
+    [
+      "FOULLINE",
+      1,
+      "What F line runs from home plate past first or third base to divide fair and foul territory??"
+    ],
+    [
+      "PINCHHITTER",
+      2,
+      "What P substitute bats in place of a teammate in baseball?"
+    ],
+    [
+      "RELIEFPITCHER",
+      2,
+      "What R player takes over on the mound after another pitcher leaves a baseball game?"
+    ],
+    [
+      "FIRSTBASE",
+      0,
+      "What F base do you run toward right after you hit a baseball?"
+    ],
+    [
+      "TEAMBENCH",
+      0,
+      "What T bench is where players sit when they're not in the game?"
+    ],
+    [
+      "SERVICELINE",
+      1,
+      "What S line marks the far edge of the box a tennis serve must land in?"
+    ],
+    [
+      "DRIBBLING",
+      1,
+      "What D action keeps a basketball bouncing as you move with it?"
+    ],
+    [
+      "FREEKICK",
+      1,
+      "What F soccer restart lets a player kick a still ball after the other team commits a foul?"
+    ],
+    [
+      "PENALTYKICK",
+      1,
+      "What P soccer kick is taken from a mark in front of the goal with only the goalkeeper defending?"
+    ],
+    [
+      "THROWIN",
+      1,
+      "What T restart lets a soccer player send the ball back onto the field with both hands?"
+    ],
+    [
+      "CROSSBAR",
+      1,
+      "What C bar stretches between the tops of two soccer goalposts?"
+    ],
+    [
+      "TOPSPIN",
+      2,
+      "What T rotation makes the top of a tennis ball turn forward as it flies, helping it dip?"
+    ],
+    [
+      "SIDESPIN",
+      2,
+      "What S rotation can make a moving ball curve left or right in the air?"
+    ],
+    [
+      "SLAPSHOT",
+      2,
+      "What S hockey shot uses a big backswing and a slapping motion to send the puck fast?"
+    ],
+    [
+      "FORECHECK",
+      2,
+      "What F hockey tactic pressures the other team deep in its own end to win the puck back?"
+    ],
+    [
+      "FACEOFF",
+      1,
+      "What F hockey play begins when an official drops a puck between opposing players?"
+    ],
+    [
+      "SWIMMINGLANE",
+      0,
+      "What S lane in a pool keeps each swimmer in a separate path?"
+    ],
+    [
+      "DIVINGBLOCK",
+      1,
+      "What D raised platform at the edge of a pool can a swimmer dive from to begin a race?"
+    ],
+    [
+      "RELAYBATON",
+      1,
+      "What R short stick do runners hand off to a teammate in a track race?"
+    ],
+    [
+      "ANCHORLEG",
+      2,
+      "What A leg of a relay is the final runner's part of the race?"
+    ],
+    [
+      "STARTINGLINE",
+      0,
+      "What S line do runners stand behind before a race begins?"
+    ],
+    [
+      "PRACTICELAP",
+      0,
+      "What P lap means going around a track once to get ready for a race?"
     ]
   ]
 }
