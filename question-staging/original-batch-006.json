@@ -575,6 +575,536 @@
       "ISOLATE",
       1,
       "What I word means to keep something separate from everything around it?"
+    ],
+    [
+      "MANY",
+      0,
+      "What four-letter M word means a large number, the opposite of few?"
+    ],
+    [
+      "MATCH",
+      0,
+      "What M verb means to go together, like shoes that look exactly alike?"
+    ],
+    [
+      "MILD",
+      0,
+      "What four-letter M word describes salsa that doesn't taste very spicy?"
+    ],
+    [
+      "MISS",
+      0,
+      "What M word means to aim at something but fail to hit it?"
+    ],
+    [
+      "MISTAKE",
+      0,
+      "What seven-letter M word means something you got wrong, like writing the wrong answer?"
+    ],
+    [
+      "MOOD",
+      0,
+      "What four-letter M word can describe how happy or grumpy you feel?"
+    ],
+    [
+      "MOVE",
+      0,
+      "What M word means to go from one spot to another instead of staying still?"
+    ],
+    [
+      "NEED",
+      0,
+      "Which four-letter N word finishes “Plants ___ water to grow”?"
+    ],
+    [
+      "NEW",
+      0,
+      "What N word describes shoes that haven't been worn yet?"
+    ],
+    [
+      "NOISY",
+      0,
+      "What N word describes a room where many people are talking loudly?"
+    ],
+    [
+      "NONE",
+      0,
+      "What four-letter N word finishes “I ate the last cracker, so ___ are left”?"
+    ],
+    [
+      "NUMBER",
+      0,
+      "What N word means something like five that tells how many there are?"
+    ],
+    [
+      "OFFER",
+      1,
+      "What O verb means to ask someone if they would like something you can give?"
+    ],
+    [
+      "OFTEN",
+      0,
+      "What O word means many times, not just once in a while?"
+    ],
+    [
+      "ONLY",
+      0,
+      "What O word finishes “I have ___ one left, not two or three”?"
+    ],
+    [
+      "OPEN",
+      0,
+      "What O word finishes “Please ___ the door so I can come in”?"
+    ],
+    [
+      "OTHER",
+      0,
+      "What O word finishes “This sock is dirty, so I'll wear the ___ one”?"
+    ],
+    [
+      "OUT",
+      0,
+      "What three-letter O word means not inside in “Come ___ and play”?"
+    ],
+    [
+      "PACK",
+      0,
+      "What P word means to put things into a bag to take with you?"
+    ],
+    [
+      "PAGE",
+      0,
+      "What P word means one side of a sheet of paper in a book?"
+    ],
+    [
+      "PASS",
+      0,
+      "What P word finishes “Please ___ the salt to me across the table”?"
+    ],
+    [
+      "PEEK",
+      0,
+      "What four-letter P word means to take a quick look through a small opening?"
+    ],
+    [
+      "PILE",
+      0,
+      "What P word means a bunch of things heaped together, like leaves after raking?"
+    ],
+    [
+      "PLAN",
+      0,
+      "What P word means an idea for what you'll do, decided ahead of time?"
+    ],
+    [
+      "PLUNGE",
+      2,
+      "What P verb means to drop suddenly, as when the temperature falls ten degrees in a few minutes?"
+    ],
+    [
+      "POKE",
+      0,
+      "What P word means to give something a quick push with one finger?"
+    ],
+    [
+      "POUR",
+      0,
+      "What P word means to make a drink flow from a bottle into a cup?"
+    ],
+    [
+      "PRICE",
+      0,
+      "What P word means how much money you have to pay for something?"
+    ],
+    [
+      "PULL",
+      0,
+      "What P word means to move something toward you, not push it away?"
+    ],
+    [
+      "PURE",
+      1,
+      "What P word means made of only one substance, without anything else mixed in?"
+    ],
+    [
+      "PUSH",
+      0,
+      "What P word means to move something away from you, not pull it closer?"
+    ],
+    [
+      "QUIRK",
+      2,
+      "What Q word means an unusual little habit that makes a person or thing distinctive?"
+    ],
+    [
+      "RACE",
+      0,
+      "What R event asks you to see who can finish first?"
+    ],
+    [
+      "READ",
+      0,
+      "What R word means to look at written words and understand what they say?"
+    ],
+    [
+      "REACH",
+      0,
+      "What R word means to stretch out your arm to try to touch something?"
+    ],
+    [
+      "REAL",
+      0,
+      "What R word means not made up, like a pet instead of a storybook monster?"
+    ],
+    [
+      "RIDE",
+      0,
+      "What R word finishes “Please ___ your bike on the path”?"
+    ],
+    [
+      "RINSE",
+      0,
+      "What R word means to wash soap off with clean water?"
+    ],
+    [
+      "RISK",
+      1,
+      "What R word means the chance that something unwanted could happen?"
+    ],
+    [
+      "ROLL",
+      0,
+      "What R word means to move by turning over and over, like a ball downhill?"
+    ],
+    [
+      "ROOM",
+      0,
+      "What R word names an indoor space with walls that you can walk into?"
+    ],
+    [
+      "ROUTE",
+      1,
+      "What R word means the path you follow from one place to another?"
+    ],
+    [
+      "RULE",
+      0,
+      "What R word means an instruction everyone must follow when playing a game?"
+    ],
+    [
+      "SAFE",
+      0,
+      "What four-letter S word means not in danger?"
+    ],
+    [
+      "SAME",
+      0,
+      "What S word means not different, like two cups of exactly the same color?"
+    ],
+    [
+      "SANDY",
+      0,
+      "What S word describes shoes covered with tiny grains after a day at the beach?"
+    ],
+    [
+      "SAVE",
+      0,
+      "What S word means to keep something for later instead of using it now?"
+    ],
+    [
+      "SAY",
+      0,
+      "What S word means to speak words aloud?"
+    ],
+    [
+      "SCATTER",
+      1,
+      "What S word means to spread things around in different directions, like tossing seeds by hand?"
+    ],
+    [
+      "SCOOT",
+      0,
+      "What S word means to slide yourself over a little on a bench?"
+    ],
+    [
+      "SCRUB",
+      0,
+      "What S word means to rub hard to clean a dirty spot?"
+    ],
+    [
+      "SEAL",
+      1,
+      "What S word means to shut a container tightly so nothing can leak out?"
+    ],
+    [
+      "SEAT",
+      0,
+      "What four-letter S word means a spot where you can sit?"
+    ],
+    [
+      "SELECT",
+      1,
+      "What S word means to choose one thing from a group of choices?"
+    ],
+    [
+      "SEND",
+      0,
+      "What S word means to make something go to another person, like a letter?"
+    ],
+    [
+      "SHARE",
+      0,
+      "What S word means to let someone else use part of what you have?"
+    ],
+    [
+      "SHARP",
+      0,
+      "What five-letter S word describes an edge that cuts easily?"
+    ],
+    [
+      "SHINE",
+      0,
+      "What S word means to give out light, like a star at night?"
+    ],
+    [
+      "SHOW",
+      0,
+      "What S word means to let someone see something, like holding up a picture?"
+    ],
+    [
+      "SHRINK",
+      0,
+      "What S word means to get smaller, like a shirt washed in hot water?"
+    ],
+    [
+      "SIGN",
+      0,
+      "What S word names a board with a message people can read as they pass?"
+    ],
+    [
+      "SINGLE",
+      0,
+      "What S word means just one, like the last grape in a bunch?"
+    ],
+    [
+      "SKIM",
+      1,
+      "What S word means to read quickly to get the main idea without reading every word?"
+    ],
+    [
+      "SLIM",
+      0,
+      "What four-letter S word means thin, like a narrow book?"
+    ],
+    [
+      "SOAK",
+      0,
+      "What S word means to leave something in water so it becomes very wet?"
+    ],
+    [
+      "SPIN",
+      0,
+      "What S word means to turn all the way around again and again?"
+    ],
+    [
+      "SPLASH",
+      0,
+      "What S sound might you hear when a stone lands in water?"
+    ],
+    [
+      "SPOIL",
+      1,
+      "What S word means to go bad, like milk left out in a warm room?"
+    ],
+    [
+      "SPOT",
+      0,
+      "What four-letter S word finishes “Can you ___ the red bike hidden in the picture”?"
+    ],
+    [
+      "SPREAD",
+      0,
+      "What S word means to push butter across a slice of bread?"
+    ],
+    [
+      "SQUARE",
+      0,
+      "What S shape has four equal sides and four square corners?"
+    ],
+    [
+      "STAND",
+      0,
+      "What S word means to be upright on your feet instead of sitting?"
+    ],
+    [
+      "STAY",
+      0,
+      "What S word finishes “Please ___ here until I get back”?"
+    ],
+    [
+      "STEEP",
+      0,
+      "What S word describes a hill that goes uphill sharply instead of gently?"
+    ],
+    [
+      "STRIPE",
+      0,
+      "What S word means a narrow strip of color, like a band on a shirt?"
+    ],
+    [
+      "SWAP",
+      0,
+      "What S word means to trade your thing for someone else's?"
+    ],
+    [
+      "JACKPOT",
+      1,
+      "What J prize means the biggest amount you can win, as in a game show?"
+    ],
+    [
+      "JIGSAWBLADE",
+      2,
+      "What J tool part moves up and down to help cut a curve in a board?"
+    ],
+    [
+      "KETTLEDRUM",
+      1,
+      "What K drum has a big bowl under its playing surface, like a cooking pot?"
+    ],
+    [
+      "KEYCARD",
+      1,
+      "What K flat card can open a locked hotel room when tapped against a reader?"
+    ],
+    [
+      "KEYSTROKE",
+      2,
+      "What K word names the act of pressing a single key on a keyboard?"
+    ],
+    [
+      "LAPSE",
+      2,
+      "What L noun can mean a brief failure to pay attention or use good judgment?"
+    ],
+    [
+      "LATENCY",
+      2,
+      "What L term means the delay between pressing a button and seeing the response on a screen?"
+    ],
+    [
+      "LEADROLE",
+      1,
+      "What L part in a play usually belongs to the most important character?"
+    ],
+    [
+      "LIFTGATE",
+      2,
+      "What L platform on the back of a truck can move boxes up from the ground to the truck bed?"
+    ],
+    [
+      "LIGHTPOLLUTION",
+      2,
+      "What L problem makes stars hard to see when artificial lights brighten the night sky?"
+    ],
+    [
+      "LINECHART",
+      1,
+      "What L graph uses connected points to show changes such as temperatures through the week?"
+    ],
+    [
+      "LINESPACING",
+      2,
+      "What L setting changes the vertical gap between rows of words in a document?"
+    ],
+    [
+      "LINTTRAP",
+      1,
+      "What L screen should you empty to remove fluff from a clothes dryer?"
+    ],
+    [
+      "LOADINGDOCK",
+      1,
+      "What L raised area lets trucks back up to a building to move goods in and out?"
+    ],
+    [
+      "LOOMSHUTTLE",
+      2,
+      "What L device carries the crosswise thread through the long threads in a weaving machine?"
+    ],
+    [
+      "LOWGEAR",
+      1,
+      "What L gear on a bike is easier to pedal up a hill but moves you a shorter distance per turn?"
+    ],
+    [
+      "MAKESHIFT",
+      2,
+      "What M adjective describes something put together as a temporary fix from whatever is available?"
+    ],
+    [
+      "MARKETSTALL",
+      1,
+      "What M small booth might someone use to sell vegetables at an outdoor fair?"
+    ],
+    [
+      "MEATTHERMOMETER",
+      1,
+      "What M tool can check the temperature inside a roast without cutting it apart?"
+    ],
+    [
+      "MISPRINT",
+      1,
+      "What M word means an error in printed material, like a missing letter on a sign?"
+    ],
+    [
+      "MIXTAPE",
+      2,
+      "What M term originally meant a cassette filled with a personal selection of songs?"
+    ],
+    [
+      "MOCKUP",
+      2,
+      "What M model shows what a design may look like before the real thing is built?"
+    ],
+    [
+      "MODELSHIP",
+      1,
+      "What M small copy of a boat might be displayed inside a glass bottle?"
+    ],
+    [
+      "MOODLIGHTING",
+      2,
+      "What M use of colored or dim lights helps set a feeling in a room or scene?"
+    ],
+    [
+      "MOTOROIL",
+      1,
+      "What M liquid helps moving metal parts inside a car's engine slide without wearing out as fast?"
+    ],
+    [
+      "NAILSALON",
+      1,
+      "What N shop specializes in cleaning, shaping or painting fingernails?"
+    ],
+    [
+      "NEEDLEPOINT",
+      2,
+      "What N craft stitches colored yarn through an open canvas to make a design?"
+    ],
+    [
+      "NESTBOX",
+      1,
+      "What N wooden shelter can you put outside to give birds a place to lay eggs?"
+    ],
+    [
+      "NEWSROOM",
+      1,
+      "What N workplace is where reporters and editors plan the day's coverage?"
+    ],
+    [
+      "NONSTOP",
+      1,
+      "What N word on a ticket tells you the bus won't make any stops on the way?"
     ]
   ]
 }
