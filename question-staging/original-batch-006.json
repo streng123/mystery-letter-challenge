@@ -1580,6 +1580,156 @@
       "ZOOMLEVEL",
       2,
       "What Z setting, often shown as a percent, controls how large a document looks on screen?"
+    ],
+    [
+      "ABROAD",
+      1,
+      "What A word means in or to another country, as when someone travels overseas?"
+    ],
+    [
+      "ALONG",
+      0,
+      "What A word finishes “We walked ___ the path until we got to the pond”?"
+    ],
+    [
+      "ASSEMBLE",
+      1,
+      "What A word means to join pieces together to make the whole thing?"
+    ],
+    [
+      "ASSIGN",
+      1,
+      "What A word means to give someone a particular job to do?"
+    ],
+    [
+      "ASTERISK",
+      2,
+      "What A star-shaped symbol after a word often points you to a note at the bottom of a page?"
+    ],
+    [
+      "ATTEND",
+      1,
+      "What A word means to go to an event and be there?"
+    ],
+    [
+      "AWFUL",
+      0,
+      "What A word means very bad, like a meal that tastes terrible?"
+    ],
+    [
+      "BLINKER",
+      1,
+      "What B vehicle light flashes on and off to show which way a driver plans to turn?"
+    ],
+    [
+      "BOOKLET",
+      1,
+      "What B word describes a small book with just a few pages?"
+    ],
+    [
+      "BRIGHTNESS",
+      1,
+      "What B screen setting changes how much light your phone display gives off?"
+    ],
+    [
+      "BULLETPOINT",
+      1,
+      "What B small dot is used to start each entry in some written lists?"
+    ],
+    [
+      "CAMPER",
+      0,
+      "What C word means someone who is staying in a tent for fun?"
+    ],
+    [
+      "CARPENTER",
+      1,
+      "What C worker builds or repairs wooden things such as doors, walls and stairs?"
+    ],
+    [
+      "CATCHPHRASE",
+      2,
+      "What C term names a short expression repeated so often that people associate it with someone?"
+    ],
+    [
+      "CHILL",
+      1,
+      "What C word means to make food cold without freezing it?"
+    ],
+    [
+      "CHUNK",
+      0,
+      "What C word means a big, thick piece, like part of a bar of chocolate?"
+    ],
+    [
+      "COLANDER",
+      1,
+      "What C bowl with many holes is used to drain water from cooked pasta?"
+    ],
+    [
+      "COLLECT",
+      0,
+      "What C word means to gather and keep things, like finding stamps for a set?"
+    ],
+    [
+      "COLORLESS",
+      1,
+      "What C adjective means having no color, as clean water appears in a small glass?"
+    ],
+    [
+      "COUNTEREXAMPLE",
+      2,
+      "What C example proves a general claim false, like 9 for the claim that every odd number is prime?"
+    ],
+    [
+      "COUNTLESS",
+      1,
+      "What C word means so many that they are very hard to count, like grains on a beach?"
+    ],
+    [
+      "CRUNCH",
+      0,
+      "What C sound might you hear when you bite into a crisp cracker?"
+    ],
+    [
+      "DARKEN",
+      1,
+      "What D word means to become less bright, like the sky after the Sun goes down?"
+    ],
+    [
+      "DEADEND",
+      1,
+      "What D kind of street stops without leading onto another road?"
+    ],
+    [
+      "DELIVER",
+      1,
+      "What D verb means to bring a package to the person or place it was sent to?"
+    ],
+    [
+      "DING",
+      0,
+      "What four-letter D sound might a small bell make when someone taps it?"
+    ],
+    [
+      "DIRECTION",
+      1,
+      "What D word can mean where you are going, like north instead of south?"
+    ],
+    [
+      "DIVE",
+      0,
+      "What D word means to jump headfirst into water?"
+    ],
+    [
+      "DIVIDER",
+      1,
+      "What D sheet with a tab separates sections of a school binder?"
+    ],
+    [
+      "DONATE",
+      1,
+      "What D word means to give something to help a cause rather than selling it?"
     ]
   ]
 }
