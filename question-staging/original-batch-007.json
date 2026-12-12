@@ -750,6 +750,236 @@
       "NONLINEAR",
       2,
       "What N adjective describes a graph or relation that's not represented by a single straight line?"
+    ],
+    [
+      "OPENWINDOW",
+      0,
+      "What O lets a cool breeze in after you slide the glass up?"
+    ],
+    [
+      "ORANGESLICE",
+      0,
+      "What O wedge do you get from cutting up a whole orange?"
+    ],
+    [
+      "OVERTIME",
+      1,
+      "What O extra period can teams play when the scores are tied after regular play?"
+    ],
+    [
+      "OVERHEADPROJECTOR",
+      2,
+      "What O classroom device shines a picture from a clear sheet onto a screen?"
+    ],
+    [
+      "ORBITALPERIOD",
+      2,
+      "What O is the time it takes a satellite to go around its planet once?"
+    ],
+    [
+      "PEGBOARD",
+      1,
+      "What P board has rows of holes for hooks that hold tools?"
+    ],
+    [
+      "PALEOMAGNETISM",
+      2,
+      "What P field uses magnetic signals preserved in rocks to study Earth's past magnetic field?"
+    ],
+    [
+      "PALATAL",
+      2,
+      "What P adjective describes a speech sound made with the tongue against or close to the hard palate?"
+    ],
+    [
+      "QUARTERREST",
+      1,
+      "What Q music sign tells you to stay silent for as long as a quarter note lasts?"
+    ],
+    [
+      "QUINTUPLE",
+      2,
+      "What Q verb means to multiply a quantity by five?"
+    ],
+    [
+      "ROCKER",
+      1,
+      "What R curved piece under a chair leg lets the chair tilt back and forth?"
+    ],
+    [
+      "REFRACTIVEINDEX",
+      2,
+      "What R value is the speed of light in a vacuum divided by its speed in a material?"
+    ],
+    [
+      "RESAMPLING",
+      2,
+      "What R changes the number of pixels used to represent a digital image?"
+    ],
+    [
+      "SANDPIT",
+      0,
+      "What S play spot can you dig in with a toy shovel?"
+    ],
+    [
+      "SHIRTPOCKET",
+      0,
+      "What S sewn pouch on your top can hold a pen?"
+    ],
+    [
+      "SPOOLPIN",
+      1,
+      "What S rod on a sewing machine holds the reel of thread?"
+    ],
+    [
+      "SIGHTREAD",
+      2,
+      "What S verb means to perform sheet music you are seeing for the first time?"
+    ],
+    [
+      "SANDINGBLOCK",
+      1,
+      "What S hand tool holds rough paper flat while you smooth wood?"
+    ],
+    [
+      "STITCHLENGTH",
+      2,
+      "What S sewing setting controls how far the fabric moves between needle stitches?"
+    ],
+    [
+      "SETPOINT",
+      2,
+      "What S value is the target temperature a controller tries to maintain?"
+    ],
+    [
+      "TEABAGTAG",
+      0,
+      "What T small paper tab stays outside your mug on the end of a string?"
+    ],
+    [
+      "TIMECAPSULE",
+      1,
+      "What T sealed box holds objects for people to discover years later?"
+    ],
+    [
+      "THUMBNAILSKETCH",
+      1,
+      "What T small quick drawing helps you try out the layout of a larger picture?"
+    ],
+    [
+      "THREADPITCH",
+      2,
+      "What T distance is measured between adjacent matching points on screw threads along the screw's axis?"
+    ],
+    [
+      "TURNINGPOINT",
+      2,
+      "What T point on a graph is where it changes from rising to falling or the reverse?"
+    ],
+    [
+      "TONEARM",
+      2,
+      "What T movable arm carries the needle across a record?"
+    ],
+    [
+      "UNPLUG",
+      0,
+      "What U means to pull a lamp's plug out of the wall?"
+    ],
+    [
+      "UNSTUCK",
+      0,
+      "What U word describes your boot after you pull it free from the mud?"
+    ],
+    [
+      "UNDERCOAT",
+      1,
+      "What U first coat of paint helps prepare a surface for its final color?"
+    ],
+    [
+      "UNDERSIZED",
+      1,
+      "What U adjective means smaller than the usual or required size?"
+    ],
+    [
+      "UNKNOWNNUMBER",
+      1,
+      "What U is represented by a blank or letter until you solve a math problem?"
+    ],
+    [
+      "UNIDIRECTIONAL",
+      2,
+      "What U adjective describes a microphone designed to pick up sound mainly from one direction?"
+    ],
+    [
+      "UPPERBOUND",
+      2,
+      "What U number is greater than or equal to every member of a set of numbers?"
+    ],
+    [
+      "VIDEOREPLAY",
+      1,
+      "What V lets fans watch the same recorded play again right after it happens?"
+    ],
+    [
+      "VOWELSOUND",
+      1,
+      "What V kind of sound is the first sound in the word apple?"
+    ],
+    [
+      "VAPORTRAIL",
+      2,
+      "What V white streak forms behind a high jet when water vapor turns into tiny ice crystals?"
+    ],
+    [
+      "VELOCITYVECTOR",
+      2,
+      "What V arrow describes both the speed and direction an object is moving?"
+    ],
+    [
+      "VISIBLELIGHT",
+      2,
+      "What V part of the electromagnetic spectrum includes colors the human eye can see?"
+    ],
+    [
+      "WASTEBASKET",
+      0,
+      "What W basket under a desk can hold scraps you want to throw away?"
+    ],
+    [
+      "WINGNUT",
+      1,
+      "What W fastener has tabs you can grab to turn it without a wrench?"
+    ],
+    [
+      "WEATHERFRONT",
+      2,
+      "What W boundary separates masses of air with different temperatures or other properties?"
+    ],
+    [
+      "WATERHAMMER",
+      2,
+      "What W pressure surge can bang in a pipe when a valve closes and stops flow suddenly?"
+    ],
+    [
+      "WETBULB",
+      2,
+      "What W thermometer reading comes from a sensor wrapped in a wet cloth with air flowing past it?"
+    ],
+    [
+      "YEARGROUP",
+      1,
+      "What Y is the set of students in the same school grade?"
+    ],
+    [
+      "YIELDPOINT",
+      2,
+      "What Y point on a stress-strain graph marks the start of permanent deformation?"
+    ],
+    [
+      "ZONETRAINING",
+      2,
+      "What Z exercise method uses ranges of heart rates to set a workout's intensity?"
     ]
   ]
 }
