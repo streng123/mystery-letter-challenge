@@ -1980,6 +1980,171 @@
       "SEAMALLOWANCE",
       2,
       "What S is the width of fabric between a line of stitching and the raw edge?"
+    ],
+    [
+      "TAGALONG",
+      0,
+      "What T means to go with someone who was already leaving?"
+    ],
+    [
+      "TAKEAPART",
+      0,
+      "What T phrase means to pull something into separate pieces?"
+    ],
+    [
+      "TEAROFF",
+      0,
+      "What T means to rip a paper towel free from its roll?"
+    ],
+    [
+      "TEAPOTLID",
+      0,
+      "What T cover keeps the opening on top of a teapot closed?"
+    ],
+    [
+      "TOYBOX",
+      0,
+      "What T box can hold the dolls and cars you play with?"
+    ],
+    [
+      "TURNAROUND",
+      0,
+      "What T words mean to stop facing forward and face the other way?"
+    ],
+    [
+      "TURNOVER",
+      0,
+      "What T means to flip a pancake so the underside is now on top?"
+    ],
+    [
+      "TROPOSPHERE",
+      2,
+      "What T lowest layer of Earth's atmosphere is where nearly all weather happens?"
+    ],
+    [
+      "UTURN",
+      0,
+      "What U turn points your car back the way it just came from?"
+    ],
+    [
+      "UNBUTTONED",
+      0,
+      "What U describes a jacket with all its buttons out of their holes?"
+    ],
+    [
+      "UNFOLDED",
+      0,
+      "What U describes a piece of paper that was bent but is now opened flat?"
+    ],
+    [
+      "UNWASHED",
+      0,
+      "What U word means not yet washed, like dirty clothes in a basket?"
+    ],
+    [
+      "UNITRATE",
+      1,
+      "What U comparison tells the amount for one item, such as the cost per pencil?"
+    ],
+    [
+      "UNCLOG",
+      1,
+      "What U means to clear a drain so water can pass through it again?"
+    ],
+    [
+      "UNDERCOOKED",
+      1,
+      "What U adjective describes food not heated long enough to be fully cooked?"
+    ],
+    [
+      "ULTRAMARINE",
+      2,
+      "What U deep blue pigment was historically obtained from the mineral lazurite in lapis lazuli?"
+    ],
+    [
+      "UNDERSAMPLING",
+      2,
+      "What U error takes measurements too far apart to capture all of the detail in a changing signal?"
+    ],
+    [
+      "UNIPOLAR",
+      2,
+      "What U adjective describes a signal that stays on one side of its reference voltage?"
+    ],
+    [
+      "VISITORBADGE",
+      1,
+      "What V label might a school give a guest to show they have checked in?"
+    ],
+    [
+      "VEGETABLEPEELER",
+      1,
+      "What V kitchen tool removes thin strips of skin from carrots?"
+    ],
+    [
+      "VENTCOVER",
+      1,
+      "What V grille sits over the opening that blows heated air into a room?"
+    ],
+    [
+      "VENTRICLES",
+      2,
+      "What V chambers of the heart send blood out to the lungs and the rest of the body?"
+    ],
+    [
+      "VENEER",
+      2,
+      "What V thin layer of wood is glued to a thicker surface to give it a different grain or finish?"
+    ],
+    [
+      "WINTERHAT",
+      0,
+      "What W can you pull on your head before going outside in the snow?"
+    ],
+    [
+      "WASHCYCLE",
+      1,
+      "What W set of steps does a washing machine go through to clean a load?"
+    ],
+    [
+      "WEIGHTLIMIT",
+      1,
+      "What W number on an elevator sign tells the heaviest load it can safely carry?"
+    ],
+    [
+      "WORSTCASE",
+      2,
+      "What W estimate is based on the least favorable outcome that is possible?"
+    ],
+    [
+      "WRISTPIN",
+      2,
+      "What W round pin connects a piston to the small end of a connecting rod?"
+    ],
+    [
+      "BLANKETCHEST",
+      1,
+      "What B large trunk can store folded covers until a cold night?"
+    ],
+    [
+      "BACKTRACK",
+      1,
+      "What B verb means to go back along the way you just came?"
+    ],
+    [
+      "COATCHECK",
+      1,
+      "What C counter lets visitors leave a jacket and pick it up on their way out?"
+    ],
+    [
+      "CUTTINGMAT",
+      1,
+      "What C protective pad keeps a craft blade from scoring the table underneath?"
+    ],
+    [
+      "COVERUP",
+      0,
+      "What C means to hide a mark by putting something over it?"
     ]
   ]
 }
