@@ -225,6 +225,136 @@
       "ALIAS",
       2,
       "What A alternate name might a writer use instead of their real name?"
+    ],
+    [
+      "BABYSWING",
+      0,
+      "What B playground seat has leg holes to keep little riders from sliding out?"
+    ],
+    [
+      "BAGHANDLE",
+      0,
+      "What B part of a paper sack do you hold to carry it?"
+    ],
+    [
+      "CABINDOOR",
+      0,
+      "What C part of a little log house do you open to go inside?"
+    ],
+    [
+      "CANDYWRAPPER",
+      0,
+      "What C do you peel off a piece of taffy before eating it?"
+    ],
+    [
+      "FISHTANK",
+      0,
+      "What F glass box holds water and gives your pet guppy room to swim?"
+    ],
+    [
+      "GARAGEDOOR",
+      0,
+      "What G lifts up before a car can back out of its indoor parking spot?"
+    ],
+    [
+      "HANDBAG",
+      0,
+      "What H small bag with a strap can hold your keys and wallet?"
+    ],
+    [
+      "HEARTSHAPE",
+      0,
+      "What H shape with two bumps and a point can you draw on a valentine?"
+    ],
+    [
+      "INKDOT",
+      0,
+      "What I tiny spot can you make by tapping a pen tip on paper?"
+    ],
+    [
+      "KNEEPATCH",
+      0,
+      "What K piece of cloth covers a hole at the knee of your pants?"
+    ],
+    [
+      "MITTENTHUMB",
+      0,
+      "What M part of a mitten has room for just your thumb?"
+    ],
+    [
+      "YEARBOOKPHOTO",
+      1,
+      "What Y school picture is printed with your name in a book about the school year?"
+    ],
+    [
+      "QUARTERPINT",
+      1,
+      "What Q volume is half a cup when using U.S. liquid measures?"
+    ],
+    [
+      "QUICKCHANGE",
+      1,
+      "What Q is a costume switch actors complete in seconds between scenes?"
+    ],
+    [
+      "UNDERSHOT",
+      1,
+      "What U word describes a basketball shot that did not go far enough to reach the basket?"
+    ],
+    [
+      "UNEVENLY",
+      1,
+      "What U adverb describes sharing eight cookies so that one friend gets six and another gets two?"
+    ],
+    [
+      "UPRIGHTPIANO",
+      1,
+      "What U piano has its strings arranged vertically so it fits neatly against a wall?"
+    ],
+    [
+      "VARY",
+      1,
+      "What V verb means to change something instead of doing it the same way every time?"
+    ],
+    [
+      "VANTAGEPOINT",
+      1,
+      "What V is the spot you stand in to get a good view of an event?"
+    ],
+    [
+      "ZIPPERPOUCH",
+      0,
+      "What Z little bag has a zipper to keep your pencils from falling out?"
+    ],
+    [
+      "ZOOENTRANCE",
+      0,
+      "What Z gate do you go through when you first arrive to see the animals?"
+    ],
+    [
+      "YELLOWCRAYON",
+      0,
+      "What Y drawing stick could you use to color the sun like a lemon?"
+    ],
+    [
+      "YEAREND",
+      1,
+      "What Y marks the close of a calendar year on December 31?"
+    ],
+    [
+      "ZIGZAGPATTERN",
+      1,
+      "What Z repeating pattern bends sharply left and right instead of gently curving?"
+    ],
+    [
+      "ZONEOFCONTROL",
+      2,
+      "What Z around a piece on some strategy game boards limits how opposing pieces can move?"
+    ],
+    [
+      "ZOOGEOGRAPHY",
+      2,
+      "What Z branch of geography studies where animal species live around the world and why?"
     ]
   ]
 }
