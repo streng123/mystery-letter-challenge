@@ -1,0 +1,86 @@
+{
+  "target": [
+    400,
+    400,
+    200
+  ],
+  "status": "partial_reviewed",
+  "coverageScope": "whole_game",
+  "rows": [
+    [
+      "DOGTREAT",
+      0,
+      "What D small snack could you give your puppy after it learns to sit?"
+    ],
+    [
+      "SNOWSUIT",
+      0,
+      "What S warm outfit covers your arms and legs when you play in the snow??"
+    ],
+    [
+      "CEREALBOX",
+      0,
+      "What C carton might you tip to pour crunchy flakes into your breakfast bowl?"
+    ],
+    [
+      "BACKPACKSTRAP",
+      0,
+      "What B part goes over your shoulder when you wear your bag to school?"
+    ],
+    [
+      "BIKEPEDAL",
+      0,
+      "What B part do you push with your foot to make your bicycle go??"
+    ],
+    [
+      "BEDPOST",
+      0,
+      "What B upright piece can rise above the mattress at a corner of a bed??"
+    ],
+    [
+      "SPOONREST",
+      1,
+      "What S little dish keeps a cooking spoon from dripping onto the counter?"
+    ],
+    [
+      "PATTERNED",
+      1,
+      "What P adjective describes a fabric covered with a repeated design instead of one plain color?"
+    ],
+    [
+      "GROUNDCOVER",
+      1,
+      "What G low plant can spread into a carpet where tall grass is not wanted?"
+    ],
+    [
+      "CROSSBREEZE",
+      1,
+      "What C flow of air enters an opening on one side and leaves through another?"
+    ],
+    [
+      "SAFETYRAIL",
+      1,
+      "What S barrier along the edge of a raised walkway helps keep people from falling off?"
+    ],
+    [
+      "AIRTIGHT",
+      1,
+      "What A word describes a closed container that will not let air in or out?"
+    ],
+    [
+      "TRIPLEPOINT",
+      2,
+      "What T combination of temperature and pressure lets a pure substance's solid, liquid, and gas coexist in equilibrium?"
+    ],
+    [
+      "TURNBUCKLE",
+      2,
+      "What T fitting tightens a cable by turning a central body that draws its threaded ends in?"
+    ],
+    [
+      "TILESPACER",
+      1,
+      "What T small piece sets an even gap between tiles while they are being laid?"
+    ]
+  ]
+}
