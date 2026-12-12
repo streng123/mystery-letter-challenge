@@ -395,6 +395,521 @@
       "KNOCKOVER",
       0,
       "What K phrase means to bump something and make it fall down?"
+    ],
+    [
+      "KITCHENSINK",
+      0,
+      "What K place with a drain do you wash dishes in?"
+    ],
+    [
+      "LADLE",
+      0,
+      "What L deep spoon can lift soup from a pot to a bowl?"
+    ],
+    [
+      "LAMPPOST",
+      0,
+      "What L tall pole holds a light over a sidewalk?"
+    ],
+    [
+      "LAWNCHAIR",
+      0,
+      "What L seat can you carry outside to sit on the grass?"
+    ],
+    [
+      "LEAFPILE",
+      0,
+      "What L heap could you jump into after someone rakes the yard?"
+    ],
+    [
+      "LIPSTICK",
+      0,
+      "What L stick of color might someone rub on their lips?"
+    ],
+    [
+      "MILKCARTON",
+      0,
+      "What M paper box can hold the white drink served at lunch?"
+    ],
+    [
+      "MISSING",
+      0,
+      "What M word describes a puzzle piece you cannot find?"
+    ],
+    [
+      "MUDFLAP",
+      0,
+      "What M flap behind a truck wheel can stop mud from flying?"
+    ],
+    [
+      "MUDPUDDLE",
+      0,
+      "What M pool of dirty water can turn your boots brown?"
+    ],
+    [
+      "MUSICALCHAIRS",
+      0,
+      "What M game makes you find a seat when the song stops?"
+    ],
+    [
+      "NECKHOLE",
+      0,
+      "What N opening in a sweater do you put your head through?"
+    ],
+    [
+      "NICKED",
+      0,
+      "What N word means made a small cut or dent in something?"
+    ],
+    [
+      "NOISEMAKER",
+      0,
+      "What N party toy can make a loud sound when you blow into it?"
+    ],
+    [
+      "NOODLESOUP",
+      0,
+      "What N soup has long thin strips of pasta in the broth?"
+    ],
+    [
+      "NOTEPAD",
+      0,
+      "What N pad of paper can you use to write a quick message?"
+    ],
+    [
+      "NUTSHELL",
+      0,
+      "What N hard outer covering must you crack off a walnut?"
+    ],
+    [
+      "ONIONRINGS",
+      0,
+      "What O fried circles are made from pieces of a vegetable with layers?"
+    ],
+    [
+      "OPENWIDE",
+      0,
+      "What O words might a dentist say to get a better look inside your mouth?"
+    ],
+    [
+      "OUTSIDEVOICE",
+      0,
+      "What O loud way of talking can you use in the yard instead of indoors?"
+    ],
+    [
+      "OVENDOOR",
+      0,
+      "What O door do you pull open to take out the pie after baking?"
+    ],
+    [
+      "PAJAMAPANTS",
+      0,
+      "What P pants do you wear to sleep as part of your night clothes?"
+    ],
+    [
+      "PAPERBAG",
+      0,
+      "What P bag might a store give you that you can fold flat?"
+    ],
+    [
+      "PAPERDOLL",
+      0,
+      "What P flat toy person can you cut out from a sheet?"
+    ],
+    [
+      "PAPERTOWELS",
+      0,
+      "What P sheets from a roll can soak up spilled juice?"
+    ],
+    [
+      "PASTASAUCE",
+      0,
+      "What P red topping might you spoon over spaghetti?"
+    ],
+    [
+      "PEBBLES",
+      0,
+      "What P word names little stones that could fit in your shoe?"
+    ],
+    [
+      "PICKLEJAR",
+      0,
+      "What P glass container holds sour cucumbers in liquid?"
+    ],
+    [
+      "PIGTAILS",
+      0,
+      "What P hairstyle has two bunches of hair, one on each side?"
+    ],
+    [
+      "PIZZABOX",
+      0,
+      "What P flat square carton could hold a whole round meal topped with cheese?"
+    ],
+    [
+      "PLAIDSHIRT",
+      0,
+      "What P shirt has crossing bands of color that make squares?"
+    ],
+    [
+      "PLAYFOOD",
+      0,
+      "What P toy could look like fruit yet be made of wood or plastic?"
+    ],
+    [
+      "PLUSHIE",
+      0,
+      "What P word means a soft stuffed toy that you can hug?"
+    ],
+    [
+      "PRESCHOOLER",
+      0,
+      "What P word describes a child who goes to school before kindergarten?"
+    ],
+    [
+      "PUFFEDUP",
+      0,
+      "What P phrase describes a bag that swells after you blow air into it?"
+    ],
+    [
+      "CHANGEPURSE",
+      1,
+      "What C small pouch can keep loose coins from rolling around in a bigger bag?"
+    ],
+    [
+      "CHAPTERTITLE",
+      1,
+      "What C short name at the start of a section tells you what that part of a book is about?"
+    ],
+    [
+      "CHARACTERTRAIT",
+      1,
+      "What C quality such as patience or courage tells what a person in a story is like?"
+    ],
+    [
+      "CHECKLIST",
+      1,
+      "What C list lets you mark each task after you complete it?"
+    ],
+    [
+      "CHIMNEYCAP",
+      1,
+      "What C cover on top of a chimney can stop rain from coming in?"
+    ],
+    [
+      "CHOCOLATECHIPS",
+      1,
+      "What C little pieces melt into spots of sweetness when you bake cookies?"
+    ],
+    [
+      "CHORECHART",
+      1,
+      "What C display tells family members which jobs they are meant to do that week?"
+    ],
+    [
+      "CITYBLOCK",
+      1,
+      "What C section of buildings and sidewalks is usually surrounded by streets on all sides?"
+    ],
+    [
+      "CITYCOUNCIL",
+      1,
+      "What C group elected by local voters makes decisions for a town or city?"
+    ],
+    [
+      "CLEANUPCREW",
+      1,
+      "What C group comes in after an event to collect trash and put things back in place?"
+    ],
+    [
+      "CLIMBINGWALL",
+      1,
+      "What C upright gym surface has grips you use to go up and down?"
+    ],
+    [
+      "CLOCKTOWER",
+      1,
+      "What C tall building part has a large timepiece visible from far away?"
+    ],
+    [
+      "CLOTHINGTAG",
+      1,
+      "What C little label on a garment may list its size or how to wash it?"
+    ],
+    [
+      "CLOUDBANK",
+      1,
+      "What C mass of clouds can cover a big strip of sky near the horizon?"
+    ],
+    [
+      "COATHOOK",
+      1,
+      "What C curved wall piece can hold a jacket by its loop?"
+    ],
+    [
+      "COLDCUTS",
+      1,
+      "What C chilled slices of cooked or cured meat might you put in a sandwich?"
+    ],
+    [
+      "COLDSNAP",
+      1,
+      "What C phrase describes a sudden short period of much colder weather?"
+    ],
+    [
+      "COLORBLEND",
+      1,
+      "What C mixture can you get when you combine paints to make a different shade?"
+    ],
+    [
+      "COMEDYSHOW",
+      1,
+      "What C performance is meant mainly to make people laugh?"
+    ],
+    [
+      "COMMUNITYGARDEN",
+      1,
+      "What C growing space is shared among people from the same neighborhood?"
+    ],
+    [
+      "COMPOSTBIN",
+      1,
+      "What C container holds food scraps and yard waste while they break down?"
+    ],
+    [
+      "CONCERTTICKET",
+      1,
+      "What C printed or digital pass gets you into a live music performance?"
+    ],
+    [
+      "CONCLUSION",
+      1,
+      "What C final part of a report sums up the points discussed earlier?"
+    ],
+    [
+      "CONDITIONER",
+      1,
+      "What C hair product is put on after shampoo to make tangles easier to comb out?"
+    ],
+    [
+      "COOKINGSPRAY",
+      1,
+      "What C mist of oil can coat a pan to keep food from sticking?"
+    ],
+    [
+      "COOLINGRACK",
+      1,
+      "What C raised wire stand can let air move under fresh cookies after baking?"
+    ],
+    [
+      "COUCHCUSHION",
+      1,
+      "What C padded piece makes a seat on a sofa softer?"
+    ],
+    [
+      "COURTYARD",
+      1,
+      "What C open area without a roof is surrounded fully or partly by buildings?"
+    ],
+    [
+      "CRAFTFAIR",
+      1,
+      "What C event lets makers display and sell handmade items such as pottery or quilts?"
+    ],
+    [
+      "CROSSCOUNTRY",
+      1,
+      "What C running sport usually follows an outdoor trail over varied ground rather than around a track?"
+    ],
+    [
+      "CROWDFUNDING",
+      1,
+      "What C way of raising money relies on collecting many smaller contributions from different people?"
+    ],
+    [
+      "CURRENTEVENTS",
+      1,
+      "What C name means news stories about things happening around the world now?"
+    ],
+    [
+      "CURSIVE",
+      1,
+      "What C style of handwriting commonly joins the letters within each word?"
+    ],
+    [
+      "DANCERECITAL",
+      1,
+      "What D performance gives students a chance to show the dance steps they’ve practiced?"
+    ],
+    [
+      "DATATABLE",
+      1,
+      "What D chart organizes observations into columns and rows rather than drawing them as bars?"
+    ],
+    [
+      "DAYTRIP",
+      1,
+      "What D journey takes you somewhere and back without staying overnight?"
+    ],
+    [
+      "DECODER",
+      1,
+      "What D tool can turn a message written in a code back into words you can read?"
+    ],
+    [
+      "DECORATION",
+      1,
+      "What D noun describes an item added to a room to make it look nicer or more festive?"
+    ],
+    [
+      "DEFINITION",
+      1,
+      "What D part of a dictionary entry tells you what a listed word means?"
+    ],
+    [
+      "DEMONSTRATION",
+      1,
+      "What D kind of lesson teaches how something works by showing it instead of only describing it?"
+    ],
+    [
+      "DESERTCLIMATE",
+      1,
+      "What D kind of climate gets very little rain during most years?"
+    ],
+    [
+      "DIAGONALLINE",
+      1,
+      "What D kind of line slants instead of going flat across or straight up and down?"
+    ],
+    [
+      "DICTATION",
+      1,
+      "What D classroom exercise asks you to write the words as a teacher says them aloud?"
+    ],
+    [
+      "DIGITALCLOCK",
+      1,
+      "What D timekeeper displays the time as numerals instead of pointing with hands?"
+    ],
+    [
+      "DIGITALPHOTO",
+      1,
+      "What D picture can be saved as a file instead of being kept only on film?"
+    ],
+    [
+      "DININGROOM",
+      1,
+      "What D room in a home is set up for sitting down to meals?"
+    ],
+    [
+      "DIRECTIONALSIGN",
+      1,
+      "What D notice uses arrows to show which way to go?"
+    ],
+    [
+      "DISHWASHERTAB",
+      1,
+      "What D small cleaning tablet dissolves inside the machine that washes dishes?"
+    ],
+    [
+      "DOGTRAINER",
+      1,
+      "What D worker might teach a puppy to sit or come when called?"
+    ],
+    [
+      "DOWNHILLSKIS",
+      1,
+      "What D long narrow gear helps you slide down a snowy slope?"
+    ],
+    [
+      "DRIVETHROUGH",
+      1,
+      "What D service lets you order and pick up food while staying in a vehicle?"
+    ],
+    [
+      "DROPPER",
+      1,
+      "What D tool can add liquid one small drop at a time?"
+    ],
+    [
+      "ANNUALRING",
+      2,
+      "What A growth layer in a tree trunk often represents one year?"
+    ],
+    [
+      "ARTICULATION",
+      2,
+      "What A musical term tells how a note begins, ends, or connects to the next note?"
+    ],
+    [
+      "ASYMMETRY",
+      2,
+      "What A word describes an arrangement where two sides aren’t mirror images?"
+    ],
+    [
+      "ATMOSPHERICPRESSURE",
+      2,
+      "What A force per unit area is exerted by the weight of the air above a surface?"
+    ],
+    [
+      "ATTRIBUTION",
+      2,
+      "What A text gives credit for a quotation or assigns a work to its creator?"
+    ],
+    [
+      "AUDIOMIXER",
+      2,
+      "What A device combines signals from multiple microphones and lets you set their individual levels?"
+    ],
+    [
+      "AXIOM",
+      2,
+      "What A starting statement is accepted as true within a system without a proof?"
+    ],
+    [
+      "BACKLIST",
+      2,
+      "What B publishing term describes books issued in previous years that remain available to buy?"
+    ],
+    [
+      "BALLAST",
+      2,
+      "What B weight is carried low in a boat to help it stay steady?"
+    ],
+    [
+      "BIODEGRADABLE",
+      2,
+      "What B adjective means capable of being broken down by living organisms?"
+    ],
+    [
+      "BIOMIMICRY",
+      2,
+      "What B design approach imitates ideas found in living things, such as surfaces that mimic lotus leaves?"
+    ],
+    [
+      "BLACKOUTCURTAIN",
+      2,
+      "What B thick window fabric is designed to block most light from entering a room?"
+    ],
+    [
+      "BLANKVERSE",
+      2,
+      "What B poetic form keeps a steady meter, often ten syllables per line, but leaves the line ends unrhymed?"
+    ],
+    [
+      "BORDERLESSPRINTING",
+      2,
+      "What B printer setting extends an image right to the paper’s edges without leaving white margins?"
+    ],
+    [
+      "BRANCHINGNARRATIVE",
+      2,
+      "What B story structure gives readers or players choices that take them to different scenes?"
+    ],
+    [
+      "BYPASSROUTE",
+      2,
+      "What B road is designed to carry traffic around a crowded town rather than through its center?"
     ]
   ]
 }
