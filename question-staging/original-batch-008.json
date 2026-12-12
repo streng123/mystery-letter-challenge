@@ -986,6 +986,241 @@
       "CUCKOO",
       1,
       "What C bird gives its name to a clock that makes a repeated call on the hour?"
+    ],
+    [
+      "DAWDLE",
+      1,
+      "What D verb means to move slowly and waste time when someone wants you to hurry?"
+    ],
+    [
+      "DECENT",
+      1,
+      "What D adjective means good enough without being especially good or especially bad?"
+    ],
+    [
+      "DECOR",
+      1,
+      "What D is the style of the colors, furniture, and decorations in a room?"
+    ],
+    [
+      "DEFROST",
+      1,
+      "What D verb means to remove ice from something like a car's windshield?"
+    ],
+    [
+      "DELETE",
+      1,
+      "What D means to remove a word or file so it is no longer there?"
+    ],
+    [
+      "DIGGER",
+      0,
+      "What D machine might scoop dirt out of a hole at a building site?"
+    ],
+    [
+      "DIRT",
+      0,
+      "What D loose brown stuff in a garden can stick to your knees?"
+    ],
+    [
+      "DOZE",
+      0,
+      "What D means to fall into a light sleep for a little while?"
+    ],
+    [
+      "DRAFTY",
+      1,
+      "What D adjective describes a room where unwanted cold air blows in through gaps?"
+    ],
+    [
+      "DRENCH",
+      1,
+      "What D verb means to soak something completely, the way rain can soak a coat?"
+    ],
+    [
+      "DUFFEL",
+      1,
+      "What D type of soft bag often has a long round body and handles on top?"
+    ],
+    [
+      "FAINT",
+      1,
+      "What F adjective describes a noise you can barely hear from where you are?"
+    ],
+    [
+      "FALLOW",
+      2,
+      "What F adjective describes farmland left without a crop for a period?"
+    ],
+    [
+      "FASTFOOD",
+      0,
+      "What F meal can you pick up soon after you order, like burgers and fries?"
+    ],
+    [
+      "FEEL",
+      0,
+      "What F means to use your fingers to tell if something is rough or smooth?"
+    ],
+    [
+      "FEVER",
+      0,
+      "What F can you have when your body feels hotter than usual because you're sick?"
+    ],
+    [
+      "FIDGET",
+      1,
+      "What F verb means to keep making small restless movements, even while sitting?"
+    ],
+    [
+      "FLAKE",
+      0,
+      "What F little piece can peel from an old coat of paint?"
+    ],
+    [
+      "FLANNEL",
+      1,
+      "What F soft fabric with a brushed surface can make warm shirts or pajamas?"
+    ],
+    [
+      "FLASK",
+      1,
+      "What F container often has a narrow neck and can hold liquids in a science classroom?"
+    ],
+    [
+      "FLIES",
+      0,
+      "What F word fits “A bird ___ across the sky”?"
+    ],
+    [
+      "FLING",
+      0,
+      "What F means to throw something quickly with a big swing of your arm?"
+    ],
+    [
+      "FLOWN",
+      1,
+      "What F fits “The birds have ___ away for the winter”?"
+    ],
+    [
+      "FOREMAN",
+      2,
+      "What F is a person who supervises a team doing jobs on a building site?"
+    ],
+    [
+      "FREEDOM",
+      1,
+      "What F is the ability to make choices without someone else deciding everything for you?"
+    ],
+    [
+      "FRONTROW",
+      0,
+      "What F line of seats is nearest to the stage at a show?"
+    ],
+    [
+      "FULLY",
+      1,
+      "What F adverb means completely, as in shutting a door all the way?"
+    ],
+    [
+      "FUZZ",
+      0,
+      "What F soft fluff can cover the outside of a peach?"
+    ],
+    [
+      "GALA",
+      2,
+      "What G is a special celebration, usually with entertainment or formal clothes?"
+    ],
+    [
+      "GAS",
+      1,
+      "What G state of matter spreads out to fill its container instead of staying at the bottom?"
+    ],
+    [
+      "GIANT",
+      0,
+      "What G very large person appears in the story about the magic beanstalk?"
+    ],
+    [
+      "GIG",
+      2,
+      "What G short name can a musician use for a paid job playing at an event?"
+    ],
+    [
+      "GINGER",
+      1,
+      "What G spicy underground stem is grated or dried to flavor cookies and tea?"
+    ],
+    [
+      "GLINT",
+      1,
+      "What G small flash can come from sunlight bouncing off a piece of metal?"
+    ],
+    [
+      "GLUM",
+      0,
+      "What G word describes someone looking sad and not very hopeful?"
+    ],
+    [
+      "GOLDENROD",
+      1,
+      "What G plant often grows in fields with sprays of many tiny yellow flowers?"
+    ],
+    [
+      "GOODIES",
+      0,
+      "What G word means the little treats you might find inside a party bag?"
+    ],
+    [
+      "GOO",
+      0,
+      "What G sticky stuff might stretch between your fingers when you pull them apart?"
+    ],
+    [
+      "GRANT",
+      2,
+      "What G amount of money may an organization give for a project without requiring repayment?"
+    ],
+    [
+      "GRAPH",
+      1,
+      "What G drawing uses lines, bars, or points to show how numbers relate?"
+    ],
+    [
+      "GRASP",
+      0,
+      "What G means to take hold of something firmly with your hand?"
+    ],
+    [
+      "GRATE",
+      1,
+      "What G covering with metal bars lets water go down into a drain?"
+    ],
+    [
+      "GREASE",
+      1,
+      "What G oily material can be used to reduce rubbing between moving machine parts?"
+    ],
+    [
+      "GRITTY",
+      1,
+      "What G adjective describes a texture that feels rough from tiny hard particles?"
+    ],
+    [
+      "GROOM",
+      1,
+      "What G means to brush and clean an animal's coat?"
+    ],
+    [
+      "GURGLE",
+      1,
+      "What G bubbling sound might water make as it goes down a nearly empty drain?"
+    ],
+    [
+      "GUSH",
+      1,
+      "What G verb means to pour out fast in a large amount?"
     ]
   ]
 }
