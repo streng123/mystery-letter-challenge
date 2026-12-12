@@ -1,0 +1,190 @@
+{
+  "target": [
+    400,
+    400,
+    200
+  ],
+  "status": "partial_reviewed",
+  "rows": [
+    [
+      "AFRAID",
+      0,
+      "What A word means feeling scared?"
+    ],
+    [
+      "ALONE",
+      0,
+      "If no one is there with you, what A word describes how you are?"
+    ],
+    [
+      "ANOTHER",
+      0,
+      "What A word means one more, as in “May I have ___ cookie”?"
+    ],
+    [
+      "ANSWERED",
+      0,
+      "What A word fits “The teacher asked a question and I ___ it”?"
+    ],
+    [
+      "ASHAMED",
+      1,
+      "What A word means feeling bad because you think you did something wrong?"
+    ],
+    [
+      "ASLEEP",
+      0,
+      "If your puppy is no longer awake, it is ___."
+    ],
+    [
+      "ATTACH",
+      1,
+      "What A word means to join one thing to another, like a note to a picture?"
+    ],
+    [
+      "BACKYARD",
+      0,
+      "What part of a yard is on the side of a house opposite the street?"
+    ],
+    [
+      "BALD",
+      0,
+      "What B word means having no hair on top of your head?"
+    ],
+    [
+      "BAREFOOT",
+      0,
+      "What word describes feet that have no shoes or socks on?"
+    ],
+    [
+      "BARKING",
+      0,
+      "What B word means making the loud sounds dogs make?"
+    ],
+    [
+      "BEFORE",
+      0,
+      "What B word is the opposite of after?"
+    ],
+    [
+      "BEGAN",
+      0,
+      "What B word fits “Yesterday the game ___ at noon”?"
+    ],
+    [
+      "BELONG",
+      0,
+      "What B word fits “Does this backpack ___ to you”?"
+    ],
+    [
+      "BENT",
+      0,
+      "What B word describes a straw after it has been folded or curved?"
+    ],
+    [
+      "BIGGEST",
+      0,
+      "What B word means larger than all the others?"
+    ],
+    [
+      "BLACKOUT",
+      1,
+      "What B word can mean a time when the electricity goes off across a neighborhood?"
+    ],
+    [
+      "BLINK",
+      0,
+      "What B word means to quickly close and open your eyes?"
+    ],
+    [
+      "BLOOMING",
+      0,
+      "What B word means flowers are opening?"
+    ],
+    [
+      "BLOWN",
+      0,
+      "What B word fits “The wind has ___ leaves all over the yard”?"
+    ],
+    [
+      "BOILINGPOINT",
+      2,
+      "What two-word term means the temperature at which a liquid boils under a given pressure?"
+    ],
+    [
+      "BOLTED",
+      1,
+      "What B word can mean ran away suddenly, as when a startled rabbit darts from a bush?"
+    ],
+    [
+      "BOO",
+      0,
+      "What short B word might you say when you jump out to startle a friend?"
+    ],
+    [
+      "BORROW",
+      0,
+      "What B word means to use someone's thing and return it later?"
+    ],
+    [
+      "BOTH",
+      0,
+      "What B word means the two together, as in “I wore ___ mittens”?"
+    ],
+    [
+      "BOTTOMLESS",
+      1,
+      "What adjective beginning with B describes a hole that seems to go on down forever?"
+    ],
+    [
+      "BOUNCE",
+      0,
+      "What B word means to hit the floor and spring back up?"
+    ],
+    [
+      "BREAKABLE",
+      1,
+      "What B word means something can crack or shatter if you drop it?"
+    ],
+    [
+      "BRIGHTER",
+      0,
+      "What B word means giving off more light than before?"
+    ],
+    [
+      "BUBBLING",
+      0,
+      "What is water doing when lots of little pockets of air rise to the top?"
+    ],
+    [
+      "BUNDLED",
+      1,
+      "What B word means wrapped up warmly in several layers?"
+    ],
+    [
+      "BURIED",
+      0,
+      "What B word fits “The dog ___ its bone under the dirt”?"
+    ],
+    [
+      "BUTTERED",
+      0,
+      "What B word describes toast after you spread butter on it?"
+    ],
+    [
+      "BUY",
+      0,
+      "What B word means to pay for something so you can keep it?"
+    ],
+    [
+      "CALLED",
+      0,
+      "What C word fits “Yesterday I ___ my friend on the phone”?"
+    ],
+    [
+      "CAMPING",
+      0,
+      "What C word means spending the night outside, usually in a tent?"
+    ]
+  ]
+}
