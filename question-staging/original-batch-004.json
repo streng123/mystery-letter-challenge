@@ -185,6 +185,991 @@
       "CAMPING",
       0,
       "What C word means spending the night outside, usually in a tent?"
+    ],
+    [
+      "CARELESS",
+      1,
+      "What C word describes someone who is not using enough care to avoid mistakes?"
+    ],
+    [
+      "CARPOOL",
+      1,
+      "What word names people sharing a ride in one car instead of driving separately?"
+    ],
+    [
+      "CAUGHT",
+      0,
+      "What C word fits “The ball flew toward me and I ___ it”?"
+    ],
+    [
+      "CELEBRATE",
+      1,
+      "What C word describes doing something special because it is someone's birthday or a holiday?"
+    ],
+    [
+      "CHALKY",
+      1,
+      "What adjective means dry and powdery to the touch like a piece of chalk?"
+    ],
+    [
+      "CHASED",
+      0,
+      "What C word fits “The puppy ___ a ball that rolled away yesterday”?"
+    ],
+    [
+      "CHAT",
+      0,
+      "What C word means to have a friendly talk?"
+    ],
+    [
+      "CHEAP",
+      0,
+      "What C word means not costing much money?"
+    ],
+    [
+      "CHECKED",
+      0,
+      "What C word fits “I ___ my work again to make sure it was right”?"
+    ],
+    [
+      "CHEERFUL",
+      1,
+      "What C word means in a happy mood and ready to smile?"
+    ],
+    [
+      "CHEW",
+      0,
+      "What C word means to break food into small pieces with your teeth?"
+    ],
+    [
+      "CHILLY",
+      0,
+      "What C word means a little cold?"
+    ],
+    [
+      "CHIP",
+      0,
+      "What C word means one thin, crunchy slice of potato?"
+    ],
+    [
+      "CHIRP",
+      0,
+      "What C word means the short, high sound made by many small birds?"
+    ],
+    [
+      "CHOCK",
+      2,
+      "What small wedge is placed against a wheel to keep it from rolling?"
+    ],
+    [
+      "CHOP",
+      0,
+      "What C word means to cut food into pieces with quick strokes of a knife?"
+    ],
+    [
+      "CHOSEN",
+      1,
+      "What C word fits “This is the book I have ___ to read next”?"
+    ],
+    [
+      "CHUCKLE",
+      1,
+      "What C word names a quiet little laugh?"
+    ],
+    [
+      "CHURN",
+      1,
+      "What C word means to stir cream so hard that it turns into butter?"
+    ],
+    [
+      "CLAP",
+      0,
+      "What C word means to hit your hands together to make a sound?"
+    ],
+    [
+      "CLEAN",
+      0,
+      "What C word means not dirty?"
+    ],
+    [
+      "CLIMB",
+      0,
+      "What C word means to go up something using your hands or feet?"
+    ],
+    [
+      "CLOCKWISE",
+      1,
+      "What term means moving in the same direction as the hands on a clock?"
+    ],
+    [
+      "CLOGGED",
+      1,
+      "What C word describes a drain that will not let water through because it is blocked?"
+    ],
+    [
+      "CLOMP",
+      1,
+      "What C verb means to walk with loud, heavy steps, as in big wet boots?"
+    ],
+    [
+      "CLOTH",
+      0,
+      "What C word means fabric you can sew into clothes?"
+    ],
+    [
+      "COARSE",
+      1,
+      "What C word describes salt made of large rough grains instead of fine powder?"
+    ],
+    [
+      "COATED",
+      1,
+      "What C word means covered with a layer of something, like a pretzel dipped in chocolate?"
+    ],
+    [
+      "COMFORT",
+      1,
+      "What C verb means to help someone feel better when they are upset?"
+    ],
+    [
+      "COMMON",
+      1,
+      "What C word means often seen or found rather than rare?"
+    ],
+    [
+      "COMPLAIN",
+      1,
+      "What C word means to say you are unhappy about something?"
+    ],
+    [
+      "CONCEALED",
+      2,
+      "What adjective beginning with C means hidden carefully so it is not seen?"
+    ],
+    [
+      "CONCENTRATE",
+      1,
+      "What C word means to keep your attention on one thing instead of letting it wander?"
+    ],
+    [
+      "CONCERT",
+      1,
+      "What C word names an event where musicians play songs for an audience?"
+    ],
+    [
+      "CONFIDENT",
+      1,
+      "What C word describes believing you can do something well?"
+    ],
+    [
+      "CONFUSE",
+      1,
+      "What C verb means to make someone unsure because the information is not clear?"
+    ],
+    [
+      "CONNECT",
+      1,
+      "What C word means to join or link two things together?"
+    ],
+    [
+      "CONSERVED",
+      2,
+      "What C word means kept from being lost, wasted, or destroyed?"
+    ],
+    [
+      "CONSTANT",
+      2,
+      "What word beginning with C describes a value that stays the same during a calculation?"
+    ],
+    [
+      "CORRECT",
+      0,
+      "What C word means right instead of wrong?"
+    ],
+    [
+      "COUSINS",
+      0,
+      "What word means the children of your aunts or uncles?"
+    ],
+    [
+      "COWBOY",
+      0,
+      "What C word names a man who often rides a horse while looking after cattle?"
+    ],
+    [
+      "CREEPING",
+      1,
+      "What C word means moving very slowly and quietly to avoid being noticed?"
+    ],
+    [
+      "CROOKED",
+      0,
+      "What C word means not straight, like a picture hanging at an angle?"
+    ],
+    [
+      "CROWD",
+      0,
+      "What C word means a large group of people in one place?"
+    ],
+    [
+      "CRUNCHY",
+      0,
+      "What C word describes chips that make a crackling sound when you bite them?"
+    ],
+    [
+      "CRYING",
+      0,
+      "What are you doing when tears run down your face and you sob?"
+    ],
+    [
+      "CURB",
+      1,
+      "What short raised edge separates a street from the sidewalk?"
+    ],
+    [
+      "CURLY",
+      0,
+      "What C word means shaped into loops, like some people's hair?"
+    ],
+    [
+      "DABBED",
+      1,
+      "What D word fits “I ___ the paint on in little spots rather than rubbing it across the page”?"
+    ],
+    [
+      "DAINTY",
+      1,
+      "What D word can mean small and delicate, like a cup that looks easy to break?"
+    ],
+    [
+      "DAMPEN",
+      1,
+      "What D word means to make something a little wet without soaking it?"
+    ],
+    [
+      "DANGLING",
+      0,
+      "What D word means hanging down loosely and moving around?"
+    ],
+    [
+      "DASH",
+      0,
+      "What D word means to run somewhere fast?"
+    ],
+    [
+      "DEBRIEF",
+      2,
+      "What verb means to talk through what happened after a job or event has finished, to learn from it?"
+    ],
+    [
+      "DECK",
+      0,
+      "What D word means the set of cards used for a card game?"
+    ],
+    [
+      "DECORATE",
+      0,
+      "What D word means to make something look nicer by putting decorations on it?"
+    ],
+    [
+      "DECREASE",
+      1,
+      "What D word means to get smaller in size or amount?"
+    ],
+    [
+      "DEEPER",
+      0,
+      "What D word means reaching farther down than before?"
+    ],
+    [
+      "DEFEAT",
+      1,
+      "What D verb means to win against someone in a contest or game?"
+    ],
+    [
+      "DEFEND",
+      1,
+      "What D verb means to protect something, such as stopping the other team from scoring?"
+    ],
+    [
+      "DEGREE",
+      1,
+      "What D word names the unit used for measuring temperature on a thermometer?"
+    ],
+    [
+      "DENSE",
+      2,
+      "What D adjective describes a material that has a lot of mass packed into a small volume?"
+    ],
+    [
+      "DEPICT",
+      2,
+      "What D verb means to show something in a picture or describe it clearly in words?"
+    ],
+    [
+      "DESCENDANT",
+      2,
+      "What word beginning with D describes someone who is born several generations after an ancestor?"
+    ],
+    [
+      "DESPAIR",
+      2,
+      "What word starting with D means the loss of all hope?"
+    ],
+    [
+      "DEVOTED",
+      2,
+      "What adjective beginning with D describes someone who stays loyal and gives a lot of care or time to something?"
+    ],
+    [
+      "DIAGRAM",
+      1,
+      "What D word means a drawing made to show how something works or fits together?"
+    ],
+    [
+      "DILUTE",
+      2,
+      "What D verb means to make a solution less concentrated by adding more liquid such as water?"
+    ],
+    [
+      "DINE",
+      1,
+      "What D verb means to eat a meal, especially dinner?"
+    ],
+    [
+      "DIRECT",
+      1,
+      "What D adjective means straight to the place you are going, without an extra stop?"
+    ],
+    [
+      "DISABLE",
+      2,
+      "What D verb means to turn off a feature so it can no longer work?"
+    ],
+    [
+      "DISCUSS",
+      1,
+      "What D word means to talk about an idea together?"
+    ],
+    [
+      "DISLIKE",
+      1,
+      "What D word means to not enjoy or approve of something?"
+    ],
+    [
+      "DISMAY",
+      2,
+      "What D word means a sudden feeling of worry or disappointment?"
+    ],
+    [
+      "DISSOLVE",
+      1,
+      "What D verb describes what sugar does when it mixes into water and can no longer be seen?"
+    ],
+    [
+      "DIVERGE",
+      2,
+      "What D word means to spread apart in different directions, as two paths can?"
+    ],
+    [
+      "DIVIDE",
+      1,
+      "What D verb means to separate something into groups or parts?"
+    ],
+    [
+      "DODGE",
+      0,
+      "What D word means to move quickly aside so something misses you?"
+    ],
+    [
+      "DOGWALKER",
+      0,
+      "What two-word name means a person who takes a dog out for a walk?"
+    ],
+    [
+      "DONE",
+      0,
+      "What D word means finished, as in “My work is all ___”?"
+    ],
+    [
+      "DOORSTEP",
+      0,
+      "What step sits just outside the door where you enter a house?"
+    ],
+    [
+      "DOUBLE",
+      0,
+      "What D word means to make twice as much?"
+    ],
+    [
+      "DOUBTFUL",
+      1,
+      "What D adjective means not sure whether something is true or possible?"
+    ],
+    [
+      "DOWNSTAIRS",
+      0,
+      "What D word means on the floor below the one you are on?"
+    ],
+    [
+      "DOZING",
+      0,
+      "What D word means sleeping lightly, often for a short time?"
+    ],
+    [
+      "DRAPE",
+      1,
+      "What D word means to hang a cloth loosely over something?"
+    ],
+    [
+      "DREARY",
+      2,
+      "What D adjective means dull, gloomy, or sad, as on a gray day with no sun?"
+    ],
+    [
+      "DRENCHED",
+      1,
+      "What D word means completely wet, like clothes after getting caught in a storm?"
+    ],
+    [
+      "DRESS",
+      0,
+      "What one piece of clothing has a top and a skirt joined together?"
+    ],
+    [
+      "DROOPY",
+      0,
+      "What D word means hanging down loosely, like a plant that needs water?"
+    ],
+    [
+      "DUCKED",
+      0,
+      "What D word fits “I ___ my head so the ball would pass over me”?"
+    ],
+    [
+      "DUG",
+      0,
+      "What D word fits “I ___ a hole in the sand yesterday”?"
+    ],
+    [
+      "DUSTY",
+      0,
+      "What D word describes a shelf covered in a thin layer of dust?"
+    ],
+    [
+      "DWELL",
+      2,
+      "What D verb can mean to live in a place for a long time?"
+    ],
+    [
+      "EARNED",
+      0,
+      "What E word fits “I ___ the prize by practicing hard”?"
+    ],
+    [
+      "EAT",
+      0,
+      "What E word means to put food in your mouth and swallow it?"
+    ],
+    [
+      "ECONOMY",
+      2,
+      "What word names the system by which a society makes, buys, sells, and uses goods and services?"
+    ],
+    [
+      "EDUCATE",
+      1,
+      "What E word means to teach someone by giving them knowledge and practice?"
+    ],
+    [
+      "ELASTIC",
+      1,
+      "What E word describes a material that returns to its original length after being stretched?"
+    ],
+    [
+      "ELSE",
+      0,
+      "What E word fits “Do you want anything ___ to eat”?"
+    ],
+    [
+      "EMBARRASSED",
+      1,
+      "What E word describes how someone may feel after tripping in front of a crowd?"
+    ],
+    [
+      "EMERGENCY",
+      1,
+      "What word names a sudden serious situation that calls for quick action?"
+    ],
+    [
+      "EMIT",
+      2,
+      "What E verb means to give off something such as heat, sound, or light?"
+    ],
+    [
+      "ENCHANTED",
+      1,
+      "What E word describes an object changed or protected by magic in a fairy tale?"
+    ],
+    [
+      "ENDING",
+      0,
+      "What E word names the last part of a story?"
+    ],
+    [
+      "ENERGETIC",
+      1,
+      "What E adjective describes someone who seems full of energy and ready to move?"
+    ],
+    [
+      "ENJOY",
+      0,
+      "What E word means to like doing something?"
+    ],
+    [
+      "ENTHUSIAST",
+      2,
+      "What E word names a person who is very interested in an activity and enjoys it a lot?"
+    ],
+    [
+      "ENVIRONMENT",
+      1,
+      "What E word means the surroundings and conditions in which a living thing exists?"
+    ],
+    [
+      "ERASE",
+      0,
+      "What E word means to rub out a pencil mark?"
+    ],
+    [
+      "ERROR",
+      1,
+      "What E word means a mistake, like an incorrect answer in a calculation?"
+    ],
+    [
+      "EVEN",
+      0,
+      "What E word describes a surface that is flat and the same height all across?"
+    ],
+    [
+      "EVENT",
+      1,
+      "What E word names a planned thing that happens, such as a concert or race?"
+    ],
+    [
+      "EVENTUALLY",
+      1,
+      "What E word means in the end, even if it takes a while?"
+    ],
+    [
+      "EVIDENT",
+      2,
+      "What E adjective means easy to see or understand from what you know?"
+    ],
+    [
+      "EXAMINE",
+      1,
+      "What E word means to look at something closely to learn about it?"
+    ],
+    [
+      "EXAMPLE",
+      1,
+      "What E word names one case chosen to show how a general rule works?"
+    ],
+    [
+      "EXHAUSTED",
+      1,
+      "What E word means extremely tired after doing a lot of work?"
+    ],
+    [
+      "EXIST",
+      1,
+      "What E word means to be real or to be alive?"
+    ],
+    [
+      "EXPECT",
+      0,
+      "What E word means to think something will happen soon?"
+    ],
+    [
+      "EXPENSIVE",
+      1,
+      "What E word means costing a lot of money?"
+    ],
+    [
+      "EXPLORE",
+      0,
+      "What E word means to look around a new place to see what is there?"
+    ],
+    [
+      "EXPOSE",
+      2,
+      "What verb starting with E means to uncover something so other people can see it?"
+    ],
+    [
+      "FABLED",
+      2,
+      "What F adjective describes something famous in old stories even though it may not have been real?"
+    ],
+    [
+      "FACES",
+      0,
+      "What are the flat sides of a cube called?"
+    ],
+    [
+      "FACTORPAIR",
+      1,
+      "What two-word name is given to two numbers such as 3 and 4 that multiply to make 12?"
+    ],
+    [
+      "FADING",
+      0,
+      "What F word describes a picture whose colors are slowly getting lighter?"
+    ],
+    [
+      "FAITHFUL",
+      1,
+      "What F adjective means loyal and steady in keeping promises?"
+    ],
+    [
+      "FALL",
+      0,
+      "What F word is another name for the season after summer?"
+    ],
+    [
+      "FALLING",
+      0,
+      "What F word means dropping downward, as rain does from a cloud?"
+    ],
+    [
+      "FAMILYTREE",
+      1,
+      "What two-word name describes a diagram showing how people in a family are related?"
+    ],
+    [
+      "FAMOUS",
+      0,
+      "What F word describes someone many people know about?"
+    ],
+    [
+      "FARTHER",
+      0,
+      "What F word means a greater distance away?"
+    ],
+    [
+      "FASTEST",
+      0,
+      "What F word describes the runner who goes quicker than everyone else?"
+    ],
+    [
+      "FAVORITE",
+      0,
+      "What F word describes the book you like more than all your other books?"
+    ],
+    [
+      "FEEDER",
+      0,
+      "What F word means a container that holds seed for birds to eat?"
+    ],
+    [
+      "FELT",
+      0,
+      "What F word fits “I ___ cold when we stepped outside”?"
+    ],
+    [
+      "FETCH",
+      0,
+      "What F word means to go get something and bring it back?"
+    ],
+    [
+      "FEUD",
+      2,
+      "What short F word means a long-running fight or disagreement between groups?"
+    ],
+    [
+      "FEWER",
+      0,
+      "What F word means a smaller number of things?"
+    ],
+    [
+      "FIFTH",
+      0,
+      "If four runners got there before you, what place did you finish?"
+    ],
+    [
+      "FIFTY",
+      0,
+      "What number is five tens?"
+    ],
+    [
+      "FIRM",
+      0,
+      "What F word describes a peach that does not squish when gently pressed?"
+    ],
+    [
+      "FISHING",
+      0,
+      "What are you doing when you try to catch fish with a rod and line?"
+    ],
+    [
+      "FISHY",
+      1,
+      "What F adjective can mean that something seems strange or not quite honest?"
+    ],
+    [
+      "FIVE",
+      0,
+      "What number comes after four and before six?"
+    ],
+    [
+      "FIXED",
+      0,
+      "What F word means repaired instead of broken?"
+    ],
+    [
+      "FLASH",
+      0,
+      "What F word means a sudden, quick burst of light?"
+    ],
+    [
+      "FLAVOR",
+      1,
+      "What F word means the particular taste of something, such as lemon or mint?"
+    ],
+    [
+      "FLEECE",
+      1,
+      "What F word can name the thick coat of wool on a sheep?"
+    ],
+    [
+      "FLEETING",
+      2,
+      "What F adjective describes something that lasts only a very short time?"
+    ],
+    [
+      "FLICK",
+      0,
+      "What F word means a quick, sharp movement with one finger?"
+    ],
+    [
+      "FLIMSY",
+      1,
+      "What F word describes a shelf that is weak and might break easily?"
+    ],
+    [
+      "FLINCH",
+      1,
+      "What F word means to make a quick startled movement away from something unpleasant?"
+    ],
+    [
+      "FLIP",
+      0,
+      "What F word means to turn something all the way over?"
+    ],
+    [
+      "FLOATING",
+      0,
+      "What F word means staying on top of the water instead of sinking?"
+    ],
+    [
+      "FLOATPLANE",
+      1,
+      "What kind of airplane can land on water by using long floats under it?"
+    ],
+    [
+      "FLOURISH",
+      2,
+      "What F verb means to grow well, as a plant does in the right conditions?"
+    ],
+    [
+      "FLU",
+      0,
+      "What short F word names an illness that can cause aches, fever, and a cough?"
+    ],
+    [
+      "FLUSTERED",
+      2,
+      "What adjective means upset and confused because too much is happening at once?"
+    ],
+    [
+      "FLUTTER",
+      1,
+      "What F word means to move or flap lightly, like a butterfly's wings?"
+    ],
+    [
+      "FOLD",
+      0,
+      "What F word means to bend paper so one half covers the other?"
+    ],
+    [
+      "FOLLOW",
+      0,
+      "What F word means to go after someone along the same path?"
+    ],
+    [
+      "FOND",
+      1,
+      "What F word fits “She was ___ of that old dog because she liked it a lot”?"
+    ],
+    [
+      "FOOLISH",
+      1,
+      "What F word means not sensible or wise?"
+    ],
+    [
+      "FOREGROUND",
+      2,
+      "What part of a picture or scene seems closest to the viewer?"
+    ],
+    [
+      "FOREIGN",
+      1,
+      "What F word means from another country?"
+    ],
+    [
+      "FORGOT",
+      0,
+      "What F word fits “I ___ to turn off the light when I left”?"
+    ],
+    [
+      "FORMAL",
+      1,
+      "What F word describes clothing suited to a fancy ceremony rather than a picnic?"
+    ],
+    [
+      "FORMULA",
+      1,
+      "What F word names a rule written with numbers or letters that tells you how to calculate something?"
+    ],
+    [
+      "FORT",
+      0,
+      "What F word names a little shelter you build with blankets and chairs?"
+    ],
+    [
+      "FORTUNE",
+      1,
+      "What F word can mean a very large amount of money?"
+    ],
+    [
+      "FORTY",
+      0,
+      "What number is four tens?"
+    ],
+    [
+      "FORUM",
+      2,
+      "What F word names a place or online space where people discuss ideas and answer questions?"
+    ],
+    [
+      "FOUL",
+      1,
+      "What F word means breaking a rule in a sport, such as pushing an opponent?"
+    ],
+    [
+      "FOUND",
+      0,
+      "What F word fits “I ___ my missing mitten under the chair”?"
+    ],
+    [
+      "FOUNTAIN",
+      0,
+      "What F word names something in a park that sends water up into the air?"
+    ],
+    [
+      "FOURTEEN",
+      0,
+      "What number is one more than thirteen?"
+    ],
+    [
+      "FRACTURE",
+      2,
+      "What medical word names a crack or break in a bone?"
+    ],
+    [
+      "FRAGILE",
+      1,
+      "What F word describes something easy to break, like a thin glass ornament?"
+    ],
+    [
+      "FRANTIC",
+      2,
+      "What F adjective describes someone so upset or worried that they rush around without thinking clearly?"
+    ],
+    [
+      "FREE",
+      0,
+      "What F word means you do not have to pay for it?"
+    ],
+    [
+      "FREEHAND",
+      1,
+      "What F word means drawn without a ruler, template, or other guide?"
+    ],
+    [
+      "FREELY",
+      1,
+      "What F word describes doing something by choice, without anyone forcing you?"
+    ],
+    [
+      "FREEWAY",
+      1,
+      "What F word names a fast road that uses ramps instead of intersections or traffic lights?"
+    ],
+    [
+      "FRESHER",
+      0,
+      "What F word describes the loaf baked more recently?"
+    ],
+    [
+      "FROSTING",
+      0,
+      "What F word means the sweet coating spread on a cake?"
+    ],
+    [
+      "FROZE",
+      0,
+      "What F word fits “The puddle ___ into ice overnight”?"
+    ],
+    [
+      "FRUITFUL",
+      2,
+      "What F adjective means producing good results or yielding a lot of fruit?"
+    ],
+    [
+      "FRUSTRATED",
+      1,
+      "What F word describes how you feel when you keep trying and something still will not work?"
+    ],
+    [
+      "FRY",
+      0,
+      "What F word means to cook in a hot pan with a little oil?"
+    ],
+    [
+      "FUEL",
+      1,
+      "What F word means something such as gasoline or wood that can supply energy when burned?"
+    ],
+    [
+      "FUGUE",
+      2,
+      "What kind of music uses a theme introduced by one voice and then copied by other voices?"
+    ],
+    [
+      "FURIOUS",
+      1,
+      "What F word means extremely angry?"
+    ],
+    [
+      "FURRY",
+      0,
+      "What F word means covered in soft hair like a cat?"
+    ],
+    [
+      "FUSSY",
+      0,
+      "What F word describes someone who is hard to please?"
     ]
   ]
 }
