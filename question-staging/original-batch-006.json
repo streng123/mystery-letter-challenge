@@ -155,6 +155,426 @@
       "FOOL",
       0,
       "What F word means to trick someone into believing something that isn't true?"
+    ],
+    [
+      "GAP",
+      0,
+      "What three-letter G word means an open space between two things?"
+    ],
+    [
+      "GIVES",
+      0,
+      "What five-letter G word finishes “She ___ her friend a card on each birthday”?"
+    ],
+    [
+      "HAPPEN",
+      0,
+      "What H word means to take place, like an event that might occur tomorrow?"
+    ],
+    [
+      "HEAP",
+      0,
+      "What four-letter H word means a pile of things on top of one another?"
+    ],
+    [
+      "HEAR",
+      0,
+      "What H word means to notice a sound with your ears?"
+    ],
+    [
+      "HERO",
+      0,
+      "What four-letter H word names someone admired for helping others in a brave way?"
+    ],
+    [
+      "HID",
+      0,
+      "Which three-letter H word finishes “We ___ behind the curtain so nobody saw us”?"
+    ],
+    [
+      "HINT",
+      0,
+      "What four-letter H word means a small clue that helps without giving away the answer?"
+    ],
+    [
+      "HOLD",
+      0,
+      "What four-letter H word means to keep something in your hand without dropping it?"
+    ],
+    [
+      "HOME",
+      0,
+      "What four-letter H word names the place where you live?"
+    ],
+    [
+      "HORN",
+      0,
+      "What four-letter H part can a driver beep to get someone's attention?"
+    ],
+    [
+      "HUGE",
+      0,
+      "What H word means very big, like an elephant beside a mouse?"
+    ],
+    [
+      "INVENT",
+      0,
+      "What I word means to think up and make something that didn't exist before?"
+    ],
+    [
+      "ITCH",
+      0,
+      "What I feeling makes you want to scratch a spot on your skin?"
+    ],
+    [
+      "JERK",
+      0,
+      "What J word can mean to pull something with a sudden, fast tug?"
+    ],
+    [
+      "JOY",
+      0,
+      "What three-letter J word means a feeling of great happiness?"
+    ],
+    [
+      "JUDGE",
+      0,
+      "What J person in a contest uses the scores or rules to choose a winner?"
+    ],
+    [
+      "JUGGLE",
+      0,
+      "What J word means to keep several balls moving by throwing and catching them?"
+    ],
+    [
+      "KEEN",
+      2,
+      "What K adjective can describe either a sharp blade or a very strong interest?"
+    ],
+    [
+      "KNEAD",
+      1,
+      "What K word means to press and fold bread dough over and over with your hands?"
+    ],
+    [
+      "KNOW",
+      0,
+      "What K word finishes “I remember her name, so I ___ who she is”?"
+    ],
+    [
+      "LEATHER",
+      1,
+      "What L material made from an animal’s skin is often used for a baseball glove?"
+    ],
+    [
+      "LEAVE",
+      0,
+      "What L word means to go away from a place, not to arrive there?"
+    ],
+    [
+      "LIE",
+      0,
+      "What L word names something you say that you know isn't true?"
+    ],
+    [
+      "LIFT",
+      0,
+      "What L word means to raise something from a lower spot to a higher one?"
+    ],
+    [
+      "LIMIT",
+      1,
+      "What L term means the highest amount allowed, like a sign that says six people at most?"
+    ],
+    [
+      "LIST",
+      0,
+      "What L word means several things written one below another, like items to buy?"
+    ],
+    [
+      "LIVE",
+      0,
+      "What L word finishes “We ___ in this house; it's our home”?"
+    ],
+    [
+      "LOAD",
+      0,
+      "What L word means to put items, like boxes, onto a truck?"
+    ],
+    [
+      "LOUD",
+      0,
+      "What L word describes a sound that isn't quiet?"
+    ],
+    [
+      "LUMP",
+      0,
+      "What L word means a small, uneven clump, like a piece of clay?"
+    ],
+    [
+      "BEATBOX",
+      1,
+      "What B verb means to imitate drum and rhythm sounds using only your mouth?"
+    ],
+    [
+      "BYTE",
+      2,
+      "What B unit of computer storage is equal to eight bits?"
+    ],
+    [
+      "CHEMICALCHANGE",
+      2,
+      "What C type of change makes a new substance, as when iron forms rust?"
+    ],
+    [
+      "COMMONFACTOR",
+      2,
+      "What C term describes 3 in relation to both 12 and 15 because it divides each without a remainder?"
+    ],
+    [
+      "COMMONMULTIPLE",
+      2,
+      "What C term describes 24 because it appears in both the four and six times tables?"
+    ],
+    [
+      "DECAY",
+      1,
+      "What D word means to break down or rot, like fallen fruit left on the ground?"
+    ],
+    [
+      "DENSER",
+      1,
+      "What D word describes one object compared to another of the same size when it has more mass?"
+    ],
+    [
+      "DIRECTCURRENT",
+      2,
+      "What D kind of electric current flows in only one direction rather than reversing repeatedly?"
+    ],
+    [
+      "DISASSEMBLE",
+      1,
+      "What D word means to take something apart, like removing the wheels and body of a model car?"
+    ],
+    [
+      "DIVISIBILITY",
+      2,
+      "What D property tells whether one integer can be divided by another with no remainder?"
+    ],
+    [
+      "DOMINANTCHORD",
+      2,
+      "What D name is given to the chord built on the fifth note of a scale?"
+    ],
+    [
+      "DOTPRODUCT",
+      2,
+      "What D operation multiplies matching vector entries and adds the results, giving 2 × 4 + 3 × 5 for (2,3) and (4,5)?"
+    ],
+    [
+      "DUPLEX",
+      2,
+      "What D building contains two separate homes that share part of one structure?"
+    ],
+    [
+      "ENTRANCEFEE",
+      1,
+      "What E amount do you pay at a gate before you can go into an exhibit?"
+    ],
+    [
+      "EXHALATION",
+      2,
+      "What E term describes the part of breathing when air flows out of your lungs?"
+    ],
+    [
+      "FALLINGACTION",
+      2,
+      "What F part of a story follows the climax as the events move toward the ending?"
+    ],
+    [
+      "FIBEROPTIC",
+      2,
+      "What F adjective describes cables that carry signals as light through very thin strands?"
+    ],
+    [
+      "FINEPRINT",
+      2,
+      "What F phrase means the very small type that often contains important conditions in a contract?"
+    ],
+    [
+      "FIREEXIT",
+      1,
+      "What F door marked for safety gives you a way out during a fire?"
+    ],
+    [
+      "FOODLABEL",
+      1,
+      "What F panel on a cereal box lists the ingredients and serving size?"
+    ],
+    [
+      "FORMULAUNIT",
+      2,
+      "What F term in chemistry refers to the lowest whole-number ratio of ions in an ionic compound?"
+    ],
+    [
+      "FRAMESTORY",
+      2,
+      "What F technique places one story inside an outer tale that sets it up?"
+    ],
+    [
+      "FREEFALL",
+      2,
+      "What F term means falling under gravity alone, ignoring forces such as air resistance?"
+    ],
+    [
+      "FUNDRAISER",
+      1,
+      "What F event, such as a school bake sale, is held to collect money for a cause?"
+    ],
+    [
+      "FUSEBOX",
+      1,
+      "What F box holds devices that can stop too much electric current from flowing in a building?"
+    ],
+    [
+      "GEOMETRICPATTERN",
+      1,
+      "What G kind of pattern could repeat circles, squares, and triangles?"
+    ],
+    [
+      "GLASSBLOWING",
+      2,
+      "What G craft shapes hot glass by blowing air through a hollow pipe?"
+    ],
+    [
+      "GOLDENRATIO",
+      2,
+      "What G proportion appears when the whole divided by the longer part equals the longer part divided by the shorter?"
+    ],
+    [
+      "GRANDTOTAL",
+      1,
+      "What G number do you get when you add all the smaller totals on a bill?"
+    ],
+    [
+      "GRAPHKEY",
+      1,
+      "What G guide tells you what the colors or symbols on a graph represent?"
+    ],
+    [
+      "GREENWASTE",
+      1,
+      "What G term on a recycling bin can mean plant scraps like leaves and grass clippings?"
+    ],
+    [
+      "GRIDLINE",
+      1,
+      "What G line is one of the straight lines forming squares on graph paper?"
+    ],
+    [
+      "GROUPWORK",
+      1,
+      "What G classroom activity asks students to complete a task together rather than alone?"
+    ],
+    [
+      "GROWTHSPURT",
+      1,
+      "What G phrase means a short time when a child gets taller much faster than usual?"
+    ],
+    [
+      "GUESTSPEAKER",
+      1,
+      "What G visitor comes to a class or event to give a talk?"
+    ],
+    [
+      "HALFLIFE",
+      2,
+      "What H time span is needed for half the radioactive nuclei in a sample to decay?"
+    ],
+    [
+      "HALFWAYPOINT",
+      1,
+      "What H mark on a route is reached when you have traveled the same distance as remains?"
+    ],
+    [
+      "HARDWARE",
+      1,
+      "What H word means the physical pieces of a computer, such as its keyboard and screen?"
+    ],
+    [
+      "HEAVYDUTY",
+      1,
+      "What H pair of words on a trash bag means it is made to hold heavier loads?"
+    ],
+    [
+      "HEIGHTCHART",
+      1,
+      "What H chart on a wall can track how tall a child has grown each year?"
+    ],
+    [
+      "HIGHNOTE",
+      1,
+      "What H sound in a song might be harder to reach if its pitch is near the top of your range?"
+    ],
+    [
+      "HINDSIGHT",
+      2,
+      "What H word means understanding a past event more clearly after seeing how it turned out?"
+    ],
+    [
+      "HYPHENATE",
+      2,
+      "What H verb means to connect words or word parts with a short dash?"
+    ],
+    [
+      "ILLUSTRATE",
+      1,
+      "What I word means to explain or decorate a story using pictures?"
+    ],
+    [
+      "IMPACTCRATER",
+      2,
+      "What I hollow can form when a space rock strikes a moon or planet?"
+    ],
+    [
+      "IMPERATIVE",
+      2,
+      "What I type of sentence gives a command, such as “Close the door”?"
+    ],
+    [
+      "INACTIVE",
+      1,
+      "What I adjective describes a computer account that has not been used for a long time?"
+    ],
+    [
+      "INKWASH",
+      2,
+      "What I art technique makes light and dark shapes by painting with watered-down ink?"
+    ],
+    [
+      "INPUTDEVICE",
+      2,
+      "What I category includes a keyboard because it sends information to a computer?"
+    ],
+    [
+      "INTERCEPT",
+      2,
+      "What I word completes “The y-___ is 4 because the graph crosses the vertical axis at (0,4)”?"
+    ],
+    [
+      "INTERLUDE",
+      2,
+      "What I musical passage comes between longer sections of a performance?"
+    ],
+    [
+      "INTRAMURAL",
+      2,
+      "What I adjective describes sports played by groups within one school rather than against other schools?"
+    ],
+    [
+      "ISOLATE",
+      1,
+      "What I word means to keep something separate from everything around it?"
     ]
   ]
 }
