@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 2472,
-    "medium": 2469,
-    "hard": 1254
+    "easy": 2486,
+    "medium": 2478,
+    "hard": 1270
   },
   "reviewed": {
-    "easy": 2472,
-    "medium": 2469,
-    "hard": 1254
+    "easy": 2486,
+    "medium": 2478,
+    "hard": 1270
   },
-  "totalReviewed": 6195,
+  "totalReviewed": 6234,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -201,30 +201,25 @@
     "currentBatch": 7,
     "baseCommit": "6feeae0059aa4c1634b15031f8f492f9d705bffe",
     "validationCommand": "node scripts/validate-staging.cjs",
-    "reviewedInBatch007": 195,
+    "reviewedInBatch007": 234,
     "batch007Counts": {
-      "easy": 72,
-      "medium": 69,
-      "hard": 54
+      "easy": 86,
+      "medium": 78,
+      "hard": 70
     },
-    "mostRecentIncrement": 46,
-    "mostRecentBaseline": "12f1e0cf22c4da3b95f65e2b9a12f294f1d0de4c",
+    "mostRecentIncrement": 39,
+    "mostRecentBaseline": "7ac71de2f267ef922d986cae9707bc39c3a493e3",
     "remainingCoverageToMinimum": {
       "easy": {
         "A": 2,
-        "B": 1,
         "E": 1,
-        "F": 1,
-        "I": 1,
         "J": 2,
         "K": 1,
         "L": 1,
         "M": 2,
         "N": 2,
         "O": 1,
-        "P": 3,
         "Q": 3,
-        "R": 3,
         "V": 2,
         "X": 3,
         "Y": 1,
@@ -233,43 +228,37 @@
       "medium": {
         "A": 3,
         "C": 2,
-        "D": 2,
-        "E": 2,
-        "G": 1,
+        "D": 1,
+        "E": 1,
         "H": 1,
         "I": 2,
         "J": 2,
         "K": 2,
-        "L": 3,
         "M": 1,
         "N": 2,
         "O": 2,
         "S": 1,
         "T": 1,
-        "X": 3,
-        "Z": 1
+        "X": 3
       },
       "hard": {
-        "B": 1,
         "C": 2,
         "E": 1,
         "G": 2,
-        "H": 2,
-        "I": 1,
+        "H": 1,
         "J": 3,
         "K": 1,
-        "L": 2,
         "M": 1,
         "N": 1,
         "O": 1,
         "P": 1,
-        "Q": 2,
-        "R": 1,
         "U": 1,
-        "X": 3,
-        "Y": 2
+        "X": 2
       }
     },
-    "complete": false
+    "complete": false,
+    "factCheckSources": {
+      "XRAYBINARY": "https://heasarc.gsfc.nasa.gov/docs/objects/binaries/binariestext.html"
+    }
   }
 }

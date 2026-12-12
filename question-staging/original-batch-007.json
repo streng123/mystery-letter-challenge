@@ -980,6 +980,201 @@
       "ZONETRAINING",
       2,
       "What Z exercise method uses ranges of heart rates to set a workout's intensity?"
+    ],
+    [
+      "ANONYMITY",
+      2,
+      "What A is the condition of taking part without your identity being known?"
+    ],
+    [
+      "BARBERSHOP",
+      0,
+      "What B place do you go to get a haircut from a barber?"
+    ],
+    [
+      "BATHTOWEL",
+      0,
+      "What B big towel do you wrap around yourself after a bath?"
+    ],
+    [
+      "BIRDCAGE",
+      0,
+      "What B home made of bars can hold a pet bird?"
+    ],
+    [
+      "BOWLINE",
+      2,
+      "What B knot makes a fixed loop in a rope that won't tighten like a slipknot?"
+    ],
+    [
+      "BURNISH",
+      2,
+      "What B verb means to smooth a surface by rubbing it until it's shiny?"
+    ],
+    [
+      "ELECTRICALOUTLET",
+      1,
+      "What E wall fitting supplies power after you push a plug into it?"
+    ],
+    [
+      "FARMHOUSE",
+      0,
+      "What F home might the people who milk the cows live in?"
+    ],
+    [
+      "FOLDINGTABLE",
+      0,
+      "What F table can you flatten by swinging its legs up before putting it away?"
+    ],
+    [
+      "FOAMBLOCK",
+      0,
+      "What F soft building block squishes when you squeeze it?"
+    ],
+    [
+      "FLOATINGPOINT",
+      2,
+      "What F number format can use a fraction and an exponent to store very small or large values?"
+    ],
+    [
+      "GASGAUGE",
+      1,
+      "What G dial on a car shows how much fuel is left?"
+    ],
+    [
+      "HEATISLAND",
+      2,
+      "What H effect makes a built-up city warmer than its outlying countryside?"
+    ],
+    [
+      "ICECREAMTRUCK",
+      0,
+      "What I vehicle plays music to announce it has frozen treats for sale?"
+    ],
+    [
+      "INTONATION",
+      2,
+      "What I is the pattern of voice pitch rising or falling over a sentence?"
+    ],
+    [
+      "INTERPOLATION",
+      2,
+      "What I method estimates a value lying between two points with known values?"
+    ],
+    [
+      "LAYOVER",
+      1,
+      "What L break between two flights might you spend waiting at an airport?"
+    ],
+    [
+      "LINKINGVERB",
+      1,
+      "What L verb connects a subject to a description, as is does in the sky is clear?"
+    ],
+    [
+      "LEADINGEDGE",
+      2,
+      "What L front edge of an airplane wing meets the moving air first?"
+    ],
+    [
+      "LOWPASSFILTER",
+      2,
+      "What L circuit passes low frequencies while reducing signals above a chosen cutoff?"
+    ],
+    [
+      "POPCORNBOX",
+      0,
+      "What P paper box at the movies holds a snack made from popped corn?"
+    ],
+    [
+      "RUBBERBOOT",
+      0,
+      "What R waterproof shoe lets you step in a puddle without wet toes?"
+    ],
+    [
+      "RAGDOLL",
+      0,
+      "What R soft toy person is sewn from cloth instead of made from hard plastic?"
+    ],
+    [
+      "ROLLTOPDESK",
+      2,
+      "What R kind of desk has a cover made of slats that slide down into place?"
+    ],
+    [
+      "QUILTMAKER",
+      1,
+      "What Q craftsperson sews layers of fabric together to make a quilt?"
+    ],
+    [
+      "QUARTZCLOCK",
+      2,
+      "What Q timepiece keeps time with vibrations of a quartz crystal?"
+    ],
+    [
+      "QUANTIZATION",
+      2,
+      "What Q converts a smoothly varying measurement into a fixed set of permitted levels?"
+    ],
+    [
+      "YEASTEXTRACT",
+      2,
+      "What Y food ingredient is made from the contents of yeast cells separated from their walls?"
+    ],
+    [
+      "YELLOWOCHRE",
+      2,
+      "What Y earthy pigment gets its yellow color from iron compounds found in clay-rich material?"
+    ],
+    [
+      "ZIPPERCOIL",
+      1,
+      "What Z spiral of plastic along a zipper tape can mesh with a matching spiral?"
+    ],
+    [
+      "ZONAL",
+      2,
+      "What Z adjective describes flow in an east-west direction along lines of latitude?"
+    ],
+    [
+      "XRAYBINARY",
+      2,
+      "What X type of star system glows in X-rays when a compact object draws in gas from its orbiting companion?"
+    ],
+    [
+      "QUICKMARCH",
+      1,
+      "What Q command in a marching drill tells a group to step off at a brisk walking pace?"
+    ],
+    [
+      "RUNNYNOSE",
+      0,
+      "What R happens when liquid keeps dripping from your nose?"
+    ],
+    [
+      "PAWPRINT",
+      0,
+      "What P mark does a dog leave when it steps in wet mud?"
+    ],
+    [
+      "PIEPAN",
+      0,
+      "What P round dish holds a crust with fruit baked inside?"
+    ],
+    [
+      "DOORKNOCKER",
+      0,
+      "What D metal handle can a visitor lift and drop to knock on your door?"
+    ],
+    [
+      "DICECUP",
+      1,
+      "What D cup is used to shake dice before tipping them out for a roll?"
+    ],
+    [
+      "LONGDIVISION",
+      1,
+      "What L written method divides bigger numbers one place at a time?"
     ]
   ]
 }
