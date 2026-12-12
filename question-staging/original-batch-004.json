@@ -2210,6 +2210,186 @@
       "ZEROPOLYNOMIAL",
       2,
       "What Z polynomial has all of its coefficients equal to zero?"
+    ],
+    [
+      "HITCHED",
+      0,
+      "What H word fits “We ___ the wagon to the truck before driving away”?"
+    ],
+    [
+      "HEATED",
+      0,
+      "What H word fits “I ___ my food in the microwave until it was warm”?"
+    ],
+    [
+      "HIDDEN",
+      0,
+      "What H word fits “The toy was ___ under the bed out of sight”?"
+    ],
+    [
+      "INVENTED",
+      0,
+      "What I word fits “She ___ a new game nobody had played before”?"
+    ],
+    [
+      "INVITED",
+      0,
+      "What I word fits “I ___ my friend to come to my birthday party”?"
+    ],
+    [
+      "JUNKMAIL",
+      0,
+      "What J name means mail you don't want, like ads you throw away?"
+    ],
+    [
+      "KIDSMENU",
+      0,
+      "What K list at a restaurant shows meals made especially for children?"
+    ],
+    [
+      "KNEADED",
+      1,
+      "What K word describes what you did when you folded and pressed bread dough repeatedly?"
+    ],
+    [
+      "KITEFESTIVAL",
+      1,
+      "What K outdoor event fills the sky with toys that fly on strings?"
+    ],
+    [
+      "LATCHED",
+      0,
+      "What L word fits “I closed the little metal catch and ___ the gate”?"
+    ],
+    [
+      "LOUDLY",
+      0,
+      "What L word fits “We cheered ___ so even the players far away could hear”?"
+    ],
+    [
+      "LEANED",
+      0,
+      "What L word fits “I ___ forward to look over the edge”?"
+    ],
+    [
+      "MUTED",
+      0,
+      "What M word means you turned the sound off without turning the TV off?"
+    ],
+    [
+      "MUDPIE",
+      0,
+      "What M pretend treat can you shape from wet dirt?"
+    ],
+    [
+      "MELTED",
+      0,
+      "What M word fits “The ice cube got warm and ___ into water”?"
+    ],
+    [
+      "NARROWEST",
+      1,
+      "What N word describes the path with the least space from one side to the other?"
+    ],
+    [
+      "RAILCROSSING",
+      1,
+      "What R place marked by warning signs lets a road pass over train tracks at the same level?"
+    ],
+    [
+      "ROOFRACK",
+      1,
+      "What R frame attached to the top of a car can carry luggage?"
+    ],
+    [
+      "ROOTBALL",
+      1,
+      "When a plant is dug up, what is the clump of roots and surrounding soil called?"
+    ],
+    [
+      "URBANPARK",
+      1,
+      "What U term means a publicly shared green space in a city?"
+    ],
+    [
+      "VETS",
+      0,
+      "What V nickname means doctors who take care of sick pets?"
+    ],
+    [
+      "VANISHED",
+      0,
+      "What V word fits “The rabbit ___ from the hat during the magic show”?"
+    ],
+    [
+      "XSQUARED",
+      1,
+      "What two-word phrase reads the expression x times x, written with a tiny 2 above it?"
+    ],
+    [
+      "YESORNO",
+      1,
+      "What Y phrase describes a question that offers exactly two opposite answers?"
+    ],
+    [
+      "ZAPPING",
+      0,
+      "What Z word fits “The robot is ___ toys with a bright beam”?"
+    ],
+    [
+      "ZOOMED",
+      0,
+      "What Z word fits “The race car ___ past us”?"
+    ],
+    [
+      "ZEROPOINTS",
+      0,
+      "What Z score do you have if you haven’t scored yet?"
+    ],
+    [
+      "XCOMPONENT",
+      2,
+      "What X part of a vector gives its signed size along the horizontal axis?"
+    ],
+    [
+      "AMPERSAND",
+      2,
+      "What punctuation symbol stands for the word “and” and looks like this: &?"
+    ],
+    [
+      "HEARTRATE",
+      2,
+      "What H measurement counts how often the heart beats, usually reported per minute?"
+    ],
+    [
+      "INFLECTIONPOINT",
+      2,
+      "What I point marks where a smooth graph changes from curving upward to curving downward or vice versa?"
+    ],
+    [
+      "NATURALLOGARITHM",
+      2,
+      "What N logarithm uses the constant e as its base?"
+    ],
+    [
+      "PERCENTCHANGE",
+      2,
+      "What P result compares the amount of change with the starting amount and expresses it per hundred?"
+    ],
+    [
+      "QUADRATICFORMULA",
+      2,
+      "What Q formula explicitly gives the roots of ax squared plus bx plus c equals zero in terms of a, b, and c?"
+    ],
+    [
+      "RUNOFFELECTION",
+      2,
+      "What R election is held again with a smaller group of candidates when the first vote does not produce a winner?"
+    ],
+    [
+      "SIMPLEINTEREST",
+      2,
+      "What S kind of interest is calculated on the starting amount without adding past interest to that amount?"
     ]
   ]
 }
