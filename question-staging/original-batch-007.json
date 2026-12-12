@@ -3680,6 +3680,376 @@
       "LOGICAL",
       1,
       "What L describes an idea that follows clear reasons rather than a guess?"
+    ],
+    [
+      "TRUCK",
+      0,
+      "What T large vehicle carries boxes and other heavy things on the road?"
+    ],
+    [
+      "TUNE",
+      0,
+      "What T is the part of a song you can hum without its words?"
+    ],
+    [
+      "TUNNEL",
+      0,
+      "What T passage lets a train go through a hill instead of around it?"
+    ],
+    [
+      "TARP",
+      0,
+      "What T big waterproof sheet can cover a sandbox to keep it dry?"
+    ],
+    [
+      "TEASPOON",
+      0,
+      "What T little spoon could you use to stir a cup of tea?"
+    ],
+    [
+      "TINSEL",
+      0,
+      "What T shiny strips can you hang on branches to make a holiday tree sparkle?"
+    ],
+    [
+      "TIRETRACK",
+      0,
+      "What T long mark can a car wheel leave when it rolls through mud?"
+    ],
+    [
+      "TOMATOSOUP",
+      0,
+      "What T warm red soup can you dip a grilled cheese sandwich into?"
+    ],
+    [
+      "TREESWING",
+      0,
+      "What T seat hangs from a branch so you can rock back and forth?"
+    ],
+    [
+      "TIEBREAK",
+      1,
+      "What T extra round settles a game when two players have the same score?"
+    ],
+    [
+      "TOSSUP",
+      1,
+      "What T word means an outcome could go either way because the options seem equally likely?"
+    ],
+    [
+      "TRACKSUIT",
+      1,
+      "What T matching jacket and pants can athletes wear to warm up before a game?"
+    ],
+    [
+      "TWOHANDED",
+      1,
+      "What T adjective describes a catch that uses both hands instead of one?"
+    ],
+    [
+      "TUNINGFORK",
+      2,
+      "What T tool made of two metal prongs vibrates at a fixed pitch after you tap it?"
+    ],
+    [
+      "UNAFRAID",
+      0,
+      "What U describes someone who is not scared to try a new slide?"
+    ],
+    [
+      "UNKIND",
+      0,
+      "What U word means not nice to another person on purpose?"
+    ],
+    [
+      "UNLATCH",
+      0,
+      "What U means to lift the catch on a gate so it can swing open?"
+    ],
+    [
+      "UNMADE",
+      0,
+      "What U describes a bed with messy covers that have not been straightened?"
+    ],
+    [
+      "UNTUCKED",
+      0,
+      "What U describes a shirt whose bottom hangs out instead of being tucked in?"
+    ],
+    [
+      "UPSET",
+      0,
+      "What U feeling might you have when a tower you built falls down?"
+    ],
+    [
+      "USEFUL",
+      0,
+      "What U describes a tool that helps you do a job?"
+    ],
+    [
+      "UNCERTAIN",
+      1,
+      "What U adjective describes not being sure whether something will happen?"
+    ],
+    [
+      "UNDERTAKE",
+      1,
+      "What U verb means to accept responsibility for a task and start working on it?"
+    ],
+    [
+      "UNHOOK",
+      1,
+      "What U verb means to release an item from the curved metal piece holding it?"
+    ],
+    [
+      "UNINVITED",
+      1,
+      "What U describes a person who shows up without being asked to come?"
+    ],
+    [
+      "UNMARKED",
+      1,
+      "What U describes a box with nothing written on it to show what is inside?"
+    ],
+    [
+      "UNRAVEL",
+      1,
+      "What U verb describes yarn coming apart when a sweater begins to come undone?"
+    ],
+    [
+      "UNRULY",
+      1,
+      "What U describes a crowd that is noisy and hard to control?"
+    ],
+    [
+      "UPDATE",
+      1,
+      "What U verb means to bring old information up to date, such as replacing yesterday's lunch menu?"
+    ],
+    [
+      "UPGRADE",
+      1,
+      "What U change replaces something with a newer or better version?"
+    ],
+    [
+      "UPHOLSTERY",
+      2,
+      "What U is the padded fabric or leather covering on a couch or car seat?"
+    ],
+    [
+      "UPLINK",
+      2,
+      "What U signal path carries information from a ground station up to a satellite?"
+    ],
+    [
+      "VARIED",
+      1,
+      "What V adjective describes a collection with many different kinds of things?"
+    ],
+    [
+      "VEIL",
+      1,
+      "What V thin covering is sometimes worn over a person's face, such as at a wedding?"
+    ],
+    [
+      "VIDEO",
+      0,
+      "What V is a recording you can watch that shows people or things moving?"
+    ],
+    [
+      "VIOLINCASE",
+      0,
+      "What V hard box protects the little instrument you play with a bow?"
+    ],
+    [
+      "VIOLA",
+      1,
+      "What V bowed instrument looks like a violin but is usually bigger and sounds lower?"
+    ],
+    [
+      "VINEYARD",
+      1,
+      "What V farm grows rows of vines for harvesting grapes?"
+    ],
+    [
+      "VIVID",
+      1,
+      "What V adjective describes a color that is strong and easy to notice?"
+    ],
+    [
+      "VOTER",
+      1,
+      "What V person casts a ballot to help choose who will win an election?"
+    ],
+    [
+      "WADDLE",
+      0,
+      "What W means to walk with short, rocking steps like a duck?"
+    ],
+    [
+      "WAIST",
+      0,
+      "What W part of your body is where a belt goes around you?"
+    ],
+    [
+      "WAITER",
+      0,
+      "What W worker brings your food to the table at a restaurant?"
+    ],
+    [
+      "WALK",
+      0,
+      "What W means to move on foot without running or jumping?"
+    ],
+    [
+      "WAND",
+      0,
+      "What W stick can a pretend wizard wave to do magic?"
+    ],
+    [
+      "WANT",
+      0,
+      "What W means to wish for something you don't have?"
+    ],
+    [
+      "WASHABLE",
+      1,
+      "What W word on a paint label tells you that stains can be washed off easily?"
+    ],
+    [
+      "WASHLINE",
+      0,
+      "What W string can you hang wet shirts on to dry outdoors?"
+    ],
+    [
+      "WASP",
+      0,
+      "What W thin-waisted bug may build a papery nest and can sting?"
+    ],
+    [
+      "WATCH",
+      0,
+      "What W small clock can you wear on your wrist?"
+    ],
+    [
+      "WATERLILY",
+      1,
+      "What W pond plant has flat floating leaves and flowers that rise above them?"
+    ],
+    [
+      "WATERSLIDE",
+      0,
+      "What W wet ride lets you slide down a ramp into a pool?"
+    ],
+    [
+      "WAVE",
+      0,
+      "What W lift of water rocks a floating duck up and then down?"
+    ],
+    [
+      "WAVY",
+      0,
+      "What W describes a line that curves up and down instead of staying straight?"
+    ],
+    [
+      "WEAK",
+      0,
+      "What W means not strong, like a box that bends under a small load?"
+    ],
+    [
+      "WEATHER",
+      0,
+      "What W is whether it is sunny, rainy, or snowy outside today?"
+    ],
+    [
+      "WEAVE",
+      1,
+      "What W means to make cloth by passing threads over and under other threads?"
+    ],
+    [
+      "WEB",
+      0,
+      "What W net of threads can a spider spin to catch flies?"
+    ],
+    [
+      "WEDGE",
+      1,
+      "What W thick-to-thin piece can jam under a door to hold it open?"
+    ],
+    [
+      "WEEKEND",
+      0,
+      "What W includes both Saturday and Sunday together?"
+    ],
+    [
+      "WEIGHT",
+      1,
+      "What W measurement tells how heavy an object is?"
+    ],
+    [
+      "WHEAT",
+      1,
+      "What W grain is commonly ground into flour for bread?"
+    ],
+    [
+      "WHEELBARROW",
+      0,
+      "What W small cart with handles and a wheel can carry dirt around a garden?"
+    ],
+    [
+      "WHIP",
+      1,
+      "What W verb means to beat cream quickly until it gets thick and holds air?"
+    ],
+    [
+      "WHISPER",
+      0,
+      "What W means to speak so softly only someone next to you can hear?"
+    ],
+    [
+      "WIDE",
+      0,
+      "What W describes something with lots of room from one side to the other?"
+    ],
+    [
+      "WILT",
+      1,
+      "What W means to droop, like a plant that has been too long without water?"
+    ],
+    [
+      "WINDSTORM",
+      1,
+      "What W storm features blasts of air strong enough to blow down branches?"
+    ],
+    [
+      "WINK",
+      0,
+      "What W means to close one eye quickly while keeping the other open?"
+    ],
+    [
+      "WINTER",
+      0,
+      "What W season comes after fall and before spring?"
+    ],
+    [
+      "WISH",
+      0,
+      "What W can you make just before blowing out candles on a birthday cake?"
+    ],
+    [
+      "WOOD",
+      0,
+      "What W hard material from trees can you use to make a chair?"
+    ],
+    [
+      "WOODSTOVE",
+      1,
+      "What W heater burns logs inside a metal box to warm a room?"
+    ],
+    [
+      "WORDS",
+      0,
+      "What W do you make when you arrange letters to spell something like cat?"
     ]
   ]
 }
