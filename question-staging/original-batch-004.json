@@ -3505,6 +3505,386 @@
       "GRADUATEDCYLINDER",
       2,
       "What G tall laboratory container has markings for measuring liquid volume?"
+    ],
+    [
+      "BUNNYEARS",
+      0,
+      "What B name means two pretend rabbit ears you make with your fingers?"
+    ],
+    [
+      "CHERRYJUICE",
+      0,
+      "What C drink can come from squeezing small red fruits with one stone inside?"
+    ],
+    [
+      "FALLENLEAF",
+      0,
+      "What F thing can you find on the ground after it drops from a tree?"
+    ],
+    [
+      "FOOTRACE",
+      0,
+      "What F kind of race do you run without a bike or a car?"
+    ],
+    [
+      "HAIRCUT",
+      0,
+      "What H thing do you get when someone trims your hair?"
+    ],
+    [
+      "HONEYJAR",
+      0,
+      "What H container can hold the sweet sticky food that bees make?"
+    ],
+    [
+      "ICECUBES",
+      0,
+      "What I pieces can you put in your drink to chill it?"
+    ],
+    [
+      "JUMPING",
+      0,
+      "What J word describes what you're doing when you spring off the ground?"
+    ],
+    [
+      "LUNCHBAG",
+      0,
+      "What L bag holds food you take with you to eat at midday?"
+    ],
+    [
+      "MOONLIGHT",
+      0,
+      "What M soft light can come from the bright round object in the night sky?"
+    ],
+    [
+      "PAPERCROWN",
+      0,
+      "What P pretend royal hat could you cut out and tape together?"
+    ],
+    [
+      "ROCKPILE",
+      0,
+      "What R name could you give a heap of stones?"
+    ],
+    [
+      "SANDBUCKET",
+      0,
+      "What S pail might you fill at the beach to build a castle?"
+    ],
+    [
+      "SIDEDOOR",
+      0,
+      "What S door opens into a house from its side instead of its front?"
+    ],
+    [
+      "SOAPBUBBLE",
+      0,
+      "What S shiny ball of air can you blow from a soapy wand?"
+    ],
+    [
+      "TOYBOAT",
+      0,
+      "What T plaything might float across the bathtub carrying a pretend captain?"
+    ],
+    [
+      "TRASHDAY",
+      0,
+      "What T day do you leave your garbage bin out for pickup?"
+    ],
+    [
+      "WATERBOWL",
+      0,
+      "What W dish can your dog drink from?"
+    ],
+    [
+      "WINDOWLOCK",
+      0,
+      "What W part stops a closed window from being opened when you flip it?"
+    ],
+    [
+      "WOOLSOCKS",
+      0,
+      "What W clothes for your feet are made from sheep’s warm fleece?"
+    ],
+    [
+      "KETTLESPOUT",
+      1,
+      "What K part directs boiling water into a mug when you tip the container?"
+    ],
+    [
+      "KEYCUTTER",
+      1,
+      "What K machine cuts notches into a metal blank to make a copy of a door opener?"
+    ],
+    [
+      "KITEFRAME",
+      1,
+      "What K set of light sticks keeps the flying toy’s fabric stretched into shape?"
+    ],
+    [
+      "LANDSCAPING",
+      1,
+      "What L work changes how a yard looks by adding plants, paths, or other outdoor features?"
+    ],
+    [
+      "LAPTOPCHARGER",
+      1,
+      "What L device plugs into a portable computer to recharge its battery?"
+    ],
+    [
+      "LAUNDRYROOM",
+      1,
+      "What L room has a clothes washer and may also have a dryer?"
+    ],
+    [
+      "LIGHTHOUSEKEEPER",
+      1,
+      "What L worker historically made sure ships could see a coast’s warning light after dark?"
+    ],
+    [
+      "LOSTPROPERTY",
+      1,
+      "What L term describes items people forgot or dropped that might be collected at a service desk?"
+    ],
+    [
+      "MAILROOM",
+      1,
+      "What M room in an office building handles envelopes before they go to the people they’re addressed to?"
+    ],
+    [
+      "MANUALPUMP",
+      1,
+      "What M tool moves air or water by using your own effort rather than an electric motor?"
+    ],
+    [
+      "MEASURINGSPOON",
+      1,
+      "What M kitchen tool marked as a teaspoon can help you add exactly that amount?"
+    ],
+    [
+      "METRICUNIT",
+      1,
+      "What M type of measurement unit is a meter, gram, or liter?"
+    ],
+    [
+      "MILKJUG",
+      1,
+      "What M handled container often holds a gallon of a drink that comes from cows?"
+    ],
+    [
+      "MOUSEPAD",
+      1,
+      "What M flat mat gives a computer mouse a smooth place to move?"
+    ],
+    [
+      "NEWSPAPERBOX",
+      1,
+      "What N public container can hold fresh copies of a paper for people to buy?"
+    ],
+    [
+      "NOTICEBOARD",
+      1,
+      "What N flat school display often holds reminders and signs pinned where people can read them?"
+    ],
+    [
+      "OCEANCURRENT",
+      1,
+      "What O large flow of seawater can carry warm or cool water far from where it started?"
+    ],
+    [
+      "OUTDOORSTAGE",
+      1,
+      "What O performance platform has the sky above it rather than the roof of a theater?"
+    ],
+    [
+      "OVERHEADBIN",
+      1,
+      "What O storage space above airplane seats is used for carry-on bags?"
+    ],
+    [
+      "PAINTROLLER",
+      1,
+      "What P tool has a spinning cylinder that spreads color over a wide part of a wall?"
+    ],
+    [
+      "PARKINGMETER",
+      1,
+      "What P machine by a street collects payment for time spent in a spot for your car?"
+    ],
+    [
+      "PETDOOR",
+      1,
+      "What P small opening with a flap lets a cat leave the house on its own?"
+    ],
+    [
+      "PICNICTABLE",
+      1,
+      "What P outdoor furniture has a flat place to eat and often has attached benches?"
+    ],
+    [
+      "PONDNET",
+      1,
+      "What P mesh tool on a long handle can lift fallen leaves out of a small body of water?"
+    ],
+    [
+      "POTTINGSOIL",
+      1,
+      "What P growing mix is made for plants kept in containers?"
+    ],
+    [
+      "RAINCHAIN",
+      1,
+      "What R hanging series of links guides water down from a roof gutter instead of using a closed pipe?"
+    ],
+    [
+      "RECESSTIME",
+      1,
+      "What R period breaks up the school day so kids can get away from desks and play?"
+    ],
+    [
+      "RETURNLABEL",
+      1,
+      "What R address sticker lets you mail a parcel back to a store?"
+    ],
+    [
+      "RUBBERSTAMP",
+      1,
+      "What R tool transfers the same ink design to paper each time you press it down?"
+    ],
+    [
+      "SCHOOLCROSSING",
+      1,
+      "What S place may have a guard to help students walk safely across the road near their classes?"
+    ],
+    [
+      "SCREENTIME",
+      1,
+      "What S phrase means the time you spend looking at devices such as a tablet or television?"
+    ],
+    [
+      "SEEDPACKET",
+      1,
+      "What S envelope can contain the tiny pieces you sow to grow a certain plant?"
+    ],
+    [
+      "SEWINGKIT",
+      1,
+      "What S box might contain thread, a few needles, and scissors for mending clothes?"
+    ],
+    [
+      "SHELFBRACKET",
+      1,
+      "What S angled metal support can keep a shelf from tipping down off the wall?"
+    ],
+    [
+      "SHOPPINGLIST",
+      1,
+      "What S note can remind you what groceries you want to buy?"
+    ],
+    [
+      "SHOWERHEAD",
+      1,
+      "What S part of a shower makes water come out in a spray rather than one stream?"
+    ],
+    [
+      "SOAPHOLDER",
+      1,
+      "What S tray might keep a bar of soap from slipping off the sink?"
+    ],
+    [
+      "SPICEJAR",
+      1,
+      "What S small kitchen container might hold cinnamon powder or dried seeds?"
+    ],
+    [
+      "STICKERBOOK",
+      1,
+      "What S book has little pictures you peel up and press onto other pages?"
+    ],
+    [
+      "STOVEKNOB",
+      1,
+      "What S round control turns a burner up or down?"
+    ],
+    [
+      "GARMENTRACK",
+      2,
+      "What G frame with a horizontal rod can hold clothes on movable hangers?"
+    ],
+    [
+      "GEARTRAIN",
+      2,
+      "What G group of connected gears transfers rotary motion from one shaft to another?"
+    ],
+    [
+      "GLAZING",
+      2,
+      "In pottery, what G process applies a coat that can form a glassy layer during firing?"
+    ],
+    [
+      "GOODSANDSERVICES",
+      2,
+      "What G economics phrase combines items people buy with work they pay others to do?"
+    ],
+    [
+      "GRAPHICORGANIZER",
+      2,
+      "What G diagram arranges ideas visually, such as with connected boxes or overlapping circles?"
+    ],
+    [
+      "HANGINGINDENT",
+      2,
+      "What H indent leaves the opening line at the margin but shifts the later lines inward?"
+    ],
+    [
+      "HISTORICALFICTION",
+      2,
+      "What H genre sets an invented story in a real period of the past?"
+    ],
+    [
+      "HUMANITIES",
+      2,
+      "What H group of subjects studies areas including languages, literature, art, and philosophy?"
+    ],
+    [
+      "HYDRAULICLIFT",
+      2,
+      "What H machine raises a heavy object by transferring pressure through a liquid?"
+    ],
+    [
+      "IMAGECAPTION",
+      2,
+      "What I short piece of writing beneath a photograph tells the reader what it shows?"
+    ],
+    [
+      "INDEPENDENTCLAUSE",
+      2,
+      "What I group of words has both subject and verb and can stand alone as a complete sentence?"
+    ],
+    [
+      "INDIRECTSPEECH",
+      2,
+      "What I grammar term means reporting what someone said without repeating their exact words?"
+    ],
+    [
+      "INNERPLANETS",
+      2,
+      "What I group includes Mercury, Venus, Earth, and Mars?"
+    ],
+    [
+      "INTAKEVALVE",
+      2,
+      "What I engine part opens to let air into a cylinder and closes before compression?"
+    ],
+    [
+      "INTERIORANGLE",
+      2,
+      "What I angle is measured inside a shape where two sides meet?"
+    ],
+    [
+      "INVERSEOPERATION",
+      2,
+      "What I math operation undoes another one, like subtraction undoing addition?"
     ]
   ]
 }
