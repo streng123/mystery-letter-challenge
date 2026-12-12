@@ -4,7 +4,7 @@
     400,
     200
   ],
-  "status": "partial_reviewed",
+  "status": "editorial_reviewed",
   "rows": [
     [
       "AFRAID",
@@ -4780,6 +4780,231 @@
       "MUSICTHEORY",
       2,
       "What M subject studies the ways rhythm, scales, and chords work together?"
+    ],
+    [
+      "WAITED",
+      0,
+      "What W word fits “I ___ by the door until the bus came”?"
+    ],
+    [
+      "WANTED",
+      0,
+      "What W word fits “I ___ a cookie and asked if I could have one”?"
+    ],
+    [
+      "MORETHAN",
+      1,
+      "What two-word phrase tells how eight compares with five when eight is the larger number?"
+    ],
+    [
+      "MUDGUARD",
+      1,
+      "What M cover above a bike wheel helps stop muddy water spraying onto your back?"
+    ],
+    [
+      "MUSICSTAND",
+      1,
+      "What M holder keeps sheet music at eye level while you play an instrument?"
+    ],
+    [
+      "MYSTERYNOVEL",
+      1,
+      "What M story often asks readers to figure out who did something before the ending reveals it?"
+    ],
+    [
+      "NAMETAG",
+      1,
+      "What N badge tells other people what to call you when you first meet?"
+    ],
+    [
+      "NEWSSHOW",
+      1,
+      "What two-word N term describes a television program that tells viewers what has happened locally or around the world?"
+    ],
+    [
+      "NEWSSTAND",
+      1,
+      "What N sidewalk stall sells newspapers or magazines?"
+    ],
+    [
+      "NORTHSTAR",
+      1,
+      "What N name often given to Polaris hints that the star can help you find a direction?"
+    ],
+    [
+      "NUMBERBOND",
+      1,
+      "What N math picture shows how a whole number can be split into two parts?"
+    ],
+    [
+      "OBSERVATIONDECK",
+      1,
+      "What O level on a high building is set aside for looking out over the surrounding area?"
+    ],
+    [
+      "ODDNUMBER",
+      1,
+      "What O kind of whole number leaves one left over when you make pairs?"
+    ],
+    [
+      "OFFLINE",
+      1,
+      "What O word describes a phone or tablet that isn’t connected to the internet?"
+    ],
+    [
+      "ONLINECLASS",
+      1,
+      "What two-word O term names a lesson you attend through the internet instead of a classroom?"
+    ],
+    [
+      "OPPONENT",
+      1,
+      "What O person or team are you trying to beat in a match?"
+    ],
+    [
+      "OUTFIT",
+      1,
+      "What O word means a set of clothes you wear together?"
+    ],
+    [
+      "OUTLET",
+      1,
+      "What O fitting in a wall can supply electricity to a lamp?"
+    ],
+    [
+      "OVALTRACK",
+      1,
+      "What O kind of running loop has two long straight sides joined by curves at the ends?"
+    ],
+    [
+      "OVERPASS",
+      1,
+      "What O bridge carries one road over another road instead of making the roads cross at the same level?"
+    ],
+    [
+      "PADLOCK",
+      1,
+      "What P lock has a U-shaped piece that can wrap through a hasp on a gate?"
+    ],
+    [
+      "PAGEFLAG",
+      1,
+      "What P tiny tab can stick out of a book to mark a page for later?"
+    ],
+    [
+      "PARKRANGER",
+      1,
+      "What P worker at a protected outdoor area might tell you about trails and wildlife?"
+    ],
+    [
+      "PATCHPOCKET",
+      1,
+      "What P pouch is made by sewing a piece of cloth onto the outside of a garment?"
+    ],
+    [
+      "PEDESTRIAN",
+      1,
+      "What P word names someone traveling on foot rather than driving or riding?"
+    ],
+    [
+      "PERMISSIONFORM",
+      1,
+      "What P paper can a parent sign to say a student may go on a field trip?"
+    ],
+    [
+      "PETCARRIER",
+      1,
+      "What P enclosed case might keep a cat secure on a trip to the vet?"
+    ],
+    [
+      "PHONENUMBER",
+      1,
+      "What P series of digits do you enter to call someone?"
+    ],
+    [
+      "PIANOBENCH",
+      1,
+      "What P long seat goes in front of the instrument with black and white keys?"
+    ],
+    [
+      "PINKYSWEAR",
+      1,
+      "What P promise do two people make by hooking their smallest fingers together?"
+    ],
+    [
+      "PLANTLABEL",
+      1,
+      "What P little sign in a garden bed can tell you which seeds were planted there?"
+    ],
+    [
+      "PLAYBILL",
+      1,
+      "What P sheet or booklet tells a theater audience what show is on and names the performers?"
+    ],
+    [
+      "POCKETDICTIONARY",
+      1,
+      "What P small word book can you carry to check what an unfamiliar word means?"
+    ],
+    [
+      "POSTMARK",
+      1,
+      "What P mark on an envelope often shows when and where it was mailed?"
+    ],
+    [
+      "POTLID",
+      1,
+      "What P cover traps steam over food cooking in a saucepan?"
+    ],
+    [
+      "PULLOVER",
+      1,
+      "What P sweater goes over your head because it has no opening all the way down the front?"
+    ],
+    [
+      "MURALIST",
+      2,
+      "What M artist specializes in making large paintings directly on a wall?"
+    ],
+    [
+      "MUTUALISM",
+      2,
+      "What M relationship benefits both participating species, such as some flowers and their pollinators?"
+    ],
+    [
+      "NEGATIVEEXPONENT",
+      2,
+      "What N exponent tells you to take the reciprocal of the base raised to the matching positive power?"
+    ],
+    [
+      "NETWEIGHT",
+      2,
+      "What N weight leaves out the package and counts only what’s inside?"
+    ],
+    [
+      "ORALHISTORY",
+      2,
+      "What O record of the past is collected by interviewing people about experiences they remember?"
+    ],
+    [
+      "PENCILSHAVINGS",
+      1,
+      "What P scraps come off the wood around a pencil tip as you sharpen it?"
+    ],
+    [
+      "PERFORMINGARTS",
+      1,
+      "What P term groups together theater, dance, and music when presented to an audience?"
+    ],
+    [
+      "PIECRUST",
+      1,
+      "What P baked pastry layer holds the filling in the bottom of a pie dish?"
+    ],
+    [
+      "PLACEHOLDER",
+      1,
+      "What P word describes a temporary symbol that shows where another word or number will go later?"
     ]
   ]
 }
