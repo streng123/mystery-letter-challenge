@@ -1,0 +1,74 @@
+008:169|rewrite|What B word means nothing you're doing feels fun or interesting?
+008:171|rewrite|What B word means to tell everyone how great you think you are?
+008:178|rewrite|What four-letter C word names how much one penny is worth?
+008:181|rewrite|What C word is short for “champion”?
+008:183|keep
+008:184|drop-near-duplicate|Same running-after-to-catch action as staged 003:528, changing only verb form.
+008:186|rewrite|What C word means to hold on tight, like a kitten holding a blanket?
+008:187|keep
+008:188|keep
+008:192|rewrite|What C word means easily upset, like someone who is tired and needs rest?
+008:193|rewrite|What C word means smooth and thick, like a sauce made with cream?
+008:195|keep
+008:202|rewrite|What D name could you give a machine with a bucket for digging holes?
+008:203|keep
+008:204|drop-near-duplicate|Same light sleep as staged 004:122 and 005:385, changed to the base form.
+008:210|rewrite|What kind of food, like fries or burgers, is made and served very quickly?
+008:211|keep
+008:212|rewrite|What F word means your body is hotter than normal because you're sick?
+008:214|rewrite|What F word means a small thin bit that can come off old paint?
+008:217|keep
+008:218|rewrite|What F word means to throw something hard with a swing of your arm?
+008:222|rewrite|What row of seats is closest to the stage?
+008:224|keep
+008:227|keep
+008:231|move-medium|A less common synonym for sad; the emotional nuance is hard to infer at Easy.
+008:233|rewrite|What G word names the little treats in a party bag?
+008:234|keep
+008:237|rewrite|What G word means to take hold of something with your hand?
+008:244|keep
+008:245|rewrite|What H word means useful and nearby, as in “Keep a towel ___”?
+008:252|rewrite|What H word means to get better after you scrape or cut your skin?
+008:254|keep
+008:257|rewrite|What H place might you make behind a couch where no one can see you?
+008:259|rewrite|What H word describes land with lots of hills?
+008:264|keep
+008:271|rewrite|What kind of tea do you drink cold with ice?
+008:272|rewrite|What I patch on the sidewalk can make you slip after a puddle freezes?
+008:279|drop-near-duplicate|Same storage for rings and other jewelry as staged 003:264; use the familiar JEWELRY BOX.
+008:280|move-medium|Requires a long three-word compound for rope parts that a child can identify without naming exactly.
+008:281|move-medium|Keepsake is less familiar and the long compound is harder to type independently.
+008:283|rewrite|What kind of cabinet near the kitchen sink can hold your plates?
+008:284|rewrite|What kind of counter in your house is a good place to make a sandwich?
+008:290|rewrite|What kind of switch can you use to turn a lamp on?
+008:296|rewrite|What kind of stick do you hold when you eat a lollipop?
+008:297|rewrite|What M phrase means pretending something is real just for fun?
+008:301|keep
+008:307|rewrite|What M kind of golf has short holes with little ramps and tunnels?
+008:309|rewrite|What kind of small plane can you build from a kit at home?
+008:312|rewrite|What kind of little brush can you use to clean under your nails?
+008:328|rewrite|What O place beyond Earth’s air do astronauts travel through?
+008:332|hold-drop|Stamp or sponge stamp also fits; paint stamp is not the familiar, distinct name.
+008:333|keep
+008:334|drop-near-duplicate|Same paper store bag already covered in staged 005:101, with another common noun.
+008:335|rewrite|What kind of straw is made of paper instead of plastic?
+008:339|move-medium|Identifying pine from needle traits and then naming its wood adds an extra step.
+008:340|keep
+008:343|hold-drop|Water lily is the familiar name, and pond lily is not distinguished by the clue.
+008:347|rewrite|What kind of pants keep your legs dry when you play outside in the rain?
+008:352|rewrite|Which R window is at the very back of a car?
+008:353|hold-drop|Recycling truck is the more natural answer and shares the same initial.
+008:355|move-medium|Exact typing of the long word refrigerator is too demanding for many ages 5–7.
+008:359|keep
+008:365|rewrite|What kind of bow can you tie from shiny ribbon for a present?
+008:374|rewrite|What R rink is for skating on wheels instead of blades?
+008:379|rewrite|What kind of gloves keep your hands dry while you wash dishes?
+008:382|keep
+008:383|hold-drop|The generic name sail rope cannot be deduced fairly from a sailing-specific use.
+008:387|rewrite|What S word means the small plate under a cup of tea?
+008:389|rewrite|What S word names the dry patch that can cover a healing scrape?
+008:391|rewrite|What S spot do you wait at for the bus that takes you to school?
+008:392|keep
+008:396|rewrite|What S word names the layer of white bubbles waves leave by the ocean?
+008:397|drop-near-duplicate|Same shell washed onto a beach as staged 005:198, only singular.
+008:404|rewrite|What kind of basket might hold the thread, needles, and buttons you use for sewing?
