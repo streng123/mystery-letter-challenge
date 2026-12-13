@@ -3306,6 +3306,276 @@
       "BARISTA",
       1,
       "What B worker makes coffee drinks such as cappuccinos?"
+    ],
+    [
+      "ROUNDCORNER",
+      0,
+      "What R corner curves instead of coming to a sharp point?"
+    ],
+    [
+      "RIGHTANGLE",
+      1,
+      "What R angle measures 90 degrees, like the corner of a square?"
+    ],
+    [
+      "STRAIGHTLINE",
+      0,
+      "What S line can you draw along the edge of a ruler without any bends?"
+    ],
+    [
+      "DASHEDLINE",
+      1,
+      "What D line is made from short strokes with spaces between them?"
+    ],
+    [
+      "VERTICALLINE",
+      1,
+      "What V line goes straight up and down like the side of a door frame?"
+    ],
+    [
+      "SIDEBYSIDE",
+      0,
+      "What S phrase describes two chairs next to each other, both facing forward?"
+    ],
+    [
+      "OVALSHAPE",
+      0,
+      "What O shape looks like the outline of an egg?"
+    ],
+    [
+      "CUBOID",
+      2,
+      "What C solid has six rectangular faces and can have different length, width, and height?"
+    ],
+    [
+      "PYRAMID",
+      1,
+      "What P solid has a flat base and triangle faces that meet at one tip?"
+    ],
+    [
+      "DIAMONDSHAPE",
+      0,
+      "What D shape looks like the outline of a kite with four straight sides?"
+    ],
+    [
+      "SIDELENGTH",
+      1,
+      "What S measurement tells how long one edge of a square is?"
+    ],
+    [
+      "SQUAREUNIT",
+      1,
+      "What S term names an area unit such as a square inch?"
+    ],
+    [
+      "TWODIMENSIONAL",
+      1,
+      "What T kind of shape on paper has length and width but no depth?"
+    ],
+    [
+      "CLOSEDSHAPE",
+      1,
+      "What C figure has a boundary that joins all the way around without any gaps?"
+    ],
+    [
+      "COUNTINGNUMBER",
+      1,
+      "What C name applies to the whole numbers you say starting at one and going up by ones?"
+    ],
+    [
+      "WHOLENUMBER",
+      1,
+      "What W term describes a nonnegative number with no fractional part?"
+    ],
+    [
+      "HUNDREDCHART",
+      1,
+      "What H chart usually puts 1 to 100 in ten rows of ten boxes?"
+    ],
+    [
+      "ONESPLACE",
+      1,
+      "What O position is held by the 4 in the number 54?"
+    ],
+    [
+      "PLACEVALUE",
+      1,
+      "What P idea explains why the 4 in 43 means 40 but the 4 in 34 means four?"
+    ],
+    [
+      "REGROUP",
+      1,
+      "What R math step can trade ten ones for a ten when adding numbers?"
+    ],
+    [
+      "ADDITION",
+      0,
+      "What A kind of math puts amounts together to find out how many there are?"
+    ],
+    [
+      "SUBTRACTION",
+      1,
+      "What S kind of math finds how many remain when one amount is taken away?"
+    ],
+    [
+      "MINUEND",
+      2,
+      "What M name goes to the number you start with before subtracting another number from it?"
+    ],
+    [
+      "MULTIPLICATION",
+      1,
+      "What M kind of math can find the total in five equal groups of four?"
+    ],
+    [
+      "DIVISION",
+      1,
+      "What D kind of math tells how many are in each group when you split things equally?"
+    ],
+    [
+      "DIVISOR",
+      2,
+      "What D name goes to 4 in 20 divided by 4?"
+    ],
+    [
+      "SUM",
+      0,
+      "What S name can you give the result when you add two numbers together?"
+    ],
+    [
+      "PRODUCT",
+      1,
+      "What P name is given to the result of multiplying two numbers?"
+    ],
+    [
+      "MINUSSIGN",
+      0,
+      "What M little mark looks like a dash and tells you to take away?"
+    ],
+    [
+      "TIMESSIGN",
+      1,
+      "What T mark shaped like a small x tells you to multiply?"
+    ],
+    [
+      "DIVISIONSIGN",
+      1,
+      "What D math sign has a line between two dots and means to share equally?"
+    ],
+    [
+      "TIMESTABLE",
+      1,
+      "What T chart or list helps you practice multiplication facts?"
+    ],
+    [
+      "COUNTBACK",
+      0,
+      "What C phrase means to say numbers in reverse order, like five, four, three?"
+    ],
+    [
+      "HALFPRICE",
+      0,
+      "What H sale price lets you buy a ten-dollar toy for five dollars?"
+    ],
+    [
+      "HUNDREDTHS",
+      2,
+      "What H parts do you get if you split a whole evenly into 100 pieces?"
+    ],
+    [
+      "PERCENTSIGN",
+      1,
+      "What P mark has two little circles separated by a slash?"
+    ],
+    [
+      "UNITFRACTION",
+      2,
+      "What U kind of fraction has a one on top, such as one-third or one-fifth?"
+    ],
+    [
+      "ARRAY",
+      1,
+      "What A arrangement puts objects in equal rows and columns, like eggs in a carton?"
+    ],
+    [
+      "SQUAREROOT",
+      2,
+      "What S value of 49 is 7 because multiplying 7 by itself gives 49?"
+    ],
+    [
+      "TRIPLETS",
+      0,
+      "What T word means three babies born together to the same mother?"
+    ],
+    [
+      "WISHLIST",
+      0,
+      "What W list might you write to remember gifts you would like?"
+    ],
+    [
+      "TODOLIST",
+      0,
+      "What T list can you make to remember chores to finish?"
+    ],
+    [
+      "WALLCALENDAR",
+      0,
+      "What W calendar hangs up so everyone can see the dates?"
+    ],
+    [
+      "BIRTHDATE",
+      0,
+      "What B date gives the month and day you were born?"
+    ],
+    [
+      "FORTNIGHT",
+      2,
+      "What F word means exactly two weeks?"
+    ],
+    [
+      "ANNUALLY",
+      1,
+      "What A word tells how often something happens if it happens once each year?"
+    ],
+    [
+      "WEEKLY",
+      0,
+      "What W word means once every week?"
+    ],
+    [
+      "MIDWEEK",
+      1,
+      "What M word describes a time near the middle of the week, like Wednesday?"
+    ],
+    [
+      "SCHOOLYEAR",
+      0,
+      "What S year starts when classes begin and ends before the long summer vacation?"
+    ],
+    [
+      "LEAPDAY",
+      1,
+      "What L name is given to the extra day that appears on February 29?"
+    ],
+    [
+      "SUMMERBREAK",
+      0,
+      "What S long school holiday may start in June and last until classes begin again?"
+    ],
+    [
+      "NEXTWEEK",
+      0,
+      "What N phrase means the week that will come after this one?"
+    ],
+    [
+      "MIDDAY",
+      0,
+      "What M time around noon is halfway between morning and evening?"
+    ],
+    [
+      "SEASONAL",
+      1,
+      "What S word describes something that happens only at certain times of year, like autumn leaf color?"
     ]
   ]
 }
