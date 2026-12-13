@@ -471,6 +471,261 @@
       "ICECRUSHER",
       1,
       "What I tool breaks large ice cubes into tiny pieces for drinks?"
+    ],
+    [
+      "NEEDLEEYE",
+      1,
+      "What N opening near the blunt end of a sewing tool holds the thread?"
+    ],
+    [
+      "SEAMRIPPER",
+      2,
+      "What S small forked tool cuts unwanted stitches without cutting through the cloth?"
+    ],
+    [
+      "RUNNINGSTITCH",
+      2,
+      "What R simple sewing stitch forms a dashed line by going up and down through the cloth?"
+    ],
+    [
+      "WHIPSTITCH",
+      2,
+      "What W stitch wraps thread diagonally over the edge of pieces you want to join?"
+    ],
+    [
+      "EMBROIDERYHOOP",
+      1,
+      "What E ring holds cloth taut while you sew a picture or letters onto it?"
+    ],
+    [
+      "YARNBALL",
+      0,
+      "What Y soft bundle unwinds as you pull the strand out to knit?"
+    ],
+    [
+      "KNITTINGNEEDLE",
+      1,
+      "What K long tool holds loops of yarn while you make a scarf?"
+    ],
+    [
+      "STRAIGHTPIN",
+      1,
+      "What S slender pin with a small head can hold two layers of cloth before sewing?"
+    ],
+    [
+      "QUILTTOP",
+      2,
+      "What Q decorated layer is joined to the stuffing and backing when making a quilt?"
+    ],
+    [
+      "PRESSERFOOT",
+      2,
+      "What P part of a sewing machine holds fabric down as stitches are made?"
+    ],
+    [
+      "TAILORSCHALK",
+      2,
+      "What T marking tool lets a person draw temporary lines on fabric for cutting or sewing?"
+    ],
+    [
+      "IRONONPATCH",
+      1,
+      "What I patch can stick over a hole in your jeans when you press it with heat?"
+    ],
+    [
+      "PINKINGSHEARS",
+      2,
+      "What P scissors cut a zigzag edge in fabric to help stop threads from fraying?"
+    ],
+    [
+      "CORDUROY",
+      1,
+      "What C cloth on some trousers has narrow raised ribs that you can feel?"
+    ],
+    [
+      "SATIN",
+      1,
+      "What S cloth might you choose for a costume if you want a smooth, shiny surface?"
+    ],
+    [
+      "SPANDEX",
+      2,
+      "What S very stretchy fiber is often blended into exercise clothes so they can move with you?"
+    ],
+    [
+      "SELVEDGE",
+      2,
+      "What S woven border runs the length of a fabric and helps keep it from unraveling?"
+    ],
+    [
+      "SPINNINGWHEEL",
+      1,
+      "What S wheel-driven tool twists loose fibers into yarn or thread?"
+    ],
+    [
+      "NEEDLEFELTING",
+      2,
+      "What N craft repeatedly pokes loose wool with a barbed needle to make it hold a shape?"
+    ],
+    [
+      "FELTBOARD",
+      1,
+      "What F storytelling surface can hold soft felt figures without tape?"
+    ],
+    [
+      "WATERCOLORSET",
+      0,
+      "What W kit gives you little cakes of paint that you wet with a brush?"
+    ],
+    [
+      "WETPAINT",
+      0,
+      "What W warning means you should not touch a freshly painted wall?"
+    ],
+    [
+      "ACRYLIC",
+      2,
+      "What A water-based paint uses a plastic binder and dries into a water-resistant film?"
+    ],
+    [
+      "UNDERDRAWING",
+      2,
+      "What U sketch lies beneath the paint in a finished painting?"
+    ],
+    [
+      "COMPLEMENTARYCOLOR",
+      2,
+      "What C type of color sits opposite another one on a color wheel, like orange opposite blue?"
+    ],
+    [
+      "PRIMARYCOLOR",
+      1,
+      "What P kind of color is red in the traditional red, yellow, and blue painter's model?"
+    ],
+    [
+      "SECONDARYCOLOR",
+      1,
+      "What S kind of color is orange if you make it by mixing two primary paints?"
+    ],
+    [
+      "SHADING",
+      1,
+      "What S drawing technique adds darker areas to make a pencil sphere look round?"
+    ],
+    [
+      "STIPPLING",
+      2,
+      "What S technique uses many tiny dots, closer together where an image should look darker?"
+    ],
+    [
+      "CONTOURDRAWING",
+      2,
+      "What C drawing focuses on the outlines and visible edges of a subject?"
+    ],
+    [
+      "FORESHORTENING",
+      2,
+      "What F technique makes an arm pointing toward the viewer look shorter in a drawing?"
+    ],
+    [
+      "BACKGROUND",
+      0,
+      "What B part of a picture can show hills far away behind the main subject?"
+    ],
+    [
+      "MIDDLEGROUND",
+      2,
+      "What M part of a landscape picture lies between the nearest objects and the farthest ones?"
+    ],
+    [
+      "STILLLIFE",
+      2,
+      "What S kind of artwork shows arranged objects like a vase and fruit rather than people moving?"
+    ],
+    [
+      "SEASCAPE",
+      1,
+      "What S kind of picture shows waves, boats, or cliffs by the ocean?"
+    ],
+    [
+      "CITYSCAPE",
+      1,
+      "What C kind of picture shows buildings and streets instead of a rural view?"
+    ],
+    [
+      "SILHOUETTE",
+      1,
+      "What S picture shows just a dark outline and shape, as if backlit?"
+    ],
+    [
+      "TRACE",
+      0,
+      "What T word means to copy an outline by following it with your pencil?"
+    ],
+    [
+      "TRANSFERPAPER",
+      2,
+      "What T sheet can leave a copy of a drawing on the surface underneath it as you trace?"
+    ],
+    [
+      "BLENDINGSTUMP",
+      2,
+      "What B pointed roll of paper lets you smooth pencil shading without touching it with your finger?"
+    ],
+    [
+      "KNEADEDERASER",
+      2,
+      "What K soft rubber tool can be shaped like putty to lift small bits of graphite?"
+    ],
+    [
+      "CORRECTIONTAPE",
+      1,
+      "What C white strip can cover an ink mistake so you can write over it right away?"
+    ],
+    [
+      "STRAIGHTEDGE",
+      1,
+      "What S tool guides a pencil in a straight line without needing to show measurements?"
+    ],
+    [
+      "TEMPLATE",
+      1,
+      "What T guide gives you a shape to copy so you can draw several matching pieces?"
+    ],
+    [
+      "SPINCYCLE",
+      1,
+      "What S part of a wash makes the drum turn fast to remove extra water from clothes?"
+    ],
+    [
+      "CLOTHESDRYER",
+      0,
+      "What C machine tumbles your wet socks and towels until they're dry?"
+    ],
+    [
+      "POCKETLINT",
+      1,
+      "What P fluff from fabric can gather at the bottom of a pants pocket?"
+    ],
+    [
+      "WASHBASIN",
+      1,
+      "What W open bowl can you fill with water to clean your hands or face?"
+    ],
+    [
+      "WASHBOARD",
+      2,
+      "What W ribbed board can you rub wet clothes against to loosen dirt by hand?"
+    ],
+    [
+      "SCRUBBRUSH",
+      0,
+      "What S brush has stiff bristles for rubbing dirt off a hard surface?"
+    ],
+    [
+      "FEATHERDUSTER",
+      0,
+      "What F cleaning tool uses soft feathers to pick up dust from furniture?"
     ]
   ]
 }
