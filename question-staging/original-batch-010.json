@@ -1,0 +1,116 @@
+{
+  "target": [
+    400,
+    400,
+    200
+  ],
+  "status": "partial_reviewed",
+  "coverageScope": "whole_game",
+  "rows": [
+    [
+      "BOOKTITLE",
+      0,
+      "What B words on the cover tell you what a book is called?"
+    ],
+    [
+      "SHORTSTORY",
+      0,
+      "What S kind of tale might take just a few pages to read?"
+    ],
+    [
+      "CHAPTERBOOK",
+      0,
+      "What C book tells a longer story split into numbered parts?"
+    ],
+    [
+      "MAGICCARPET",
+      0,
+      "What M rug can carry people through the air in a story?"
+    ],
+    [
+      "WISHINGWELL",
+      0,
+      "What W place might you drop a penny into while hoping your wish comes true?"
+    ],
+    [
+      "TREASURECHEST",
+      0,
+      "What T box in a pirate story might hold jewels and gold?"
+    ],
+    [
+      "TREASUREHUNT",
+      0,
+      "What T game sends you looking for hidden prizes by following clues?"
+    ],
+    [
+      "SECRETDOOR",
+      0,
+      "What S hidden door might open when a book on a shelf is moved?"
+    ],
+    [
+      "TRAPDOOR",
+      1,
+      "What T door opens in the floor to let you go down into a space below?"
+    ],
+    [
+      "PORTCULLIS",
+      2,
+      "What P heavy gate slides vertically in grooves, often with a grid of metal or wood bars?"
+    ],
+    [
+      "BATTLEMENT",
+      2,
+      "What B wall at the top of a castle alternates between high sections and gaps for defenders?"
+    ],
+    [
+      "COURTJESTER",
+      1,
+      "What C performer in a ruler's household might tell jokes and do tricks to entertain guests?"
+    ],
+    [
+      "ROYALCROWN",
+      0,
+      "What R jeweled headpiece might a king or queen wear at a ceremony?"
+    ],
+    [
+      "THRONEROOM",
+      1,
+      "What T hall houses the special seat from which a ruler receives visitors?"
+    ],
+    [
+      "BOOKCART",
+      0,
+      "What B cart with wheels helps a librarian take returned books back to the shelves?"
+    ],
+    [
+      "PULLTAB",
+      1,
+      "What P piece in an interactive book moves part of a picture when you tug it?"
+    ],
+    [
+      "FLAPBOOK",
+      1,
+      "What F book lets you lift parts of the page to see hidden pictures or words?"
+    ],
+    [
+      "ILLUSTRATED",
+      1,
+      "What I adjective describes a story that has drawings alongside the words?"
+    ],
+    [
+      "PICTURECAPTION",
+      1,
+      "What P short bit of text under a photo can tell who's shown in it?"
+    ],
+    [
+      "PAPERBACK",
+      1,
+      "What P kind of book has a bendable cover rather than a rigid one?"
+    ],
+    [
+      "DOGEAR",
+      1,
+      "What D nickname is given to a folded book corner used to save your place?"
+    ]
+  ]
+}
