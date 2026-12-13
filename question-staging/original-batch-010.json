@@ -1776,6 +1776,291 @@
       "JACKETLINING",
       1,
       "What J inside layer of a coat can hide seams or make the coat feel warmer?"
+    ],
+    [
+      "LAPTOPSLEEVE",
+      1,
+      "What L thin padded pouch protects a closed portable computer from scratches in a backpack?"
+    ],
+    [
+      "TABLETPEN",
+      0,
+      "What T tool can you draw with on a touchscreen without using ink?"
+    ],
+    [
+      "SCREENPROTECTOR",
+      1,
+      "What S clear layer sticks to a screen to help prevent scratches?"
+    ],
+    [
+      "LOCKSCREEN",
+      1,
+      "What L screen appears before you enter a password or swipe to get to your apps?"
+    ],
+    [
+      "HOMESCREEN",
+      0,
+      "What H first screen shows the apps you can open on your phone?"
+    ],
+    [
+      "APPICON",
+      0,
+      "What A little picture can you tap on a phone to open a game?"
+    ],
+    [
+      "FILENAME",
+      1,
+      "What F label lets you find the right saved document among many others?"
+    ],
+    [
+      "FILESIZE",
+      1,
+      "What F measurement tells how much storage a picture or document uses?"
+    ],
+    [
+      "UNDOBUTTON",
+      0,
+      "What U control can take back your last change, like restoring a line you erased?"
+    ],
+    [
+      "SAVEBUTTON",
+      0,
+      "What S control keeps your drawing so you can open it again another day?"
+    ],
+    [
+      "AUTOSAVE",
+      1,
+      "What A feature stores your new changes even if you forget to press a button?"
+    ],
+    [
+      "PRINTPREVIEW",
+      1,
+      "What P screen shows how pages will look on paper before they come out of a printer?"
+    ],
+    [
+      "PRINTQUEUE",
+      2,
+      "What P ordered list holds documents waiting for a printer to become available?"
+    ],
+    [
+      "TONERCARTRIDGE",
+      2,
+      "What T container supplies the fine powder a laser printer uses to make letters and pictures?"
+    ],
+    [
+      "PAPERJAM",
+      0,
+      "What P problem happens when a sheet gets stuck partway through a printer?"
+    ],
+    [
+      "PRINTOUT",
+      0,
+      "What P sheet can you hold after a picture from a computer is printed?"
+    ],
+    [
+      "PAPERWEIGHT",
+      0,
+      "What P heavy object stops loose pages blowing off a desk?"
+    ],
+    [
+      "FOLDERTAB",
+      0,
+      "What F little flap sticks up so you can label a folder?"
+    ],
+    [
+      "LABELPRINTER",
+      1,
+      "What L machine puts letters or numbers on small sticky tags instead of full pages?"
+    ],
+    [
+      "WIRELESSMOUSE",
+      1,
+      "What W computer pointer control moves the cursor without a cord attached?"
+    ],
+    [
+      "SCROLLWHEEL",
+      1,
+      "What S wheel between mouse buttons moves a document up or down?"
+    ],
+    [
+      "PRESENTATIONCLICKER",
+      2,
+      "What P small remote lets a speaker advance slides from across the room?"
+    ],
+    [
+      "SLIDEDECK",
+      1,
+      "What S collection of digital slides is shown in order during a presentation?"
+    ],
+    [
+      "DOCUMENTCAMERA",
+      2,
+      "What D device can show a live view of a worksheet on a big screen for the class?"
+    ],
+    [
+      "WEBCAM",
+      1,
+      "What W small camera sends a live picture of you during a video call?"
+    ],
+    [
+      "GAMECONTROLLER",
+      0,
+      "What G handheld device has buttons to move your character in a video game?"
+    ],
+    [
+      "THUMBSTICK",
+      1,
+      "What T short lever on a controller can you tilt with the end of your thumb?"
+    ],
+    [
+      "DIRECTIONPAD",
+      1,
+      "What D cross-shaped control moves a game piece up, down, left, or right?"
+    ],
+    [
+      "PAUSEMENU",
+      1,
+      "What P screen appears when you stop a game briefly and choose settings or resume?"
+    ],
+    [
+      "SAVEPOINT",
+      1,
+      "What S place in a game lets you keep your progress and return there later?"
+    ],
+    [
+      "LEVELUP",
+      0,
+      "What L phrase means your game character reaches the next stage after earning points?"
+    ],
+    [
+      "HIGHSCORE",
+      0,
+      "What H number shows the most points someone has earned in a game?"
+    ],
+    [
+      "RESPAWN",
+      1,
+      "What R game word means your character reappears after being knocked out?"
+    ],
+    [
+      "POWERUP",
+      1,
+      "What P game item can give your character an ability like extra speed or protection?"
+    ],
+    [
+      "AVATAR",
+      1,
+      "What A online picture or character can stand for you in a game or chat?"
+    ],
+    [
+      "MULTIPLAYER",
+      1,
+      "What M game mode lets two or more people play together?"
+    ],
+    [
+      "SPLITSCREEN",
+      1,
+      "What S display mode shows separate views for different players on one television?"
+    ],
+    [
+      "LEADERBOARD",
+      1,
+      "What L list arranges players so the people with the best scores appear at the top?"
+    ],
+    [
+      "GAMECONSOLE",
+      1,
+      "What G box connects to a TV so you can play electronic games using a controller?"
+    ],
+    [
+      "ARCADEGAME",
+      1,
+      "What A public game often has a screen, controls, and a tall cabinet you stand in front of?"
+    ],
+    [
+      "PINBALL",
+      1,
+      "What P game has you knock a metal ball around a table without letting it fall out?"
+    ],
+    [
+      "TICKETDISPENSER",
+      1,
+      "What T machine hands out passes or paper slips, sometimes from a roll?"
+    ],
+    [
+      "GREETINGCARD",
+      0,
+      "What G folded card might you give to celebrate a holiday or somebody's good news?"
+    ],
+    [
+      "TIMESHEET",
+      2,
+      "What T record shows how many hours someone worked on each day?"
+    ],
+    [
+      "DAILYPLANNER",
+      1,
+      "What D notebook gives you a page or space to organize each day's tasks and appointments?"
+    ],
+    [
+      "DRYERASEBOARD",
+      0,
+      "What D board lets you write with a marker and wipe the words off again?"
+    ],
+    [
+      "RETURNENVELOPE",
+      1,
+      "What R envelope sent inside a letter lets you mail a reply back to the sender?"
+    ],
+    [
+      "DESKBELL",
+      0,
+      "What D bell makes a ding when you press down on its top?"
+    ],
+    [
+      "PRIZESHELF",
+      0,
+      "What P shelf at an arcade shows the prizes your tickets can buy?"
+    ],
+    [
+      "TICKETROLL",
+      0,
+      "What T long strip curls into a circle until someone tears off a ticket?"
+    ],
+    [
+      "PENCILSET",
+      0,
+      "What P bundle might have a drawing pencil in every color of the rainbow?"
+    ],
+    [
+      "NOTECARD",
+      0,
+      "What N small card can hold a short note you leave on a friend's desk?"
+    ],
+    [
+      "DESKDRAWER",
+      0,
+      "What D sliding box under a writing surface can hold rulers and pencils?"
+    ],
+    [
+      "KEYCAP",
+      1,
+      "What K removable top of a keyboard key usually shows the letter you press it to type?"
+    ],
+    [
+      "TUTORIALLEVEL",
+      1,
+      "What T beginner stage in a game teaches the controls without expecting you to know them yet?"
+    ],
+    [
+      "COOPGAME",
+      1,
+      "What C game mode lets players work toward the same goal instead of competing against one another?"
+    ],
+    [
+      "HOMESCHOOL",
+      1,
+      "What H verb means to teach a child at home instead of sending them to a school building?"
     ]
   ]
 }
