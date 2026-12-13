@@ -321,6 +321,291 @@
       "TONGS",
       0,
       "What T tool has two arms you squeeze together to pick up food?"
+    ],
+    [
+      "MAPSYMBOL",
+      0,
+      "What M little mark on a map might show a campsite or a school?"
+    ],
+    [
+      "SCALEBAR",
+      2,
+      "What S marked line on a map tells how a printed length compares with real distances?"
+    ],
+    [
+      "MAPGRID",
+      1,
+      "What M set of rows and columns helps you find a square on a map?"
+    ],
+    [
+      "TRUENORTH",
+      2,
+      "What T direction points toward Earth's geographic North Pole rather than the magnetic one?"
+    ],
+    [
+      "MAGNETICNORTH",
+      2,
+      "What M direction does the north end of a compass needle usually indicate?"
+    ],
+    [
+      "CARDINALDIRECTION",
+      2,
+      "What C general term applies to each of the four main compass points?"
+    ],
+    [
+      "NORTHWARD",
+      0,
+      "What N word means traveling in the direction toward the North Pole?"
+    ],
+    [
+      "WESTWARD",
+      0,
+      "What W word means traveling in the direction of the setting sun?"
+    ],
+    [
+      "MERIDIAN",
+      2,
+      "What M line of longitude runs between Earth's two geographic poles?"
+    ],
+    [
+      "ROADATLAS",
+      1,
+      "What R collection of maps is made for planning drives between different towns?"
+    ],
+    [
+      "BORDERS",
+      1,
+      "What B lines on a world map separate one country from its neighbors?"
+    ],
+    [
+      "STATELINE",
+      1,
+      "What S boundary have you crossed when you drive from one U.S. state into another?"
+    ],
+    [
+      "TRAFFICJAM",
+      0,
+      "What T problem leaves a long line of cars creeping along or sitting still?"
+    ],
+    [
+      "RUSHHOUR",
+      1,
+      "What R time of day often has especially heavy traffic because many people are traveling to or from work?"
+    ],
+    [
+      "ONEWAYSTREET",
+      0,
+      "What O road only lets cars travel in a single direction?"
+    ],
+    [
+      "CULDESAC",
+      2,
+      "What C street has a closed end often widened into a circle for turning vehicles around?"
+    ],
+    [
+      "TRAFFICISLAND",
+      1,
+      "What T raised patch can separate lanes and give people a place to wait while crossing?"
+    ],
+    [
+      "MEDIANSTRIP",
+      2,
+      "What M central strip separates traffic moving in opposite directions on a divided road?"
+    ],
+    [
+      "RUMBLESTRIP",
+      2,
+      "What R row of grooves makes a vibrating warning sound when a vehicle strays over it?"
+    ],
+    [
+      "CURBCUT",
+      2,
+      "What C sloped break in a sidewalk edge helps wheels move between the street and the walkway?"
+    ],
+    [
+      "TOWPATH",
+      2,
+      "What T path follows a canal and was once used by horses pulling boats?"
+    ],
+    [
+      "BRIDLEPATH",
+      2,
+      "What B path is suitable for people riding horses rather than driving cars?"
+    ],
+    [
+      "TRAINFARE",
+      1,
+      "What T charge is the price a passenger pays to travel by rail?"
+    ],
+    [
+      "EXPRESSTRAIN",
+      1,
+      "What E train can arrive sooner by skipping stops that local trains serve?"
+    ],
+    [
+      "FREIGHTCAR",
+      1,
+      "What F rail vehicle carries goods instead of seats for travelers?"
+    ],
+    [
+      "TANKCAR",
+      1,
+      "What T railcar has a large rounded container for carrying liquids?"
+    ],
+    [
+      "RAILROADTIE",
+      2,
+      "What R crosspiece supports two rails and keeps them the right distance apart?"
+    ],
+    [
+      "TRAINTURNTABLE",
+      2,
+      "What T circular platform can turn a locomotive so it faces the opposite direction?"
+    ],
+    [
+      "FAREBOX",
+      1,
+      "What F box on a bus collects coins people use to pay for their ride?"
+    ],
+    [
+      "CABLECAR",
+      1,
+      "What C passenger car can be pulled along by a moving cable instead of an onboard motor?"
+    ],
+    [
+      "TRAM",
+      1,
+      "What T word names a passenger vehicle that runs along rails set in city streets?"
+    ],
+    [
+      "TROLLEYBUS",
+      2,
+      "What T rubber-tired city vehicle gets electric power from wires above it?"
+    ],
+    [
+      "FUNICULAR",
+      2,
+      "What F railway uses a cable and counterbalanced cars to carry passengers up a steep slope?"
+    ],
+    [
+      "ELEVATEDTRAIN",
+      1,
+      "What E train runs along tracks lifted above city streets on supports?"
+    ],
+    [
+      "COMMUTERTRAIN",
+      1,
+      "What C train commonly brings people from outlying towns into a city for work?"
+    ],
+    [
+      "MOUNTAINPASS",
+      1,
+      "What M lower gap can offer a route between two peaks?"
+    ],
+    [
+      "FOOTHILLS",
+      1,
+      "What F group of low hills lies at the bottom of taller mountains?"
+    ],
+    [
+      "CLIFFTOP",
+      0,
+      "What C high edge sits above a steep drop down to rocks or water?"
+    ],
+    [
+      "LANDSLIDE",
+      1,
+      "What L event happens when rock and soil suddenly slide downhill together?"
+    ],
+    [
+      "AVALANCHE",
+      1,
+      "What A event occurs when a large mass of snow rushes down a steep mountain slope?"
+    ],
+    [
+      "SNOWPACK",
+      2,
+      "What S thick snow cover builds up in layers on the ground over the winter?"
+    ],
+    [
+      "SNOWLINE",
+      2,
+      "What S level on a mountain separates areas with lasting snow from areas lower down without it?"
+    ],
+    [
+      "TREELINE",
+      2,
+      "What T height on a mountain marks the upper limit where trees can grow?"
+    ],
+    [
+      "OPENFIELD",
+      0,
+      "What O wide place has grass but no trees or buildings to block your view?"
+    ],
+    [
+      "CORNFIELD",
+      0,
+      "What C field has long rows of stalks with ears that can be picked?"
+    ],
+    [
+      "FORESTCANOPY",
+      2,
+      "What F layer forms where the leaves of tall trees spread across the top of a woodland?"
+    ],
+    [
+      "WOODLOT",
+      1,
+      "What W small area of trees may be kept so people can harvest firewood from it?"
+    ],
+    [
+      "SCENICROUTE",
+      1,
+      "What S road might you choose for beautiful views even though it takes longer?"
+    ],
+    [
+      "WATERSEDGE",
+      0,
+      "What W phrase names the place where the dry beach meets the lake?"
+    ],
+    [
+      "PEBBLEBEACH",
+      0,
+      "What P shore is covered with small round stones instead of sand?"
+    ],
+    [
+      "BEACHGRASS",
+      1,
+      "What B plant grows in sandy dunes and helps hold the sand with its roots?"
+    ],
+    [
+      "WHITECAP",
+      2,
+      "What W patch of foam forms at the top of a wind-driven wave?"
+    ],
+    [
+      "SEASPRAY",
+      1,
+      "What S salty mist can reach your face when waves break against a rocky shore?"
+    ],
+    [
+      "WHIRLPOOL",
+      1,
+      "What W twisting patch of water spins around a hollow in its center?"
+    ],
+    [
+      "DEWDROP",
+      0,
+      "What D tiny bead of water might you find on grass early in the morning?"
+    ],
+    [
+      "RIPPLES",
+      0,
+      "What R little waves spread out when you toss a pebble into still water?"
+    ],
+    [
+      "SHIMMER",
+      1,
+      "What S word means to shine with a soft, wavering light like sunlight on water?"
     ]
   ]
 }
