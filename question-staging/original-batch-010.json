@@ -1141,6 +1141,241 @@
       "RINGTOSS",
       0,
       "What R game asks you to throw rings so they land around pegs?"
+    ],
+    [
+      "FARM",
+      0,
+      "What F place grows food or keeps animals such as chickens and cows?"
+    ],
+    [
+      "BARNYARD",
+      0,
+      "What B space outside a barn is where farm animals might wander or be fed?"
+    ],
+    [
+      "PITCHFORK",
+      1,
+      "What P long tool with widely spaced metal prongs lifts loose hay rather than dirt?"
+    ],
+    [
+      "MILKPAIL",
+      0,
+      "What M metal bucket might catch the milk when someone milks a cow by hand?"
+    ],
+    [
+      "GRAINBIN",
+      1,
+      "What G container can store corn or wheat kernels until they're needed?"
+    ],
+    [
+      "WINDPUMP",
+      2,
+      "What W wheel driven by the wind can lift water from a well without an electric motor?"
+    ],
+    [
+      "WATERWELL",
+      0,
+      "What W deep hole lets people reach water stored under the ground?"
+    ],
+    [
+      "CATTLEGUARD",
+      2,
+      "What C grid across a roadway lets vehicles pass but discourages cows from crossing?"
+    ],
+    [
+      "STALL",
+      0,
+      "What S small area inside a stable might hold one horse?"
+    ],
+    [
+      "TACKROOM",
+      2,
+      "What T room in a stable is set aside for storing equipment such as saddles and bridles?"
+    ],
+    [
+      "SADDLEPAD",
+      1,
+      "What S soft layer goes between a horse's back and the seat a rider uses?"
+    ],
+    [
+      "SADDLEBAG",
+      0,
+      "What S bag can hang beside a rider's seat to carry things?"
+    ],
+    [
+      "STIRRUP",
+      1,
+      "What S loop hangs beside a saddle to support one of a rider's feet?"
+    ],
+    [
+      "REINS",
+      0,
+      "What R straps can a rider hold to guide a horse?"
+    ],
+    [
+      "HOOFPICK",
+      1,
+      "What H hooked grooming tool clears packed dirt from underneath a horse's foot?"
+    ],
+    [
+      "HORSETRAILER",
+      0,
+      "What H wheeled box can be pulled behind a truck to transport a horse?"
+    ],
+    [
+      "WATERTROUGH",
+      0,
+      "What W long open tank lets several farm animals drink at the same time?"
+    ],
+    [
+      "SALTLICK",
+      1,
+      "What S block can livestock lick to get extra minerals?"
+    ],
+    [
+      "STRAWBALE",
+      0,
+      "What S bundle is made of the dry hollow stems left after grain is harvested?"
+    ],
+    [
+      "BEDDING",
+      0,
+      "What B word means soft stuff put down for an animal to lie on?"
+    ],
+    [
+      "PIGSTY",
+      0,
+      "What P muddy little pen is made for keeping pigs?"
+    ],
+    [
+      "RABBITHUTCH",
+      1,
+      "What R outdoor cage can give a pet bunny a covered resting place?"
+    ],
+    [
+      "HAMSTERWHEEL",
+      0,
+      "What H round toy lets a pet rodent run without leaving its cage?"
+    ],
+    [
+      "AQUARIUMFILTER",
+      1,
+      "What A device removes waste from fish tank water as it flows through?"
+    ],
+    [
+      "AIRSTONE",
+      2,
+      "What A porous piece in a fish tank breaks air from a pump into many tiny bubbles?"
+    ],
+    [
+      "PONDPUMP",
+      1,
+      "What P machine circulates water in a backyard pond or sends it toward a small waterfall?"
+    ],
+    [
+      "CHICKENWATERER",
+      1,
+      "What C container in a coop supplies water to the flock without needing a big open bucket?"
+    ],
+    [
+      "KIBBLE",
+      1,
+      "What K small dry pieces can you pour from a bag into a pet's bowl at mealtime?"
+    ],
+    [
+      "DOGRUN",
+      1,
+      "What D enclosed outdoor stretch gives a dog room to move without getting loose?"
+    ],
+    [
+      "CATCARRIER",
+      0,
+      "What C small box with a handle can keep your kitten inside on a trip?"
+    ],
+    [
+      "CATLITTER",
+      0,
+      "What C loose material can you pour into a kitten's indoor toilet box?"
+    ],
+    [
+      "LITTERSCOOP",
+      1,
+      "What L tool has holes that let clean litter fall back into the box when you remove clumps?"
+    ],
+    [
+      "SCRATCHINGPOST",
+      0,
+      "What S stand lets your cat stretch and rub its claws without damaging a couch?"
+    ],
+    [
+      "TREATJAR",
+      0,
+      "What T jar can keep a pet's snacks where it can't reach them?"
+    ],
+    [
+      "ANIMALSHELTER",
+      1,
+      "What A place cares for homeless pets while finding families to adopt them?"
+    ],
+    [
+      "RESCUEDOG",
+      1,
+      "What R dog has been taken from an unsafe situation or shelter and given a new home?"
+    ],
+    [
+      "LAPDOG",
+      1,
+      "What L small dog is often kept as a companion that can sit comfortably on a person's knees?"
+    ],
+    [
+      "RETRIEVER",
+      1,
+      "What R kind of dog is bred to go out and bring things back?"
+    ],
+    [
+      "MIXEDBREED",
+      1,
+      "What M label describes a dog whose parents aren't from the same single breed?"
+    ],
+    [
+      "TABBYCAT",
+      1,
+      "What T cat commonly has a striped coat and markings like the letter M on its forehead?"
+    ],
+    [
+      "CALICOCAT",
+      1,
+      "What C cat has a coat patterned with white, orange, and black patches?"
+    ],
+    [
+      "TUXEDOCAT",
+      1,
+      "What T black-and-white cat looks as though it's dressed in a dark jacket and white shirt?"
+    ],
+    [
+      "CYGNET",
+      2,
+      "What C name is given to a young swan?"
+    ],
+    [
+      "COLT",
+      1,
+      "What C word names a young male horse?"
+    ],
+    [
+      "FILLY",
+      1,
+      "What F word names a young female horse?"
+    ],
+    [
+      "HEIFER",
+      2,
+      "What H term names a young female cow that hasn't yet had a calf?"
+    ],
+    [
+      "OXEN",
+      1,
+      "What O plural word names cattle trained to pull carts or plows?"
     ]
   ]
 }
