@@ -1,0 +1,186 @@
+{
+  "target": [
+    400,
+    400,
+    200
+  ],
+  "status": "partial_reviewed",
+  "coverageScope": "whole_game",
+  "rows": [
+    [
+      "POSTOFFICE",
+      0,
+      "What P place sells stamps and lets you send a letter?"
+    ],
+    [
+      "ADDRESSBOOK",
+      0,
+      "What A book helps you remember where to mail cards to friends?"
+    ],
+    [
+      "PHONECALL",
+      0,
+      "What P call lets you hear someone's voice even from far away?"
+    ],
+    [
+      "MISSEDCALL",
+      0,
+      "What M label means someone phoned but you didn't pick up?"
+    ],
+    [
+      "TEXTMESSAGE",
+      0,
+      "What T short note can you type and send to a friend's phone?"
+    ],
+    [
+      "COINTRAY",
+      0,
+      "What C shallow dish can hold loose pennies and quarters?"
+    ],
+    [
+      "CASHBOX",
+      0,
+      "What C locked box can keep the money from a lemonade stand safe?"
+    ],
+    [
+      "CHECKOUT",
+      0,
+      "What C part of a store is where you pay for the things you picked?"
+    ],
+    [
+      "SHOPPINGCART",
+      0,
+      "What S basket on wheels can you push through a grocery store?"
+    ],
+    [
+      "BAGGER",
+      1,
+      "What B worker puts your groceries into bags after the cashier scans them?"
+    ],
+    [
+      "REUSABLEBAG",
+      0,
+      "What R grocery bag is made to be brought back and used again?"
+    ],
+    [
+      "ROOMSERVICE",
+      1,
+      "What R hotel service brings a meal right to the room where you're staying?"
+    ],
+    [
+      "PARKINGGARAGE",
+      0,
+      "What P building has several levels where you can leave your car?"
+    ],
+    [
+      "SUITCASETAG",
+      0,
+      "What S label helps you spot your suitcase and shows it belongs to you?"
+    ],
+    [
+      "SIGNPOST",
+      0,
+      "What S post holds a sign pointing you toward the right path?"
+    ],
+    [
+      "TRAILMAP",
+      0,
+      "What T map shows which paths to follow on a hike?"
+    ],
+    [
+      "TRAILMARKER",
+      1,
+      "What T sign or paint mark lets walkers know they're still on the right path?"
+    ],
+    [
+      "HIKINGPOLE",
+      1,
+      "What H pole can a walker plant on rocky ground for balance during a hike?"
+    ],
+    [
+      "CALLWAITING",
+      2,
+      "What C phone feature signals an incoming caller while you're already on the line?"
+    ],
+    [
+      "ANSWERINGMACHINE",
+      1,
+      "What A device records what a caller says when nobody answers the landline?"
+    ],
+    [
+      "FILEATTACHMENT",
+      1,
+      "What F item is added to an email when you send a separate photo or document with it?"
+    ],
+    [
+      "BUBBLEMAILER",
+      1,
+      "What B envelope has a lining of tiny air pockets to protect what you send?"
+    ],
+    [
+      "PACKINGPEANUT",
+      1,
+      "What P little foam piece fills space around a fragile object in a shipping box?"
+    ],
+    [
+      "RETURNRECEIPT",
+      2,
+      "What R mail service provides a record that a letter or parcel was delivered and who signed for it?"
+    ],
+    [
+      "BARCODESCANNER",
+      1,
+      "What B device reads the dark lines on a package so a register can look up its price?"
+    ],
+    [
+      "STOCKROOM",
+      1,
+      "What S room holds extra goods ready to put on a store's shelves?"
+    ],
+    [
+      "BAGGAGECAROUSEL",
+      1,
+      "What B moving belt goes around in a loop so travelers can collect their suitcases?"
+    ],
+    [
+      "BOARDINGGATE",
+      1,
+      "What B part of an airport is where passengers line up to get on their flight?"
+    ],
+    [
+      "DEPARTUREBOARD",
+      1,
+      "What D screen lists flights that will leave the airport, with their times and gates?"
+    ],
+    [
+      "TAXIWAY",
+      2,
+      "What T airport path lets planes roll between a runway and the parking area?"
+    ],
+    [
+      "SEAPLANE",
+      1,
+      "What S aircraft is built to take off from and land on water?"
+    ],
+    [
+      "TAILWIND",
+      2,
+      "What T wind blowing from behind an aircraft increases its speed over the ground at the same airspeed?"
+    ],
+    [
+      "PROPWASH",
+      2,
+      "What P term names the fast-moving air pushed backward by a turning aircraft propeller?"
+    ],
+    [
+      "FLIGHTDECK",
+      2,
+      "What F term on a passenger jet means the crew's workspace containing the controls and instruments?"
+    ],
+    [
+      "PACKFRAME",
+      2,
+      "What P rigid structure supports a backpack's load and helps it hold its shape?"
+    ]
+  ]
+}
