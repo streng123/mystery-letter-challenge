@@ -4571,6 +4571,176 @@
       "SHOEBOX",
       0,
       "What S cardboard container might hold a pair of sneakers at the store?"
+    ],
+    [
+      "THANKS",
+      0,
+      "What T word could you say after someone gives you a gift?"
+    ],
+    [
+      "PLEASE",
+      0,
+      "What P word makes this request polite: “May I have a cookie, ___”?"
+    ],
+    [
+      "NOPE",
+      0,
+      "What N word rhymes with “rope” and is a casual way to say no?"
+    ],
+    [
+      "HOLDON",
+      0,
+      "What H phrase tells someone to wait for a moment?"
+    ],
+    [
+      "EXCUSEME",
+      0,
+      "What E phrase might you say to pass between two people in a crowded room?"
+    ],
+    [
+      "GOODAFTERNOON",
+      0,
+      "What G greeting could you use at two o'clock, after lunch but before dinner?"
+    ],
+    [
+      "GOODEVENING",
+      0,
+      "What G greeting could you say when friends arrive for a visit after dinner?"
+    ],
+    [
+      "YOURSELF",
+      0,
+      "What Y word finishes “You didn't need help; you did it all by ___”?"
+    ],
+    [
+      "YIKES",
+      0,
+      "What Y word rhymes with “bikes” and shows surprise or fright?"
+    ],
+    [
+      "SHUSH",
+      0,
+      "What S word rhymes with “hush” and asks someone to be quiet?"
+    ],
+    [
+      "SPLAT",
+      0,
+      "What S sound rhymes with “flat” and fits a wet sponge hitting the floor?"
+    ],
+    [
+      "COO",
+      0,
+      "What C sound rhymes with “boo” and is the soft call of a dove?"
+    ],
+    [
+      "CLUCK",
+      0,
+      "What C sound rhymes with “luck” and is made by a hen?"
+    ],
+    [
+      "SQUEAL",
+      0,
+      "What S word rhymes with “meal” and names a long, high cry?"
+    ],
+    [
+      "ROAR",
+      0,
+      "What R loud call can a lion make?"
+    ],
+    [
+      "MEOW",
+      0,
+      "What M sound does a cat make when it wants your attention?"
+    ],
+    [
+      "OINK",
+      0,
+      "What O sound does a pig make?"
+    ],
+    [
+      "SIZZLE",
+      0,
+      "What S sound do you hear when bacon cooks in a hot pan?"
+    ],
+    [
+      "TWANG",
+      0,
+      "What T sound rhymes with “rang” and can come from plucking a tight string?"
+    ],
+    [
+      "RUMBLE",
+      0,
+      "What R word names a low, rolling sound that thunder can make?"
+    ],
+    [
+      "STRUM",
+      0,
+      "What S word means to brush your fingers across several strings on a guitar?"
+    ],
+    [
+      "TINKLE",
+      0,
+      "What T word rhymes with “wrinkle” and means a light ringing sound?"
+    ],
+    [
+      "SECONDPLACE",
+      0,
+      "What S place did you finish if only the winner crossed the line ahead?"
+    ],
+    [
+      "SOMETIMES",
+      0,
+      "What S word means on some days but not every day?"
+    ],
+    [
+      "COMFORTABLE",
+      0,
+      "What C word describes a chair you feel good sitting in?"
+    ],
+    [
+      "POUTY",
+      0,
+      "What P word describes a face with the lower lip pushed out in a sulk?"
+    ],
+    [
+      "NERVOUS",
+      0,
+      "What N word describes feeling tense and worried before going on stage?"
+    ],
+    [
+      "PATIENT",
+      0,
+      "What P word describes someone who waits their turn calmly?"
+    ],
+    [
+      "KINDNESS",
+      0,
+      "What K word means being kind and doing things that help people?"
+    ],
+    [
+      "POLITE",
+      0,
+      "What P word describes someone who remembers their manners?"
+    ],
+    [
+      "PICKY",
+      0,
+      "What P word describes someone who will eat only the few foods they like?"
+    ],
+    [
+      "CONFUSED",
+      0,
+      "What C word describes how you feel when you can't make sense of the directions?"
+    ],
+    [
+      "CURIOUS",
+      0,
+      "What C word describes someone eager to find out what's in a mystery box?"
+    ],
+    [
+      "WORRIED",
+      0,
+      "What W word means you keep thinking something bad might happen?"
     ]
   ]
 }
