@@ -1,0 +1,64 @@
+004:550|keep
+004:551|rewrite|What N word fits “We ___ the new puppy Spot”?
+004:552|keep
+004:553|keep
+004:554|rewrite|What N word means spotted something you hadn’t seen before?
+004:555|keep
+004:556|keep
+004:557|keep
+004:558|keep
+004:616|rewrite|What two-word phrase means to mark over a wrong answer with an X?
+004:617|hold-drop|Not a standard room name children can infer, and the machine often sits in the treatment room.
+004:618|keep
+004:620|rewrite|What P word fits “I ___ two dollars to buy a snack”?
+004:621|keep
+004:622|keep
+004:623|keep
+004:624|rewrite|What P word fits “I carefully ___ the glass on the table”?
+004:625|rewrite|What P word fits “The truck ___ the snow off the road with its blade”?
+004:626|keep
+004:627|keep
+004:628|keep
+004:629|drop-near-duplicate|Regular past tense of the same pretend-play meaning in staged 003:824.
+004:630|keep
+004:631|drop-near-duplicate|Same contest-to-finish-first example as staged 003:828 with a routine tense change.
+004:632|drop-near-duplicate|Regular past tense of the same leaf-raking concept as staged 003:829.
+004:633|keep
+004:634|drop-near-duplicate|Regular past tense of remembering rather than forgetting, already cued in staged 003:832.
+004:635|keep
+004:636|keep
+004:637|move-medium|The sound concept is well known, but writing RHYMED from a clue is more difficult than hearing the rhyme.
+004:638|keep
+004:639|keep
+004:640|rewrite|What S word fits “I ___ my money until I had enough for the toy”?
+004:641|rewrite|What S word means closed something tightly, as with the sticky flap on an envelope?
+004:642|keep
+004:643|keep
+004:644|rewrite|What S word fits “The puck ___ over the ice without bouncing”?
+004:645|keep
+004:646|keep
+004:647|drop-near-duplicate|Regular past-tense use of the same one-on-top-of-another meaning in staged 003:848.
+004:648|keep
+004:649|keep
+004:650|rewrite|What S word fits “I held the swing’s ropes while I ___ back and forth”?
+004:651|keep
+004:652|move-medium|The past-tense spelling of teach is considerably less transparent than the underlying concept.
+004:653|keep
+004:654|keep
+004:655|rewrite|What T word fits “I ___ the ball to my friend in a gentle arc”?
+004:656|keep
+004:657|keep
+004:658|move-medium|TREMBLED is a less familiar written synonym for shook, and the required inflection adds spelling load.
+004:659|keep
+004:660|keep
+004:661|keep
+004:701|rewrite|What B phrase names the pretend rabbit ears you make with two fingers?
+004:702|hold-drop|The clue depends on decoding fruit anatomy and guessing a less common juice, not a distinct everyday term.
+004:703|rewrite|What F phrase means a leaf that has dropped to the ground?
+004:704|rewrite|What F word names a race you run on your feet instead of riding?
+004:705|keep
+004:706|keep
+004:707|rewrite|What frozen cubes can you put in a drink to keep it cold?
+004:708|drop-near-duplicate|Same off-the-ground action as staged 004:311; the form alone does not add much.
+004:709|rewrite|What kind of bag holds the lunch you take with you to school?
+004:710|rewrite|What M word means the light you see shining from the moon?
