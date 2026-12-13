@@ -1,0 +1,73 @@
+006:985|keep
+006:986|keep
+006:987|keep
+006:988|rewrite|What four-letter R word means to go up, like the sun in the morning?
+006:989|keep
+006:990|keep
+006:991|keep
+006:992|rewrite|What three-letter R word means to go faster than a walk?
+006:993|keep
+006:994|keep
+006:995|keep
+006:996|rewrite|What S word means so tired that you're ready to close your eyes?
+006:997|keep
+006:998|keep
+006:999|rewrite|What kind of ball do you try to kick into a goal in soccer?
+006:1000|keep
+007:20|rewrite|What S ingredient can you stir into lemonade to make it sweeter?
+007:21|keep
+007:22|rewrite|What cloth can you spread over a table before a meal?
+007:23|rewrite|What T word means food you order at a restaurant to eat somewhere else?
+007:24|keep
+007:25|keep
+007:26|keep
+007:27|keep
+007:28|keep
+007:29|rewrite|What T word fits “Let me ___ about that question before I answer”?
+007:30|rewrite|What T string do you put through the hole in a needle to sew?
+007:31|keep
+007:32|keep
+007:33|rewrite|What T word means to walk quietly on your toes?
+007:34|keep
+007:35|rewrite|What four-letter T word describes paper that someone has ripped?
+007:36|keep
+007:37|rewrite|What four-letter T word means a flat holder you carry plates or drinks on?
+007:38|keep
+007:39|keep
+007:40|keep
+007:45|keep
+007:46|rewrite|What part of a bag do you grab to carry it?
+007:47|rewrite|What kind of door do you open to go into a little log cabin?
+007:48|drop-near-duplicate|Same cover peeled off candy as staged 006:641; the extra word is not needed.
+007:49|rewrite|What kind of tank holds water for pet fish?
+007:50|rewrite|What kind of door opens so a car can come out of the garage?
+007:51|rewrite|What H word names a small bag you carry for things like keys?
+007:52|rewrite|What H shape has two round bumps and a point, like on a valentine?
+007:53|hold-drop|Dot or ink spot would be natural; the requested two-word name is not distinctive enough.
+007:54|rewrite|What kind of patch can cover a hole where your pants touch your knee?
+007:55|hold-drop|Thumb fully answers the clothing-part question; requiring mitten thumb is unnecessarily specific.
+007:64|rewrite|What little pouch has a zipper so your pencils won't fall out?
+007:65|rewrite|What place do you go through to enter a zoo?
+007:66|rewrite|What color crayon would you use to color a bright lemon?
+007:73|move-medium|The specific name for the lower flap of a shirt is less familiar than shirt bottom.
+007:74|keep
+007:75|keep
+007:76|move-medium|Requires the specific shoe-part term tongue rather than recognizing the flap itself.
+007:77|rewrite|What U phrase means the bunk bed you climb up to reach?
+007:78|move-medium|The answer combines a machine part with the harder spelling of vacuum.
+007:80|drop-near-duplicate|Another name for the same window fastener as staged 004:719 in nearly identical context.
+007:81|rewrite|What W band might you wear around your wrist as a ticket to a pool?
+007:84|rewrite|What color paint would you use for the peel on a ripe banana?
+007:94|rewrite|What C flap lets a cat go through a closed door by itself?
+007:95|rewrite|What kind of tray under a blackboard is used to hold chalk?
+007:96|rewrite|What kind of leash helps you keep hold of your puppy on a walk?
+007:97|move-medium|This older kitchen-device term overlaps heavily with plain timer unless the clue explains the distinction.
+007:99|rewrite|What kind of bell pepper is the color of grass?
+007:101|rewrite|What kind of wrapper do you peel off a stick of gum?
+007:102|rewrite|What kind of closet opens into the hall, where you might hang coats?
+007:103|rewrite|What kind of towel do you use to dry your hands at a sink?
+007:105|rewrite|What kind of table can you use at school for painting and drawing?
+007:109|rewrite|What kind of knot do you make by tying the two shoelace loops together again?
+007:110|rewrite|What door do you open to take warm clothes out of the dryer?
+007:114|rewrite|What E covers keep just your ears warm on a cold day?
+007:122|move-medium|Recognizing thin metal foil as a pan material is less familiar than recognizing a baking pan.
