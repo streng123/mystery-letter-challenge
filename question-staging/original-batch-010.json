@@ -3286,6 +3286,241 @@
       "MANGROVE",
       2,
       "What M tropical shoreline tree can grow in salty mud and often has roots above the waterline?"
+    ],
+    [
+      "STEADY",
+      0,
+      "What S word describes a hand that stays still enough to draw a straight line?"
+    ],
+    [
+      "WOBBLY",
+      0,
+      "What W word describes a table that rocks because one leg is too short?"
+    ],
+    [
+      "MATCHING",
+      0,
+      "What M word describes two socks with the same pattern and colors?"
+    ],
+    [
+      "ODDONEOUT",
+      1,
+      "What O phrase describes the only item that doesn't belong with the rest?"
+    ],
+    [
+      "FAIRSHARE",
+      0,
+      "What F phrase describes the amount you should get when everyone gets an equal part?"
+    ],
+    [
+      "JUSTENOUGH",
+      0,
+      "What J phrase means you have the right amount and nothing left over?"
+    ],
+    [
+      "PLENTIFUL",
+      1,
+      "What P word describes something available in large amounts, such as apples after a big harvest?"
+    ],
+    [
+      "SPARE",
+      0,
+      "What S word describes a tire kept in case a car's usual one goes flat?"
+    ],
+    [
+      "LEFTOVERS",
+      0,
+      "What L food can you save from dinner and eat for lunch the next day?"
+    ],
+    [
+      "HELPING",
+      0,
+      "What H word can mean the amount of food you put on one person's plate?"
+    ],
+    [
+      "TOPHEAVY",
+      1,
+      "What T word describes something likely to tip because most of its weight is high up?"
+    ],
+    [
+      "ONTOP",
+      0,
+      "What O phrase tells where a cherry sits on a scoop of ice cream?"
+    ],
+    [
+      "ONITSIDE",
+      0,
+      "What O phrase describes a cup lying down with its opening facing sideways?"
+    ],
+    [
+      "INBETWEEN",
+      0,
+      "What I phrase tells where the middle chair sits compared to the other two?"
+    ],
+    [
+      "SEETHROUGH",
+      0,
+      "What S phrase describes a clear bag that lets you see what's inside?"
+    ],
+    [
+      "OPAQUE",
+      2,
+      "What O word means light cannot pass through a material, so you can't see through it?"
+    ],
+    [
+      "LIQUID",
+      1,
+      "What L kind of matter flows and takes the shape of a cup?"
+    ],
+    [
+      "STUFFING",
+      0,
+      "What S soft filling can make a toy bear puffy?"
+    ],
+    [
+      "WAXY",
+      1,
+      "What W word describes a surface that feels smooth and coated like the outside of a candle?"
+    ],
+    [
+      "GREASY",
+      0,
+      "What G word describes fingers still slippery after eating buttered toast?"
+    ],
+    [
+      "SQUEAKYCLEAN",
+      0,
+      "What S phrase means extremely clean, like glass that squeaks when rubbed?"
+    ],
+    [
+      "NICELY",
+      0,
+      "What N word finishes “Ask ___ for a turn instead of grabbing the toy”?"
+    ],
+    [
+      "UNUSUAL",
+      0,
+      "What U word means not the way things normally look or happen?"
+    ],
+    [
+      "BEDTIMEROUTINE",
+      1,
+      "What B set of steps might include brushing teeth, putting on pajamas, and reading before sleep?"
+    ],
+    [
+      "HOUSEWORK",
+      0,
+      "What H jobs at home can include dusting furniture and washing dishes?"
+    ],
+    [
+      "SNACKBREAK",
+      0,
+      "What S short pause can you use to eat something between meals?"
+    ],
+    [
+      "TURNTAKING",
+      1,
+      "What T practice lets people go one at a time so everyone gets a chance?"
+    ],
+    [
+      "ELEVATORDOOR",
+      0,
+      "What E doors slide apart to let you step into a lift?"
+    ],
+    [
+      "STAIRWELL",
+      1,
+      "What S open shaft in a building contains stairs between floors?"
+    ],
+    [
+      "SPIRALSTAIRS",
+      1,
+      "What S steps turn around a central point as you climb instead of going straight up?"
+    ],
+    [
+      "BANISTER",
+      1,
+      "What B rail can you hold beside a staircase to help keep your balance?"
+    ],
+    [
+      "BALUSTER",
+      2,
+      "What B upright post is one of a row supporting a stair or balcony handrail?"
+    ],
+    [
+      "BALCONY",
+      1,
+      "What B small platform above the ground sticks out from an upper floor?"
+    ],
+    [
+      "STEPOVER",
+      0,
+      "What S phrase means lift your foot across something in your path?"
+    ],
+    [
+      "REACHUP",
+      0,
+      "What R phrase tells you to stretch a hand high toward a shelf?"
+    ],
+    [
+      "CLIMBOVER",
+      0,
+      "What C phrase means go up and across to the far side of a fence?"
+    ],
+    [
+      "ROLLALONG",
+      0,
+      "What R phrase describes a ball moving forward by turning across the floor?"
+    ],
+    [
+      "SWIVELWHEEL",
+      2,
+      "What S wheel can pivot around a vertical mount so a cart can change directions easily?"
+    ],
+    [
+      "BIKEBRAKE",
+      0,
+      "What B part lets you slow your bicycle down before you stop?"
+    ],
+    [
+      "BRAKELEVER",
+      1,
+      "What B handle on a bicycle do you pull to activate its brakes?"
+    ],
+    [
+      "BIKECHAIN",
+      0,
+      "What B metal links go around gears and turn the rear wheel when you pedal?"
+    ],
+    [
+      "SPOKE",
+      1,
+      "What S thin rod reaches from the center of a wheel to its outer rim?"
+    ],
+    [
+      "WHEELHUB",
+      2,
+      "What W central part of a wheel contains the bearings and supports the spokes?"
+    ],
+    [
+      "FREEWHEEL",
+      2,
+      "What F mechanism lets a bike's rear wheel keep turning while the rider stops pedaling?"
+    ],
+    [
+      "CHAINRING",
+      2,
+      "What C toothed ring at the front of a bicycle turns with the pedals to drive its chain?"
+    ],
+    [
+      "DERAILLEUR",
+      2,
+      "What D bicycle mechanism moves a chain between gears when you shift?"
+    ],
+    [
+      "SEATPOST",
+      1,
+      "What S tube under a bicycle saddle can slide up and down to change the rider's height?"
     ]
   ]
 }
