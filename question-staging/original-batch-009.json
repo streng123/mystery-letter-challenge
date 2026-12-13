@@ -4561,6 +4561,186 @@
       "PAUSEBUTTON",
       0,
       "What P button with two bars can you press to pause a video?"
+    ],
+    [
+      "FLOWERGARDEN",
+      0,
+      "What F outdoor patch is planted with blooms instead of vegetables?"
+    ],
+    [
+      "POTTEDPLANT",
+      0,
+      "What P plant grows in a container instead of straight in the ground?"
+    ],
+    [
+      "HANGINGPLANT",
+      0,
+      "What H plant grows in a pot held by a hook overhead?"
+    ],
+    [
+      "BEANSTALK",
+      0,
+      "What B tall plant does Jack climb in the fairy tale about magic beans?"
+    ],
+    [
+      "TOMATOCAGE",
+      1,
+      "What T wire frame keeps a tomato plant upright as it gets heavy with fruit?"
+    ],
+    [
+      "GARDENTRELLIS",
+      1,
+      "What G framework of crossed slats supports climbing flowers or beans?"
+    ],
+    [
+      "POTTINGMIX",
+      1,
+      "What P light, loose blend can fill containers to give plant roots air and water?"
+    ],
+    [
+      "DANDELIONFLUFF",
+      0,
+      "What D light white fuzz can you blow from a round seed head?"
+    ],
+    [
+      "LEAFVEIN",
+      1,
+      "What L branching line carries water or sugars through a leaf?"
+    ],
+    [
+      "LEAFEDGE",
+      0,
+      "What L part can you trace around the outside of a leaf?"
+    ],
+    [
+      "LEAFRAKE",
+      0,
+      "What L tool gathers fallen leaves from a yard with lots of thin fingers?"
+    ],
+    [
+      "LAWNSPRINKLER",
+      0,
+      "What L device sends water over the grass when you turn on its hose?"
+    ],
+    [
+      "GARDENFORK",
+      1,
+      "What G tool with several sturdy prongs can turn soil and lift roots?"
+    ],
+    [
+      "PINENEEDLES",
+      0,
+      "What P thin green leaves can drop from an evergreen with cones?"
+    ],
+    [
+      "PINESAP",
+      0,
+      "What P sticky liquid might ooze from the bark of a pine tree?"
+    ],
+    [
+      "MAPLESAP",
+      1,
+      "What M tree liquid can be boiled down into the syrup poured over pancakes?"
+    ],
+    [
+      "SAPLING",
+      1,
+      "What S word means a young tree that is past the seedling stage?"
+    ],
+    [
+      "TREESTUMP",
+      0,
+      "What T short part remains in the ground after a tree is sawed down?"
+    ],
+    [
+      "TREERINGS",
+      1,
+      "What T bands in a cut trunk can often show how many years a tree grew?"
+    ],
+    [
+      "TWIGS",
+      0,
+      "What T very small branches might snap as you walk through dry woods?"
+    ],
+    [
+      "SPLINTER",
+      0,
+      "What S thin wood sliver might stick in your hand from a rough board?"
+    ],
+    [
+      "CLOVERPATCH",
+      0,
+      "What C spot on the lawn has lots of plants with three rounded leaflets?"
+    ],
+    [
+      "FOURLEAFCLOVER",
+      0,
+      "What F plant is thought lucky when you find one with an extra leaflet?"
+    ],
+    [
+      "FIDDLEHEAD",
+      1,
+      "What F young fern shoot is curled into a spiral like the top of a violin?"
+    ],
+    [
+      "TOADSTOOL",
+      1,
+      "What T storybook name for a mushroom makes it sound like a little seat for a toad?"
+    ],
+    [
+      "ROCKGARDEN",
+      0,
+      "What R garden uses stones and plants as parts of its design?"
+    ],
+    [
+      "TERRARIUM",
+      1,
+      "What T glass container grows little plants and can hold in some of their moisture?"
+    ],
+    [
+      "GREENHOUSE",
+      0,
+      "What G glass building traps warmth so plants can grow inside?"
+    ],
+    [
+      "GROWLIGHT",
+      1,
+      "What G lamp provides the light plants need when the sun isn't enough indoors?"
+    ],
+    [
+      "PLANTTAG",
+      0,
+      "What P little label in the soil can tell you what's growing in a pot?"
+    ],
+    [
+      "SPRAYNOZZLE",
+      1,
+      "What S fitting at the end of a hose can spread water into many drops?"
+    ],
+    [
+      "MUDHOLE",
+      0,
+      "What M hole is filled with wet dirt instead of clear water?"
+    ],
+    [
+      "NIGHTCRAWLER",
+      1,
+      "What N large earthworm often comes out onto the soil surface after dark?"
+    ],
+    [
+      "ANTENNA",
+      1,
+      "What A feeler on an insect's head helps it sense its surroundings?"
+    ],
+    [
+      "HONEYPOT",
+      0,
+      "What H pot might a storybook bear dip a paw into for a sweet snack?"
+    ],
+    [
+      "BUTTERFLYGARDEN",
+      1,
+      "What B planting area uses nectar flowers and host plants to attract butterflies?"
     ]
   ]
 }
