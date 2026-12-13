@@ -3521,6 +3521,216 @@
       "SEATPOST",
       1,
       "What S tube under a bicycle saddle can slide up and down to change the rider's height?"
+    ],
+    [
+      "LONGSHADOW",
+      0,
+      "What L dark shape stretches far from you when the sun is low?"
+    ],
+    [
+      "LIGHTBEAM",
+      0,
+      "What L bright path comes out of a flashlight and points where you aim?"
+    ],
+    [
+      "SUNGLARE",
+      1,
+      "What S harsh brightness can make you squint when sunlight reflects off a shiny car?"
+    ],
+    [
+      "SHADOWSCREEN",
+      1,
+      "What S sheet can show dark shapes made by objects blocking light behind it?"
+    ],
+    [
+      "FLOODLIGHT",
+      1,
+      "What F strong lamp is designed to light up a wide area like a sports field?"
+    ],
+    [
+      "HEADTORCH",
+      0,
+      "What H little light straps over your forehead so you can see hands-free?"
+    ],
+    [
+      "CONVEXLENS",
+      2,
+      "What C clear optical shape is thicker at the middle and bends parallel rays inward?"
+    ],
+    [
+      "CONVEXMIRROR",
+      2,
+      "What C outward-curved reflector can show a wide view, such as around a blind corner?"
+    ],
+    [
+      "CONCAVEMIRROR",
+      2,
+      "What C inward-curved reflector can make a face look bigger when it's held very close?"
+    ],
+    [
+      "OPTICALZOOM",
+      2,
+      "What O camera feature changes how big a subject looks by moving lens elements instead of cropping the image?"
+    ],
+    [
+      "OPTICALILLUSION",
+      2,
+      "What O image can fool your eyes into seeing a motion, shape, or size that isn't really there?"
+    ],
+    [
+      "KALEIDOSCOPE",
+      1,
+      "What K tube uses mirrors to show changing colored patterns as you turn it?"
+    ],
+    [
+      "GLASSSLIDE",
+      1,
+      "What G clear rectangle can hold a tiny sample for looking at through a microscope?"
+    ],
+    [
+      "COVERSLIP",
+      2,
+      "What C very thin clear square can lie over a specimen to keep it flat on a slide?"
+    ],
+    [
+      "SPECIMEN",
+      1,
+      "What S word names a sample of a plant, rock, or other thing gathered for study?"
+    ],
+    [
+      "CHARTPAPER",
+      1,
+      "What C large sheets can a teacher hang up to make a graph the class can read?"
+    ],
+    [
+      "MEASURINGCYLINDER",
+      2,
+      "What M tall narrow container has marks for reading the volume of a liquid?"
+    ],
+    [
+      "PIPETTE",
+      2,
+      "What P small lab tube can move or measure a few drops of liquid accurately?"
+    ],
+    [
+      "WATERDROPLET",
+      0,
+      "What W tiny bead can sparkle on a leaf after rain?"
+    ],
+    [
+      "COFFEEFILTER",
+      1,
+      "What C paper cone holds back ground beans while the brewed drink drips through?"
+    ],
+    [
+      "STRAINER",
+      1,
+      "What S kitchen tool has holes that let liquid pass through while holding solid pieces back?"
+    ],
+    [
+      "OVERFLOWHOLE",
+      2,
+      "What O opening near the top of some sinks gives excess water another route down?"
+    ],
+    [
+      "PAINTSPONGE",
+      0,
+      "What P soft tool can dab colored patterns onto paper without using a brush?"
+    ],
+    [
+      "STAMPPAD",
+      0,
+      "What S pad gives a rubber stamp a coat of ink before it touches paper?"
+    ],
+    [
+      "CANDLEDRIP",
+      0,
+      "What C trail of wax can harden after running down the side of a candle?"
+    ],
+    [
+      "CANDLEMOLD",
+      1,
+      "What C container gives liquid wax its shape as it cools around a wick?"
+    ],
+    [
+      "CRAYONRESIST",
+      2,
+      "What C craft technique lets wax lines repel watercolor so the drawn pattern stays visible?"
+    ],
+    [
+      "LEAFRUBBING",
+      1,
+      "What L picture appears when you rub a crayon over paper laid on a leaf?"
+    ],
+    [
+      "COINRUBBING",
+      1,
+      "What C copy shows the raised letters and pictures after you shade paper placed over a coin?"
+    ],
+    [
+      "LEAFPRINT",
+      1,
+      "What L image can you make by pressing a painted leaf against paper?"
+    ],
+    [
+      "AIRBRUSH",
+      2,
+      "What A tool sprays paint in a fine mist by using compressed air?"
+    ],
+    [
+      "CHALKART",
+      0,
+      "What C picture might you draw on a blackboard or sidewalk with colored chalk?"
+    ],
+    [
+      "OILPASTEL",
+      1,
+      "What O drawing stick uses oil and wax with pigment to make creamy streaks of color?"
+    ],
+    [
+      "CARBONPAPER",
+      2,
+      "What C coated sheet makes a copy underneath when you press hard enough while writing?"
+    ],
+    [
+      "DECAL",
+      1,
+      "What D thin decoration, such as a logo, can transfer from a backing sheet onto another surface?"
+    ],
+    [
+      "WINDOWCLING",
+      1,
+      "What W decoration sticks to smooth glass without glue and can often be reused?"
+    ],
+    [
+      "INKJETPRINTER",
+      2,
+      "What I printer makes words and pictures by spraying tiny drops of liquid ink?"
+    ],
+    [
+      "LASERPRINTER",
+      2,
+      "What L printer uses light and static electricity to place toner powder before fusing it to paper?"
+    ],
+    [
+      "FINEPOINT",
+      1,
+      "What F pen tip is made to draw a very narrow line?"
+    ],
+    [
+      "SHARPENER",
+      0,
+      "What S tool turns a worn pencil tip into a point again?"
+    ],
+    [
+      "PENMANSHIP",
+      2,
+      "What P skill involves forming neat, readable letters by hand?"
+    ],
+    [
+      "BLOCKLETTERS",
+      1,
+      "What B upright, separate letters are written plainly rather than joined in cursive?"
     ]
   ]
 }
