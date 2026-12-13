@@ -1041,6 +1041,181 @@
       "DUSTBATH",
       1,
       "What D grooming activity has a bird roll and fluff its feathers in dry dirt?"
+    ],
+    [
+      "COATZIPPER",
+      0,
+      "What C fastener with little teeth lets you close your jacket against the cold?"
+    ],
+    [
+      "HOODLINING",
+      1,
+      "What H cloth on the inside of a hood can make it softer around your ears?"
+    ],
+    [
+      "MITTENSTRING",
+      0,
+      "What M string connects both mittens so you don't lose one outside?"
+    ],
+    [
+      "SCARFRINGE",
+      0,
+      "What S short threads can hang at each end of a warm scarf?"
+    ],
+    [
+      "SNOWGEAR",
+      0,
+      "What S clothing and footwear can help keep you dry while playing in snow?"
+    ],
+    [
+      "MUDDYSHOES",
+      0,
+      "What M shoes might leave brown tracks on the floor after walking through wet dirt?"
+    ],
+    [
+      "BOOTLINER",
+      1,
+      "What B inside layer can be pulled out of some winter boots and dried separately?"
+    ],
+    [
+      "BOOTPULL",
+      1,
+      "What B little loop at the top of some boots helps you tug the boot on?"
+    ],
+    [
+      "CHAIRLIFT",
+      1,
+      "What C ride moves seats uphill on an overhead cable so skiers don't have to walk?"
+    ],
+    [
+      "SKILODGE",
+      1,
+      "What S building beside a ski slope gives visitors a warm place to rest?"
+    ],
+    [
+      "SKIRUN",
+      1,
+      "What S marked path lets skiers travel down a hill?"
+    ],
+    [
+      "SKITRACK",
+      1,
+      "What S long groove in the snow can guide a narrow ski on a trail?"
+    ],
+    [
+      "SLEDRUNNER",
+      1,
+      "What S long smooth part under a sled slides along the snow like a ski?"
+    ],
+    [
+      "SNOWSCULPTURE",
+      1,
+      "What S work of art might be carved from packed snow instead of stone?"
+    ],
+    [
+      "SNOWDRIFT",
+      1,
+      "What S mound of snow piles up because wind blows it against an obstacle?"
+    ],
+    [
+      "SNOWMELT",
+      1,
+      "What S water runs off a snowy field when the weather warms?"
+    ],
+    [
+      "SNOWCAP",
+      0,
+      "What S white cover can sit on the very top of a mountain?"
+    ],
+    [
+      "ICECRUST",
+      1,
+      "What I hard outer layer can form on snow after the surface melts and freezes again?"
+    ],
+    [
+      "BLACKICE",
+      1,
+      "What B thin clear layer can hide on a dark road and make it slippery?"
+    ],
+    [
+      "ROADSALT",
+      0,
+      "What R gritty material can trucks spread to help melt ice on the street?"
+    ],
+    [
+      "PLOWBLADE",
+      1,
+      "What P wide metal edge can push snow sideways off a street?"
+    ],
+    [
+      "SNOWSCOOP",
+      0,
+      "What S wide tool can pick up a lot of loose snow at once?"
+    ],
+    [
+      "SNOWMAKER",
+      1,
+      "What S machine can create small frozen grains to cover a ski run?"
+    ],
+    [
+      "SKIGROOMER",
+      2,
+      "What S tracked machine compacts and smooths snow on a ski slope before use?"
+    ],
+    [
+      "POWDERSNOW",
+      1,
+      "What P light, loose snow comes apart easily instead of packing into a solid ball?"
+    ],
+    [
+      "HEAVYSNOW",
+      0,
+      "What H wet snow takes more effort to lift on a shovel?"
+    ],
+    [
+      "SKATINGRINK",
+      0,
+      "What S smooth place can you glide around on skates with other people?"
+    ],
+    [
+      "SPEEDSKATE",
+      1,
+      "What S kind of skate often has a long blade for racing around ice?"
+    ],
+    [
+      "HOCKEYSTICK",
+      0,
+      "What H curved stick hits a little flat puck across a rink?"
+    ],
+    [
+      "FACEOFFCIRCLE",
+      1,
+      "What F marked circle is where hockey players can line up to restart play?"
+    ],
+    [
+      "HOCKEYNET",
+      0,
+      "What H net do players try to send the puck into to score?"
+    ],
+    [
+      "GOALHORN",
+      1,
+      "What G loud soundmaker can signal that the home team scored at a rink?"
+    ],
+    [
+      "BLADEGUARD",
+      1,
+      "What B cover protects the edges of your ice skates when you're walking off the rink?"
+    ],
+    [
+      "ICEFLOE",
+      2,
+      "What I flat piece of floating sea ice is not attached to the shore?"
+    ],
+    [
+      "COCOAMUG",
+      0,
+      "What C cup might you fill with a hot chocolate drink?"
     ]
   ]
 }
