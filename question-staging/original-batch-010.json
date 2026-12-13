@@ -2061,6 +2061,251 @@
       "HOMESCHOOL",
       1,
       "What H verb means to teach a child at home instead of sending them to a school building?"
+    ],
+    [
+      "FAIRYDUST",
+      0,
+      "What F make-believe powder might let a character fly when sprinkled on them?"
+    ],
+    [
+      "GENIE",
+      0,
+      "What G magical person might appear after someone rubs an old lamp?"
+    ],
+    [
+      "WITCH",
+      0,
+      "What W story character might fly on a broomstick and cast spells?"
+    ],
+    [
+      "WIZARD",
+      0,
+      "What W man in a story might wear a pointed hat and make magic?"
+    ],
+    [
+      "SPELLBOUND",
+      2,
+      "What S word can describe someone so fascinated they hardly notice anything else?"
+    ],
+    [
+      "VILLAIN",
+      1,
+      "What V character works against the hero and often does harmful things on purpose?"
+    ],
+    [
+      "SIDEKICK",
+      1,
+      "What S character stays with the main hero and helps on adventures?"
+    ],
+    [
+      "NEMESIS",
+      2,
+      "What N word means a long-standing rival or foe who repeatedly challenges the main character?"
+    ],
+    [
+      "EMPEROR",
+      1,
+      "What E title is given to a man who rules an empire?"
+    ],
+    [
+      "ROYALFAMILY",
+      1,
+      "What R group includes a reigning monarch and close relatives such as princes or princesses?"
+    ],
+    [
+      "THRONE",
+      0,
+      "What T special chair might a queen sit on to greet visitors?"
+    ],
+    [
+      "HERALD",
+      2,
+      "What H official in an old story might publicly announce a ruler's news or a visitor's arrival?"
+    ],
+    [
+      "MESSENGER",
+      0,
+      "What M person can bring a letter from one place to someone waiting in another?"
+    ],
+    [
+      "WAXSEAL",
+      2,
+      "What W stamp impression in melted wax can fasten an envelope shut?"
+    ],
+    [
+      "PARCHMENT",
+      2,
+      "What P writing material was traditionally prepared from animal skin instead of plant fibers?"
+    ],
+    [
+      "SCROLL",
+      1,
+      "What S long sheet with old writing on it can be rolled up for storage?"
+    ],
+    [
+      "QUILLPEN",
+      1,
+      "What Q feather writing tool needs to be dipped in ink?"
+    ],
+    [
+      "ANCIENT",
+      1,
+      "What A word describes things from very long ago, like ruins that are thousands of years old?"
+    ],
+    [
+      "HISTORY",
+      0,
+      "What H subject teaches you about things people did long before you were born?"
+    ],
+    [
+      "MYTH",
+      1,
+      "What M traditional story might use gods or heroes to explain how something began?"
+    ],
+    [
+      "MORAL",
+      1,
+      "What M lesson about how to behave might you learn at the end of a fable?"
+    ],
+    [
+      "FOLKTALE",
+      1,
+      "What F story was traditionally passed from person to person, often before it was written down?"
+    ],
+    [
+      "FOLKLORE",
+      2,
+      "What F term includes traditional stories, beliefs, and customs shared within a community?"
+    ],
+    [
+      "ADVENTURE",
+      0,
+      "What A word means an exciting trip where surprising things happen?"
+    ],
+    [
+      "HOMECOMING",
+      1,
+      "What H word describes a welcome return home after being away for a long time?"
+    ],
+    [
+      "SECRET",
+      0,
+      "What S thing do you know but aren't supposed to tell anyone?"
+    ],
+    [
+      "SURPRISE",
+      0,
+      "What S thing happens when you didn't know it was coming?"
+    ],
+    [
+      "MAINCHARACTER",
+      1,
+      "What M person or animal does a story follow most closely?"
+    ],
+    [
+      "PROBLEM",
+      0,
+      "What P word means something is wrong and needs to be figured out?"
+    ],
+    [
+      "SOLUTION",
+      1,
+      "What S word can mean the answer that fixes a problem or solves a puzzle?"
+    ],
+    [
+      "CLIFFHANGER",
+      2,
+      "What C ending stops a story at a tense moment so you want to know what happens next?"
+    ],
+    [
+      "SEQUEL",
+      1,
+      "What S book continues a story after the events in the original book?"
+    ],
+    [
+      "PREQUEL",
+      2,
+      "What P follow-up book is released later but tells events that happen before the original story?"
+    ],
+    [
+      "BOOKSERIES",
+      1,
+      "What B group of related volumes might follow the same characters through several adventures?"
+    ],
+    [
+      "OPENINGLINE",
+      0,
+      "What O line of a story do you read before all the others?"
+    ],
+    [
+      "LASTPAGE",
+      0,
+      "What L page do you reach just before you close a finished book?"
+    ],
+    [
+      "BOOKENDS",
+      1,
+      "What B objects stand at opposite ends of a row of books to hold them upright?"
+    ],
+    [
+      "SILENTREADING",
+      1,
+      "What S classroom activity means reading to yourself without saying the words out loud?"
+    ],
+    [
+      "REREAD",
+      0,
+      "What R word means to read a part again, perhaps to understand it better?"
+    ],
+    [
+      "BOOKFAIR",
+      0,
+      "What B school event can have lots of new books on display to buy?"
+    ],
+    [
+      "BOOKWORM",
+      0,
+      "What B nickname describes someone who wants to read all the time?"
+    ],
+    [
+      "DOUBLEPAGESPREAD",
+      2,
+      "What D layout places one design across two facing pages?"
+    ],
+    [
+      "PAGETURNER",
+      1,
+      "What P nickname describes an exciting book you don't want to put down?"
+    ],
+    [
+      "RINGBINDER",
+      1,
+      "What R folder holds sheets by closing metal loops through punched holes?"
+    ],
+    [
+      "DIARYENTRY",
+      1,
+      "What D dated piece of writing can record what happened to you and how you felt?"
+    ],
+    [
+      "DREAMJOURNAL",
+      1,
+      "What D notebook might you keep by your bed to write what you dreamed when you wake?"
+    ],
+    [
+      "CODEWORD",
+      1,
+      "What C word has an agreed-on secret meaning, such as a signal to act?"
+    ],
+    [
+      "SECRETNOTE",
+      0,
+      "What S message can you fold so only your friend knows what it says?"
+    ],
+    [
+      "HIDDENWORD",
+      0,
+      "What H word can you search for among mixed-up letters on a page?"
     ]
   ]
 }
