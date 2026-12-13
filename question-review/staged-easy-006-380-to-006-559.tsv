@@ -1,0 +1,70 @@
+006:380|keep
+006:390|keep
+006:393|keep
+006:396|keep
+006:407|rewrite|What V word names someone who comes over to see you?
+006:411|rewrite|What kind of band holds a watch on your wrist?
+006:418|drop-near-duplicate|Only changes the egg-yolk concept in staged 005:536 into plural.
+006:420|keep
+006:421|rewrite|What color of traffic light comes between green and red?
+006:455|rewrite|What kind of sock reaches up to your knee?
+006:456|move-medium|Requires naming the exact kind of hat and independently spelling knit with a silent K.
+006:460|rewrite|What P place next to a store has marked spots for cars to park?
+006:467|keep
+006:469|keep
+006:470|keep
+006:482|hold-drop|Starts with the letter the game can already give as a hint and repeats letter recognition.
+006:485|rewrite|What E snack is a crunchy roll filled with cooked vegetables or meat?
+006:487|rewrite|What kind of carton can you pour juice from?
+006:502|keep
+006:504|keep
+006:505|keep
+006:506|rewrite|What C word names the flat place in a kitchen where you make sandwiches?
+006:507|rewrite|What C word means a strong box used to carry things such as fruit?
+006:508|keep
+006:509|keep
+006:510|drop-near-duplicate|Same scissors-and-paper action as staged 003:536 with a routine verb-form change.
+006:512|rewrite|What D word means so tasty you want another bite?
+006:513|keep
+006:515|keep
+006:516|drop-near-duplicate|Same taking-in-and-swallowing-water action as staged 003:730, changing only the verb form.
+006:517|keep
+006:518|drop-near-duplicate|Same accidental falling-from-your-hand idea as staged 003:543, changing only tense.
+006:519|rewrite|What E word fits “Have you ___ built a snowman”?
+006:520|keep
+006:522|keep
+006:523|keep
+006:524|rewrite|What F things do you wear on your feet to help you swim faster?
+006:525|rewrite|What F word means sending the water down after you use a toilet?
+006:526|rewrite|What kind of field has marked lines where people play football?
+006:527|keep
+006:528|keep
+006:529|rewrite|What kind of juice can be squeezed from oranges, grapes, or other fruits?
+006:530|rewrite|What F word describes a teddy bear that feels covered in little soft hairs?
+006:531|keep
+006:532|keep
+006:533|keep
+006:534|keep
+006:535|rewrite|What small S thing can you plant in soil to grow a flower?
+006:536|keep
+006:537|keep
+006:539|keep
+006:540|keep
+006:541|keep
+006:542|keep
+006:543|keep
+006:544|rewrite|What S word means the left or right part of a box, not the top?
+006:545|drop-near-duplicate|Same taking-a-little-drink meaning as staged 004:359, changing only past tense.
+006:546|keep
+006:548|keep
+006:549|keep
+006:550|keep
+006:551|keep
+006:552|keep
+006:553|keep
+006:554|rewrite|What three-letter S word means someone's child who is a boy?
+006:555|rewrite|What four-letter S word describes muscles that hurt after a long day of running?
+006:556|keep
+006:557|keep
+006:558|keep
+006:559|keep
