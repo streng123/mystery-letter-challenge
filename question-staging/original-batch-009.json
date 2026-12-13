@@ -3576,6 +3576,201 @@
       "SEASONAL",
       1,
       "What S word describes something that happens only at certain times of year, like autumn leaf color?"
+    ],
+    [
+      "MARACA",
+      1,
+      "What M musical shaker has a handle and sounds when seeds or beads rattle inside?"
+    ],
+    [
+      "CASTANETS",
+      2,
+      "What C small percussion instruments are held in the hands and clicked together in pairs?"
+    ],
+    [
+      "CLAVES",
+      2,
+      "What C pair of smooth wooden sticks makes a bright click when struck together?"
+    ],
+    [
+      "WINDCHIMES",
+      0,
+      "What W hanging tubes make soft notes outside when a breeze knocks them together?"
+    ],
+    [
+      "HANDCLAP",
+      0,
+      "What H sharp sound can you make by bringing your palms together?"
+    ],
+    [
+      "SNAREDRUM",
+      1,
+      "What S drum has wires underneath that add a rattling sound to each strike?"
+    ],
+    [
+      "TIMPANI",
+      2,
+      "What T orchestral kettle drums can be adjusted to play different pitches?"
+    ],
+    [
+      "PIANOKEY",
+      0,
+      "What P small black or white piece can you press to play a piano note?"
+    ],
+    [
+      "SONGBOOK",
+      0,
+      "What S book has music and words for lots of songs?"
+    ],
+    [
+      "GUITARPICK",
+      0,
+      "What G small flat tool, often shaped like a triangle, helps pluck strings?"
+    ],
+    [
+      "GUITARCASE",
+      0,
+      "What G case can you carry your guitar in to keep it from getting scratched?"
+    ],
+    [
+      "CELLOBOW",
+      1,
+      "What C long stick with stretched hair can make a cello's strings vibrate?"
+    ],
+    [
+      "MUSICNOTE",
+      0,
+      "What M written symbol tells a musician which pitch to play?"
+    ],
+    [
+      "NOTEHEAD",
+      2,
+      "What N oval on a staff shows the pitch of a note by its position?"
+    ],
+    [
+      "WHOLENOTE",
+      1,
+      "What W music symbol looks like an open oval with no stem and lasts four beats in common time?"
+    ],
+    [
+      "DOTTEDNOTE",
+      2,
+      "What D note has a mark after it that adds half its original time?"
+    ],
+    [
+      "FORTE",
+      1,
+      "What F music direction means to play loudly?"
+    ],
+    [
+      "RECORDSLEEVE",
+      1,
+      "What R protective cover slides over a vinyl disc to keep dust and scratches away?"
+    ],
+    [
+      "VINYLRECORD",
+      1,
+      "What V flat disc has grooves a needle follows so music can be played?"
+    ],
+    [
+      "CASSETTETAPE",
+      1,
+      "What C small plastic case holds two reels of tape for playing recorded sound?"
+    ],
+    [
+      "PLAYLIST",
+      0,
+      "What P list can line up songs you want to hear one after another?"
+    ],
+    [
+      "PLAYBUTTON",
+      0,
+      "What P button usually shows a sideways triangle and starts music or a video?"
+    ],
+    [
+      "VOLUMEKNOB",
+      0,
+      "What V knob can you twist to make a speaker louder?"
+    ],
+    [
+      "MICSTAND",
+      1,
+      "What M frame holds a microphone so the performer can use both hands?"
+    ],
+    [
+      "BACKUPSINGER",
+      1,
+      "What B performer adds harmony behind the person singing the main part?"
+    ],
+    [
+      "BASSPLAYER",
+      1,
+      "What B musician plays the low notes that support the rhythm and chords?"
+    ],
+    [
+      "PIANIST",
+      1,
+      "What P person performs music using a piano?"
+    ],
+    [
+      "VIOLINIST",
+      1,
+      "What V musician plays the small bowed instrument held under the chin?"
+    ],
+    [
+      "BANDMATE",
+      0,
+      "What B word means someone who plays in the same band as you?"
+    ],
+    [
+      "LEADSINGER",
+      0,
+      "What L singer performs the main tune in front of a band?"
+    ],
+    [
+      "SONGWRITER",
+      0,
+      "What S person makes up the words or tune for a song?"
+    ],
+    [
+      "CONDUCTORBATON",
+      1,
+      "What C thin stick helps an orchestra leader show players the beat?"
+    ],
+    [
+      "OPENMIC",
+      1,
+      "What O event lets members of the audience sign up to perform a short piece?"
+    ],
+    [
+      "MUSICAL",
+      0,
+      "What M kind of play tells some of its story through songs the characters sing?"
+    ],
+    [
+      "STRINGSECTION",
+      1,
+      "What S group of an orchestra includes violins, violas, cellos, and basses?"
+    ],
+    [
+      "PERCUSSIONSECTION",
+      1,
+      "What P group of musicians plays instruments such as drums and cymbals?"
+    ],
+    [
+      "ELECTRICGUITAR",
+      1,
+      "What E string instrument often uses a cable to send the sound to an amplifier?"
+    ],
+    [
+      "TOYPIANO",
+      0,
+      "What T small play instrument lets kids press keys to make simple tunes?"
+    ],
+    [
+      "PIPEORGAN",
+      1,
+      "What P big keyboard instrument in some churches sends air through different-sized tubes?"
     ]
   ]
 }
