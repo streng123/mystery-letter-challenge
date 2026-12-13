@@ -2,7 +2,14 @@ const $=id=>document.getElementById(id), norm=s=>s.toUpperCase().replace(/[^A-Z]
 let storage='mysteryHistory';let history=[],games=[];try{history=JSON.parse(localStorage.getItem(storage)||'[]')}catch{}
 const shuffle=a=>a.map(v=>[Math.random(),v]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
 const clueIndex = {kids: {}, adult: {}};
+// Reviewed corrections keyed by answer and exact original clue; preserve all letter coverage.
+const clueCorrections = new Map([["[\"OLIVE\",\"What small fruit is used to make olive oil?\"]","What small green or black fruit has a pit and is often served on pizza?"],["[\"OBSTACLE\",\"A tire to climb through and a wall to climb over are each one what on an obstacle course?\"]","What eight-letter word means something that blocks your path or makes progress difficult?"],["[\"QUESTION\",\"What kind of sentence ends with a question mark?\"]","What eight-letter word names something you ask to get information?"],["[\"XENOPS\",\"What Neotropical bird genus includes the plain xenops?\"]","Which six-letter X genus of small tropical American birds belongs to the ovenbird family?"],["[\"IGUANA\",\"What reptile includes the species Iguana iguana?\"]","What large tropical American lizard has a row of spines along its back and often eats leaves?"],["[\"VIOLIN\",\"What soprano instrument of the standard violin family has four strings?\"]","What four-string orchestral instrument is smaller and higher pitched than a viola?"],["[\"MAGNET\",\"What object produces a persistent magnetic field?\"]","What six-letter object can attract iron without touching it?"]]);
+function correctedClueRow(row) {
+  return row.map((value,i)=>i===0||!value?value:(clueCorrections.get(JSON.stringify([row[0],value]))??value));
+}
+
 function indexClue(index, row) {
+  row = correctedClueRow(row);
   const list = index[row[0][0]] ??= [];
   if (!list.some(existing => JSON.stringify(existing) === JSON.stringify(row))) list.push(row);
 }
