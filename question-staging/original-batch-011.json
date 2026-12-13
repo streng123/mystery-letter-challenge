@@ -1481,6 +1481,236 @@
       "SECONDARYSOURCE",
       2,
       "What S type of source explains or interprets earlier evidence instead of providing a firsthand account?"
+    ],
+    [
+      "PEANUTS",
+      0,
+      "What P crunchy seeds come in pairs inside tan shells that grow underground?"
+    ],
+    [
+      "SNOWPEAS",
+      1,
+      "What S flat green pods are often cooked whole in a stir-fry while the peas inside are tiny?"
+    ],
+    [
+      "PEASOUP",
+      0,
+      "What P soup is sometimes thick and green because it is made from split peas?"
+    ],
+    [
+      "EAROFCORN",
+      0,
+      "What E food has rows of yellow kernels wrapped in green leaves?"
+    ],
+    [
+      "BABYCORN",
+      0,
+      "What B tiny ear of corn is small enough to eat the whole cob?"
+    ],
+    [
+      "ROMAINE",
+      1,
+      "What R lettuce has a tall head of crisp leaves and is often used in Caesar salad?"
+    ],
+    [
+      "ICEBERGLETTUCE",
+      1,
+      "What I lettuce forms a round, tight head of crisp light green leaves?"
+    ],
+    [
+      "SWEETPICKLE",
+      0,
+      "What S pickle tastes sugary instead of mainly sour?"
+    ],
+    [
+      "PICKLERELISH",
+      1,
+      "What P topping for a hot dog is made from chopped pickles?"
+    ],
+    [
+      "KIMCHI",
+      2,
+      "What K Korean side dish often contains fermented cabbage and spices?"
+    ],
+    [
+      "SAUERKRAUT",
+      2,
+      "What S sour food is made by fermenting finely sliced cabbage with salt?"
+    ],
+    [
+      "SALADBAR",
+      0,
+      "What S counter lets you choose the vegetables and toppings for your own salad?"
+    ],
+    [
+      "SALADDRESSING",
+      0,
+      "What S liquid can make raw leaves and vegetables taste tangy or creamy?"
+    ],
+    [
+      "VINAIGRETTE",
+      2,
+      "What V dressing combines oil and vinegar or another acidic ingredient?"
+    ],
+    [
+      "MAYONNAISE",
+      1,
+      "What M thick sauce made with egg and oil can be spread on a sandwich?"
+    ],
+    [
+      "VEGETABLEOIL",
+      1,
+      "What V cooking ingredient is pressed from seeds or other parts of plants?"
+    ],
+    [
+      "OLIVEPIT",
+      1,
+      "What O hard center do you take out of an olive before stuffing it?"
+    ],
+    [
+      "CHICKENNUGGET",
+      0,
+      "What C little breaded bite of chicken can you dip in sauce?"
+    ],
+    [
+      "VEGGIEBURGER",
+      1,
+      "What V sandwich often has a meatless patty made of vegetables, beans, or grains?"
+    ],
+    [
+      "SLIDER",
+      1,
+      "What S miniature burger can often be eaten in just a few bites?"
+    ],
+    [
+      "PATTY",
+      0,
+      "What P flat round piece of meat or beans fits between two bun halves?"
+    ],
+    [
+      "FISHFILLET",
+      1,
+      "What F piece is cut from the side of a fish to remove it from the backbone?"
+    ],
+    [
+      "FISHSTICKS",
+      0,
+      "What F small strips of breaded fish might be served with a dipping sauce?"
+    ],
+    [
+      "TUNAFISH",
+      0,
+      "What T fish is often canned and mixed with mayonnaise for sandwiches?"
+    ],
+    [
+      "CRABCAKE",
+      1,
+      "What C patty made with crabmeat and crumbs can be cooked until golden?"
+    ],
+    [
+      "SCALLOPS",
+      1,
+      "What S seafood often comes as small round white pieces from a fan-shelled animal?"
+    ],
+    [
+      "CALAMARI",
+      2,
+      "What C menu name for cooked squid is often served as breaded rings?"
+    ],
+    [
+      "LOBSTERROLL",
+      1,
+      "What L sandwich serves chunks of lobster meat in a split bun?"
+    ],
+    [
+      "SMOKEDSALMON",
+      1,
+      "What S pink fish has been cured and flavored with smoke?"
+    ],
+    [
+      "BARBECUESAUCE",
+      0,
+      "What B tangy sauce is often brushed onto food cooked on an outdoor grill?"
+    ],
+    [
+      "SIRLOIN",
+      2,
+      "What S cut of beef comes from the rear part of the animal's loin?"
+    ],
+    [
+      "HERBALTEA",
+      1,
+      "What H brewed drink uses herbs, flowers, or fruit rather than leaves of the tea plant?"
+    ],
+    [
+      "MATCHA",
+      2,
+      "What M finely ground green tea powder is whisked into water rather than strained out?"
+    ],
+    [
+      "HOTCHOCOLATE",
+      0,
+      "What H warm cocoa drink is often topped with marshmallows?"
+    ],
+    [
+      "COCOABEANS",
+      1,
+      "What C seeds from large pods are processed to make chocolate?"
+    ],
+    [
+      "CHOCOLATEBAR",
+      0,
+      "What C flat treat can be snapped into squares to share?"
+    ],
+    [
+      "DARKCHOCOLATE",
+      0,
+      "What D chocolate usually tastes less milky and more bitter than milk chocolate?"
+    ],
+    [
+      "WHITECHOCOLATE",
+      1,
+      "What W sweet gets its ivory color because it contains cocoa butter but not dark cocoa solids?"
+    ],
+    [
+      "CAKEMIX",
+      0,
+      "What C box of dry ingredients can you add eggs and water to before baking?"
+    ],
+    [
+      "MAINDISH",
+      0,
+      "What M dish is the biggest part of the meal rather than the little extra?"
+    ],
+    [
+      "SIDEDISH",
+      0,
+      "What S smaller helping like green beans is served beside the main food?"
+    ],
+    [
+      "APPETIZER",
+      1,
+      "What A small dish can be served first to start a meal?"
+    ],
+    [
+      "BUFFET",
+      1,
+      "What B meal lets diners choose from lots of dishes set out for them to serve themselves?"
+    ],
+    [
+      "POTLUCK",
+      1,
+      "What P meal is shared after different guests each bring a dish?"
+    ],
+    [
+      "PACKEDLUNCH",
+      0,
+      "What P lunch do you put into a bag at home to eat somewhere else?"
+    ],
+    [
+      "TASTINGMENU",
+      2,
+      "What T restaurant menu serves a sequence of small portions so diners can try many dishes?"
     ]
   ]
 }
