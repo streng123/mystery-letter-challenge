@@ -1,16 +1,16 @@
 {
   "sourceCommit": "6dbabe4685cb05aa114d9ae4a744d1e0920fe580",
   "staged": {
-    "easy": 3786,
-    "medium": 3819,
-    "hard": 1902
+    "easy": 3794,
+    "medium": 3846,
+    "hard": 1917
   },
   "reviewed": {
-    "easy": 3786,
-    "medium": 3819,
-    "hard": 1902
+    "easy": 3794,
+    "medium": 3846,
+    "hard": 1917
   },
-  "totalReviewed": 9507,
+  "totalReviewed": 9557,
   "initialBatch": {
     "originalRowsReviewed": 349,
     "originalAnswersPreserved": 349,
@@ -330,13 +330,13 @@
     "validationCommand": "node scripts/validate-staging.cjs",
     "coverageScope": "whole_game",
     "complete": false,
-    "reviewedInBatch010": 507,
+    "reviewedInBatch010": 557,
     "batch010Counts": {
-      "easy": 186,
-      "medium": 219,
-      "hard": 102
+      "easy": 194,
+      "medium": 246,
+      "hard": 117
     },
-    "mostRecentIncrement": 47,
-    "mostRecentBaseline": "538f7b158ac9f95f102f87f97313d88223ae831b"
+    "mostRecentIncrement": 50,
+    "mostRecentBaseline": "f3e26ccee87001eb10bad97d15210a3025b8b3a6"
   }
 }

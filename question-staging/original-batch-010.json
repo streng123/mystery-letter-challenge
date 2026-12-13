@@ -2541,6 +2541,256 @@
       "GANGWAY",
       2,
       "What G walkway lets people board a ship from the dock?"
+    ],
+    [
+      "ROCKCOLLECTION",
+      0,
+      "What R group might hold all the unusual stones you've gathered?"
+    ],
+    [
+      "ROCKTUMBLER",
+      1,
+      "What R machine rolls rough pebbles with grit to make them smooth over time?"
+    ],
+    [
+      "SKIPPINGSTONE",
+      0,
+      "What S flat rock could you pick to bounce on the water?"
+    ],
+    [
+      "STONEARCH",
+      1,
+      "What S curved row of rock blocks takes the weight above a doorway?"
+    ],
+    [
+      "COBBLESTONES",
+      1,
+      "What C small rounded stones can be set close together to pave an old street?"
+    ],
+    [
+      "PAVINGSTONE",
+      1,
+      "What P flat block is made to be laid with others for a walkway or patio?"
+    ],
+    [
+      "GRAVELPIT",
+      1,
+      "What G open area is dug to remove small stones and sand for construction?"
+    ],
+    [
+      "ROCKQUARRY",
+      2,
+      "What R open excavation removes solid stone for crushing or cutting into blocks?"
+    ],
+    [
+      "ROCKLAYER",
+      1,
+      "What R band of stone can run across a cliff face between two other bands?"
+    ],
+    [
+      "RIVERROCK",
+      0,
+      "What R smooth rounded stone can you pick up beside flowing water?"
+    ],
+    [
+      "BANDEDROCK",
+      1,
+      "What B stone shows several stripes of different colors or materials?"
+    ],
+    [
+      "GEODE",
+      1,
+      "What G plain-looking rock has a hollow lined with crystals that you can see once it's opened?"
+    ],
+    [
+      "CRYSTAL",
+      1,
+      "What C solid has particles arranged in a repeating pattern that can form flat faces?"
+    ],
+    [
+      "CABOCHON",
+      2,
+      "What C polished gem cut has a smoothly rounded top instead of flat facets?"
+    ],
+    [
+      "ENGRAVING",
+      1,
+      "What E design or words can be made by cutting fine lines into a hard surface?"
+    ],
+    [
+      "JEWELRYCLASP",
+      1,
+      "What J little fastener lets you open a bracelet or necklace to put it on?"
+    ],
+    [
+      "BROOCH",
+      1,
+      "What B decoration can you pin to the front of your clothing?"
+    ],
+    [
+      "BANGLE",
+      1,
+      "What B stiff bracelet slides onto the wrist instead of wrapping like a soft band?"
+    ],
+    [
+      "GLASSBEADS",
+      0,
+      "What G little craft pieces are see-through and can be strung into necklaces?"
+    ],
+    [
+      "CLAMSHELL",
+      0,
+      "What C two-part covering from the sea can open on a hinge?"
+    ],
+    [
+      "SNAILSHELL",
+      0,
+      "What S spiral home can a slow garden creature carry on its back?"
+    ],
+    [
+      "BEACHCOMBER",
+      2,
+      "What B person walks along the shore looking for shells or other useful things washed up?"
+    ],
+    [
+      "SEAGLASS",
+      1,
+      "What S smooth, frosted pieces can waves make by tumbling broken glass along a shore?"
+    ],
+    [
+      "GRANITECOUNTERTOP",
+      1,
+      "What G kitchen work surface is made from polished, speckled rock?"
+    ],
+    [
+      "SLATE",
+      1,
+      "What S fine-grained rock can split into thin, flat sheets used for some roofs and chalkboards?"
+    ],
+    [
+      "SHALE",
+      2,
+      "What S sedimentary rock can form when mud hardens and often breaks into thin layers?"
+    ],
+    [
+      "COAL",
+      1,
+      "What C dark rock forms from ancient plant material and can be burned as fuel?"
+    ],
+    [
+      "TRACEFOSSIL",
+      2,
+      "What T fossil records an activity, such as footprints in hardened mud, rather than body remains?"
+    ],
+    [
+      "SEDIMENTARYROCK",
+      2,
+      "What S category includes sandstone, a rock that can form when layers of sand cement together?"
+    ],
+    [
+      "IGNEOUSROCK",
+      2,
+      "What I category includes rocks that form when melted material cools and solidifies?"
+    ],
+    [
+      "METAMORPHICROCK",
+      2,
+      "What M category includes rocks changed by heat or pressure without completely melting?"
+    ],
+    [
+      "VOLCANICASH",
+      1,
+      "What V fine fragments of rock and glass can fall after an explosive eruption?"
+    ],
+    [
+      "PUMICE",
+      1,
+      "What P volcanic rock has so many little holes that some pieces can float on water?"
+    ],
+    [
+      "OBSIDIAN",
+      2,
+      "What O natural glass can form when lava rich in silica cools without growing many crystals?"
+    ],
+    [
+      "GRANITE",
+      1,
+      "What G hard rock often shows speckles from large grains of quartz, feldspar, and mica?"
+    ],
+    [
+      "SOAPSTONE",
+      2,
+      "What S rock rich in talc can feel smooth and slightly slippery like a bar of soap?"
+    ],
+    [
+      "FOOLSGOLD",
+      1,
+      "What F nickname is given to shiny pyrite, which can look like a valuable yellow metal?"
+    ],
+    [
+      "FLINT",
+      1,
+      "What F hard stone can make sparks when struck against steel?"
+    ],
+    [
+      "SAPPHIRE",
+      1,
+      "What S gem is famous for its deep blue color, though it can occur in other colors?"
+    ],
+    [
+      "SCIENCEKIT",
+      0,
+      "What S box might hold materials and instructions for trying simple experiments?"
+    ],
+    [
+      "MAGNETICLETTER",
+      0,
+      "What M alphabet shape sticks to a fridge and can be used to spell words?"
+    ],
+    [
+      "COMPASSNEEDLE",
+      1,
+      "What C slender moving part helps point you toward magnetic north?"
+    ],
+    [
+      "MOHSSCALE",
+      2,
+      "What M scale ranks minerals by whether one can scratch another?"
+    ],
+    [
+      "ROCKOUTCROP",
+      2,
+      "What R place shows bedrock poking above the surface rather than covered by grass or soil?"
+    ],
+    [
+      "CLAYGLAZE",
+      1,
+      "What C coating on pottery turns glossy or glasslike when heated in a kiln?"
+    ],
+    [
+      "STONEWARE",
+      2,
+      "What S dense kind of pottery is fired hot enough that the clay becomes hard and nonporous?"
+    ],
+    [
+      "PORCELAIN",
+      2,
+      "What P highly fired ceramic is often white and can let some light through in thin pieces?"
+    ],
+    [
+      "CLAYSLIP",
+      2,
+      "What C liquid mixture of clay and water can help join pieces before firing?"
+    ],
+    [
+      "PINCHPOT",
+      1,
+      "What P bowl can you shape by pressing a thumb into clay and squeezing its walls thinner?"
+    ],
+    [
+      "MODELINGTOOL",
+      1,
+      "What M small hand tool can carve details or smooth the surface of a clay figure?"
     ]
   ]
 }
