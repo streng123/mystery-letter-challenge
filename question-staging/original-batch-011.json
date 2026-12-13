@@ -1,0 +1,136 @@
+{
+  "target": [
+    400,
+    400,
+    200
+  ],
+  "status": "partial_reviewed",
+  "coverageScope": "whole_game",
+  "rows": [
+    [
+      "PARKENTRANCE",
+      0,
+      "What P gateway can you walk through to reach the swings and paths?"
+    ],
+    [
+      "LIBRARYDESK",
+      0,
+      "What L counter do you go to when you want to borrow a book?"
+    ],
+    [
+      "WELCOMEDESK",
+      0,
+      "What W counter can someone visit first to ask where to go in a building?"
+    ],
+    [
+      "GUESTBOOK",
+      1,
+      "What G book can visitors sign and leave a short note in?"
+    ],
+    [
+      "FIREPOLE",
+      1,
+      "What F metal pole lets responders slide quickly between floors of an older firehouse?"
+    ],
+    [
+      "SAFETYHAT",
+      0,
+      "What S stiff hat protects someone's head on a building site?"
+    ],
+    [
+      "BROKENTOY",
+      0,
+      "What B plaything needs fixing before you can use it again?"
+    ],
+    [
+      "TOYREPAIR",
+      1,
+      "What T service might put a new wheel on a broken play train rather than replacing it?"
+    ],
+    [
+      "COATRACK",
+      0,
+      "What C freestanding holder has several hooks for visitors' jackets?"
+    ],
+    [
+      "SCHOOLLOCKER",
+      0,
+      "What S tall metal compartment holds a student's books and coat between classes?"
+    ],
+    [
+      "BIKELOCKER",
+      1,
+      "What B small secure compartment can store an entire bicycle outdoors?"
+    ],
+    [
+      "LOCKERCODE",
+      1,
+      "What L set of numbers in order can open a lock without a key?"
+    ],
+    [
+      "LOCKERROOM",
+      1,
+      "What L space has benches and compartments where athletes change before playing?"
+    ],
+    [
+      "WATERBOTTLESTATION",
+      1,
+      "What W tall fountain makes it easy to fill the bottle you carry?"
+    ],
+    [
+      "MUSEUMTICKET",
+      0,
+      "What M ticket lets you enter a building with exhibits about art or history?"
+    ],
+    [
+      "ADMISSIONTICKET",
+      1,
+      "What A pass gives you permission to enter a performance or attraction?"
+    ],
+    [
+      "EXHIBITCASE",
+      1,
+      "What E glass box can protect an object in a museum while you look at it?"
+    ],
+    [
+      "DISPLAYLABEL",
+      1,
+      "What D short sign might tell you the maker and date of an object on display?"
+    ],
+    [
+      "MUSEUMMAP",
+      0,
+      "What M map can show the rooms with dinosaur bones or paintings?"
+    ],
+    [
+      "TOWNCLOCK",
+      0,
+      "What T large clock might people in a town see above the square?"
+    ],
+    [
+      "STREETNAME",
+      0,
+      "What S words on a sign tell you the road you're on?"
+    ],
+    [
+      "SIGNBOARD",
+      1,
+      "What S upright board can display a shop name or opening times?"
+    ],
+    [
+      "DOORCLOSER",
+      2,
+      "What D device at the top of some doors slows the swing and pulls the door fully shut?"
+    ],
+    [
+      "TRANSOMWINDOW",
+      2,
+      "What T narrow window is placed directly above a doorway and can let more light in?"
+    ],
+    [
+      "WAYFINDING",
+      2,
+      "What W design practice uses signs and landmarks to help people navigate complex places?"
+    ]
+  ]
+}
