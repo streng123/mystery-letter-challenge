@@ -4,7 +4,7 @@
     400,
     200
   ],
-  "status": "partial_reviewed",
+  "status": "editorial_reviewed",
   "coverageScope": "whole_game",
   "rows": [
     [
@@ -4741,6 +4741,271 @@
       "BUTTERFLYGARDEN",
       1,
       "What B planting area uses nectar flowers and host plants to attract butterflies?"
+    ],
+    [
+      "TRICKORTREAT",
+      0,
+      "What T phrase asks for candy when you knock on doors in costume?"
+    ],
+    [
+      "SPOOKY",
+      0,
+      "What S word describes a dark place that seems as if ghosts might live there?"
+    ],
+    [
+      "SCARY",
+      0,
+      "What S word rhymes with “hairy” and means something that can frighten you?"
+    ],
+    [
+      "GHOSTSTORY",
+      0,
+      "What G sort of tale involves a spirit haunting an old place?"
+    ],
+    [
+      "PIRATEHAT",
+      0,
+      "What P hat with a skull on it might you see on a treasure ship?"
+    ],
+    [
+      "HEADSCARF",
+      0,
+      "What H piece of cloth can you tie over your hair to cover it?"
+    ],
+    [
+      "MAGICWAND",
+      0,
+      "What M special stick might a magician wave to make a rabbit appear?"
+    ],
+    [
+      "MAGICTRICK",
+      0,
+      "What M surprise might make a coin seem to vanish from someone's hand?"
+    ],
+    [
+      "SPELLBOOK",
+      0,
+      "What S book might a wizard open to find the words for a spell?"
+    ],
+    [
+      "ELF",
+      0,
+      "What E little helper is said to make toys at Santa's workshop?"
+    ],
+    [
+      "SLEIGHBELL",
+      0,
+      "What S small bell might jingle when a sled pulled by horses moves?"
+    ],
+    [
+      "CHRISTMASTREE",
+      0,
+      "What C evergreen might you bring indoors and decorate in December?"
+    ],
+    [
+      "TREEORNAMENT",
+      0,
+      "What T small decoration can hang on a branch indoors during the holidays?"
+    ],
+    [
+      "GIFTRIBBON",
+      0,
+      "What G strip can you tie into a bow around a wrapped present?"
+    ],
+    [
+      "STOCKINGSTUFFER",
+      1,
+      "What S small gift can fit into a holiday sock hung by the fireplace?"
+    ],
+    [
+      "GINGERBREADHOUSE",
+      0,
+      "What G little building can you make with cookie walls and an icing roof?"
+    ],
+    [
+      "NEWYEARSDAY",
+      0,
+      "What N holiday falls on the first day of January?"
+    ],
+    [
+      "FIREWORKS",
+      0,
+      "What F bright bursts of color might you watch high in the sky after dark?"
+    ],
+    [
+      "SPARKLE",
+      0,
+      "What S word means to shine in tiny bright flashes like glitter?"
+    ],
+    [
+      "TWINKLE",
+      0,
+      "What T word describes the way a star seems to flash in the night sky?"
+    ],
+    [
+      "GLEAM",
+      0,
+      "What G word rhymes with “beam” and means to shine with reflected light?"
+    ],
+    [
+      "CLOUDLESS",
+      0,
+      "What C word describes a clear blue sky without any clouds?"
+    ],
+    [
+      "NIGHTSKY",
+      0,
+      "What N view overhead can be full of stars after dark?"
+    ],
+    [
+      "SHADOWY",
+      0,
+      "What S word describes a spot with lots of dark places and little light?"
+    ],
+    [
+      "MIST",
+      0,
+      "What M very fine drops in the air can make faraway things look blurry?"
+    ],
+    [
+      "THUNDERCLAP",
+      1,
+      "What T sudden bang can follow a nearby flash of lightning?"
+    ],
+    [
+      "LIGHTNINGBOLT",
+      0,
+      "What L bright streak may zigzag across the sky in a storm?"
+    ],
+    [
+      "RAINDROPS",
+      0,
+      "What R drops fall from a cloud and may tap on your window?"
+    ],
+    [
+      "RAINFALL",
+      1,
+      "What R word means the amount of rain that reached the ground during a certain time?"
+    ],
+    [
+      "SNOWFLAKES",
+      0,
+      "What S tiny white crystals can you catch on your mitten when it snows?"
+    ],
+    [
+      "ICICLES",
+      0,
+      "What I pointed spikes form when dripping water freezes as it hangs from a roof?"
+    ],
+    [
+      "FROSTY",
+      0,
+      "What F word describes grass coated in tiny ice crystals on a cold morning?"
+    ],
+    [
+      "ICESKATES",
+      0,
+      "What I boots with metal blades let you glide across a frozen rink?"
+    ],
+    [
+      "LAKESIDE",
+      0,
+      "What L place is right beside a body of water bigger than a pond?"
+    ],
+    [
+      "SHALLOWEND",
+      0,
+      "What S part of a pool has water low enough for you to stand?"
+    ],
+    [
+      "EDDY",
+      1,
+      "What E circle of water spins behind a rock in a stream?"
+    ],
+    [
+      "CATTAILS",
+      1,
+      "What C tall plants beside a pond have long brown seed heads like tails?"
+    ],
+    [
+      "LEAFY",
+      0,
+      "What L word describes a branch covered with many leaves?"
+    ],
+    [
+      "PEBBLY",
+      0,
+      "What P word describes a beach covered with lots of small round stones?"
+    ],
+    [
+      "BOULDERS",
+      0,
+      "What B huge rocks can be big enough for you to sit on?"
+    ],
+    [
+      "DIRTROAD",
+      0,
+      "What D road has bare packed soil instead of pavement?"
+    ],
+    [
+      "FLATGROUND",
+      0,
+      "What F land doesn't tilt up or down when you set a ball on it?"
+    ],
+    [
+      "ROLLINGHILLS",
+      1,
+      "What R landscape feature rises and falls gently in long rounded curves, without sharp peaks?"
+    ],
+    [
+      "FEATHERY",
+      0,
+      "What F word describes a fuzzy little tuft that looks soft like bird feathers?"
+    ],
+    [
+      "SCHOOLGARDEN",
+      0,
+      "What S outdoor patch lets a class grow plants together during the school year?"
+    ],
+    [
+      "DANCER",
+      0,
+      "What D person performs steps in time with music?"
+    ],
+    [
+      "FISHTAIL",
+      0,
+      "What F part at the back of a fish swishes to help it swim?"
+    ],
+    [
+      "MELONBALL",
+      0,
+      "What M little round scoop of fruit could you serve in a fruit salad?"
+    ],
+    [
+      "TABLEEDGE",
+      0,
+      "What T part runs around the outside of a table's top?"
+    ],
+    [
+      "TOEBOX",
+      1,
+      "What T part at the front of a shoe gives your toes room to spread or wiggle?"
+    ],
+    [
+      "BUNGEECORD",
+      1,
+      "What B stretchy cord with hooks at its ends holds a load in place?"
+    ],
+    [
+      "RACINGGAME",
+      0,
+      "What R game has players try to reach the finish before each other?"
+    ],
+    [
+      "DRINKBOX",
+      0,
+      "What D small carton often comes with a straw to sip juice?"
     ]
   ]
 }
