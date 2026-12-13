@@ -2791,6 +2791,276 @@
       "MODELINGTOOL",
       1,
       "What M small hand tool can carve details or smooth the surface of a clay figure?"
+    ],
+    [
+      "LOYAL",
+      1,
+      "What L word describes someone who sticks by their friends even when things are hard?"
+    ],
+    [
+      "COURAGE",
+      0,
+      "What C word means having the bravery to try something even when you're scared?"
+    ],
+    [
+      "SCAREDYCAT",
+      0,
+      "What S nickname playfully means someone who is easily frightened?"
+    ],
+    [
+      "FEARLESS",
+      0,
+      "What F word describes a story character who seems afraid of nothing?"
+    ],
+    [
+      "NERVOUSNESS",
+      1,
+      "What N feeling can make your hands shake just before your turn to speak?"
+    ],
+    [
+      "CONFIDENCE",
+      1,
+      "What C feeling means believing you can do something well because you practiced it?"
+    ],
+    [
+      "HUMILITY",
+      2,
+      "What H quality means not thinking you're more important than other people, even if you're good at something?"
+    ],
+    [
+      "ANGER",
+      0,
+      "What A feeling might make you want to shout when something unfair happens?"
+    ],
+    [
+      "DISGUST",
+      1,
+      "What D feeling makes you wrinkle your nose at something you find gross?"
+    ],
+    [
+      "SURPRISED",
+      0,
+      "What S word describes how you feel when something happens that you didn't expect?"
+    ],
+    [
+      "DELIGHT",
+      1,
+      "What D word means great joy, such as what you might feel when a favorite visitor arrives?"
+    ],
+    [
+      "ANNOYED",
+      0,
+      "What A word describes how you feel when a little noise keeps bothering you?"
+    ],
+    [
+      "POUT",
+      0,
+      "What P word means to push your lower lip out when you're upset?"
+    ],
+    [
+      "MISERABLE",
+      1,
+      "What M word means feeling very unhappy or uncomfortable?"
+    ],
+    [
+      "HEARTBROKEN",
+      1,
+      "What H word describes deep sadness when you lose someone or something you care about?"
+    ],
+    [
+      "THRILLED",
+      1,
+      "What T word means very pleased and excited, like after winning tickets to a show you love?"
+    ],
+    [
+      "RELIEVED",
+      1,
+      "What R word describes how you feel when a worry finally goes away?"
+    ],
+    [
+      "DAZZLED",
+      1,
+      "What D word can mean that a very bright light made it hard for you to see?"
+    ],
+    [
+      "STUMPED",
+      1,
+      "What S word describes being unable to think of an answer to a tricky riddle?"
+    ],
+    [
+      "QUIZZICAL",
+      2,
+      "What Q word describes a look that shows you're puzzled and quietly questioning something?"
+    ],
+    [
+      "TRYAGAIN",
+      0,
+      "What T phrase means to make another attempt after the first one didn't work?"
+    ],
+    [
+      "PATIENCE",
+      1,
+      "What P quality helps you stay calm when something takes a long time?"
+    ],
+    [
+      "WAITING",
+      0,
+      "What W word fits “We sat on the bench, ___ for the bus to arrive”?"
+    ],
+    [
+      "WAITLIST",
+      1,
+      "What W list holds names of people hoping to join when a place opens up?"
+    ],
+    [
+      "COOPERATE",
+      1,
+      "What C verb means to work together and help each other reach a shared goal?"
+    ],
+    [
+      "CONSIDERATE",
+      2,
+      "What C word describes someone who thinks about other people's needs before acting?"
+    ],
+    [
+      "HELPINGHAND",
+      0,
+      "What H phrase completes “Can you lend me a ___ with these heavy bags”?"
+    ],
+    [
+      "PAL",
+      0,
+      "What P short word means a good friend?"
+    ],
+    [
+      "FAIRPLAY",
+      1,
+      "What F phrase means playing by the rules and treating everyone in the game equally?"
+    ],
+    [
+      "TRUCE",
+      2,
+      "What T agreement pauses a fight or argument even if people haven't settled every issue?"
+    ],
+    [
+      "ARGUE",
+      0,
+      "What A word means to go back and forth saying why you disagree?"
+    ],
+    [
+      "BICKER",
+      1,
+      "What B verb means to argue back and forth about small things?"
+    ],
+    [
+      "COMPROMISE",
+      2,
+      "What C agreement lets each side give up part of what it wants so both can accept the result?"
+    ],
+    [
+      "APOLOGY",
+      0,
+      "What A message tells someone you're sorry for something you did?"
+    ],
+    [
+      "FORGIVENESS",
+      1,
+      "What F word describes letting go of blame when someone has done something wrong?"
+    ],
+    [
+      "PROMISES",
+      0,
+      "What P things are you making when you say you'll definitely do something later?"
+    ],
+    [
+      "BLAME",
+      0,
+      "What B word means to say someone else caused a problem?"
+    ],
+    [
+      "TRUTHFUL",
+      0,
+      "What T word describes a person who tells you what really happened?"
+    ],
+    [
+      "FIB",
+      0,
+      "What F short word means a small lie?"
+    ],
+    [
+      "GOODMANNERS",
+      0,
+      "What G phrase means habits like saying “please” and waiting for your turn to speak?"
+    ],
+    [
+      "INTERRUPTION",
+      1,
+      "What I word names something that stops a person in the middle of talking or working?"
+    ],
+    [
+      "RESPECTFUL",
+      1,
+      "What R word describes listening and treating someone with care even when you disagree?"
+    ],
+    [
+      "COMPLIMENT",
+      1,
+      "What C kind remark might tell someone you liked their drawing?"
+    ],
+    [
+      "RUMOR",
+      1,
+      "What R story people pass around may not be true because nobody checked the facts?"
+    ],
+    [
+      "TELEPHONEGAME",
+      0,
+      "What T game passes a whispered message around a group to see how it changes?"
+    ],
+    [
+      "KIDDING",
+      0,
+      "What K word fits “I wasn't serious; I was only ___ about the purple cow”?"
+    ],
+    [
+      "SLAPSTICK",
+      2,
+      "What S kind of comedy gets laughs from exaggerated actions like silly slips and tumbles?"
+    ],
+    [
+      "RHYMING",
+      0,
+      "What R word describes matching end sounds, like “sun” and “fun”?"
+    ],
+    [
+      "COMEDIAN",
+      1,
+      "What C performer tells jokes or acts out funny scenes to make an audience laugh?"
+    ],
+    [
+      "CHATTERBOX",
+      0,
+      "What C nickname can mean someone who likes talking a lot?"
+    ],
+    [
+      "SPEAKUP",
+      0,
+      "What S phrase asks someone to talk a little louder so you can hear?"
+    ],
+    [
+      "LISTENER",
+      0,
+      "What L word names a person who pays attention while someone else talks?"
+    ],
+    [
+      "SOFTSPOKEN",
+      1,
+      "What S word describes someone who usually talks in a gentle, quiet voice?"
+    ],
+    [
+      "MISBEHAVE",
+      1,
+      "What M verb means to act badly or ignore the rules?"
     ]
   ]
 }
