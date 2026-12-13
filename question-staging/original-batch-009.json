@@ -726,6 +726,301 @@
       "FEATHERDUSTER",
       0,
       "What F cleaning tool uses soft feathers to pick up dust from furniture?"
+    ],
+    [
+      "SPEEDUP",
+      0,
+      "What S phrase means to go faster than you were going before?"
+    ],
+    [
+      "WATCHOUT",
+      0,
+      "What W warning might someone shout if a ball is flying toward you?"
+    ],
+    [
+      "HOLDSTILL",
+      0,
+      "What H phrase tells you not to move while someone takes your picture?"
+    ],
+    [
+      "STEPASIDE",
+      0,
+      "What S phrase tells you to take one step sideways to let someone pass?"
+    ],
+    [
+      "ROLLUP",
+      0,
+      "What R phrase means to wrap a flat towel around itself like a tube?"
+    ],
+    [
+      "TURNUP",
+      0,
+      "What T phrase means to make the volume on the TV higher?"
+    ],
+    [
+      "SITUP",
+      0,
+      "What S phrase means to raise yourself from lying down until you're seated?"
+    ],
+    [
+      "WALKAWAY",
+      0,
+      "What W phrase means to leave a spot on foot instead of staying there?"
+    ],
+    [
+      "STAYOVER",
+      0,
+      "What S phrase means to sleep at a friend's house instead of going home?"
+    ],
+    [
+      "WAKEUPCALL",
+      1,
+      "What W hotel service rings your room's phone to get you out of bed at an agreed time?"
+    ],
+    [
+      "GOODLUCK",
+      0,
+      "What G words show you hope a friend does well before their race starts?"
+    ],
+    [
+      "PLAYCATCH",
+      0,
+      "What P phrase means to throw a ball back and forth with someone for fun?"
+    ],
+    [
+      "CATCHUP",
+      0,
+      "What C phrase means to reach friends who started walking before you?"
+    ],
+    [
+      "SPRINTING",
+      1,
+      "What S action means running as fast as you can for a short distance?"
+    ],
+    [
+      "SNEAKUP",
+      0,
+      "What S phrase means to come near someone without letting them hear you?"
+    ],
+    [
+      "BOUNCYBALL",
+      0,
+      "What B round toy springs high after you drop it on a hard floor?"
+    ],
+    [
+      "BOUNCEHOUSE",
+      0,
+      "What B blow-up play area has a springy floor for jumping?"
+    ],
+    [
+      "PINGPONGBALL",
+      0,
+      "What P light hollow ball do you hit with a paddle over a table net?"
+    ],
+    [
+      "SOFTBALL",
+      0,
+      "What S ball used in a game like baseball is larger than a baseball?"
+    ],
+    [
+      "CATCHERSMITT",
+      1,
+      "What C padded glove helps the player behind home plate receive pitches?"
+    ],
+    [
+      "WRISTGUARD",
+      1,
+      "What W pad helps support and protect your wrist if you fall while skating?"
+    ],
+    [
+      "SKATEPARK",
+      0,
+      "What S park has ramps and other places to practice on a skateboard?"
+    ],
+    [
+      "OLLIE",
+      2,
+      "What O trick lifts a skateboard off the ground with the rider's feet and no help from the hands?"
+    ],
+    [
+      "KICKFLIP",
+      2,
+      "What K trick rolls a skateboard through a full spin along its length while the rider is airborne?"
+    ],
+    [
+      "BACKFLIP",
+      0,
+      "What B flip turns a person head over heels over their back?"
+    ],
+    [
+      "SOMERSAULT",
+      1,
+      "What S roll turns you head over heels along the floor?"
+    ],
+    [
+      "STUNTDOUBLE",
+      2,
+      "What S performer takes an actor's place when a movie calls for a difficult action scene?"
+    ],
+    [
+      "BIKETRAIL",
+      0,
+      "What B path is made for riding bicycles instead of driving cars?"
+    ],
+    [
+      "SKISLOPE",
+      0,
+      "What S snowy hill has a path for people sliding on skis?"
+    ],
+    [
+      "FLUTTERKICK",
+      2,
+      "What F swimming kick uses small alternating up-and-down leg movements with straight legs?"
+    ],
+    [
+      "BUTTERFLYSTROKE",
+      2,
+      "What B swim stroke brings both arms forward over the surface together and uses a dolphin kick?"
+    ],
+    [
+      "BREASTSTROKE",
+      2,
+      "What B swimming stroke pairs an outward arm sweep with a frog-like kick?"
+    ],
+    [
+      "SWIMFIN",
+      1,
+      "What S flat blade worn over a foot makes each kick move more water?"
+    ],
+    [
+      "DIVINGMASK",
+      1,
+      "What D face covering keeps water out of your eyes and nose so you can see underwater?"
+    ],
+    [
+      "POOLLADDER",
+      0,
+      "What P ladder lets you climb from the water onto the deck beside it?"
+    ],
+    [
+      "BIMETALSTRIP",
+      2,
+      "What B strip bends when heated because its two joined metals expand by different amounts?"
+    ],
+    [
+      "MELTINGPOINT",
+      1,
+      "What M temperature is where a solid changes to a liquid at a given pressure?"
+    ],
+    [
+      "DRYICE",
+      1,
+      "What D name describes solid carbon dioxide, which turns straight into gas as it warms?"
+    ],
+    [
+      "WINDSPEED",
+      1,
+      "What W measurement tells how fast the air is moving?"
+    ],
+    [
+      "WEATHERBALLOON",
+      1,
+      "What W balloon carries tools high up to measure air conditions?"
+    ],
+    [
+      "INFRASOUND",
+      2,
+      "What I term means sound at frequencies too low for normal human hearing?"
+    ],
+    [
+      "SOUNDPROOF",
+      1,
+      "What S word describes a room built to keep noise from passing through its walls?"
+    ],
+    [
+      "RESONATOR",
+      2,
+      "What R object vibrates especially strongly at certain frequencies, like the body of a guitar?"
+    ],
+    [
+      "SOUNDHOLE",
+      2,
+      "What S opening in an acoustic guitar body lets sound from inside reach the listener?"
+    ],
+    [
+      "WAVECREST",
+      2,
+      "What W term names the highest point of a wave above its resting level?"
+    ],
+    [
+      "WAVEAMPLITUDE",
+      2,
+      "What W quantity measures the greatest displacement from a wave's resting level?"
+    ],
+    [
+      "OSCILLATION",
+      2,
+      "What O term describes a repeated back-and-forth motion, like a swinging pendulum?"
+    ],
+    [
+      "RADIOWAVE",
+      1,
+      "What R signal can carry music through the air to a tuned antenna?"
+    ],
+    [
+      "WIRELESS",
+      1,
+      "What W word describes devices that communicate without a cable between them?"
+    ],
+    [
+      "TRANSMITTER",
+      1,
+      "What T device sends out the radio signal so another device can tune in?"
+    ],
+    [
+      "REPULSION",
+      2,
+      "What R term describes magnets pushing apart when the same poles face each other?"
+    ],
+    [
+      "COGWHEEL",
+      2,
+      "What C round machine part has teeth that fit into the teeth of a neighboring wheel?"
+    ],
+    [
+      "GEARRATIO",
+      2,
+      "What G number compares the turning rates of gears and is determined by their tooth counts?"
+    ],
+    [
+      "CIRCUITBOARD",
+      1,
+      "What C board inside an electronic device connects components along thin metal paths?"
+    ],
+    [
+      "SEMICONDUCTOR",
+      2,
+      "What S material conducts electricity under some conditions and is used to make computer chips?"
+    ],
+    [
+      "PHOTORESISTOR",
+      2,
+      "What P electrical component changes its resistance when the amount of light shining on it changes?"
+    ],
+    [
+      "LIGHTEMITTINGDIODE",
+      2,
+      "What L electronic component makes light when current passes through it in the forward direction?"
+    ],
+    [
+      "DIMMERSWITCH",
+      1,
+      "What D wall control lets you change how bright a lamp is instead of only switching it off or on?"
+    ],
+    [
+      "LAMPSOCKET",
+      1,
+      "What L part of a lamp holds the bulb and makes contact with its base?"
     ]
   ]
 }
