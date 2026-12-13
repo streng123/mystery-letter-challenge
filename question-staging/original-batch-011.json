@@ -131,6 +131,251 @@
       "WAYFINDING",
       2,
       "What W design practice uses signs and landmarks to help people navigate complex places?"
+    ],
+    [
+      "RETURNSLOT",
+      0,
+      "What R opening lets you drop a borrowed library book back inside after closing?"
+    ],
+    [
+      "READINGNOOK",
+      0,
+      "What R cozy little place can you sit with a book and a pillow?"
+    ],
+    [
+      "CIRCLETIME",
+      0,
+      "What C part of the school day has children sit in a circle to talk?"
+    ],
+    [
+      "HANDWASHSTATION",
+      1,
+      "What H area has soap and a sink set up just for cleaning your hands?"
+    ],
+    [
+      "WORKSPACE",
+      1,
+      "What W area gives you room to spread out what you need for a project?"
+    ],
+    [
+      "CLASSROOMPET",
+      0,
+      "What C animal might everyone at school take turns feeding and caring for?"
+    ],
+    [
+      "MONKEYBAR",
+      0,
+      "What M overhead bar might you grab while swinging across a playground frame?"
+    ],
+    [
+      "JUNGLEGYM",
+      0,
+      "What J playground frame can you climb on like a monkey climbing through trees?"
+    ],
+    [
+      "SWINGCHAIN",
+      0,
+      "What S metal links suspend a playground seat so it can move back and forth?"
+    ],
+    [
+      "BUCKETSWING",
+      1,
+      "What B playground swing has a deep seat with leg holes to support younger children?"
+    ],
+    [
+      "CLIMBINGNET",
+      0,
+      "What C toy net on a playground lets you climb with your hands and feet?"
+    ],
+    [
+      "HANDHOLD",
+      1,
+      "What H grip on a climbing wall is made to be grabbed as you go up?"
+    ],
+    [
+      "ROCKCLIMBING",
+      1,
+      "What R activity has you use small holds to work your way up a boulder or cliff?"
+    ],
+    [
+      "LINELEADER",
+      0,
+      "What L child walks first when the class lines up to leave the room?"
+    ],
+    [
+      "DOORHOLDER",
+      0,
+      "What D helper stays at a doorway and keeps it open until everyone passes?"
+    ],
+    [
+      "WHITEBOARDERASER",
+      0,
+      "What W soft block wipes away marks made with dry-erase pens?"
+    ],
+    [
+      "CHALKERASER",
+      0,
+      "What C soft block can clear away dusty writing from a blackboard?"
+    ],
+    [
+      "WEATHERCHART",
+      0,
+      "What W classroom chart might show whether today is sunny, rainy, or cloudy?"
+    ],
+    [
+      "DAILYSCHEDULE",
+      1,
+      "What D list tells what activities are planned for the day and when they start?"
+    ],
+    [
+      "CLASSVOTE",
+      1,
+      "What C decision activity lets students each pick an option so the group can count what people want?"
+    ],
+    [
+      "PAIRWORK",
+      1,
+      "What P kind of class activity has you solve a task with just one partner?"
+    ],
+    [
+      "BUDDYBENCH",
+      1,
+      "What B seat at a playground lets kids signal they'd like someone to join them?"
+    ],
+    [
+      "LETTERSOUND",
+      0,
+      "What L sound does a printed letter stand for when you read it aloud?"
+    ],
+    [
+      "DOUBLELETTER",
+      1,
+      "What D pair of matching marks sits side by side in a word, as the p's do in “apple”?"
+    ],
+    [
+      "ASCENDER",
+      2,
+      "What A part of a lowercase letter reaches above the height of an x, as on b or h?"
+    ],
+    [
+      "DESCENDER",
+      2,
+      "What D part of a lowercase letter reaches below the line it sits on, as on p?"
+    ],
+    [
+      "COMPOSITIONBOOK",
+      1,
+      "What C bound school notebook often has a marbled cover and pages for writing?"
+    ],
+    [
+      "BINDERCLIP",
+      1,
+      "What B springy metal clip with folding handles keeps a stack of papers together?"
+    ],
+    [
+      "PAPERBRAD",
+      2,
+      "What P fastener pushes through a hole and has two legs you bend apart behind the pages?"
+    ],
+    [
+      "SCISSORSBLADE",
+      0,
+      "What S sharp half of a pair of scissors helps slice through paper?"
+    ],
+    [
+      "PENCILDRAWING",
+      0,
+      "What P picture is made by moving a graphite point across paper?"
+    ],
+    [
+      "MARKERPEN",
+      0,
+      "What M pen with a felt tip can draw thick lines in bright colors?"
+    ],
+    [
+      "WATERCOLORPAINT",
+      0,
+      "What W paint will make pale, see-through color when mixed with lots of water?"
+    ],
+    [
+      "ARTAPRON",
+      0,
+      "What A apron can keep paint and glue off your shirt during craft time?"
+    ],
+    [
+      "TOPCOAT",
+      1,
+      "What T final layer can protect or finish the painted surface underneath it?"
+    ],
+    [
+      "PAINTSWATCH",
+      1,
+      "What P small sample can help you compare wall colors before buying a whole can?"
+    ],
+    [
+      "PRINTMAKING",
+      2,
+      "What P art practice creates images by pressing ink onto another surface from a prepared block or plate?"
+    ],
+    [
+      "BLOCKPRINT",
+      2,
+      "What B image is transferred by inking raised parts of a carved block and pressing them onto paper?"
+    ],
+    [
+      "MONOPRINT",
+      2,
+      "What M print is a unique impression rather than an identical copy in an edition?"
+    ],
+    [
+      "CARDBOARDSHEET",
+      0,
+      "What C flat stiff piece looks like the side of a shipping box?"
+    ],
+    [
+      "CRAFTFOAM",
+      0,
+      "What C spongy sheet can you cut into shapes to decorate a project?"
+    ],
+    [
+      "GLUECAP",
+      0,
+      "What G cover keeps the tip of a glue bottle from drying out when closed?"
+    ],
+    [
+      "TORNPAPER",
+      0,
+      "What T bits of a sheet have ragged edges made without scissors?"
+    ],
+    [
+      "PAPERCOLLAGE",
+      1,
+      "What P picture is made by pasting scraps of paper onto a flat surface?"
+    ],
+    [
+      "MOSAICTILE",
+      1,
+      "What M small tile can be arranged with many others to form a larger image?"
+    ],
+    [
+      "STICKYBACK",
+      1,
+      "What S feature means a decoration's rear surface already has adhesive on it?"
+    ],
+    [
+      "PAPERMODEL",
+      1,
+      "What P miniature object can be built from printed shapes that you cut and fold?"
+    ],
+    [
+      "GLUETAB",
+      1,
+      "What G little extra flap on a paper template receives adhesive to hold two parts together?"
+    ],
+    [
+      "SCORELINE",
+      2,
+      "What S shallow groove is marked in card stock so a fold stays neat and straight?"
     ]
   ]
 }
