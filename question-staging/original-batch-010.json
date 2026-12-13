@@ -111,6 +111,216 @@
       "DOGEAR",
       1,
       "What D nickname is given to a folded book corner used to save your place?"
+    ],
+    [
+      "SPEND",
+      0,
+      "What S word means to use some of your money to buy something?"
+    ],
+    [
+      "LOAN",
+      1,
+      "What L word names money someone lets you borrow and expects you to repay?"
+    ],
+    [
+      "REFILL",
+      0,
+      "What R word means to fill your glass again after it becomes empty?"
+    ],
+    [
+      "WIDEOPEN",
+      0,
+      "What W phrase describes a door that's open all the way?"
+    ],
+    [
+      "CRACKOPEN",
+      0,
+      "What C phrase means to break an egg's shell so what's inside can come out?"
+    ],
+    [
+      "SQUEEZE",
+      0,
+      "What S word means to press something hard between your fingers?"
+    ],
+    [
+      "DAYDREAMING",
+      1,
+      "What D activity means imagining a scene while you're awake instead of paying attention?"
+    ],
+    [
+      "SLEEPIN",
+      0,
+      "What S phrase means to stay asleep past your usual time to get up?"
+    ],
+    [
+      "SNUGGLE",
+      0,
+      "What S word means to curl up close to someone to feel warm and cozy?"
+    ],
+    [
+      "GETREADY",
+      0,
+      "What G phrase means prepare yourself before it is time to leave?"
+    ],
+    [
+      "TUCKIN",
+      0,
+      "What T phrase means to put the blanket snugly around someone at bedtime?"
+    ],
+    [
+      "SCREWTOP",
+      1,
+      "What S kind of lid turns along threads to close a container like a jam jar?"
+    ],
+    [
+      "FLIPTOP",
+      1,
+      "What F type of lid has a hinge so a quick lift can open it?"
+    ],
+    [
+      "TINCAN",
+      0,
+      "What T metal container might hold soup until you open it?"
+    ],
+    [
+      "BOTTLECAP",
+      0,
+      "What B small cover snaps or twists onto the mouth of a soda bottle?"
+    ],
+    [
+      "SPOUT",
+      0,
+      "What S part sticks out of a teapot for the drink to pour through?"
+    ],
+    [
+      "SIPPYCUP",
+      0,
+      "What S toddler cup usually has a lid with a small spout to drink from?"
+    ],
+    [
+      "TEAINFUSER",
+      2,
+      "What T small mesh basket holds loose tea leaves in hot water and can lift them out together?"
+    ],
+    [
+      "BREADBIN",
+      1,
+      "What B covered container on a kitchen counter is meant to keep loaves from drying out?"
+    ],
+    [
+      "COOKIEPRESS",
+      2,
+      "What C kitchen tool pushes soft dough through a shaped disk to make matching cookies?"
+    ],
+    [
+      "SHELFLINER",
+      1,
+      "What S thin layer protects a cabinet shelf from spills or scuffs?"
+    ],
+    [
+      "CABINETHINGE",
+      1,
+      "What C joint lets a cupboard door swing without coming off?"
+    ],
+    [
+      "DRAWERKNOB",
+      0,
+      "What D small round piece can you grab to slide a drawer open?"
+    ],
+    [
+      "DRAWERRUNNER",
+      2,
+      "What D guide rail lets a drawer move in and out along a straight path?"
+    ],
+    [
+      "DRAWERDIVIDER",
+      1,
+      "What D insert divides the space so groups of items in a drawer stay apart?"
+    ],
+    [
+      "DISHRACK",
+      0,
+      "What D stand holds wet plates apart so the water can drip off them?"
+    ],
+    [
+      "CHEFHAT",
+      0,
+      "What C tall cap might you see on a cook in a restaurant kitchen?"
+    ],
+    [
+      "SERRATEDKNIFE",
+      2,
+      "What S knife has small teeth on its blade that help slice crusty bread?"
+    ],
+    [
+      "CAKESERVER",
+      1,
+      "What C flat wedge-shaped tool lifts out a slice for a party guest?"
+    ],
+    [
+      "CHOPPINGBOARD",
+      0,
+      "What C flat board keeps you from scratching the counter while cutting vegetables?"
+    ],
+    [
+      "TVTRAY",
+      0,
+      "What T small folding table can hold a meal where you sit to watch TV?"
+    ],
+    [
+      "CASSEROLEDISH",
+      1,
+      "What C deep oven dish can bake a mixture of vegetables, meat, and sauce together?"
+    ],
+    [
+      "RAMEKIN",
+      2,
+      "What R small oven-safe dish can bake one serving of a pudding or custard?"
+    ],
+    [
+      "SLOWCOOKER",
+      1,
+      "What S electric pot is made to cook a stew gently over several hours?"
+    ],
+    [
+      "BREADMAKER",
+      1,
+      "What B appliance can mix dough, let it rise, and bake it without a separate oven?"
+    ],
+    [
+      "TOASTEROVEN",
+      1,
+      "What T small countertop oven heats with metal elements and can toast several slices of bread?"
+    ],
+    [
+      "UTENSIL",
+      1,
+      "What U general word names a kitchen tool such as a whisk, spatula, or ladle?"
+    ],
+    [
+      "APPLECORER",
+      1,
+      "What A small tube-shaped tool removes the stem and seeds from the middle of an apple?"
+    ],
+    [
+      "CHEESEGRATER",
+      1,
+      "What C metal tool rubs cheddar into little strips through sharp-edged holes?"
+    ],
+    [
+      "LEMONZEST",
+      2,
+      "What L flavorful outer yellow layer of peel is grated into some cakes and sauces?"
+    ],
+    [
+      "COLESLAW",
+      1,
+      "What C salad often uses shredded cabbage and carrots mixed with dressing?"
+    ],
+    [
+      "TONGS",
+      0,
+      "What T tool has two arms you squeeze together to pick up food?"
     ]
   ]
 }
