@@ -4256,6 +4256,311 @@
       "BULLETINBOARD",
       1,
       "What B board holds notices and pictures for a whole class to see?"
+    ],
+    [
+      "HANDS",
+      0,
+      "What H body parts do you clap together to cheer?"
+    ],
+    [
+      "ARMPIT",
+      0,
+      "What A hollow part is just under the place where an arm joins the body?"
+    ],
+    [
+      "KNUCKLES",
+      0,
+      "What K bumps show on your hand when you curl your fingers into a fist?"
+    ],
+    [
+      "KNEES",
+      0,
+      "What K joints bend in the middle of your legs when you sit?"
+    ],
+    [
+      "BACKBONE",
+      0,
+      "What B row of bones goes down the middle of your back?"
+    ],
+    [
+      "SHOULDERBLADE",
+      1,
+      "What S flat bone can stick out on your upper back when you reach forward?"
+    ],
+    [
+      "COLLARBONE",
+      1,
+      "What C bone runs across the top of your chest from near the neck to the shoulder?"
+    ],
+    [
+      "RIBCAGE",
+      1,
+      "What R curved group of bones wraps around the lungs and heart?"
+    ],
+    [
+      "TUMMY",
+      0,
+      "What T name for your belly describes where you feel hungry or full?"
+    ],
+    [
+      "THIGHS",
+      1,
+      "What T parts of your legs lie between your hips and knees?"
+    ],
+    [
+      "CALVES",
+      1,
+      "What C parts at the backs of your lower legs tense when you stand on tiptoe?"
+    ],
+    [
+      "ANKLES",
+      0,
+      "What A joints let you point your feet up or down?"
+    ],
+    [
+      "FOOTARCH",
+      1,
+      "What F curve under your foot doesn't touch the ground much when you stand?"
+    ],
+    [
+      "EARDRUM",
+      1,
+      "What E thin part inside your ear vibrates when sound reaches it?"
+    ],
+    [
+      "OUTEREAR",
+      1,
+      "What O part of the ear can you see sticking out from the side of the head?"
+    ],
+    [
+      "EARWAX",
+      0,
+      "What E sticky yellow stuff can collect near the opening in your ear?"
+    ],
+    [
+      "EARMUFF",
+      0,
+      "What E soft cover keeps an ear warm in the snow?"
+    ],
+    [
+      "NOSTRILS",
+      0,
+      "What N two holes let air into your nose when you breathe?"
+    ],
+    [
+      "NOSEBRIDGE",
+      1,
+      "What N high part near the top of your nose is where glasses can rest?"
+    ],
+    [
+      "EYELIDS",
+      0,
+      "What E parts of your face fold down to cover your eyes when you blink?"
+    ],
+    [
+      "EYEBROWS",
+      0,
+      "What E lines of hair are above your eyes and go up when you're surprised?"
+    ],
+    [
+      "TEARDROPS",
+      0,
+      "What T drops of salty water roll down your cheeks when you cry?"
+    ],
+    [
+      "SQUINT",
+      0,
+      "What S word means to nearly close your eyes to see in bright light?"
+    ],
+    [
+      "LIPS",
+      0,
+      "What L soft edges of your mouth press together when you kiss?"
+    ],
+    [
+      "TASTEBUDS",
+      1,
+      "What T tiny groups of cells on the tongue help you tell sweet from salty?"
+    ],
+    [
+      "TOOTHROOT",
+      1,
+      "What T part of a tooth sits in the jaw and holds the tooth in place?"
+    ],
+    [
+      "MOLAR",
+      1,
+      "What M big back tooth has a broad top that helps crush or grind food?"
+    ],
+    [
+      "BABYTEETH",
+      0,
+      "What B teeth start to fall out as your grown-up teeth come in?"
+    ],
+    [
+      "LOOSETOOTH",
+      0,
+      "What L tooth can wiggle from side to side before it falls out?"
+    ],
+    [
+      "TWITCH",
+      1,
+      "What T word means the quick little movement a muscle can make without you choosing it?"
+    ],
+    [
+      "SUDSY",
+      0,
+      "What S word describes water covered with lots of bubbles from soap?"
+    ],
+    [
+      "SUDS",
+      0,
+      "What S bubbles can fill a sink after soap is mixed into the water?"
+    ],
+    [
+      "TOUCH",
+      0,
+      "What T sense tells you that an object feels soft or rough?"
+    ],
+    [
+      "GAZE",
+      1,
+      "What G word rhymes with “maze” and means to look steadily at something?"
+    ],
+    [
+      "PEER",
+      1,
+      "What P word rhymes with “near” and means to look hard at something that's hard to see?"
+    ],
+    [
+      "FOCUS",
+      1,
+      "What F word means to make the image in a pair of binoculars look clear?"
+    ],
+    [
+      "SHADOWPLAY",
+      1,
+      "What S kind of show uses hands or cutouts to create moving shadows on a screen?"
+    ],
+    [
+      "SILENTLY",
+      0,
+      "What S word says someone moved without making a sound?"
+    ],
+    [
+      "WORDLESS",
+      0,
+      "What W word describes a picture book whose story has no writing at all?"
+    ],
+    [
+      "SPEECHLESS",
+      1,
+      "What S word describes being so surprised that you can't get any words out?"
+    ],
+    [
+      "SIGNLANGUAGE",
+      1,
+      "What S kind of language communicates with hand shapes, movement, and facial expressions?"
+    ],
+    [
+      "FINGERSPELLING",
+      1,
+      "What F way of spelling uses handshapes to show the letters in a name or word?"
+    ],
+    [
+      "SMELLTEST",
+      0,
+      "What S test asks you to identify something without looking, just by sniffing?"
+    ],
+    [
+      "LENSES",
+      0,
+      "What L see-through curved pieces in glasses help you see clearly?"
+    ],
+    [
+      "CANE",
+      0,
+      "What C stick might someone lean on while they walk?"
+    ],
+    [
+      "SERVICEDOG",
+      1,
+      "What S animal is trained to do tasks that help a person with a disability?"
+    ],
+    [
+      "WHEELCHAIR",
+      0,
+      "What W chair rolls on wheels to help someone get from place to place?"
+    ],
+    [
+      "HANDRAILS",
+      0,
+      "What H bars can you hold while going up or down stairs?"
+    ],
+    [
+      "AUDIODESCRIPTION",
+      1,
+      "What A feature tells listeners what's happening visually in a show without interrupting the dialogue?"
+    ],
+    [
+      "SUBTITLES",
+      1,
+      "What S lines at the bottom of a film can translate the words being spoken?"
+    ],
+    [
+      "LARGEPRINT",
+      1,
+      "What L kind of book text is sized to make words easier to see?"
+    ],
+    [
+      "BOLDPRINT",
+      1,
+      "What B dark, thick lettering makes certain words stand out in a sentence?"
+    ],
+    [
+      "TEXTBOX",
+      1,
+      "What T outlined space on a page or screen holds words separately from the rest?"
+    ],
+    [
+      "NOTICE",
+      0,
+      "What N word finishes “Look carefully. Did you ___ the ladybug on the leaf”?"
+    ],
+    [
+      "FOLDINGFAN",
+      0,
+      "What F hand fan collapses into a narrow strip when you're done waving it?"
+    ],
+    [
+      "CRAFTSTICK",
+      0,
+      "What C wooden strip like an ice pop stick can you glue into models?"
+    ],
+    [
+      "TAPDANCE",
+      0,
+      "What T dance makes music by clicking metal pieces on your shoes?"
+    ],
+    [
+      "PINGPONG",
+      0,
+      "What P game uses paddles and a light ball on a table?"
+    ],
+    [
+      "HALFCIRCLE",
+      0,
+      "What H shape looks like a round pie cut evenly down the middle?"
+    ],
+    [
+      "SNOWSHOVEL",
+      0,
+      "What S tool lifts piles of flakes off a walk after a snowstorm?"
+    ],
+    [
+      "PAUSEBUTTON",
+      0,
+      "What P button with two bars can you press to pause a video?"
     ]
   ]
 }
