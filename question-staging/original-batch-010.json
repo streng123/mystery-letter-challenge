@@ -3061,6 +3061,231 @@
       "MISBEHAVE",
       1,
       "What M verb means to act badly or ignore the rules?"
+    ],
+    [
+      "BLUEWHALE",
+      0,
+      "What B ocean animal is the largest animal alive today?"
+    ],
+    [
+      "HUMPBACKWHALE",
+      1,
+      "What H whale is known for its long flippers, leaps out of the water, and complex songs?"
+    ],
+    [
+      "BELUGAWHALE",
+      1,
+      "What B Arctic whale is white as an adult and has a rounded forehead?"
+    ],
+    [
+      "DOLPHINPOD",
+      0,
+      "What D group swims together and may include mothers with calves?"
+    ],
+    [
+      "BALEEN",
+      2,
+      "What B comb-like plates help some whales strain small food from a mouthful of water?"
+    ],
+    [
+      "TOOTHEDWHALE",
+      2,
+      "What T group of whales includes dolphins and sperm whales rather than whales that use baleen?"
+    ],
+    [
+      "WHALESONG",
+      0,
+      "What W underwater sound can a humpback repeat in long patterns?"
+    ],
+    [
+      "CETACEAN",
+      2,
+      "What C general name applies to whales, dolphins, and porpoises?"
+    ],
+    [
+      "SHARKTOOTH",
+      0,
+      "What S sharp piece from a shark's mouth might wash up as a fossil?"
+    ],
+    [
+      "HAMMERHEADSHARK",
+      1,
+      "What H shark has its eyes at the opposite ends of a wide, flattened head?"
+    ],
+    [
+      "TIGERSHARK",
+      2,
+      "What T shark gets its name from dark stripes that are clearer on younger individuals?"
+    ],
+    [
+      "WHALESHARK",
+      1,
+      "What W biggest species of fish has white spots and feeds by filtering food from water?"
+    ],
+    [
+      "MANTARAY",
+      1,
+      "What M ocean fish has wide, winglike fins and a pair of fleshy lobes near its mouth?"
+    ],
+    [
+      "SANDDOLLARS",
+      1,
+      "What S coin-shaped sea animals can leave flat shells with a flowerlike pattern on the beach?"
+    ],
+    [
+      "SEASTAR",
+      1,
+      "What S other name for a starfish refers to its arms spreading out from a center?"
+    ],
+    [
+      "SEACUCUMBER",
+      2,
+      "What S soft and long relative of a sea star is named for a garden vegetable?"
+    ],
+    [
+      "ELEPHANTSEAL",
+      2,
+      "What E seal is named for the enlarged nose of the adult male?"
+    ],
+    [
+      "PINNIPED",
+      2,
+      "What P group of flipper-footed mammals includes seals, sea lions, and walruses?"
+    ],
+    [
+      "SEALPUP",
+      0,
+      "What S baby seal may rest on a rocky beach with its mother nearby?"
+    ],
+    [
+      "SEAOTTER",
+      1,
+      "What S fluffy marine mammal can float on its back and use a rock to open shellfish?"
+    ],
+    [
+      "BEAVERLODGE",
+      1,
+      "What B home of sticks and mud may have an underwater entrance?"
+    ],
+    [
+      "VOLE",
+      1,
+      "What V little rodent with a round body, short tail, and small ears resembles a mouse?"
+    ],
+    [
+      "SALTMARSH",
+      2,
+      "What S grassy coastal wetland is regularly flooded with seawater?"
+    ],
+    [
+      "WATERSTRIDER",
+      1,
+      "What W insect uses long legs to skate across the surface of a pond without sinking?"
+    ],
+    [
+      "DIVINGBEETLE",
+      2,
+      "What D aquatic beetle is named for swimming underwater and may carry air beneath its wing covers?"
+    ],
+    [
+      "PUPALSTAGE",
+      2,
+      "What P life phase comes between the larva and adult in animals such as butterflies and beetles?"
+    ],
+    [
+      "MOLTING",
+      2,
+      "What M process lets an insect shed its stiff outer covering as its body grows?"
+    ],
+    [
+      "COMPOUNDEYE",
+      2,
+      "What C type of eye combines signals from many small seeing units, as on a fly?"
+    ],
+    [
+      "ENDOSKELETON",
+      2,
+      "What E supportive framework lies inside an animal's body, as bones do in people?"
+    ],
+    [
+      "ARTHROPOD",
+      2,
+      "What A animal group with jointed legs and outer skeletons includes insects, spiders, and crabs?"
+    ],
+    [
+      "CEPHALOPOD",
+      2,
+      "What C mollusk group includes squid and octopuses with arms extending around their mouths?"
+    ],
+    [
+      "SPIDERWEB",
+      0,
+      "What S net does a spider make from silk to catch insects?"
+    ],
+    [
+      "ORBWEB",
+      2,
+      "What O kind of web is round, with threads spreading from its center like wheel spokes?"
+    ],
+    [
+      "SPINNERET",
+      2,
+      "What S organ on a spider releases the strands used to make silk threads?"
+    ],
+    [
+      "TARANTULA",
+      1,
+      "What T large spider is often hairy and has a name starting like “tar”?"
+    ],
+    [
+      "PILLBUG",
+      1,
+      "What P small gray land animal can curl into a tight ball when bothered?"
+    ],
+    [
+      "CENTIPEDES",
+      1,
+      "What C long animals usually have one pair of legs on each leg-bearing body segment?"
+    ],
+    [
+      "CICADA",
+      1,
+      "What C flying insect makes a loud buzzing call and may leave an empty shell on a tree?"
+    ],
+    [
+      "LOCUST",
+      2,
+      "What L type of grasshopper can change behavior and travel in huge swarms?"
+    ],
+    [
+      "CRICKET",
+      0,
+      "What C insect chirps at night by rubbing its wings together?"
+    ],
+    [
+      "WEBBEDFEET",
+      0,
+      "What W swimming feet have thin skin stretched between the toes?"
+    ],
+    [
+      "SNAILFOOT",
+      1,
+      "What S broad, soft body part lets the shelled animal glide along a surface?"
+    ],
+    [
+      "BARNACLE",
+      1,
+      "What B small animal often attaches to boats or rocks and surrounds itself with hard plates?"
+    ],
+    [
+      "SEAANEMONE",
+      1,
+      "What S ocean animal has a ring of swaying tentacles that makes it resemble a flower?"
+    ],
+    [
+      "MANGROVE",
+      2,
+      "What M tropical shoreline tree can grow in salty mud and often has roots above the waterline?"
     ]
   ]
 }
