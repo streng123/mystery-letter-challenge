@@ -1811,6 +1811,261 @@
       "PAPERBALL",
       0,
       "What P round shape can you make by crumpling a sheet in your hands?"
+    ],
+    [
+      "MAGNIFYINGLENS",
+      1,
+      "What M piece of curved glass makes tiny letters look larger when held above them?"
+    ],
+    [
+      "SKYMAP",
+      0,
+      "What S map shows where to look for stars instead of streets?"
+    ],
+    [
+      "BIGDIPPER",
+      1,
+      "What B group of bright stars looks like a large scoop with a bent handle?"
+    ],
+    [
+      "SHOOTINGSTAR",
+      0,
+      "What S streak looks like a star racing across the night sky?"
+    ],
+    [
+      "METEORSHOWER",
+      1,
+      "What M event can show many bright streaks in one night as Earth crosses a trail of debris?"
+    ],
+    [
+      "MOONPHASE",
+      1,
+      "What M term means an appearance like crescent or full as the Moon travels around Earth?"
+    ],
+    [
+      "NEWMOON",
+      1,
+      "What N phase occurs when Earth sees almost none of the Moon's sunlit side?"
+    ],
+    [
+      "CRESCENTMOON",
+      1,
+      "What C shape of the Moon has two points like a curved banana?"
+    ],
+    [
+      "WAXINGGIBBOUS",
+      2,
+      "What W moon phase is more than half lit and getting closer to full?"
+    ],
+    [
+      "LUNARLANDER",
+      1,
+      "What L spacecraft is designed to touch down on the Moon's surface?"
+    ],
+    [
+      "MOONROVER",
+      0,
+      "What M vehicle can drive astronauts over the dusty ground of the Moon?"
+    ],
+    [
+      "SOLARECLIPSE",
+      1,
+      "What S event occurs when the Moon passes between Earth and the Sun and blocks some sunlight?"
+    ],
+    [
+      "SPACEHELMET",
+      0,
+      "What S headgear seals around an astronaut's head and has a clear visor?"
+    ],
+    [
+      "SPACESTATION",
+      1,
+      "What S orbiting home and work site can host astronauts for months?"
+    ],
+    [
+      "SPACETELESCOPE",
+      1,
+      "What S instrument outside Earth's atmosphere takes images of faraway stars and galaxies?"
+    ],
+    [
+      "SPACESHUTTLE",
+      1,
+      "What S NASA spacecraft took off like a rocket and landed on a runway like a plane?"
+    ],
+    [
+      "SPLASHDOWN",
+      1,
+      "What S word names the moment a returning space capsule lands in the ocean?"
+    ],
+    [
+      "MISSIONCONTROL",
+      1,
+      "What M center on Earth tracks a space mission and communicates with its crew?"
+    ],
+    [
+      "SPACEPROBE",
+      1,
+      "What S uncrewed spacecraft is sent to study things like planets and send information back?"
+    ],
+    [
+      "SOLARSYSTEM",
+      1,
+      "What S term includes the Sun, its planets and the smaller objects that orbit it?"
+    ],
+    [
+      "ICEGIANT",
+      2,
+      "What I planet category includes Uranus and Neptune but not Jupiter and Saturn?"
+    ],
+    [
+      "DWARFPLANET",
+      2,
+      "What D class includes Pluto because it hasn't cleared its orbital neighborhood?"
+    ],
+    [
+      "SPHERICAL",
+      1,
+      "What S adjective means shaped like a ball instead of a cube or flat disk?"
+    ],
+    [
+      "WHITEDWARF",
+      2,
+      "What W small, dense remnant is left when a Sun-like star has used up its fuel?"
+    ],
+    [
+      "BROWNDWARF",
+      2,
+      "What B object forms like a star but isn't massive enough to sustain normal hydrogen fusion?"
+    ],
+    [
+      "PULSAR",
+      2,
+      "What P spinning neutron star sweeps a beam past Earth so it is detected in repeated pulses?"
+    ],
+    [
+      "BLACKHOLE",
+      1,
+      "What B region in space has gravity so strong that light cannot escape from inside its boundary?"
+    ],
+    [
+      "EVENTHORIZON",
+      2,
+      "What E boundary around a black hole marks the point beyond which light cannot escape?"
+    ],
+    [
+      "PROTOSTAR",
+      2,
+      "What P young object forms when a gas cloud collapses before stable hydrogen fusion begins?"
+    ],
+    [
+      "SUPERNOVA",
+      1,
+      "What S explosion can mark the end of a massive star's life?"
+    ],
+    [
+      "SPIRALGALAXY",
+      2,
+      "What S kind of galaxy has curving arms that wind around its center?"
+    ],
+    [
+      "MILKYWAY",
+      1,
+      "What M galaxy contains our Sun and looks like a pale band across a very dark sky?"
+    ],
+    [
+      "REDSHIFT",
+      2,
+      "What R change shifts spectral lines toward longer wavelengths as a distant galaxy recedes?"
+    ],
+    [
+      "LIGHTYEAR",
+      1,
+      "What L unit of distance is how far light travels in one year?"
+    ],
+    [
+      "SUNDIAL",
+      0,
+      "What S tool tells time outdoors by where a shadow falls?"
+    ],
+    [
+      "WINTERSOLSTICE",
+      1,
+      "What W event marks the shortest day and longest night of the year in one hemisphere?"
+    ],
+    [
+      "MIDNIGHTSUN",
+      2,
+      "What M phenomenon keeps the Sun above the horizon at midnight near a pole in summer?"
+    ],
+    [
+      "POLARNIGHT",
+      2,
+      "What P period near a pole can last for days when the Sun never rises above the horizon?"
+    ],
+    [
+      "CUMULONIMBUS",
+      2,
+      "What C tall anvil-shaped cloud can produce thunder and lightning?"
+    ],
+    [
+      "CLOUDSHADOW",
+      0,
+      "What C dark patch slides across a sunny field when a cloud blocks sunlight?"
+    ],
+    [
+      "WATERSPOUT",
+      2,
+      "What W rotating funnel forms over a lake or sea?"
+    ],
+    [
+      "FUNNELCLOUD",
+      2,
+      "What F visible tube under a storm cloud hasn't reached the ground to become a tornado?"
+    ],
+    [
+      "SEABREEZE",
+      1,
+      "What S daytime wind can blow from cooler water toward warmer land?"
+    ],
+    [
+      "LANDBREEZE",
+      2,
+      "What L nighttime wind can blow from cooler ground toward warmer open water?"
+    ],
+    [
+      "SNOWFLURRY",
+      0,
+      "What S short burst of light snow might stop before it covers the ground?"
+    ],
+    [
+      "WHITEOUT",
+      2,
+      "What W condition makes sky and ground nearly impossible to tell apart in heavy or blowing snow?"
+    ],
+    [
+      "ICESHEET",
+      2,
+      "What I massive cover of land ice spreads across much of Greenland or Antarctica?"
+    ],
+    [
+      "BLUEJAY",
+      0,
+      "What B bird has a blue crest and a name that ends like “J”?"
+    ],
+    [
+      "STEPPINGSTONE",
+      0,
+      "What S flat rock can help you cross a muddy spot without getting wet?"
+    ],
+    [
+      "METEORITE",
+      2,
+      "What M object started out in space but survived its plunge through the air and landed on the ground?"
+    ],
+    [
+      "SUNSHOWER",
+      0,
+      "What S short rain happens while the sun is still shining?"
     ]
   ]
 }
