@@ -2286,6 +2286,281 @@
       "SINKBASIN",
       1,
       "What S bowl-shaped part holds water while you wash your hands?"
+    ],
+    [
+      "SNAP",
+      0,
+      "What S sound can you make by rubbing a finger quickly off your thumb?"
+    ],
+    [
+      "WRIGGLE",
+      0,
+      "What W word means to twist around the way a worm moves?"
+    ],
+    [
+      "FIDGETY",
+      1,
+      "What F adjective describes someone who keeps moving their hands or feet instead of staying still?"
+    ],
+    [
+      "CACKLE",
+      1,
+      "What C word means a sharp, loud laugh like a pretend witch might make?"
+    ],
+    [
+      "GUFFAW",
+      2,
+      "What G word means a sudden burst of loud laughter?"
+    ],
+    [
+      "WHEEZE",
+      1,
+      "What W word names a whistling sound while breathing?"
+    ],
+    [
+      "PANT",
+      0,
+      "What P word means to breathe in quick little breaths, like a dog after running?"
+    ],
+    [
+      "YELL",
+      0,
+      "What Y word means to speak extra loudly so someone far away hears you?"
+    ],
+    [
+      "BOAST",
+      1,
+      "What B word means to talk with too much pride about what you can do?"
+    ],
+    [
+      "MODEST",
+      1,
+      "What M word describes someone who does well but doesn't boast about it?"
+    ],
+    [
+      "BASHFUL",
+      1,
+      "What B word describes someone who feels shy when everyone is looking at them?"
+    ],
+    [
+      "BOLDLY",
+      1,
+      "What B word tells how you act if you go ahead bravely without holding back?"
+    ],
+    [
+      "POLITELY",
+      0,
+      "What P word finishes this: “Lee asked ___, saying please and thank you”?"
+    ],
+    [
+      "ANGRILY",
+      0,
+      "What A word finishes this: “She shouted ___ because they broke her favorite toy”?"
+    ],
+    [
+      "SCURRY",
+      1,
+      "What S word means to run in little quick steps like a mouse?"
+    ],
+    [
+      "PAD",
+      0,
+      "What P word means to take quiet, soft steps like a cat?"
+    ],
+    [
+      "SHIMMY",
+      2,
+      "What S word means to wiggle your shoulders from side to side in a dance?"
+    ],
+    [
+      "SLIP",
+      0,
+      "What S word means to slide by accident on a wet tile?"
+    ],
+    [
+      "COVER",
+      0,
+      "What C word means to put something over a pot so what's inside stays hidden?"
+    ],
+    [
+      "MESSY",
+      0,
+      "What M word describes a room with socks and toys all over the floor?"
+    ],
+    [
+      "NEATEN",
+      1,
+      "What N word means to make something tidy by putting things in order?"
+    ],
+    [
+      "RINSEOUT",
+      0,
+      "What R phrase means to run clean water through a cup to remove soap?"
+    ],
+    [
+      "SPROUT",
+      0,
+      "What S tiny new shoot comes out of a seed when it starts growing?"
+    ],
+    [
+      "UNFURL",
+      2,
+      "What U word means to open out something rolled up, like a flag?"
+    ],
+    [
+      "WITHER",
+      1,
+      "What W word means to dry out and shrivel the way a forgotten plant can?"
+    ],
+    [
+      "DROOP",
+      0,
+      "What D word means to sag down like a flower that needs water?"
+    ],
+    [
+      "PERKUP",
+      1,
+      "What P phrase means to become lively again after being tired or sad?"
+    ],
+    [
+      "MASH",
+      0,
+      "What M word means to press cooked potatoes until they become smooth and soft?"
+    ],
+    [
+      "PUFFUP",
+      0,
+      "What P phrase means get bigger by filling with air, like a balloon?"
+    ],
+    [
+      "TINKER",
+      1,
+      "What T word means to make small changes to a machine while figuring out how it works?"
+    ],
+    [
+      "BUDGE",
+      0,
+      "What B word completes “I pushed the big box, but it wouldn't ___”?"
+    ],
+    [
+      "LUNGE",
+      1,
+      "What L word means to move suddenly forward with one long step?"
+    ],
+    [
+      "PURSUE",
+      2,
+      "What P word means to follow someone closely because you are trying to catch up?"
+    ],
+    [
+      "RUNNER",
+      0,
+      "What R person races on foot?"
+    ],
+    [
+      "TOSS",
+      0,
+      "What T word means to throw something lightly, like a ball to a friend nearby?"
+    ],
+    [
+      "SWATTER",
+      1,
+      "What S tool has a flat, wide end made for hitting flies?"
+    ],
+    [
+      "STRIDE",
+      1,
+      "What S word means to walk with long, sure steps?"
+    ],
+    [
+      "LIMBER",
+      2,
+      "What L word describes someone whose body bends and stretches easily?"
+    ],
+    [
+      "STRETCHY",
+      0,
+      "What S word describes cloth that gets longer when you pull both ends?"
+    ],
+    [
+      "HEAVE",
+      1,
+      "What H word means to lift or throw something heavy with a big effort?"
+    ],
+    [
+      "STOW",
+      1,
+      "What S word means to put your gear away in a safe place until later?"
+    ],
+    [
+      "HIDEAWAY",
+      1,
+      "What H term names a little place tucked out of sight where you can be alone?"
+    ],
+    [
+      "COLLECTION",
+      0,
+      "What C word describes all the special rocks you've gathered over time?"
+    ],
+    [
+      "STACKUP",
+      0,
+      "What S phrase means put your books one on top of another?"
+    ],
+    [
+      "COLUMN",
+      1,
+      "What C name is given to a group of boxes going down a grid, not across it?"
+    ],
+    [
+      "SNIPPET",
+      2,
+      "What S term means a tiny part cut from something longer, like one line of a song?"
+    ],
+    [
+      "RIPUP",
+      0,
+      "What R phrase means to tear a sheet of paper into pieces?"
+    ],
+    [
+      "PRUNE",
+      1,
+      "What P gardening word means to cut some branches to improve a plant's shape or growth?"
+    ],
+    [
+      "BUNDLEUP",
+      0,
+      "What B phrase tells you to put on warm layers before going outside?"
+    ],
+    [
+      "GLIMPSE",
+      1,
+      "What G word means a quick look at something that's soon out of sight?"
+    ],
+    [
+      "PEEP",
+      0,
+      "What P little sound might a just-hatched chick make?"
+    ],
+    [
+      "SWEEPUP",
+      0,
+      "What S phrase tells you to gather crumbs from the floor with a broom?"
+    ],
+    [
+      "SPLATTER",
+      1,
+      "What S word means to throw drops of paint across a surface so they leave scattered spots?"
+    ],
+    [
+      "SIFT",
+      1,
+      "What S word means to shake flour through a screen to separate out its lumps?"
+    ],
+    [
+      "BATHE",
+      0,
+      "What B word means to wash yourself in a tub of water?"
     ]
   ]
 }
