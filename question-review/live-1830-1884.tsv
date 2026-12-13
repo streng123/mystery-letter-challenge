@@ -1,0 +1,55 @@
+live:1830|keep
+live:1831|keep
+live:1832|keep
+live:1833|keep
+live:1834|keep|Distinct classroom geometry sense from live:1835; avoid giving the answer extra weight.
+live:1835|keep|Distinct sports sense from live:1834; avoid giving the answer extra weight.
+live:1836|move-hard|Fountain-pen part is specialist vocabulary and tip is a natural guess.
+live:1837|keep
+live:1838|keep
+live:1839|move-hard|Requires interpreting a fertilizer-label abbreviation rather than an accessible classroom cue.
+live:1840|keep
+live:1841|keep
+live:1842|keep
+live:1843|keep
+live:1844|keep
+live:1845|keep
+live:1846|keep
+live:1847|move-hard|An abstract term spanning multiple subjects, with little support for the exact word.
+live:1848|keep
+live:1849|drop-near-duplicate|Retain the concrete school example proposed for live:1850.
+live:1850|rewrite|What eight-letter book with blank or lined pages can you use to write down ideas from class?
+live:1851|keep
+live:1852|keep
+live:1853|rewrite|What five-letter job title names a person who cares for patients and may check how they are feeling or take their temperature?
+live:1854|keep
+live:1855|rewrite|What six-letter N spice is often grated or sprinkled over eggnog?
+live:1856|move-hard|Specialist insect life-stage name with a non-obvious spelling.
+live:1857|move-hard|Uncommon equipment term; the precise rowboat example works better at Hard.
+live:1858|keep
+live:1859|keep
+live:1860|keep
+live:1861|rewrite|What five-letter word names a large body of salt water like the Pacific or Atlantic?
+live:1862|rewrite|On a piano, what six-letter musical gap runs from one C to the very next C higher up?
+live:1863|keep
+live:1864|drop-near-duplicate|Keep the concrete eight-arm clue at live:1863 rather than two general clues for the same animal.
+live:1865|keep
+live:1866|move-hard|The exact soccer rule is specialist recall and the current wording is hard to follow.
+live:1867|keep
+live:1868|rewrite|What five-letter fruit can be green or black and is often served on pizza or with its pit removed as a snack?
+live:1869|keep
+live:1870|keep
+live:1871|keep
+live:1872|keep
+live:1873|keep
+live:1874|keep
+live:1875|keep
+live:1876|rewrite|What six-letter O flower is often grown indoors and may have thick roots that stick out above the pot?
+live:1877|drop-near-duplicate|Keep the more observable plant clue proposed at live:1876; the vanilla family relationship requires niche recall.
+live:1878|keep
+live:1879|rewrite|What five-letter word names a body part with a special job, like the heart pumping blood?
+live:1880|keep
+live:1881|keep
+live:1882|drop-near-duplicate|Keep the more approachable rewrite proposed at live:1883.
+live:1883|rewrite|What five-letter O mammal swims well, has thick fur, and may play or slide along a riverbank?
+live:1884|move-hard|Specific geology term; exposed rock is an understandable guess.
