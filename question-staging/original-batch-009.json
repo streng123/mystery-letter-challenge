@@ -1306,6 +1306,256 @@
       "PERMEABLEPAVERS",
       2,
       "What P paving blocks let rainwater drain through their joints instead of running off the surface?"
+    ],
+    [
+      "BIRDTRACK",
+      0,
+      "What B mark in the mud might have three long toes and no paw pads?"
+    ],
+    [
+      "FLIGHTFEATHER",
+      1,
+      "What F stiff feather on a wing helps a bird stay in the air?"
+    ],
+    [
+      "FLEDGLING",
+      1,
+      "What F word names a young bird that has left the nest and is learning to fly?"
+    ],
+    [
+      "NESTMATE",
+      1,
+      "What N word names a bird raised in the same nest as another bird?"
+    ],
+    [
+      "EGGSAC",
+      2,
+      "What E silk bundle made by a spider holds groups of its eggs?"
+    ],
+    [
+      "AXOLOTL",
+      2,
+      "What A salamander keeps its feathery outer gills even when grown?"
+    ],
+    [
+      "NEWT",
+      1,
+      "What N small salamander often returns to water to lay its eggs?"
+    ],
+    [
+      "ECHIDNA",
+      2,
+      "What E spiny mammal of Australia and New Guinea lays eggs and has a narrow snout?"
+    ],
+    [
+      "PLATYPUS",
+      1,
+      "What P egg-laying mammal looks like it has a duck's bill?"
+    ],
+    [
+      "TREEFROG",
+      0,
+      "What T frog often has sticky toes to help it climb branches?"
+    ],
+    [
+      "TORTOISE",
+      1,
+      "What T reptile with a shell spends its life mainly on dry land?"
+    ],
+    [
+      "SEATURTLE",
+      0,
+      "What S shelled reptile swims with flippers and lays its eggs on sandy beaches?"
+    ],
+    [
+      "SNAPPINGTURTLE",
+      1,
+      "What S freshwater turtle is named for the quick way its strong jaws close?"
+    ],
+    [
+      "SCUTE",
+      2,
+      "What S name is given to one of the scales covering the hard shell of many turtles?"
+    ],
+    [
+      "TAILFIN",
+      1,
+      "What T fin at the back pushes many fish forward when it moves side to side?"
+    ],
+    [
+      "DORSALFIN",
+      1,
+      "What D fin on a fish's back helps keep it from rolling?"
+    ],
+    [
+      "PECTORALFIN",
+      2,
+      "What P paired fish fin sits just behind the gills and is used for steering in many species?"
+    ],
+    [
+      "PELVICFIN",
+      2,
+      "What P paired fin on a fish's underside corresponds broadly to a land animal's hind limbs?"
+    ],
+    [
+      "SWIMBLADDER",
+      2,
+      "What S gas-filled organ lets many bony fish stay at a depth without spending energy swimming there?"
+    ],
+    [
+      "FISHSCALES",
+      0,
+      "What F small plates overlap on the skin of many fish like tiny roof tiles?"
+    ],
+    [
+      "LATERALLINE",
+      2,
+      "What L sensory system down a fish's sides detects movement in nearby water?"
+    ],
+    [
+      "RAINBOWTROUT",
+      1,
+      "What R trout is named for the colorful sheen and pinkish stripe on its side?"
+    ],
+    [
+      "BLUEGILL",
+      1,
+      "What B sunfish has a dark spot on the flap near its gills and often blue coloring around its face?"
+    ],
+    [
+      "GUPPY",
+      1,
+      "What G small aquarium fish often has brightly colored males with fan-shaped tails?"
+    ],
+    [
+      "SWORDTAIL",
+      2,
+      "What S aquarium fish gets its name from the blade-shaped extension on an adult male's tail?"
+    ],
+    [
+      "LIONFISH",
+      2,
+      "What L striped reef fish has long fanlike fins and venomous spines?"
+    ],
+    [
+      "CUTTLEFISH",
+      2,
+      "What C relative of squid has an internal cuttlebone that helps it control buoyancy?"
+    ],
+    [
+      "SQUID",
+      1,
+      "What S sea animal related to an octopus has eight arms plus two longer feeding tentacles?"
+    ],
+    [
+      "TENTACLES",
+      1,
+      "What T long body parts can a jellyfish use to sting and grab food?"
+    ],
+    [
+      "INKSAC",
+      2,
+      "What I organ stores the dark liquid a squid can release to confuse predators?"
+    ],
+    [
+      "ATOLL",
+      2,
+      "What A ring of reef or low islands surrounds a lagoon?"
+    ],
+    [
+      "BARRIERREEF",
+      2,
+      "What B reef lies offshore, separated from land by a wide or deep lagoon?"
+    ],
+    [
+      "FRINGINGREEF",
+      2,
+      "What F reef grows along the coast and stays close to shore?"
+    ],
+    [
+      "SEAGRASS",
+      2,
+      "What S flowering plants with thin leaves grow in shallow marine water and form underwater meadows?"
+    ],
+    [
+      "CHICKADEE",
+      1,
+      "What C small bird is named for its call that ends with “dee-dee-dee”?"
+    ],
+    [
+      "GOLDFINCH",
+      1,
+      "What G small finch often has bright yellow coloring and eats seeds?"
+    ],
+    [
+      "BARNOWL",
+      1,
+      "What B owl with a pale heart-shaped face sometimes nests in farm buildings?"
+    ],
+    [
+      "SNOWYOWL",
+      1,
+      "What S owl with many white feathers lives and breeds far north on the tundra?"
+    ],
+    [
+      "BURROWINGOWL",
+      2,
+      "What B owl lives and raises young in underground tunnels instead of a nest in a tree?"
+    ],
+    [
+      "BARNSWALLOW",
+      2,
+      "What B bird with a deeply forked tail often makes a mud nest under a barn roof?"
+    ],
+    [
+      "NORTHERNCARDINAL",
+      2,
+      "What N songbird has a pointed crest and thick orange-red bill, and the male is bright red?"
+    ],
+    [
+      "DOWNPILLOW",
+      1,
+      "What D cushion for your head is stuffed with very soft feathers?"
+    ],
+    [
+      "STOPOVER",
+      2,
+      "What S rest break during migration lets birds feed before flying on?"
+    ],
+    [
+      "FLYWAY",
+      2,
+      "What F broad route is used by migrating birds between breeding and wintering regions?"
+    ],
+    [
+      "HIBERNATE",
+      1,
+      "What H verb means to spend a cold season with activity and metabolism greatly lowered?"
+    ],
+    [
+      "TORPOR",
+      2,
+      "What T temporary state lowers an animal's activity and body temperature to save energy?"
+    ],
+    [
+      "DORMANCY",
+      2,
+      "What D state is a pause in growth or activity, as in seeds waiting for better conditions?"
+    ],
+    [
+      "CREPUSCULAR",
+      2,
+      "What C term describes animals most active near sunrise and sunset?"
+    ],
+    [
+      "DIURNAL",
+      2,
+      "What D term describes an animal that is mainly active by day rather than night?"
+    ],
+    [
+      "FLYINGSQUIRREL",
+      1,
+      "What F squirrel uses a flap of skin between its legs to glide from tree to tree?"
     ]
   ]
 }
