@@ -4161,6 +4161,211 @@
       "SQUIGGLE",
       0,
       "What S small scribble twists around instead of going straight?"
+    ],
+    [
+      "TEETERTOTTER",
+      0,
+      "What T playground ride lets one child rise when the other end goes down?"
+    ],
+    [
+      "PLAYTUNNEL",
+      0,
+      "What P big soft tube can you crawl through in a play area?"
+    ],
+    [
+      "TREEFORT",
+      0,
+      "What T hideout can you build on a platform above the ground in a tree?"
+    ],
+    [
+      "PLAYTENT",
+      0,
+      "What P little tent can you set up indoors and pretend you're camping?"
+    ],
+    [
+      "POPUPTENT",
+      1,
+      "What P shelter springs into shape as soon as you let go of its folded frame?"
+    ],
+    [
+      "FOAMMAT",
+      0,
+      "What F soft mat can lay on the floor to cushion knees while you play?"
+    ],
+    [
+      "PUZZLEMAT",
+      0,
+      "What P soft floor mat can you put together by joining pieces with matching edges?"
+    ],
+    [
+      "BALANCEBOARD",
+      1,
+      "What B board can rock from side to side to test how well you stay upright?"
+    ],
+    [
+      "PEGPUZZLE",
+      0,
+      "What P puzzle has tiny knobs for lifting the pieces out of the board?"
+    ],
+    [
+      "MAGNETTILE",
+      0,
+      "What M flat piece can click together with others, held by magnets along its edges?"
+    ],
+    [
+      "SKETCHPAD",
+      0,
+      "What S pad has blank sheets for quick drawings instead of writing lines?"
+    ],
+    [
+      "DOTMARKER",
+      0,
+      "What D fat marker stamps a round spot when you tap it on paper?"
+    ],
+    [
+      "COLORBYNUMBER",
+      0,
+      "What C activity tells you which color to use for each numbered space?"
+    ],
+    [
+      "SPOTTHEDIFFERENCE",
+      1,
+      "What S activity asks you to find small changes between two nearly identical pictures?"
+    ],
+    [
+      "HIDDENOBJECT",
+      1,
+      "What H tricky item in a puzzle picture must you find among other things?"
+    ],
+    [
+      "TREASUREMAP",
+      0,
+      "What T drawing might have a big X where the pirate's gold is buried?"
+    ],
+    [
+      "SCAVENGERHUNT",
+      1,
+      "What S game gives you a list of objects to find and bring back?"
+    ],
+    [
+      "BINGOCARD",
+      0,
+      "What B card has squares you cover as someone calls out numbers or pictures?"
+    ],
+    [
+      "DOLLSTROLLER",
+      0,
+      "What D pushcart lets you take a toy baby for a walk?"
+    ],
+    [
+      "BABYDOLL",
+      0,
+      "What B toy looks like an infant and can wear pretend pajamas?"
+    ],
+    [
+      "BATHBOAT",
+      0,
+      "What B little raft or ship might you float in the tub?"
+    ],
+    [
+      "SLOTCAR",
+      1,
+      "What S miniature electric racer follows a narrow groove in a track?"
+    ],
+    [
+      "SNAPBLOCK",
+      0,
+      "What S block clicks into another block instead of just balancing on top?"
+    ],
+    [
+      "PLAYPHONE",
+      0,
+      "What P toy lets you pretend to call someone and say hello?"
+    ],
+    [
+      "TALKINGTOY",
+      0,
+      "What T plaything says words out loud when you press a button?"
+    ],
+    [
+      "PLAYKITCHEN",
+      0,
+      "What P toy setup lets you pretend to cook with little burners and pans?"
+    ],
+    [
+      "TOYCASHREGISTER",
+      0,
+      "What T pretend checkout toy can ring when you open its little money drawer?"
+    ],
+    [
+      "WINDUPKEY",
+      0,
+      "What W small key can you turn to make a clockwork toy move?"
+    ],
+    [
+      "ACTIONFIGURE",
+      0,
+      "What A small toy person might have arms and legs you can pose?"
+    ],
+    [
+      "SPINNINGTOP",
+      0,
+      "What S toy balances on its point while it quickly turns round and round?"
+    ],
+    [
+      "RIBBONWAND",
+      0,
+      "What R stick trails a bright strip of cloth as you wave it?"
+    ],
+    [
+      "BUBBLESOLUTION",
+      1,
+      "What B liquid mixture do you dip a wand into so it can make bubbles?"
+    ],
+    [
+      "PEDALCAR",
+      0,
+      "What P toy vehicle moves when you push its pedals with your feet?"
+    ],
+    [
+      "BALANCEBIKE",
+      0,
+      "What B two-wheeled bike has no pedals and moves when you push with your feet?"
+    ],
+    [
+      "TRAININGWHEELS",
+      0,
+      "What T little extra wheels can help a beginner's bike stay upright?"
+    ],
+    [
+      "POGOSTICK",
+      1,
+      "What P bouncing pole lets a rider stand on footrests and hop on a spring?"
+    ],
+    [
+      "BEADMAZE",
+      1,
+      "What B toy lets you slide large beads along twisty wires without taking them off?"
+    ],
+    [
+      "SALTDOUGH",
+      1,
+      "What S homemade craft dough combines flour, salt, and water and can dry firm?"
+    ],
+    [
+      "DOUGHCUTTER",
+      0,
+      "What D tool presses a star or another shape out of flattened play dough?"
+    ],
+    [
+      "BATHCRAYON",
+      0,
+      "What B coloring stick can draw on the tub but rinses off with water?"
+    ],
+    [
+      "NESTINGCUPS",
+      0,
+      "What N cups fit one inside another, with the smallest in the middle?"
     ]
   ]
 }
