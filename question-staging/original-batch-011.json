@@ -846,6 +846,201 @@
       "CLOUDFORMATION",
       1,
       "What C process begins when moisture condenses into little droplets or freezes into ice crystals in the air?"
+    ],
+    [
+      "CHICKENRUN",
+      0,
+      "What C fenced area lets hens scratch outside without wandering out of the yard?"
+    ],
+    [
+      "ROOSTBAR",
+      1,
+      "What R horizontal pole gives chickens a raised spot to sleep at night?"
+    ],
+    [
+      "EGGTRAY",
+      0,
+      "What E tray has several round spots to keep eggs from rolling?"
+    ],
+    [
+      "QUAILEGG",
+      1,
+      "What Q small speckled egg is laid by a little ground-dwelling bird?"
+    ],
+    [
+      "HALFDOZEN",
+      0,
+      "What H phrase means six, such as the number of eggs in a small carton?"
+    ],
+    [
+      "BABYDUCK",
+      0,
+      "What B fluffy young animal may follow its quacking mother across a pond?"
+    ],
+    [
+      "BABYCHICK",
+      0,
+      "What B tiny bird hatches from a chicken egg?"
+    ],
+    [
+      "HATCHERY",
+      2,
+      "What H facility raises eggs until the young animals emerge, such as trout or chickens?"
+    ],
+    [
+      "WINGTIP",
+      0,
+      "What W outer end of a wing is farthest from the center of the bird?"
+    ],
+    [
+      "EYESTRIPE",
+      1,
+      "What E colored line runs across or near a bird's eye?"
+    ],
+    [
+      "TALONS",
+      1,
+      "What T strong curved claws help an eagle or hawk grasp things?"
+    ],
+    [
+      "WADINGBIRD",
+      1,
+      "What W bird, such as a heron, has long legs for walking in shallow water?"
+    ],
+    [
+      "SHOREBIRD",
+      1,
+      "What S bird such as a sandpiper searches for food along beaches or mudflats?"
+    ],
+    [
+      "WATERFOWL",
+      1,
+      "What W group of birds includes ducks and geese that often swim and feed on water?"
+    ],
+    [
+      "MURMURATION",
+      2,
+      "What M flock of starlings twists through the sky as if it were one moving cloud?"
+    ],
+    [
+      "STARLING",
+      1,
+      "What S bird that often gathers in big flocks has glossy feathers that can look speckled?"
+    ],
+    [
+      "SPARROW",
+      0,
+      "What S small songbird often has brown feathers and likes to eat seeds?"
+    ],
+    [
+      "WHOOPINGCRANE",
+      2,
+      "What W tall North American crane is mostly white with black wingtips and a red crown?"
+    ],
+    [
+      "GOBBLER",
+      1,
+      "What G nickname is given to a male turkey because of its familiar call?"
+    ],
+    [
+      "MALLARD",
+      1,
+      "What M common duck often has a green head and yellow bill if it is male?"
+    ],
+    [
+      "WOODDUCK",
+      2,
+      "What W colorful North American duck often uses holes in trees to raise its young?"
+    ],
+    [
+      "LOON",
+      1,
+      "What L diving bird has an eerie call often heard over northern lakes?"
+    ],
+    [
+      "GREATBLUEHERON",
+      1,
+      "What G tall gray-blue bird might stand very still in North American water to watch for fish?"
+    ],
+    [
+      "PELICANPOUCH",
+      1,
+      "What P stretchy pocket under a bird's bill can hold fish and water after a scoop?"
+    ],
+    [
+      "COCKATIEL",
+      1,
+      "What C small pet parrot has an upright head crest and often orange cheeks?"
+    ],
+    [
+      "BUDGIE",
+      1,
+      "What B pet bird is a small kind of parakeet with a nickname that rhymes with “fudgy”?"
+    ],
+    [
+      "NUTHATCH",
+      2,
+      "What N little woodland bird often climbs headfirst down a trunk in search of food?"
+    ],
+    [
+      "OSPREY",
+      2,
+      "What O bird of prey dives feetfirst into water to catch fish?"
+    ],
+    [
+      "OWLHOOT",
+      0,
+      "What O deep nighttime call may sound like “hoo hoo” from a tree?"
+    ],
+    [
+      "BIRDOFPREY",
+      1,
+      "What B phrase describes a bird such as a hawk or eagle that catches other animals for food?"
+    ],
+    [
+      "TREECAVITY",
+      1,
+      "What T hollow space inside a trunk can become a nest or hiding spot?"
+    ],
+    [
+      "ROOST",
+      1,
+      "What R place provides a branch or bar where birds settle to sleep?"
+    ],
+    [
+      "CLUTCH",
+      2,
+      "What C group of eggs is laid by a bird in one nesting attempt?"
+    ],
+    [
+      "INCUBATION",
+      2,
+      "What I period is when developing eggs are kept warm until they hatch?"
+    ],
+    [
+      "BIRDWATCHING",
+      0,
+      "What B hobby uses your eyes or binoculars to look for birds outdoors?"
+    ],
+    [
+      "THERMALUPDRAFT",
+      2,
+      "What T column of rising warm air can lift a bird so it can climb without flapping?"
+    ],
+    [
+      "SOARING",
+      1,
+      "What S word describes a bird staying high on rising air without needing much flapping?"
+    ],
+    [
+      "PREEN",
+      1,
+      "What P verb means to straighten or clean feathers with the bill?"
+    ],
+    [
+      "DUSTBATH",
+      1,
+      "What D grooming activity has a bird roll and fluff its feathers in dry dirt?"
     ]
   ]
 }
