@@ -1,0 +1,55 @@
+live:1720|keep
+live:1721|keep
+live:1722|keep
+live:1723|rewrite|What four-letter K fruit often has fuzzy brown skin, bright green flesh, and tiny black seeds?
+live:1724|keep
+live:1725|keep
+live:1726|keep
+live:1727|keep
+live:1728|keep
+live:1729|rewrite|What five-letter Australian animal climbs trees, has fluffy ears, and eats eucalyptus leaves?
+live:1730|rewrite|What six-letter language is spoken in both North and South Korea and written using Hangul?
+live:1731|drop-near-duplicate|Keep live:1732 with the more concrete climbing example.
+live:1732|rewrite|What six-letter tool has rungs you climb to reach a roof or high shelf?
+live:1733|keep
+live:1734|keep
+live:1735|rewrite|What four-letter object might sit on a desk to give you light for reading?
+live:1736|keep
+live:1737|keep
+live:1738|keep
+live:1739|keep
+live:1740|drop-near-duplicate|Keep the portable-light definition at live:1741.
+live:1741|rewrite|What seven-letter portable light has a cover around the flame or bulb, so you can carry it by a handle?
+live:1742|move-hard|Unfamiliar clothing detail; collar is a natural competing guess.
+live:1743|rewrite|What five-letter word names the young stage of an insect after it hatches, before it becomes a pupa?
+live:1744|keep
+live:1745|rewrite|What eight-letter map word names the number that measures how far north or south a place is from the equator?
+live:1746|rewrite|What four-letter word names melted rock after it comes out of a volcano?
+live:1747|keep
+live:1748|move-hard|Specialized botanical sense; children can reasonably answer leaf.
+live:1749|keep
+live:1750|keep
+live:1751|rewrite|What seven-letter place lets you borrow books for free using a card?
+live:1752|move-hard|Specialist nature-science term with difficult spelling and dense context.
+live:1753|keep
+live:1754|move-hard|Specialized anatomy term easily confused with tendon.
+live:1755|rewrite|What bright flash during a storm is often followed by thunder?
+live:1756|move-hard|Requires knowing rock formation and acid weathering rather than an everyday clue.
+live:1757|keep
+live:1758|keep
+live:1759|keep
+live:1760|keep
+live:1761|move-hard|Specialized soil name; the ingredient comparison is useful at Hard.
+live:1762|rewrite|What seven-letter sea animal has a hard shell, large claws, and a tail that can curl under?
+live:1763|rewrite|What four-letter object can you open with a key to get through a closed door?
+live:1764|rewrite|What nine-letter map word names the number that measures how far east or west a place is from the prime meridian?
+live:1765|keep
+live:1766|keep
+live:1767|move-hard|Uncommon specialist job title; a child may reasonably answer songwriter.
+live:1768|keep
+live:1769|move-hard|Niche craft term with a non-obvious spelling; verify accent normalization if retained.
+live:1770|keep
+live:1771|rewrite|What five-letter word names melted rock while it is still under Earth's surface?
+live:1772|rewrite|What six-letter object can pull an iron paper clip toward it without touching it?
+live:1773|keep
+live:1774|keep
