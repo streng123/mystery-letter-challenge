@@ -1556,6 +1556,261 @@
       "FLYINGSQUIRREL",
       1,
       "What F squirrel uses a flap of skin between its legs to glide from tree to tree?"
+    ],
+    [
+      "PINKYFINGER",
+      0,
+      "What P finger is the shortest one on the side opposite your thumb?"
+    ],
+    [
+      "FINGERPAD",
+      1,
+      "What F soft area near the tip of your finger has tiny ridges that make a fingerprint?"
+    ],
+    [
+      "HANDSPAN",
+      1,
+      "What H measurement goes from your thumb tip to little finger tip with your hand stretched wide?"
+    ],
+    [
+      "EMERYBOARD",
+      2,
+      "What E thin strip with a rough surface lets you shape the edges of your nails?"
+    ],
+    [
+      "HAIRPART",
+      0,
+      "What H line shows where your hair has been combed in two directions?"
+    ],
+    [
+      "CURLINGIRON",
+      1,
+      "What C heated tool wraps straight hair into curls?"
+    ],
+    [
+      "HAIRSPRAY",
+      0,
+      "What H spray helps keep your hair in the style you brushed it into?"
+    ],
+    [
+      "SHOWERROD",
+      0,
+      "What S bar holds up the curtain that keeps water inside the tub?"
+    ],
+    [
+      "SLIPPERS",
+      0,
+      "What S soft shoes might you put on indoors after you get out of bed?"
+    ],
+    [
+      "POCKETFLAP",
+      1,
+      "What P folded piece of cloth forms a cover over the opening of a pocket?"
+    ],
+    [
+      "VNECK",
+      1,
+      "What V top has a neckline shaped like a letter with a pointed bottom?"
+    ],
+    [
+      "TURTLENECK",
+      1,
+      "What T high collar fits snugly around your neck and often folds over?"
+    ],
+    [
+      "CUFFLINK",
+      2,
+      "What C small removable fastener joins both sides of a folded shirt cuff?"
+    ],
+    [
+      "LONGSLEEVE",
+      0,
+      "What L part of a shirt covers your arm all the way to your wrist?"
+    ],
+    [
+      "TANKTOP",
+      0,
+      "What T shirt has no sleeves and hangs from straps over your shoulders?"
+    ],
+    [
+      "BOOTTRAY",
+      0,
+      "What B tray by the door catches meltwater when you take off wet boots?"
+    ],
+    [
+      "GALOSHES",
+      1,
+      "What G waterproof overshoes protect your regular shoes from puddles?"
+    ],
+    [
+      "BASEBALLCAP",
+      0,
+      "What B hat with a short front brim is worn by players on the diamond?"
+    ],
+    [
+      "SUNVISOR",
+      1,
+      "What S flap inside the front of a car can be lowered to block glare?"
+    ],
+    [
+      "RUNNINGSHOES",
+      0,
+      "What R soft-soled shoes are designed for jogging or racing on foot?"
+    ],
+    [
+      "BALLGOWN",
+      1,
+      "What B long fancy dress is made for a formal dance?"
+    ],
+    [
+      "ROMPER",
+      1,
+      "What R single piece of clothing joins a top to a pair of shorts?"
+    ],
+    [
+      "BABYBIB",
+      0,
+      "What B cloth around an infant's neck keeps food off their clothes?"
+    ],
+    [
+      "FLATSHEET",
+      1,
+      "What F bed sheet is a plain rectangle rather than fitted with elastic corners?"
+    ],
+    [
+      "DUVETCOVER",
+      1,
+      "What D washable fabric case goes around a thick quilt on a bed?"
+    ],
+    [
+      "BEDSKIRT",
+      1,
+      "What B piece of fabric hangs below the mattress to hide a bed frame?"
+    ],
+    [
+      "BEDSIDETABLE",
+      0,
+      "What B small table beside your bed might hold a lamp and a book?"
+    ],
+    [
+      "CHANDELIER",
+      1,
+      "What C fancy ceiling fixture often has several arms holding lights?"
+    ],
+    [
+      "PENDANTLIGHT",
+      2,
+      "What P lamp hangs down from the ceiling by a cord, chain, or rod?"
+    ],
+    [
+      "CEILINGVENT",
+      1,
+      "What C opening above your head lets heated or cooled air flow into a room?"
+    ],
+    [
+      "WALLSWITCH",
+      0,
+      "What W switch beside the door can you flip to turn on the room's light?"
+    ],
+    [
+      "LAPTRAY",
+      0,
+      "What L tray can rest on your knees to hold a plate of food?"
+    ],
+    [
+      "WINDOWPANE",
+      1,
+      "What W piece of glass fits inside a window frame?"
+    ],
+    [
+      "WINDOWLEDGE",
+      0,
+      "What W little shelf under a window might hold a plant?"
+    ],
+    [
+      "CASEMENT",
+      2,
+      "What C window style opens on a hinge at the side like a door?"
+    ],
+    [
+      "BAYWINDOW",
+      1,
+      "What B group of windows juts out from the wall, making a little nook indoors?"
+    ],
+    [
+      "PICTUREWINDOW",
+      1,
+      "What P large fixed window is designed to frame a wide outdoor view?"
+    ],
+    [
+      "POCKETDOOR",
+      2,
+      "What P interior door slides sideways into a hollow inside the wall to open?"
+    ],
+    [
+      "SLIDINGDOOR",
+      0,
+      "What S door opens by moving sideways along a track rather than swinging?"
+    ],
+    [
+      "AREARUG",
+      1,
+      "What A large rug covers only part of a floor and doesn't attach to it?"
+    ],
+    [
+      "SOFACUSHION",
+      0,
+      "What S soft pad can you lift off a couch to look for lost coins?"
+    ],
+    [
+      "RECLINER",
+      1,
+      "What R chair lets you lean back and often raises a footrest?"
+    ],
+    [
+      "OTTOMAN",
+      1,
+      "What O low upholstered piece can be used as a footrest without a back or arms?"
+    ],
+    [
+      "FOLDOUTBED",
+      0,
+      "What F bed can be tucked inside a couch until guests spend the night?"
+    ],
+    [
+      "MURPHYBED",
+      2,
+      "What M bed folds upright into a wall or cabinet when not in use?"
+    ],
+    [
+      "ROCKINGCHAIR",
+      0,
+      "What R chair has curved runners so it can move gently back and forth?"
+    ],
+    [
+      "PULLTOY",
+      0,
+      "What P wheeled toy follows you as you walk with its string?"
+    ],
+    [
+      "BLOCKTOWER",
+      0,
+      "What B structure can you make tall by stacking one toy block on another?"
+    ],
+    [
+      "PLUSHANIMAL",
+      0,
+      "What P animal-shaped soft toy could you snuggle, like a stuffed bunny?"
+    ],
+    [
+      "BEANBAGTOSS",
+      0,
+      "What B game has you throw little filled bags at a board with holes?"
+    ],
+    [
+      "PAPERBALL",
+      0,
+      "What P round shape can you make by crumpling a sheet in your hands?"
     ]
   ]
 }
