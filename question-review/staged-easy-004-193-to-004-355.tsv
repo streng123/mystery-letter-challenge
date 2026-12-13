@@ -1,0 +1,75 @@
+004:193|keep
+004:196|rewrite|What F word is the short name for influenza, an illness with fever and aches?
+004:199|keep
+004:200|keep
+004:205|keep
+004:208|keep
+004:210|rewrite|What number comes next: ten, twenty, thirty, ___?
+004:213|keep
+004:214|keep
+004:215|keep
+004:219|keep
+004:223|rewrite|What F word fits “Today’s bread is ___ than the bread we baked yesterday”?
+004:224|keep
+004:225|rewrite|What F word fits “The puddle got so cold it ___ last night”?
+004:228|keep
+004:232|keep
+004:233|rewrite|What F word describes an eater who is picky and turns down lots of foods?
+004:237|keep
+004:238|rewrite|What G word ending in ING means growing and taking care of plants?
+004:239|keep
+004:240|keep
+004:246|keep
+004:257|keep
+004:259|keep
+004:260|keep
+004:265|rewrite|What G name for a grandmother rhymes with nanny?
+004:269|keep
+004:270|keep
+004:273|keep
+004:278|keep
+004:280|keep
+004:283|keep
+004:286|rewrite|What W word means walking through shallow water?
+004:287|keep
+004:289|keep
+004:292|keep
+004:295|rewrite|What W word fits “I ___ what’s inside this box, but I haven’t opened it”?
+004:296|keep
+004:297|rewrite|What W word describes a shirt that looks crumpled, with little lines all over?
+004:299|rewrite|What kind of sign can you stick in your yard where people will see it?
+004:301|keep
+004:308|drop-near-duplicate|Changes only the tense of the hug action already covered by live:461.
+004:309|keep
+004:310|drop-near-duplicate|Same unit as staged 003:583; plural does not add a meaning.
+004:311|keep
+004:312|keep
+004:313|keep
+004:314|keep
+004:315|rewrite|What L word is the name of a balm you put on dry lips?
+004:316|keep
+004:317|keep
+004:318|rewrite|What kind of bowl do you use to mix flour and eggs?
+004:333|rewrite|What N word means with care, as in “I folded the shirt ___”?
+004:334|drop-near-duplicate|Adds only the past tense of staged 003:810, with the same small bites.
+004:335|keep
+004:336|keep
+004:337|keep
+004:338|keep
+004:339|keep
+004:340|rewrite|What drink do you get when you squeeze an orange?
+004:341|keep
+004:342|keep
+004:343|keep
+004:344|rewrite|What P name for your smallest toe sounds like the name of your littlest finger?
+004:345|keep
+004:346|rewrite|What Q word fits “This room has the least noise. It is the ___ room”?
+004:347|keep
+004:348|keep
+004:349|hold-drop|Puddle is the natural name for the intended concept; the compound does not add a distinction.
+004:350|keep
+004:351|hold-drop|Rowboat is the familiar US answer and the question does not distinguish the two names.
+004:352|move-medium|The return-leg idea is clear, but the meaning of the two-word travel term is less familiar.
+004:353|rewrite|What S word fits “I was so cold my whole body ___”?
+004:354|keep
+004:355|keep
