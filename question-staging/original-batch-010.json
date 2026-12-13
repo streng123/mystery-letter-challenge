@@ -4561,6 +4561,166 @@
       "REUSECENTER",
       1,
       "What R place gives used furniture or supplies a chance to be taken and used again?"
+    ],
+    [
+      "BABYCARRIAGE",
+      0,
+      "What B wheeled bed lets a parent push an infant along the sidewalk?"
+    ],
+    [
+      "BLANKIE",
+      0,
+      "What B pet name can a little child use for a favorite blanket?"
+    ],
+    [
+      "COMFORTTOY",
+      0,
+      "What C toy might help a child feel better when they're sad or scared?"
+    ],
+    [
+      "CUDDLY",
+      0,
+      "What C word describes a soft teddy bear that you want to hold close?"
+    ],
+    [
+      "TOILETSEAT",
+      0,
+      "What T ring supports you when you sit down on a toilet?"
+    ],
+    [
+      "FULLLENGTHMIRROR",
+      1,
+      "What F tall mirror lets you check your outfit from your head down to your shoes?"
+    ],
+    [
+      "CUTICLE",
+      2,
+      "What C protective layer of thin dead skin lies at the base of a fingernail?"
+    ],
+    [
+      "WIDETOOTHCOMB",
+      1,
+      "What W comb has large spaces between its prongs to loosen tangles more gently?"
+    ],
+    [
+      "FOAMROLLER",
+      1,
+      "What F soft cylinder is made to wrap a section of damp hair around to form a curl?"
+    ],
+    [
+      "ELECTRICTOOTHBRUSH",
+      0,
+      "What E brush has a tiny motor that moves its head over your teeth?"
+    ],
+    [
+      "DENTALMIRROR",
+      1,
+      "What D round mirror on a small handle helps a dentist see behind your teeth?"
+    ],
+    [
+      "JEANSHORTS",
+      0,
+      "What J summer pants have short legs and are made of blue denim?"
+    ],
+    [
+      "EXTRALARGE",
+      0,
+      "What E size is bigger than a large?"
+    ],
+    [
+      "SHOESIZE",
+      0,
+      "What S number can help you pick shoes that fit your feet?"
+    ],
+    [
+      "PLAID",
+      1,
+      "What P pattern has stripes running across and down so they meet in blocks?"
+    ],
+    [
+      "FLORALPRINT",
+      1,
+      "What F design on fabric has flowers instead of lines or squares?"
+    ],
+    [
+      "RUFFLES",
+      0,
+      "What R strips of folded cloth look wavy around the edge of a skirt?"
+    ],
+    [
+      "LACEUPSHOES",
+      0,
+      "What L shoes have strings you can pull tight and tie into a bow?"
+    ],
+    [
+      "TSHIRT",
+      0,
+      "What T simple shirt with short sleeves is shaped like a letter when laid flat?"
+    ],
+    [
+      "POLOSHIRT",
+      1,
+      "What P short-sleeved shirt has a collar and a few buttons right below it?"
+    ],
+    [
+      "DRAWSTRINGBAG",
+      0,
+      "What D bag closes when you pull the strings around its opening?"
+    ],
+    [
+      "DUFFLEBAG",
+      1,
+      "What D soft travel bag is often shaped like a long tube with handles?"
+    ],
+    [
+      "PURSE",
+      0,
+      "What P small bag might someone carry to hold their money and keys?"
+    ],
+    [
+      "BRIEFCASE",
+      1,
+      "What B sturdy flat case is used to carry work papers by its handle?"
+    ],
+    [
+      "FIRSTAIDKIT",
+      1,
+      "What F box holds items such as bandages and gauze to use for small injuries?"
+    ],
+    [
+      "SPARECLOTHES",
+      0,
+      "What S clothes do you pack in case your outfit gets wet or dirty?"
+    ],
+    [
+      "WAVYHAIR",
+      0,
+      "What W hair curves gently instead of hanging straight or forming tight curls?"
+    ],
+    [
+      "FRENCHBRAID",
+      1,
+      "What F braid adds small sections of hair as it crosses strands near the head?"
+    ],
+    [
+      "ROOFGARDEN",
+      1,
+      "What R garden sits on top of a building instead of at ground level?"
+    ],
+    [
+      "SEEDLIBRARY",
+      2,
+      "What S community program lets gardeners take seeds to plant and may accept saved seeds back?"
+    ],
+    [
+      "SEEDSWAP",
+      1,
+      "What S event lets gardeners trade packets of seeds with one another?"
+    ],
+    [
+      "HARVESTFESTIVAL",
+      1,
+      "What H event celebrates the season when ripe crops are gathered from fields?"
     ]
   ]
 }
