@@ -9,11 +9,16 @@ function indexClue(index, row) {
 for (const row of adultBank.concat(kidsBank)) indexClue(clueIndex.adult, row);
 const easyEdits = new Map();
 const easyAlternatives = new Map();
+const reviewedAlternatives = new Map();
+const cleanReviewedAnswer = value => norm(value.normalize('NFD').replace(/\p{M}/gu, ''));
+const reviewedClueKey = (answer, tier, clue) => JSON.stringify([answer, tier, clue]);
 function acceptsAnswer(clue, input, difficulty) {
   const typed = norm(input);
   if (typed === clue.answer) return true;
-  if (audience !== 'kids' || difficulty !== 0) return false;
-  return easyAlternatives.get(clue.text)?.includes(typed) ?? false;
+  if (audience !== 'kids') return false;
+  if (difficulty === 0) return easyAlternatives.get(clue.text)?.includes(typed) ?? false;
+  const alias = reviewedAlternatives.get(reviewedClueKey(clue.answer, difficulty, clue.text));
+  return alias !== undefined && alias === cleanReviewedAnswer(input);
 }
 if (typeof kidsEasyEdits !== 'undefined') {
   for (const [answer, clue, newAnswer, newClue, aliases, mediumKey] of kidsEasyEdits) {
@@ -46,6 +51,40 @@ if (typeof kidsMediumPromotions !== 'undefined') {
     indexClue(clueIndex.kids, [answer, null, clue, null]);
   }
 }
+if (typeof kidsAgeFitEdits !== 'undefined') {
+  const corrections = [];
+  for (const [initial, rows] of Object.entries(clueIndex.kids)) {
+    clueIndex.kids[initial] = rows.flatMap(([answer, easy, medium, hard]) => {
+      const revised = [answer, easy, medium, hard];
+      for (const tier of [1, 2]) {
+        const clue = revised[tier + 1];
+        if (!clue) continue;
+        const key = reviewedClueKey(answer, tier, clue);
+        if (!kidsAgeFitEdits.has(key)) continue;
+        revised[tier + 1] = null;
+        const edit = kidsAgeFitEdits.get(key);
+        if (!edit) continue;
+        const [to, text] = edit;
+        if (to === tier) revised[tier + 1] = text;
+        else corrections.push([answer, to, text]);
+      }
+      return revised.slice(1).some(Boolean) ? [revised] : [];
+    });
+  }
+  const existing = new Set(Object.values(clueIndex.kids).flat().flatMap(([answer, , medium, hard]) =>
+    [medium, hard].flatMap((clue, index) => clue ? [reviewedClueKey(answer, index + 1, clue)] : [])));
+  for (const [answer, tier, clue] of corrections) {
+    const key = reviewedClueKey(answer, tier, clue);
+    if (existing.has(key)) continue;
+    existing.add(key);
+    const row = [answer, null, null, null];
+    row[tier + 1] = clue;
+    indexClue(clueIndex.kids, row);
+  }
+  for (const [answer, tier, clue, alias] of kidsAgeFitAliases) {
+    reviewedAlternatives.set(reviewedClueKey(answer, tier, clue), cleanReviewedAnswer(alias));
+  }
+}
 if(typeof triviaShortlist!=='undefined')for(const [answer,q] of triviaShortlist){const list=clueIndex.adult[answer[0]]??=[];list.push([answer,null,q,q])}
 function swapClue(g, j) {
   const old = g.clues[j];
@@ -70,7 +109,7 @@ function swapClue(g, j) {
 }
 const reportEndpoint='https://formspree.io/f/xjyryvlr',reportKey='mysteryReports';let sendingReports=false;
 async function flushReports(){if(sendingReports||!navigator.onLine)return;sendingReports=true;try{let list=JSON.parse(localStorage.getItem(reportKey)||'[]');for(const report of list){if(report.sent)continue;try{const response=await fetch(reportEndpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(report)});if(!response.ok)break;let current=JSON.parse(localStorage.getItem(reportKey)||'[]');const item=current.find(x=>x.id===report.id);if(item){item.sent=true;localStorage.setItem(reportKey,JSON.stringify(current))}}catch{break}}}finally{sendingReports=false}}
-async function logReport(c,g){const answer=prompt('What should the correct answer be? Ask an adult for help if needed.');if(answer===null||!answer.trim())return false;const report={id:crypto.randomUUID(),question:c.text,gameAnswer:c.answer,suggestedAnswer:answer.trim(),edition:audience,difficulty:g.d,version:'1.8.9',date:new Date().toISOString()};if(!confirm('Send this question and suggested correction to the game developer? No name or email is required.'))return false;try{const list=JSON.parse(localStorage.getItem(reportKey)||'[]');list.push(report);localStorage.setItem(reportKey,JSON.stringify(list));await flushReports();const sent=JSON.parse(localStorage.getItem(reportKey)||'[]').find(x=>x.id===report.id)?.sent;alert(sent?'Report submitted. Thank you!':'Report saved on this device. Delivery will retry when you reopen the game or reconnect.');return true}catch{alert('Unable to save report.');return false}}
+async function logReport(c,g){const answer=prompt('What should the correct answer be? Ask an adult for help if needed.');if(answer===null||!answer.trim())return false;const report={id:crypto.randomUUID(),question:c.text,gameAnswer:c.answer,suggestedAnswer:answer.trim(),edition:audience,difficulty:g.d,version:'1.8.10',date:new Date().toISOString()};if(!confirm('Send this question and suggested correction to the game developer? No name or email is required.'))return false;try{const list=JSON.parse(localStorage.getItem(reportKey)||'[]');list.push(report);localStorage.setItem(reportKey,JSON.stringify(list));await flushReports();const sent=JSON.parse(localStorage.getItem(reportKey)||'[]').find(x=>x.id===report.id)?.sent;alert(sent?'Report submitted. Thank you!':'Report saved on this device. Delivery will retry when you reopen the game or reconnect.');return true}catch{alert('Unable to save report.');return false}}
 window.addEventListener('online',flushReports);window.addEventListener('load',flushReports);
 let rotation={};function rotationFor(mode,d,l){const key='mysteryClueCycle-'+mode+'-'+d+'-'+l;if(!rotation[key]){try{rotation[key]=JSON.parse(localStorage.getItem(key)||'[]')}catch{rotation[key]=[]}if(!Array.isArray(rotation[key]))rotation[key]=[]}return key}
 function make(word,cat,d){let used=[];return {word,cat,d,clues:[...norm(word)].map(l=>{let choices=(clueIndex[audience][l]||[]).filter(a=>a[d+1]&&a[0]!==norm(word));if(!choices.length)choices=clueIndex[audience][l].filter(a=>a[d+1]);const key=rotationFor(audience,d,l);let pool=choices.filter(a=>!used.includes(a[0]));if(!pool.length)pool=choices;let fresh=pool.filter(a=>!rotation[key].includes(a[d+1]));if(!fresh.length){if(choices.every(a=>rotation[key].includes(a[d+1])))rotation[key]=[];fresh=pool.filter(a=>!rotation[key].includes(a[d+1]));if(!fresh.length)fresh=pool}let a=fresh[Math.floor(Math.random()*fresh.length)];used.push(a[0]);if(!rotation[key].includes(a[d+1]))rotation[key].push(a[d+1]);try{localStorage.setItem(key,JSON.stringify(rotation[key]))}catch{}return {answer:a[0],text:a[d+1]}})}}
