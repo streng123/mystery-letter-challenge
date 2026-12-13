@@ -1021,6 +1021,291 @@
       "LAMPSOCKET",
       1,
       "What L part of a lamp holds the bulb and makes contact with its base?"
+    ],
+    [
+      "TOWNHALL",
+      1,
+      "What T building is used for meetings about decisions for a small community?"
+    ],
+    [
+      "COURTHOUSE",
+      1,
+      "What C building has rooms where judges hear cases?"
+    ],
+    [
+      "CHURCHSTEEPLE",
+      0,
+      "What C pointed tower can you see rising above some places of worship?"
+    ],
+    [
+      "GAZEBO",
+      1,
+      "What G shelter in a park has open sides and a roof, often with a bench inside?"
+    ],
+    [
+      "VISITORCENTER",
+      1,
+      "What V building is a good first stop for park maps and information about what to see?"
+    ],
+    [
+      "INFORMATIONDESK",
+      1,
+      "What I counter inside a large building is staffed to answer questions and give directions?"
+    ],
+    [
+      "COMMUNITYCENTER",
+      1,
+      "What C neighborhood building may host classes, clubs, and gatherings for local people?"
+    ],
+    [
+      "BOATLAUNCH",
+      1,
+      "What B sloping spot is designed to let a trailer lower a boat into the water?"
+    ],
+    [
+      "SUSPENSIONBRIDGE",
+      2,
+      "What S bridge holds its deck from vertical hangers attached to long cables draped between towers?"
+    ],
+    [
+      "ARCHBRIDGE",
+      2,
+      "What A bridge carries loads through a curved support that pushes toward each end?"
+    ],
+    [
+      "BEAMBRIDGE",
+      2,
+      "What B bridge uses a straight rigid span supported from below at both ends?"
+    ],
+    [
+      "TRUSSBRIDGE",
+      2,
+      "What T bridge uses a framework of connected triangles to carry its load?"
+    ],
+    [
+      "CABLESTAYEDBRIDGE",
+      2,
+      "What C bridge has cables running straight from its tower to the deck without draping across towers?"
+    ],
+    [
+      "BREEZEWAY",
+      2,
+      "What B roofed passage between two parts of a building has open sides for air to pass through?"
+    ],
+    [
+      "WALLMURAL",
+      1,
+      "What W big picture can an artist paint right onto the side of a building?"
+    ],
+    [
+      "ARTGALLERY",
+      0,
+      "What A place displays paintings for people to look at?"
+    ],
+    [
+      "MUSICROOM",
+      0,
+      "What M room in a school might hold drums and a piano for class?"
+    ],
+    [
+      "REHEARSALROOM",
+      1,
+      "What R space gives musicians or actors a place to practice together before a show?"
+    ],
+    [
+      "GYMNASIUM",
+      1,
+      "What G large indoor room at school can be used for physical education and basketball?"
+    ],
+    [
+      "VOLLEYBALLCOURT",
+      1,
+      "What V area has a high net for players to send a ball back and forth with their hands?"
+    ],
+    [
+      "BOWLINGALLEY",
+      0,
+      "What B place has long lanes where you roll a ball at pins?"
+    ],
+    [
+      "PINSETTER",
+      2,
+      "What P bowling machine clears knocked-down pins and places a fresh set on the lane?"
+    ],
+    [
+      "CONCESSIONSTAND",
+      1,
+      "What C counter can sell popcorn and drinks to people watching a movie or game?"
+    ],
+    [
+      "AMPHITHEATER",
+      2,
+      "What A performance space often has rows of seats rising in a curve around an open stage?"
+    ],
+    [
+      "LAZYRIVER",
+      0,
+      "What L water ride carries your float slowly along a looping pool?"
+    ],
+    [
+      "WADINGPOOL",
+      0,
+      "What W shallow pool can you walk in without going underwater?"
+    ],
+    [
+      "SPLASHPAD",
+      0,
+      "What S play area shoots up little fountains but has no deep pool?"
+    ],
+    [
+      "WAVEPOOL",
+      0,
+      "What W pool makes moving water rise and fall like at the beach?"
+    ],
+    [
+      "FLUMERIDE",
+      1,
+      "What F amusement ride sends a boat down a sloped water channel for a big splash?"
+    ],
+    [
+      "PUMPSTATION",
+      2,
+      "What P building uses machines to move water uphill or through long pipes?"
+    ],
+    [
+      "WATERMAIN",
+      2,
+      "What W large underground pipe feeds water to smaller pipes running to buildings?"
+    ],
+    [
+      "WATERMETER",
+      2,
+      "What W device records how much water passes into a building?"
+    ],
+    [
+      "BREAKERBOX",
+      2,
+      "What B panel has resettable switches that cut power when a circuit draws too much current?"
+    ],
+    [
+      "SUBSTATION",
+      2,
+      "What S site on the power grid uses transformers to change voltage and route electricity onward?"
+    ],
+    [
+      "POWERSTATION",
+      1,
+      "What P facility generates electricity to send to homes and other buildings?"
+    ],
+    [
+      "SOLARPANEL",
+      1,
+      "What S flat device on a sunny roof can turn sunlight into electricity?"
+    ],
+    [
+      "WATERRESERVOIR",
+      2,
+      "What W storage lake can collect enough water to supply a town?"
+    ],
+    [
+      "FILTRATION",
+      2,
+      "What F process removes particles from a liquid by passing it through a material with small openings?"
+    ],
+    [
+      "DISINFECTION",
+      2,
+      "What D process kills or inactivates many harmful germs in water or on surfaces?"
+    ],
+    [
+      "FIREENGINE",
+      0,
+      "What F vehicle carries a water pump and hoses to help put out a fire?"
+    ],
+    [
+      "FIREHOUSE",
+      0,
+      "What F building is where firefighters keep their trucks between calls?"
+    ],
+    [
+      "SMOKEALARM",
+      0,
+      "What S device beeps loudly when it detects smoke indoors?"
+    ],
+    [
+      "ESCAPEROUTE",
+      0,
+      "What E path can you follow to get outside safely during a drill?"
+    ],
+    [
+      "EXITSIGN",
+      0,
+      "What E sign above a doorway shows the way out of a building?"
+    ],
+    [
+      "CAMPUS",
+      1,
+      "What C word means all the grounds and buildings of a college or school site?"
+    ],
+    [
+      "GARDENSTATUE",
+      0,
+      "What G figure made from stone might decorate a yard beside flowers?"
+    ],
+    [
+      "RETAININGWALL",
+      2,
+      "What R wall is built to hold back soil where land is higher on one side?"
+    ],
+    [
+      "DRYSTONEWALL",
+      2,
+      "What D wall is held together by carefully fitted stones instead of mortar?"
+    ],
+    [
+      "WEATHERSTRIP",
+      2,
+      "What W flexible seal around a door or window helps block cold air from squeezing through?"
+    ],
+    [
+      "DOORSWEEP",
+      2,
+      "What D strip fitted along the bottom of a door closes the gap to the floor?"
+    ],
+    [
+      "STORMSEWER",
+      2,
+      "What S pipe system takes rain runoff from streets rather than wastewater from toilets?"
+    ],
+    [
+      "CULVERT",
+      2,
+      "What C pipe or passage moves water under a road or a raised trail?"
+    ],
+    [
+      "MANHOLECOVER",
+      1,
+      "What M heavy lid in the street can be lifted for workers to reach pipes below?"
+    ],
+    [
+      "DRAINGRATE",
+      1,
+      "What D metal grid lets rain run off the street without letting large debris go down?"
+    ],
+    [
+      "CATCHBASIN",
+      2,
+      "What C chamber beneath a street drain traps leaves and sediment before water enters a pipe?"
+    ],
+    [
+      "RAINGARDEN",
+      2,
+      "What R planted, shallow dip slows runoff and gives water time to soak into the soil?"
+    ],
+    [
+      "PERMEABLEPAVERS",
+      2,
+      "What P paving blocks let rainwater drain through their joints instead of running off the surface?"
     ]
   ]
 }
