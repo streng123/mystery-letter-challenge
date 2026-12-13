@@ -4031,6 +4031,231 @@
       "CHICKPEAS",
       1,
       "What C round beans are ground up to make hummus?"
+    ],
+    [
+      "TAN",
+      0,
+      "What T color looks like light brown sand?"
+    ],
+    [
+      "TEAL",
+      1,
+      "What T color, named for a duck, is a strong bluish green?"
+    ],
+    [
+      "LILAC",
+      1,
+      "What L pale purple color is also the name of a flower that grows in clusters?"
+    ],
+    [
+      "MAUVE",
+      2,
+      "What M color rhymes with “stove” and is a subdued pale purple?"
+    ],
+    [
+      "EBONY",
+      2,
+      "What E word names a nearly black wood and can describe a matching color?"
+    ],
+    [
+      "SKYBLUE",
+      0,
+      "What S color looks like the sky on a clear day?"
+    ],
+    [
+      "NAVYBLUE",
+      0,
+      "What N dark blue gets its name from sailors' uniforms?"
+    ],
+    [
+      "SCARLET",
+      1,
+      "What S vivid red color starts with the same sound as “scar”?"
+    ],
+    [
+      "MAROON",
+      1,
+      "What M dark reddish-brown color rhymes with “moon”?"
+    ],
+    [
+      "TANGERINE",
+      1,
+      "What T color is a lively orange and shares a name with a small citrus fruit?"
+    ],
+    [
+      "LEMONYELLOW",
+      0,
+      "What L bright yellow looks like the peel of a sour citrus fruit?"
+    ],
+    [
+      "GOLDENYELLOW",
+      0,
+      "What G yellow looks like a shiny gold coin?"
+    ],
+    [
+      "FORESTGREEN",
+      0,
+      "What F dark green takes its name from a place filled with trees?"
+    ],
+    [
+      "MINTGREEN",
+      0,
+      "What M soft green shares a name with the plant that flavors some toothpaste?"
+    ],
+    [
+      "BLACKANDWHITE",
+      0,
+      "What B phrase describes a picture with dark and light tones but no other colors?"
+    ],
+    [
+      "COLORFUL",
+      0,
+      "What C word describes a picture with many bright colors?"
+    ],
+    [
+      "LIGHTEN",
+      0,
+      "What L word means to make a paint color less dark?"
+    ],
+    [
+      "SHADE",
+      1,
+      "What S word can mean one version of a color, like dark green compared with pale green?"
+    ],
+    [
+      "NEONCOLOR",
+      1,
+      "What N color is so bright and intense that it can look like it glows?"
+    ],
+    [
+      "GLOWSTICK",
+      0,
+      "What G bendable tube can give light in the dark without a light bulb?"
+    ],
+    [
+      "GLITTERGLUE",
+      0,
+      "What G sticky craft liquid dries with shiny flecks in it?"
+    ],
+    [
+      "FOAMSHEET",
+      0,
+      "What F flat soft plastic sheet feels spongy and can be cut into craft shapes?"
+    ],
+    [
+      "PIPECLEANER",
+      0,
+      "What P fuzzy bendy wire can you twist into legs for a craft spider?"
+    ],
+    [
+      "GOOGLYEYES",
+      0,
+      "What G craft eyes have black dots that jiggle inside clear shells?"
+    ],
+    [
+      "AIRDRYCLAY",
+      1,
+      "What A sculpting material hardens as it sits out rather than needing a hot kiln?"
+    ],
+    [
+      "FINGERPAINTS",
+      0,
+      "What F paints are made to be spread with your fingers instead of a brush?"
+    ],
+    [
+      "STICKERCHART",
+      0,
+      "What S chart can you fill with stickers after you finish your chores?"
+    ],
+    [
+      "GOLDSTAR",
+      0,
+      "What G star sticker might a teacher give for a great job?"
+    ],
+    [
+      "KRAFTPAPER",
+      1,
+      "What K tough brown paper is commonly used for parcels and grocery sacks?"
+    ],
+    [
+      "CONSTRUCTIONPAPER",
+      0,
+      "What C thick colored paper is often cut and glued for school crafts?"
+    ],
+    [
+      "SCRATCHPAPER",
+      0,
+      "What S spare paper can you use to work out math before writing the answer?"
+    ],
+    [
+      "FOAMBOARD",
+      1,
+      "What F stiff sheet with a light, spongy middle is used for displays?"
+    ],
+    [
+      "WHITEGLUE",
+      0,
+      "What W glue looks milky in the bottle but may dry clear on paper?"
+    ],
+    [
+      "PAPERPULP",
+      2,
+      "What P wet mass of plant fibers gets pressed and dried into thin sheets?"
+    ],
+    [
+      "PATTERNPIECE",
+      1,
+      "What P paper shape tells you where to cut fabric for one part of a garment?"
+    ],
+    [
+      "PAINTERSTAPE",
+      1,
+      "What P tape can protect trim from paint and be peeled away afterward?"
+    ],
+    [
+      "WASHITAPE",
+      2,
+      "What W decorative tape is named for a style of Japanese paper?"
+    ],
+    [
+      "CLEARTAPE",
+      0,
+      "What C sticky strip can hold gift wrap closed without hiding the pattern?"
+    ],
+    [
+      "TAPEDISPENSER",
+      0,
+      "What T holder lets you pull out a sticky strip and tear it along teeth?"
+    ],
+    [
+      "DOUBLESTICKTAPE",
+      1,
+      "What D tape has adhesive on both faces so it can go between two papers?"
+    ],
+    [
+      "BEADNECKLACE",
+      0,
+      "What B jewelry loops a line of tiny beads around your neck?"
+    ],
+    [
+      "FELTPATCH",
+      1,
+      "What F flat fuzzy decoration can be sewn onto fabric like a badge?"
+    ],
+    [
+      "PAPERCLIPS",
+      0,
+      "What P bent wire loops can slide onto a stack to keep its pages together?"
+    ],
+    [
+      "THUMBTACK",
+      1,
+      "What T small pin has a flat head you can push to fasten a note to a board?"
+    ],
+    [
+      "BULLETINBOARD",
+      1,
+      "What B board holds notices and pictures for a whole class to see?"
     ]
   ]
 }
