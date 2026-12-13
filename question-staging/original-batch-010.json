@@ -3731,6 +3731,231 @@
       "BLOCKLETTERS",
       1,
       "What B upright, separate letters are written plainly rather than joined in cursive?"
+    ],
+    [
+      "ANYTIME",
+      0,
+      "What A word fits “Come ___ you like; the door will be open”?"
+    ],
+    [
+      "BECAUSE",
+      0,
+      "What B word connects these ideas: “I wore boots ___ it was raining”?"
+    ],
+    [
+      "BEFOREHAND",
+      1,
+      "What B word means ahead of the event, as in practicing your lines before a play?"
+    ],
+    [
+      "AFTERLUNCH",
+      0,
+      "What A time comes just once you've finished your midday meal?"
+    ],
+    [
+      "ATFIRST",
+      0,
+      "What A phrase means at the start of a story, rather than later on?"
+    ],
+    [
+      "ATLAST",
+      0,
+      "What A phrase fits “___ the bus came, after we had waited so long”?"
+    ],
+    [
+      "THOUGH",
+      1,
+      "What T word completes “___ she was tired, she finished putting her toys away”?"
+    ],
+    [
+      "WHATIF",
+      0,
+      "What W question starter lets you imagine something, like “___ we could fly”?"
+    ],
+    [
+      "WITHOUT",
+      0,
+      "What W word fits “He went out ___ a coat because it was warm”?"
+    ],
+    [
+      "WITHIN",
+      1,
+      "What W word completes “Stay ___ the chalk lines while you play”?"
+    ],
+    [
+      "MEANWHILE",
+      1,
+      "What M word introduces something happening at the same time as another part of the story?"
+    ],
+    [
+      "OTHERWISE",
+      2,
+      "What O word means “if that doesn't happen” in “Hurry; ___ we will miss the bus”?"
+    ],
+    [
+      "THEREFORE",
+      2,
+      "What T linking word means “as a result,” such as “The roads flooded; ___ school closed”?"
+    ],
+    [
+      "LONGAGO",
+      0,
+      "What L phrase tells you that a story happened far back in time?"
+    ],
+    [
+      "FARAWAY",
+      0,
+      "What F phrase means a place is a long way from where you are?"
+    ],
+    [
+      "HEADFIRST",
+      0,
+      "What H word describes going into a space with your head leading the way?"
+    ],
+    [
+      "FACEDOWN",
+      0,
+      "What F position describes a card with its picture against the table?"
+    ],
+    [
+      "FACEUP",
+      0,
+      "What F position lets you see a card's picture while it lies on the table?"
+    ],
+    [
+      "BACKTOBACK",
+      0,
+      "What B phrase describes two people standing with their backs pressed against each other?"
+    ],
+    [
+      "BREAKOFF",
+      0,
+      "What B phrase describes snapping one square from a chocolate bar?"
+    ],
+    [
+      "TIPOVER",
+      0,
+      "What T phrase means to lean too far and fall onto one side?"
+    ],
+    [
+      "DAB",
+      0,
+      "What D word means to touch a surface lightly with a little paint?"
+    ],
+    [
+      "SQUEEZEOUT",
+      0,
+      "What S phrase means to press water from something soaked, like a sponge?"
+    ],
+    [
+      "DRINKUP",
+      0,
+      "What D phrase tells you to finish all the liquid in your glass?"
+    ],
+    [
+      "EATUP",
+      0,
+      "What E phrase tells you to finish your food without leaving any behind?"
+    ],
+    [
+      "YUCKY",
+      0,
+      "What Y word rhymes with “lucky” and describes a taste you really dislike?"
+    ],
+    [
+      "MOUTHWATERING",
+      1,
+      "What M adjective describes a smell so delicious that you can almost taste the food?"
+    ],
+    [
+      "TOASTY",
+      0,
+      "What T word means nice and warm, like toes wrapped in thick socks?"
+    ],
+    [
+      "INAROW",
+      0,
+      "What I phrase means lined up side by side like books on a shelf?"
+    ],
+    [
+      "STRAIGHTAHEAD",
+      0,
+      "What S direction means go forward without turning right or left?"
+    ],
+    [
+      "ONTIME",
+      0,
+      "What O phrase means you arrived when you were supposed to, not late?"
+    ],
+    [
+      "READYSETGO",
+      0,
+      "What R three-part call can start a footrace?"
+    ],
+    [
+      "RIGHTNOW",
+      0,
+      "What R phrase means this very moment, not later today?"
+    ],
+    [
+      "SOONERORLATER",
+      1,
+      "What S phrase means something will happen eventually, even though you don't know exactly when?"
+    ],
+    [
+      "QUICKEN",
+      1,
+      "What Q word means to make the pace faster?"
+    ],
+    [
+      "SPEEDBUMP",
+      0,
+      "What S low hump across a road makes drivers slow down?"
+    ],
+    [
+      "SCHOOLZONE",
+      1,
+      "What S area near a school often has warning signs for drivers to watch for children?"
+    ],
+    [
+      "FOOTSTEPS",
+      0,
+      "What F sounds might tell you someone is coming up the stairs?"
+    ],
+    [
+      "SHUFFLING",
+      1,
+      "What S word describes walking with your feet sliding and barely leaving the floor?"
+    ],
+    [
+      "EGGANDSPOON",
+      1,
+      "What E race has players carry a fragile round object on a spoon without dropping it?"
+    ],
+    [
+      "WHEELBARROWRACE",
+      1,
+      "What W race pairs one person walking on their hands with another holding up their feet?"
+    ],
+    [
+      "DOUBLEDUTCH",
+      2,
+      "What D jump-rope game involves two ropes turning in opposite directions at the same time?"
+    ],
+    [
+      "RACEBIB",
+      1,
+      "What R square showing a runner's number is often pinned to their shirt?"
+    ],
+    [
+      "RELAYTEAM",
+      0,
+      "What R group of runners takes turns racing as they pass a baton?"
+    ],
+    [
+      "GYMCLASS",
+      0,
+      "What G class can have you run, hop, and play active games at school?"
     ]
   ]
 }
