@@ -3771,6 +3771,266 @@
       "PIPEORGAN",
       1,
       "What P big keyboard instrument in some churches sends air through different-sized tubes?"
+    ],
+    [
+      "GRILLEDCHEESE",
+      0,
+      "What G sandwich has buttered bread toasted in a pan with cheese melted inside?"
+    ],
+    [
+      "CLUBSANDWICH",
+      1,
+      "What C sandwich often stacks three slices of toast with turkey, bacon, lettuce, and tomato?"
+    ],
+    [
+      "POPOVER",
+      2,
+      "What P light hollow roll puffs over the rim of its baking cup as steam makes it rise?"
+    ],
+    [
+      "CREPE",
+      1,
+      "What C very thin pancake is often folded around fruit or a savory filling?"
+    ],
+    [
+      "FLAPJACKS",
+      1,
+      "What F word is another name for pancakes in the United States?"
+    ],
+    [
+      "HASHBROWNS",
+      0,
+      "What H breakfast potatoes are often shredded and fried until crisp?"
+    ],
+    [
+      "WAFFLEFRIES",
+      0,
+      "What W fries have little holes like a grid cut through them?"
+    ],
+    [
+      "MASHEDPOTATOES",
+      0,
+      "What M side dish is made by squashing cooked potatoes until they are soft?"
+    ],
+    [
+      "SCALLOPEDPOTATOES",
+      1,
+      "What S dish layers thin slices of potato with a creamy sauce before baking?"
+    ],
+    [
+      "SPAGHETTISAUCE",
+      0,
+      "What S red sauce is often spooned over long thin noodles?"
+    ],
+    [
+      "MEATBALLSUB",
+      0,
+      "What M long roll is filled with balls of meat, often with tomato sauce?"
+    ],
+    [
+      "FETTUCCINE",
+      1,
+      "What F pasta looks like long, flat ribbons and is often served with Alfredo sauce?"
+    ],
+    [
+      "FUSILLI",
+      2,
+      "What F dried pasta comes in tight spirals that hold sauce between the twists?"
+    ],
+    [
+      "MACANDCHEESE",
+      0,
+      "What M dish mixes short elbow noodles with a creamy cheese sauce?"
+    ],
+    [
+      "CHEESEPUFF",
+      0,
+      "What C airy orange snack is made from puffed corn with a cheesy coating?"
+    ],
+    [
+      "CHEESECRACKERS",
+      0,
+      "What C crisp salty snacks can have cheddar baked right into the dough?"
+    ],
+    [
+      "CHEESECURDS",
+      1,
+      "What C fresh lumps of cheese can squeak when you bite them?"
+    ],
+    [
+      "STRINGCHEESE",
+      0,
+      "What S snack can you peel into thin threads before eating it?"
+    ],
+    [
+      "TACOSHELL",
+      0,
+      "What T crunchy curved holder keeps the filling inside a taco?"
+    ],
+    [
+      "SOURCREAM",
+      0,
+      "What S cool white topping tastes tangy and goes on baked potatoes or tacos?"
+    ],
+    [
+      "QUESADILLA",
+      1,
+      "What Q food has melted cheese inside a folded tortilla and is often toasted in a pan?"
+    ],
+    [
+      "TORTILLACHIPS",
+      0,
+      "What T crunchy triangles are cut from tortillas and often served with salsa?"
+    ],
+    [
+      "PITABREAD",
+      1,
+      "What P flat round bread often has a pocket you can fill with food?"
+    ],
+    [
+      "CROUTONS",
+      1,
+      "What C crisp toasted cubes of bread can be tossed into a salad or put on soup?"
+    ],
+    [
+      "BREADSTICKS",
+      0,
+      "What B long thin rolls can you pick up and dip in tomato sauce?"
+    ],
+    [
+      "SOURDOUGH",
+      1,
+      "What S bread uses a starter with wild yeast and often has a tangy taste?"
+    ],
+    [
+      "BREADBOWL",
+      0,
+      "What B edible bowl is made by hollowing out a round loaf?"
+    ],
+    [
+      "CHICKENNOODLESOUP",
+      0,
+      "What C warm soup has noodles and bits of chicken in broth?"
+    ],
+    [
+      "CLAMCHOWDER",
+      1,
+      "What C thick seafood soup often has potatoes and meat from little hinged shells?"
+    ],
+    [
+      "EGGDROPSOUP",
+      1,
+      "What E soup contains thin ribbons made by pouring beaten egg into hot broth?"
+    ],
+    [
+      "RICEPUDDING",
+      0,
+      "What R dessert cooks little grains in milk until they're soft and creamy?"
+    ],
+    [
+      "FRUITCUP",
+      0,
+      "What F small container can hold cut peaches and pears for a snack?"
+    ],
+    [
+      "SWEETCORN",
+      0,
+      "What S corn has sweet juicy kernels you can eat right off the cob?"
+    ],
+    [
+      "BROWNIES",
+      0,
+      "What B chocolate treats are often cut into little squares from a pan?"
+    ],
+    [
+      "OATMEALCOOKIE",
+      0,
+      "What O chewy cookie has rolled oats and sometimes raisins mixed into the dough?"
+    ],
+    [
+      "SNICKERDOODLE",
+      1,
+      "What S soft cookie is traditionally rolled in cinnamon sugar just before baking?"
+    ],
+    [
+      "GRAHAMCRACKER",
+      0,
+      "What G cracker is often used on both sides of a s'more?"
+    ],
+    [
+      "PEANUTBRITTLE",
+      1,
+      "What P hard candy snaps apart and has peanuts cooked into it?"
+    ],
+    [
+      "WHIPPEDCREAM",
+      0,
+      "What W fluffy topping made from cream can sit on top of hot cocoa?"
+    ],
+    [
+      "SOFTSERVE",
+      0,
+      "What S kind of ice cream comes from a machine in a soft swirl?"
+    ],
+    [
+      "WAFFLECONE",
+      0,
+      "What W crunchy cone has a little grid pattern and holds ice cream?"
+    ],
+    [
+      "BANANASPLIT",
+      0,
+      "What B dessert puts ice cream between two long halves of a banana?"
+    ],
+    [
+      "CARAMELSAUCE",
+      1,
+      "What C topping made from heated sugar is often drizzled over a baked apple or ice cream?"
+    ],
+    [
+      "DRIEDAPRICOT",
+      1,
+      "What D soft orange snack is made by drying a small fruit related to a peach?"
+    ],
+    [
+      "OVERNIGHTOATS",
+      1,
+      "What O breakfast is prepared by soaking oats in milk before bed so they're ready in the morning?"
+    ],
+    [
+      "BROCCOLIFLORET",
+      1,
+      "What B small piece of broccoli looks like a tiny green tree with a short stem?"
+    ],
+    [
+      "PEAPOD",
+      0,
+      "What P green case holds small round peas in a row?"
+    ],
+    [
+      "CHERRYTOMATO",
+      0,
+      "What C round tomato is small enough to snack on in one or two bites?"
+    ],
+    [
+      "REDCABBAGE",
+      0,
+      "What R cabbage has tightly packed purple leaves?"
+    ],
+    [
+      "KIDNEYBEAN",
+      1,
+      "What K reddish bean gets its name from being shaped like a body organ?"
+    ],
+    [
+      "BAKEDBEANS",
+      0,
+      "What B side dish cooks beans in sweet sauce, often with a little mustard?"
+    ],
+    [
+      "CHICKPEAS",
+      1,
+      "What C round beans are ground up to make hummus?"
     ]
   ]
 }
