@@ -2066,6 +2066,226 @@
       "SUNSHOWER",
       0,
       "What S short rain happens while the sun is still shining?"
+    ],
+    [
+      "BOOKSTORE",
+      0,
+      "What B place can you buy a new story to keep, instead of borrowing it?"
+    ],
+    [
+      "CORNERSTORE",
+      0,
+      "What C word for a small shop sounds like it sits where two streets meet?"
+    ],
+    [
+      "PIZZAPARLOR",
+      1,
+      "What P term names a restaurant that mainly serves pizza?"
+    ],
+    [
+      "SERVICECOUNTER",
+      1,
+      "What S spot in a store is staffed to help with returns or customer questions?"
+    ],
+    [
+      "FOODSTAND",
+      0,
+      "What F small booth at a fair sells something to eat?"
+    ],
+    [
+      "LEMONADESTAND",
+      0,
+      "What L little table do kids set up to sell cups of a sour-sweet drink?"
+    ],
+    [
+      "SHOPWINDOW",
+      0,
+      "What S window can show you things for sale before you walk inside?"
+    ],
+    [
+      "WINDOWSHOP",
+      1,
+      "What W phrase means to look at things on display without planning to buy them?"
+    ],
+    [
+      "DISPLAYSHELF",
+      0,
+      "What D shelf holds things where people can easily see them?"
+    ],
+    [
+      "COINBANK",
+      0,
+      "What C container has a little slot where you can save your loose change?"
+    ],
+    [
+      "DOLLARBILL",
+      0,
+      "What D piece of paper money is worth the same as four quarters?"
+    ],
+    [
+      "COINROLL",
+      1,
+      "What C paper tube holds a counted stack of coins of the same kind?"
+    ],
+    [
+      "TENNISSHOES",
+      0,
+      "What T name for sneakers comes from a sport played with a racket?"
+    ],
+    [
+      "SHOEINSERT",
+      1,
+      "What S extra pad can you slip inside a shoe to cushion your foot?"
+    ],
+    [
+      "HANDLEBARGRIP",
+      1,
+      "What H rubber sleeve on a bicycle gives your hand a place to hold without slipping?"
+    ],
+    [
+      "OVERNIGHTBAG",
+      0,
+      "What O bag could you pack with pajamas and clothes for sleeping at a friend's?"
+    ],
+    [
+      "TOOLCHEST",
+      0,
+      "What T chest has places to keep a hammer, pliers, and other tools?"
+    ],
+    [
+      "GARDENSHED",
+      0,
+      "What G little outdoor building might hold your rake and your wheelbarrow?"
+    ],
+    [
+      "STORAGEBOX",
+      0,
+      "What S box can hold things you want to put away until later?"
+    ],
+    [
+      "BOXDIVIDER",
+      1,
+      "What B flat piece separates the sections inside a box so its contents don't mix?"
+    ],
+    [
+      "SUNGLASSESCASE",
+      0,
+      "What S case keeps the dark glasses you wear outside from getting crushed?"
+    ],
+    [
+      "LANYARD",
+      1,
+      "What L strap goes around your neck to hold an ID badge or whistle?"
+    ],
+    [
+      "IDBADGE",
+      1,
+      "What I card might have your picture and name to show who you are?"
+    ],
+    [
+      "UMBRELLASTAND",
+      0,
+      "What U holder by the front door can catch drips from a folded umbrella?"
+    ],
+    [
+      "SOAKINGWET",
+      0,
+      "What S phrase means your shirt is so wet that water runs out of it?"
+    ],
+    [
+      "MUGGY",
+      1,
+      "What M word describes weather that feels warm, damp, and sticky at once?"
+    ],
+    [
+      "ANTSY",
+      0,
+      "What A word describes wanting to move around when you're supposed to sit still?"
+    ],
+    [
+      "STARTLE",
+      0,
+      "What S word means to make someone jump by surprising them?"
+    ],
+    [
+      "BUMPINTO",
+      0,
+      "What B phrase means to knock against a chair by accident when you walk past?"
+    ],
+    [
+      "BURST",
+      0,
+      "What B word means to pop open suddenly, like a bag with too much air?"
+    ],
+    [
+      "SHUTOFF",
+      0,
+      "What S phrase means to stop the water flowing by turning the tap?"
+    ],
+    [
+      "TATTLE",
+      0,
+      "What T word means to tell a grown-up about something small someone else did wrong?"
+    ],
+    [
+      "JOKER",
+      1,
+      "What J extra card in a standard deck can be a wild card in certain games?"
+    ],
+    [
+      "PRANKSTER",
+      1,
+      "What P person likes to play harmless tricks to surprise others?"
+    ],
+    [
+      "PUNCHLINE",
+      0,
+      "What P last line of a joke is meant to get the laugh?"
+    ],
+    [
+      "FUNNYBONE",
+      0,
+      "What F nickname is given to the spot that tingles when you bump your elbow?"
+    ],
+    [
+      "SHIN",
+      0,
+      "What S part at the front of your lower leg is just below your knee?"
+    ],
+    [
+      "TUFT",
+      1,
+      "What T word names a small bunch of hair or grass sticking up together?"
+    ],
+    [
+      "SCRUNCH",
+      0,
+      "What S word rhymes with “lunch” and means to squeeze something into wrinkles?"
+    ],
+    [
+      "TWEEZERS",
+      1,
+      "What T tool with two small metal tips helps grip a splinter or tiny hair?"
+    ],
+    [
+      "RUBBERDUCKIE",
+      0,
+      "What R yellow bath toy floats and looks like a little duck?"
+    ],
+    [
+      "FLUSHHANDLE",
+      0,
+      "What F handle on a toilet sends water swirling into the bowl?"
+    ],
+    [
+      "TOILETRYBAG",
+      1,
+      "What T small bag holds things like soap and a toothbrush when you travel?"
+    ],
+    [
+      "SINKBASIN",
+      1,
+      "What S bowl-shaped part holds water while you wash your hands?"
     ]
   ]
 }
