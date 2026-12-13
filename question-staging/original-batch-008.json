@@ -4,7 +4,7 @@
     400,
     200
   ],
-  "status": "partial_reviewed",
+  "status": "editorial_reviewed",
   "coverageScope": "whole_game",
   "rows": [
     [
@@ -4741,6 +4741,271 @@
       "WORRIED",
       0,
       "What W word means you keep thinking something bad might happen?"
+    ],
+    [
+      "SCHOOLNIGHT",
+      0,
+      "What S night might you go to bed early because tomorrow is a school day?"
+    ],
+    [
+      "HALFDAY",
+      0,
+      "What H kind of school day lets you go home around noon?"
+    ],
+    [
+      "SNOWDAY",
+      0,
+      "What S day might kids stay home because a blizzard closed their school?"
+    ],
+    [
+      "DAYOFF",
+      0,
+      "What D day can a grown-up spend at home instead of going to work?"
+    ],
+    [
+      "SCHOOLPLAY",
+      0,
+      "What S show lets students dress as characters and act in front of their families?"
+    ],
+    [
+      "SCHOOLYARD",
+      0,
+      "What S open area outside a school has space to run at recess?"
+    ],
+    [
+      "TIRESWING",
+      0,
+      "What T swing is made from a rubber wheel hanging by a rope?"
+    ],
+    [
+      "SANDMOLD",
+      0,
+      "What S shape maker can you fill with wet sand and turn upside down?"
+    ],
+    [
+      "HOMEWORKFOLDER",
+      0,
+      "What H folder might hold the work you bring home from school and finish there?"
+    ],
+    [
+      "BELLRINGER",
+      0,
+      "What B person pulls a rope to make the bells in a tower sound?"
+    ],
+    [
+      "SQUEEZEBOTTLE",
+      0,
+      "What S container gives you ketchup when you press its sides?"
+    ],
+    [
+      "WATERCOOLER",
+      0,
+      "What W machine can you press to fill a cup with cold water?"
+    ],
+    [
+      "BENDYSTRAW",
+      0,
+      "What B straw has a little bend so you can sip without tipping your glass?"
+    ],
+    [
+      "DRINKPOUCH",
+      0,
+      "What D soft sack holds juice you can sip through a straw?"
+    ],
+    [
+      "ICECREAMBAR",
+      0,
+      "What I treat is made of ice cream on a stick, often covered in chocolate?"
+    ],
+    [
+      "APPLEJUICE",
+      0,
+      "What A sweet drink can be made by squeezing apples?"
+    ],
+    [
+      "GRAPEJUICE",
+      0,
+      "What G purple drink comes from the fruit that grows in bunches on vines?"
+    ],
+    [
+      "SOYMILK",
+      0,
+      "What S milk-like drink is made from soybeans, not from cows?"
+    ],
+    [
+      "GINGERALE",
+      0,
+      "What G fizzy drink is flavored with ginger?"
+    ],
+    [
+      "ROOTBEER",
+      0,
+      "What R fizzy drink is often poured over ice cream to make a float?"
+    ],
+    [
+      "RASPBERRYJAM",
+      0,
+      "What R spread made from soft red berries can you put on toast?"
+    ],
+    [
+      "MAPLESYRUP",
+      0,
+      "What M sweet topping for pancakes comes from sap collected from a tree?"
+    ],
+    [
+      "CAKETOPPER",
+      0,
+      "What C decoration, like a tiny figure, is set on top of a cake?"
+    ],
+    [
+      "SUGARCUBES",
+      0,
+      "What S sweet little blocks can you drop into tea and watch dissolve?"
+    ],
+    [
+      "SUGARCOOKIE",
+      0,
+      "What S simple sweet cookie is often cut into stars for the holidays?"
+    ],
+    [
+      "SUNFLOWERSEEDS",
+      0,
+      "What S seeds can you collect from the center of a big yellow sunflower?"
+    ],
+    [
+      "PUMPKINSEEDS",
+      0,
+      "What P flat seeds can you scoop out when you carve a jack-o'-lantern?"
+    ],
+    [
+      "FRUITSMOOTHIE",
+      0,
+      "What F thick drink can you make by blending a banana and berries?"
+    ],
+    [
+      "POTATOSALAD",
+      0,
+      "What P picnic dish is made with cold potato pieces mixed with dressing?"
+    ],
+    [
+      "SERVINGSPOON",
+      0,
+      "What S big spoon helps you move rice from a bowl onto everyone's plates?"
+    ],
+    [
+      "COOKINGPOT",
+      0,
+      "What C deep round container can sit on the stove while soup cooks?"
+    ],
+    [
+      "SALADSPINNER",
+      0,
+      "What S kitchen tool dries lettuce by whirling the leaves around in a basket?"
+    ],
+    [
+      "FLOORCUSHION",
+      0,
+      "What F large soft pad lets you sit on the floor without a chair?"
+    ],
+    [
+      "LOVESEAT",
+      0,
+      "What L small sofa is made for two people to sit close together?"
+    ],
+    [
+      "WELCOMEMAT",
+      0,
+      "What W mat by a front door greets guests and gives them somewhere to wipe?"
+    ],
+    [
+      "SIDEMIRROR",
+      0,
+      "What S mirror outside a car door lets the driver see cars coming from behind?"
+    ],
+    [
+      "HEADLIGHT",
+      0,
+      "What H light at the front of a car helps the driver see at night?"
+    ],
+    [
+      "CARHORN",
+      0,
+      "What C device can a driver use to honk and warn others?"
+    ],
+    [
+      "BIKEBASKET",
+      0,
+      "What B basket on the handlebars can carry a small bag while you pedal?"
+    ],
+    [
+      "BIKELOCK",
+      0,
+      "What B lock stops someone from rolling your bicycle away?"
+    ],
+    [
+      "SUBWAYMAP",
+      0,
+      "What S map shows train routes that run beneath the city?"
+    ],
+    [
+      "SALTTRUCK",
+      0,
+      "What S truck spreads salt on roads to help melt ice?"
+    ],
+    [
+      "TRAFFICSIGN",
+      0,
+      "What T sign tells drivers things like when to stop or which way to turn?"
+    ],
+    [
+      "BACKSPLASH",
+      1,
+      "What B tiled area behind a sink protects a wall from splashes?"
+    ],
+    [
+      "TRAINPLATFORM",
+      1,
+      "What T raised area beside the tracks is where passengers wait to board their train?"
+    ],
+    [
+      "SUBWAYCAR",
+      1,
+      "What S single carriage can carry people on an underground train?"
+    ],
+    [
+      "CANDYTHERMOMETER",
+      2,
+      "What C instrument tells how hot boiling sugar syrup has become while making sweets?"
+    ],
+    [
+      "PIEWEIGHTS",
+      2,
+      "What P objects can you put on parchment in an empty crust to stop it puffing while baking?"
+    ],
+    [
+      "HAIRPINTURN",
+      2,
+      "What H sharp bend in a road nearly reverses your direction in one curve?"
+    ],
+    [
+      "TIREVALVE",
+      2,
+      "What T one-way fitting lets you attach an air pump to inflate a tire?"
+    ],
+    [
+      "INNERTUBE",
+      2,
+      "What I air-filled rubber ring can fit inside a bike tire to hold pressure?"
+    ],
+    [
+      "BRIDGEPIER",
+      2,
+      "What B vertical bridge support carries the deck from below between the two ends?"
+    ],
+    [
+      "TIRETREAD",
+      2,
+      "What T pattern of grooves and raised rubber contacts the road and helps give a tire grip?"
     ]
   ]
 }
