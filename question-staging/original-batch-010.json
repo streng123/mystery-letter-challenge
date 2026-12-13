@@ -1376,6 +1376,231 @@
       "OXEN",
       1,
       "What O plural word names cattle trained to pull carts or plows?"
+    ],
+    [
+      "STINKY",
+      0,
+      "What S word rhymes with “inky” and describes a pair of smelly old socks?"
+    ],
+    [
+      "MUSTY",
+      1,
+      "What M word describes the stale smell of an old, damp cupboard?"
+    ],
+    [
+      "MOLDY",
+      0,
+      "What M word describes bread after fuzzy green spots have grown on it?"
+    ],
+    [
+      "SPOILED",
+      1,
+      "What S word describes food that has gone bad and isn't good to eat anymore?"
+    ],
+    [
+      "LIVELY",
+      0,
+      "What L word describes a group full of energy and ready to play?"
+    ],
+    [
+      "UNDERBAKED",
+      1,
+      "What U word describes a loaf taken from the oven before its soft center finished cooking?"
+    ],
+    [
+      "HEATUP",
+      0,
+      "What H phrase means to make leftovers hot enough for dinner again?"
+    ],
+    [
+      "DRYSPELL",
+      1,
+      "What D weather phrase means a stretch of days when little or no rain falls?"
+    ],
+    [
+      "INKSTAIN",
+      1,
+      "What I mark could be left on your fingers by a leaky pen?"
+    ],
+    [
+      "SPOTLESS",
+      0,
+      "What S word means so clean that you can't see even one mark?"
+    ],
+    [
+      "DUSTBUNNIES",
+      0,
+      "What D nickname means little fluff balls you might sweep from under the bed?"
+    ],
+    [
+      "COBWEBS",
+      0,
+      "What C old webs can hang in dusty corners after spiders have left?"
+    ],
+    [
+      "BRANDNEW",
+      0,
+      "What B phrase means just bought or made, not used at all?"
+    ],
+    [
+      "WORNOUT",
+      0,
+      "What W phrase describes shoes used so much that the soles have holes?"
+    ],
+    [
+      "OUTGROWN",
+      1,
+      "What O word completes “I got taller and have ___ the coat I wore last winter”?"
+    ],
+    [
+      "SNUGFIT",
+      1,
+      "What S phrase means a garment is close against your body without being too tight?"
+    ],
+    [
+      "OVERSIZED",
+      1,
+      "What O word describes a sweater purposely made much larger than a normal one?"
+    ],
+    [
+      "HARDBACK",
+      1,
+      "What H book has a stiff cover that won't bend easily?"
+    ],
+    [
+      "CRACKLE",
+      0,
+      "What C sound might you hear when small bits of wood pop in a fire?"
+    ],
+    [
+      "FLASHING",
+      0,
+      "What F word describes a light that keeps coming on and going off quickly?"
+    ],
+    [
+      "FLICKERING",
+      1,
+      "What F word describes a candle flame whose light wavers irregularly in a breeze?"
+    ],
+    [
+      "SHARPEN",
+      0,
+      "What S word means to make a pencil's tip pointy again?"
+    ],
+    [
+      "SPREADOUT",
+      0,
+      "What S phrase tells a crowd to put more space between people?"
+    ],
+    [
+      "WHINNY",
+      1,
+      "What W sound is a horse's familiar high, wavering call?"
+    ],
+    [
+      "BRAY",
+      1,
+      "What B loud sound might a donkey make that sounds like “hee-haw”?"
+    ],
+    [
+      "BLEAT",
+      1,
+      "What B wavering sound does a sheep make?"
+    ],
+    [
+      "WARBLE",
+      2,
+      "What W word describes a bird singing a series of notes that change pitch smoothly?"
+    ],
+    [
+      "GNAWING",
+      1,
+      "What G word describes biting repeatedly at something hard, the way a beaver chews wood?"
+    ],
+    [
+      "LAPPING",
+      1,
+      "What L word describes drinking with quick little movements of the tongue, like a cat at a bowl?"
+    ],
+    [
+      "SLOBBER",
+      0,
+      "What S messy wet stuff may drip from the mouth of an excited dog?"
+    ],
+    [
+      "SCUTTLE",
+      2,
+      "What S word means to hurry with short, quick steps like a crab heading for cover?"
+    ],
+    [
+      "CANTER",
+      2,
+      "What C three-beat horse gait is faster than a trot but generally slower than a gallop?"
+    ],
+    [
+      "CLAMBER",
+      2,
+      "What C word means to climb awkwardly, using both your hands and feet?"
+    ],
+    [
+      "CLIMBDOWN",
+      0,
+      "What C phrase tells you to use the ladder to get back to the ground?"
+    ],
+    [
+      "BENDY",
+      0,
+      "What B word describes a ruler you can curve without breaking?"
+    ],
+    [
+      "GREETER",
+      1,
+      "What G person at an entrance welcomes people as they come in?"
+    ],
+    [
+      "GUESTLIST",
+      1,
+      "What G list has the names of people invited to an event?"
+    ],
+    [
+      "THANKYOU",
+      0,
+      "What T words can show you're glad someone did something kind for you?"
+    ],
+    [
+      "REPURPOSE",
+      2,
+      "What R word means to give something a new job, like using an old jar as a pencil holder?"
+    ],
+    [
+      "RECYCLABLE",
+      1,
+      "What R word means a material can be processed and made into something useful again?"
+    ],
+    [
+      "LANDFILL",
+      1,
+      "What L place holds garbage buried and covered on purpose in the ground?"
+    ],
+    [
+      "DONATIONBOX",
+      1,
+      "What D container accepts items people give away to help others?"
+    ],
+    [
+      "CHORES",
+      0,
+      "What C jobs around the house can include feeding pets and putting toys away?"
+    ],
+    [
+      "ERRANDS",
+      1,
+      "What E short trips might you make to pick up something or drop it off?"
+    ],
+    [
+      "SHARING",
+      0,
+      "What S word means letting another person have some of what you have?"
     ]
   ]
 }
