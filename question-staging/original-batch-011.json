@@ -1216,6 +1216,271 @@
       "COCOAMUG",
       0,
       "What C cup might you fill with a hot chocolate drink?"
+    ],
+    [
+      "COINS",
+      0,
+      "What C round bits of metal can you save in a money jar?"
+    ],
+    [
+      "LOOSECHANGE",
+      0,
+      "What L coins might you find scattered in a pocket or under a couch cushion?"
+    ],
+    [
+      "CHANGEJAR",
+      0,
+      "What C container can you put the coins you get back after shopping into?"
+    ],
+    [
+      "NICKELS",
+      0,
+      "What N coins are each worth five cents in the United States?"
+    ],
+    [
+      "HALFDOLLAR",
+      1,
+      "What H American coin is worth two quarters?"
+    ],
+    [
+      "DOLLARS",
+      0,
+      "What D word might follow “five” in the price of a toy?"
+    ],
+    [
+      "PAPERMONEY",
+      0,
+      "What P kind of money folds flat instead of making the clink of coins?"
+    ],
+    [
+      "DOLLARSIGN",
+      0,
+      "What D mark sometimes looks like an S with a line through it?"
+    ],
+    [
+      "CENTSIGN",
+      1,
+      "What C mark looks like a small c crossed with a line and indicates pennies in a price?"
+    ],
+    [
+      "PRICESTICKER",
+      0,
+      "What P little sticky label on an item tells how much it costs?"
+    ],
+    [
+      "TOTALCOST",
+      1,
+      "What T amount do you pay after adding up the price of everything you're buying?"
+    ],
+    [
+      "SELLER",
+      0,
+      "What S person gives up an item in return for being paid?"
+    ],
+    [
+      "SHOPPER",
+      0,
+      "What S person goes around a store looking for things to buy?"
+    ],
+    [
+      "PREPAID",
+      1,
+      "What P word tells you that the amount owed was paid before the item or service was used?"
+    ],
+    [
+      "PRICELESS",
+      1,
+      "What P word describes something so precious that no amount of money could replace it?"
+    ],
+    [
+      "SAVINGS",
+      0,
+      "What S money have you put aside instead of spending it?"
+    ],
+    [
+      "ALLOWANCE",
+      0,
+      "What A money might a kid get regularly to spend or save?"
+    ],
+    [
+      "CHANGEMACHINE",
+      1,
+      "What C device can take a bill and give you the same amount in coins?"
+    ],
+    [
+      "COINSLOT",
+      0,
+      "What C narrow opening can you drop a quarter into on a vending machine?"
+    ],
+    [
+      "PAPERRECEIPT",
+      0,
+      "What P slip can show the items you bought and what you paid?"
+    ],
+    [
+      "SUBTOTAL",
+      1,
+      "What S amount is found by adding items before the final taxes, fees, or adjustments?"
+    ],
+    [
+      "REFUND",
+      1,
+      "What R money can a shop give back when you return something you bought?"
+    ],
+    [
+      "ENTREPRENEUR",
+      2,
+      "What E person starts a business and takes on the risks of running it?"
+    ],
+    [
+      "SHOPKEEPER",
+      1,
+      "What S person runs a small shop where people can buy things?"
+    ],
+    [
+      "MARKETDAY",
+      1,
+      "What M day is set aside for sellers to set up stalls in a particular town?"
+    ],
+    [
+      "THRIFTSHOP",
+      1,
+      "What T store often sells used clothes and household goods at low prices?"
+    ],
+    [
+      "YARDSALE",
+      0,
+      "What Y event lets neighbors buy used things from tables on a lawn or driveway?"
+    ],
+    [
+      "BAKESALE",
+      0,
+      "What B event raises money by selling treats such as cookies and brownies?"
+    ],
+    [
+      "SILENTAUCTION",
+      2,
+      "What S sale has people privately write bids rather than calling offers out loud?"
+    ],
+    [
+      "TWOFORONE",
+      0,
+      "What T deal lets you get two matching items for the price of one?"
+    ],
+    [
+      "SAVINGSGOAL",
+      1,
+      "What S target amount helps you decide how much money to set aside for something?"
+    ],
+    [
+      "NEARESTTEN",
+      1,
+      "What N kind of rounding makes 74 into 70 rather than 80?"
+    ],
+    [
+      "PLACEVALUECHART",
+      1,
+      "What P chart uses columns for ones, tens, hundreds, and larger positions?"
+    ],
+    [
+      "FRACTIONSTRIP",
+      1,
+      "What F bar is divided into equal parts to help compare amounts like halves and quarters?"
+    ],
+    [
+      "MULTIPLICATIONFACT",
+      1,
+      "What M statement like “six times four equals twenty-four” can be memorized for quick arithmetic?"
+    ],
+    [
+      "THREEFOURTHS",
+      1,
+      "What T fraction names three pieces of a whole cut into four equal parts?"
+    ],
+    [
+      "LEAST",
+      0,
+      "What L word means the smallest amount compared with all the others?"
+    ],
+    [
+      "MAXIMUM",
+      1,
+      "What M word names the highest value in a range or the greatest amount allowed?"
+    ],
+    [
+      "UNEQUALGROUPS",
+      1,
+      "What U groups do not contain the same number of items?"
+    ],
+    [
+      "GROWINGPATTERN",
+      1,
+      "What G pattern adds more each time, such as towers with one, two, and then three blocks?"
+    ],
+    [
+      "ALTERNATING",
+      1,
+      "What A word describes switching back and forth between two choices, such as left, right, left, right?"
+    ],
+    [
+      "TRIANGLES",
+      0,
+      "What T shapes each have three sides, like the outline of a pennant?"
+    ],
+    [
+      "PICTOGRAPH",
+      2,
+      "What P data display uses repeated little images to stand for quantities?"
+    ],
+    [
+      "TALLYCHART",
+      1,
+      "What T table records counts using marks often grouped in fives?"
+    ],
+    [
+      "SURVEY",
+      1,
+      "What S method asks several people the same questions to learn their opinions?"
+    ],
+    [
+      "POLLINGPLACE",
+      1,
+      "What P location is set up for people to cast their votes in person?"
+    ],
+    [
+      "MINORITY",
+      2,
+      "What M group makes up less than half of the whole?"
+    ],
+    [
+      "PROPOSAL",
+      2,
+      "What P suggestion sets out a plan for other people to consider?"
+    ],
+    [
+      "COUNTERARGUMENT",
+      2,
+      "What C statement gives reasons for disagreeing with another person's claim?"
+    ],
+    [
+      "REASON",
+      0,
+      "What R explanation tells why you chose to do something?"
+    ],
+    [
+      "FACT",
+      0,
+      "What F statement can be checked to see whether it is true?"
+    ],
+    [
+      "VERIFIABLE",
+      2,
+      "What V adjective describes a claim that can be confirmed by checking the evidence?"
+    ],
+    [
+      "SECONDARYSOURCE",
+      2,
+      "What S type of source explains or interprets earlier evidence instead of providing a firsthand account?"
     ]
   ]
 }
