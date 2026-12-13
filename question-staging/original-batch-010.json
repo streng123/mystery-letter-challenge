@@ -841,6 +841,306 @@
       "FACESHIELD",
       1,
       "What F clear guard covers more of the face than safety glasses alone?"
+    ],
+    [
+      "FAMILY",
+      0,
+      "What F group can include the parents, kids, and grandparents who belong together?"
+    ],
+    [
+      "GRANDCHILD",
+      0,
+      "What G word are you to your grandma because you're her child's child?"
+    ],
+    [
+      "GRANDFATHER",
+      0,
+      "What G longer name means the dad of one of your parents?"
+    ],
+    [
+      "SISTER",
+      0,
+      "What S family word means a girl who shares one or both of your parents?"
+    ],
+    [
+      "BABYBROTHER",
+      0,
+      "What B name might you call a new little boy your parents bring home?"
+    ],
+    [
+      "STEPSISTER",
+      1,
+      "What S family word can mean the daughter of a parent's spouse from before they married?"
+    ],
+    [
+      "PARENTS",
+      0,
+      "What P word can name the grown-ups in a family who raise their children?"
+    ],
+    [
+      "GODPARENT",
+      2,
+      "What G person may promise to support a child during a baptism ceremony?"
+    ],
+    [
+      "ROOMMATE",
+      1,
+      "What R person might share one room with you at summer camp?"
+    ],
+    [
+      "PLAYMATE",
+      0,
+      "What P word means a buddy you play games with?"
+    ],
+    [
+      "FRIENDLY",
+      0,
+      "What F word describes someone who greets other people kindly?"
+    ],
+    [
+      "HOST",
+      0,
+      "What H person welcomes you and gives you a place to sit at their party?"
+    ],
+    [
+      "TOURIST",
+      1,
+      "What T visitor goes to a place away from home to see sights?"
+    ],
+    [
+      "PASSERBY",
+      1,
+      "What P word names someone walking past a place without stopping there?"
+    ],
+    [
+      "STRANGER",
+      0,
+      "What S word describes a person you have never met before?"
+    ],
+    [
+      "PEOPLE",
+      0,
+      "What P word for several persons completes “Three ___ waved to me from the bus”?"
+    ],
+    [
+      "SOMEONE",
+      0,
+      "What S word completes “___ rang the doorbell, but I couldn't tell who”?"
+    ],
+    [
+      "WELCOMEBACK",
+      0,
+      "What W greeting might you say to a friend who has just returned from vacation?"
+    ],
+    [
+      "INTRODUCTION",
+      1,
+      "What I greeting or announcement tells a new person another person's name?"
+    ],
+    [
+      "FIRSTNAME",
+      0,
+      "What F name comes before your other names, like “Ava” in “Ava Rose Green”?"
+    ],
+    [
+      "MIDDLENAME",
+      0,
+      "What M name comes between your first name and last name if you have one?"
+    ],
+    [
+      "SURNAME",
+      1,
+      "What S term means a family name rather than a name given to an individual child?"
+    ],
+    [
+      "FAMILYREUNION",
+      1,
+      "What F gathering brings relatives from different households together to see one another again?"
+    ],
+    [
+      "GROUPPHOTO",
+      0,
+      "What G picture shows several friends or relatives posing together, not just one person?"
+    ],
+    [
+      "PICTUREDAY",
+      0,
+      "What P day at school might you dress up for a photographer to visit?"
+    ],
+    [
+      "BIRTHDAYPARTY",
+      0,
+      "What B party helps celebrate that you're turning a year older?"
+    ],
+    [
+      "SLUMBERPARTY",
+      0,
+      "What S party means friends bring pajamas and sleep at the same house that night?"
+    ],
+    [
+      "TEAPARTY",
+      0,
+      "What T party might you have with cups and crackers for your dolls?"
+    ],
+    [
+      "CANDLES",
+      0,
+      "What C sticks can burn at their tips to make little flames on a cake?"
+    ],
+    [
+      "CIRCUSTENT",
+      0,
+      "What C huge tent shelters performers and a crowd watching acrobats or clowns?"
+    ],
+    [
+      "BIGTOP",
+      1,
+      "What B nickname is given to the biggest show tent in a traveling circus?"
+    ],
+    [
+      "JUGGLING",
+      1,
+      "What J act keeps several objects in motion by throwing and catching them in turn?"
+    ],
+    [
+      "FEATHERBOA",
+      2,
+      "What F long fluffy costume scarf is made of feathers rather than fabric?"
+    ],
+    [
+      "HIGHWIRE",
+      1,
+      "What H narrow cable can an acrobat cross far above the floor?"
+    ],
+    [
+      "ACROBAT",
+      1,
+      "What A performer does things like flips and balancing as part of a show?"
+    ],
+    [
+      "TRAPEZE",
+      1,
+      "What T bar on two ropes can an acrobat swing from high above the floor?"
+    ],
+    [
+      "SAFETYNET",
+      0,
+      "What S net under a circus act would catch a performer who fell?"
+    ],
+    [
+      "STAGEMANAGER",
+      2,
+      "What S theater worker coordinates the performers and crew and calls cues during a show?"
+    ],
+    [
+      "GREENROOM",
+      2,
+      "What G lounge lets performers wait before going onstage or relax between appearances?"
+    ],
+    [
+      "BOXOFFICE",
+      1,
+      "What B place at a theater sells tickets and can tell you what seats are left?"
+    ],
+    [
+      "TICKETTAKER",
+      0,
+      "What T person checks your ticket just before you go in to see a show?"
+    ],
+    [
+      "BALCONYSEAT",
+      1,
+      "What B seat lets you watch a stage from the raised upper level of a theater?"
+    ],
+    [
+      "FOLLOWSPOT",
+      2,
+      "What F theater lamp is aimed to keep its bright circle on a moving performer?"
+    ],
+    [
+      "SOUNDBOARD",
+      2,
+      "What S control panel lets an operator balance the loudness of different microphones at a live show?"
+    ],
+    [
+      "TELEPROMPTER",
+      2,
+      "What T screen shows a script near a camera so a speaker can read while looking ahead?"
+    ],
+    [
+      "OVATION",
+      2,
+      "What O word means loud, extended applause showing strong approval for a performance?"
+    ],
+    [
+      "FINALBOW",
+      0,
+      "What F bow can performers take at the very end before leaving the stage?"
+    ],
+    [
+      "ONSTAGE",
+      0,
+      "What O word describes an actor where the audience can see them perform?"
+    ],
+    [
+      "BACKSTAGEPASS",
+      1,
+      "What B badge lets someone go into the area behind the curtain where performers get ready?"
+    ],
+    [
+      "FERRISWHEEL",
+      0,
+      "What F giant wheel carries riders around in seats high above the fair?"
+    ],
+    [
+      "MERRYGOROUND",
+      0,
+      "What M ride carries toy horses or seats in a circle while music plays?"
+    ],
+    [
+      "FUNHOUSE",
+      1,
+      "What F carnival attraction often lets you walk through rooms with silly mirrors or moving floors?"
+    ],
+    [
+      "HAUNTEDHOUSE",
+      0,
+      "What H spooky building at a fair pretends to have ghosts inside?"
+    ],
+    [
+      "ROLLERCOASTER",
+      0,
+      "What R ride sends a little train zooming up and down steep tracks?"
+    ],
+    [
+      "LOOPDELOOP",
+      1,
+      "What L part of some rides takes the cars all the way upside down and back upright?"
+    ],
+    [
+      "BUMPERCARS",
+      0,
+      "What B little fair rides are built to bump safely against each other?"
+    ],
+    [
+      "CORNDOG",
+      0,
+      "What C fair snack puts a hot dog inside a fried cornmeal coating?"
+    ],
+    [
+      "SOFTPRETZEL",
+      0,
+      "What S chewy bread snack often comes twisted into a knot and sprinkled with salt?"
+    ],
+    [
+      "KETTLECORN",
+      1,
+      "What K popcorn has a thin sweet-and-salty coating from cooking with sugar and salt?"
+    ],
+    [
+      "RINGTOSS",
+      0,
+      "What R game asks you to throw rings so they land around pegs?"
     ]
   ]
 }
