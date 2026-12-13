@@ -2306,6 +2306,241 @@
       "HIDDENWORD",
       0,
       "What H word can you search for among mixed-up letters on a page?"
+    ],
+    [
+      "MAILBOXFLAG",
+      0,
+      "What M small flag can stick up to show there's a letter ready to collect?"
+    ],
+    [
+      "WINDOWSHUTTER",
+      1,
+      "What W panel can swing shut over a window to block light or weather?"
+    ],
+    [
+      "BLINDWAND",
+      1,
+      "What B thin rod can you twist to tilt the slats that cover a window?"
+    ],
+    [
+      "VENETIANBLIND",
+      2,
+      "What V covering has narrow, horizontal slats that can tilt open or be raised together?"
+    ],
+    [
+      "ROLLERBLIND",
+      1,
+      "What R fabric window shade rolls around a tube when you want to let daylight in?"
+    ],
+    [
+      "LACECURTAIN",
+      0,
+      "What L window curtain has tiny open patterns that let you see some daylight through?"
+    ],
+    [
+      "VALANCE",
+      2,
+      "What V short strip of fabric hangs across the top of a window, sometimes hiding the curtain rod?"
+    ],
+    [
+      "DRAPES",
+      1,
+      "What D heavy cloth panels hang beside a window and can be pulled across it?"
+    ],
+    [
+      "OPENSIGN",
+      0,
+      "What O sign on a shop door tells you customers are welcome to come in?"
+    ],
+    [
+      "WALKSIGNAL",
+      0,
+      "What W picture of a walking person tells people when they can start crossing?"
+    ],
+    [
+      "TRAFFICCONE",
+      0,
+      "What T orange funnel-shaped marker asks drivers to stay away from a spot?"
+    ],
+    [
+      "ROADBARRIER",
+      1,
+      "What R object may block part of a street so people can't drive into a work area?"
+    ],
+    [
+      "BACKHOE",
+      2,
+      "What B machine uses a digging bucket that pulls soil back toward its cab?"
+    ],
+    [
+      "ROADROLLER",
+      1,
+      "What R heavy machine presses new pavement down using a large steel drum?"
+    ],
+    [
+      "CONCRETEMIXER",
+      1,
+      "What C turning drum keeps a wet blend of sand, gravel, cement, and water mixed?"
+    ],
+    [
+      "TOWERCRANE",
+      1,
+      "What T tall lifting machine can carry loads up to workers on a high building?"
+    ],
+    [
+      "FLATBEDTRUCK",
+      1,
+      "What F truck has an open, level platform without a roof or tall walls for its load?"
+    ],
+    [
+      "TRACTORTRAILER",
+      1,
+      "What T large vehicle has a powered cab and a long separate part that carries freight?"
+    ],
+    [
+      "MOVINGVAN",
+      0,
+      "What M large van carries your furniture when you change homes?"
+    ],
+    [
+      "SNOWBLOWER",
+      0,
+      "What S machine picks up snow from a path and throws it aside?"
+    ],
+    [
+      "LEAFBLOWER",
+      0,
+      "What L tool sends out air to move leaves off a sidewalk?"
+    ],
+    [
+      "LAWNMOWER",
+      0,
+      "What L machine cuts the grass in a yard to make it shorter?"
+    ],
+    [
+      "HANDTRUCK",
+      1,
+      "What H upright two-wheeled cart can tip back to roll a stack of boxes?"
+    ],
+    [
+      "LUGGAGECART",
+      0,
+      "What L cart at an airport helps you push several suitcases at once?"
+    ],
+    [
+      "SHOPPINGBASKET",
+      0,
+      "What S basket with handles lets you carry a few things to the checkout?"
+    ],
+    [
+      "BALLOONBASKET",
+      0,
+      "What B carrier beneath a hot-air balloon holds the people taking a ride?"
+    ],
+    [
+      "HELIUMBALLOON",
+      1,
+      "What H balloon stays up in the air because the gas inside is lighter than air?"
+    ],
+    [
+      "LANDINGSTRIP",
+      1,
+      "What L marked stretch of level ground is long enough for a plane to touch down?"
+    ],
+    [
+      "HELIPAD",
+      1,
+      "What H small flat area lets a helicopter land without a runway?"
+    ],
+    [
+      "ALIEN",
+      0,
+      "What A make-believe character might come from another planet?"
+    ],
+    [
+      "SPACEWALK",
+      1,
+      "What S activity takes an astronaut outside a spacecraft while it is in space?"
+    ],
+    [
+      "SPACESUIT",
+      0,
+      "What S outfit provides air for an astronaut working outside a spacecraft?"
+    ],
+    [
+      "HOVERCRAFT",
+      2,
+      "What H vehicle rides on a cushion of air over surfaces such as water or flat ground?"
+    ],
+    [
+      "WAKEBOARD",
+      1,
+      "What W board can someone stand sideways on while being pulled across the water by a boat?"
+    ],
+    [
+      "BOATWAKE",
+      1,
+      "What B pattern of waves spreads behind a moving boat?"
+    ],
+    [
+      "MOORINGBUOY",
+      2,
+      "What M floating marker is connected to an anchor below and provides a place to secure a boat?"
+    ],
+    [
+      "DOCKCLEAT",
+      2,
+      "What D fitting with two horns gives a boat's rope a place to be fastened on a dock?"
+    ],
+    [
+      "LIFEBOAT",
+      0,
+      "What L small emergency boat lets people safely leave a ship that is in trouble?"
+    ],
+    [
+      "CATAMARAN",
+      2,
+      "What C boat or ship has two parallel hulls connected side by side?"
+    ],
+    [
+      "PONTOONBOAT",
+      1,
+      "What P boat has a wide deck supported on two or more long sealed floats?"
+    ],
+    [
+      "DINGHY",
+      1,
+      "What D small boat can take people from a larger boat to shore?"
+    ],
+    [
+      "CARFERRY",
+      1,
+      "What C ship carries vehicles and their passengers across water so they can drive off at the other side?"
+    ],
+    [
+      "CONTAINERSHIP",
+      2,
+      "What C cargo vessel carries stacks of matching metal boxes that can be loaded onto trucks?"
+    ],
+    [
+      "CARGOHOLD",
+      1,
+      "What C space inside a ship or plane is set aside for the goods it carries?"
+    ],
+    [
+      "STERN",
+      1,
+      "What S word means the back end of a boat, opposite its bow?"
+    ],
+    [
+      "STARBOARD",
+      2,
+      "What S word names a vessel's right side when you're looking toward its bow?"
+    ],
+    [
+      "GANGWAY",
+      2,
+      "What G walkway lets people board a ship from the dock?"
     ]
   ]
 }
