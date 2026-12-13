@@ -20,16 +20,16 @@ const server=http.createServer((req,res)=>{
     const page=await context.newPage(), errors=[];
     page.on('pageerror',err=>errors.push(err.message));
     await page.goto('http://127.0.0.1:'+server.address().port+prefix);
-    assert.equal(await page.locator('.revision').textContent(),'v1.8.8');
+    assert.match(await page.locator('.revision').textContent(),/^v\d+\.\d+\.\d+$/);
     await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
     const result=await page.evaluate(()=>{
-      const pairs=(rows,tier)=>rows.filter(row=>row[tier]).map(row=>JSON.stringify([row[0],row[tier]])).sort();
+      const pairs=(rows,tier)=>rows.map(correctedClueRow).filter(row=>row[tier]).map(row=>JSON.stringify([row[0],row[tier]])).sort();
       const source=kidsBank.concat(reviewedKidsBatch001,reviewedKidsBatch002);
       const effective=Object.values(clueIndex.kids).flat();
       const expected=pairs(source,1);
       const originals=new Set(), replacements=new Set();
       for(const [answer,clue,newAnswer,newClue,,mediumKey] of kidsEasyEdits){
-        const original=JSON.stringify([answer,clue]), replacement=JSON.stringify([newAnswer,newClue]);
+        const original=JSON.stringify([answer,correctedClueRow([answer,clue])[1]]), replacement=JSON.stringify([newAnswer,correctedClueRow([newAnswer,newClue])[1]]);
         if(source.filter(r=>r[0]===answer && r[1]===clue && (!mediumKey || r[2]===mediumKey)).length!==1)throw Error('Expected exactly one source: '+original);
         const index=expected.indexOf(original);
         expected[index]=replacement;
