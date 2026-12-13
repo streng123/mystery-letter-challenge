@@ -1601,6 +1601,181 @@
       "SHARING",
       0,
       "What S word means letting another person have some of what you have?"
+    ],
+    [
+      "ROOMTEMPERATURE",
+      1,
+      "What R phrase describes how warm food gets if you leave it indoors without cooling or heating it?"
+    ],
+    [
+      "HEATINDEX",
+      2,
+      "What H measurement estimates how hot the air feels by combining temperature and humidity?"
+    ],
+    [
+      "FAHRENHEIT",
+      1,
+      "What F temperature scale has 32 degrees for water freezing and 212 for boiling at standard pressure?"
+    ],
+    [
+      "DEGREES",
+      0,
+      "What D units tell how warm or cold it is when you read a thermometer?"
+    ],
+    [
+      "GELPACK",
+      1,
+      "What G soft pouch can store cold after being chilled or frozen?"
+    ],
+    [
+      "ICEMOLD",
+      0,
+      "What I tray makes frozen water take a shape, such as a star?"
+    ],
+    [
+      "FREEZEDRIED",
+      2,
+      "What F adjective describes food preserved by removing ice directly as vapor after freezing it?"
+    ],
+    [
+      "FREEZERBURN",
+      2,
+      "What F dry, pale patches on frozen food develop when moisture escapes from its surface?"
+    ],
+    [
+      "AIRCONDITIONER",
+      0,
+      "What A machine helps cool the air indoors on hot days?"
+    ],
+    [
+      "CENTRALHEATING",
+      2,
+      "What C system warms many rooms from a single main source rather than separate heaters?"
+    ],
+    [
+      "RADIATOR",
+      2,
+      "What R metal unit warms a room as hot water or steam flows inside it?"
+    ],
+    [
+      "BOILER",
+      2,
+      "What B machine warms water or makes steam to heat a building?"
+    ],
+    [
+      "HANDHELDFAN",
+      0,
+      "What H fan is small enough to hold while you cool your face?"
+    ],
+    [
+      "PARASOL",
+      1,
+      "What P light umbrella is carried for shade from the sun rather than rain protection?"
+    ],
+    [
+      "SHADETREE",
+      0,
+      "What S tree can you sit under to keep the sun off you?"
+    ],
+    [
+      "SUNLOUNGER",
+      1,
+      "What S long outdoor chair lets you lean back and stretch out your legs?"
+    ],
+    [
+      "PORCHSWING",
+      0,
+      "What P hanging seat can rock near the front door while you sit outside?"
+    ],
+    [
+      "PATIO",
+      0,
+      "What P flat paved area outside a house might have a table and chairs?"
+    ],
+    [
+      "DECKBOARD",
+      1,
+      "What D plank can be one of the long pieces forming the floor of an outdoor deck?"
+    ],
+    [
+      "SKYLIGHT",
+      1,
+      "What S window in a roof lets daylight reach an indoor room from above?"
+    ],
+    [
+      "LIGHTWELL",
+      2,
+      "What L open shaft brings daylight down to lower parts of a building?"
+    ],
+    [
+      "ROOFTOP",
+      0,
+      "What R top surface is the highest part of a building you can stand on?"
+    ],
+    [
+      "RIDGEVENT",
+      2,
+      "What R narrow roof opening along its highest line helps warm attic air escape?"
+    ],
+    [
+      "SOFFIT",
+      2,
+      "What S finished underside can cover the horizontal area underneath a roof overhang?"
+    ],
+    [
+      "ROOFSHINGLE",
+      1,
+      "What R flat piece overlaps many others to help keep rain off the roof?"
+    ],
+    [
+      "ROOFRAFTER",
+      2,
+      "What R sloping beam supports the roof surface from underneath?"
+    ],
+    [
+      "WINDPROOF",
+      1,
+      "What W word describes a coat made to block moving air from blowing through the fabric?"
+    ],
+    [
+      "DOWNJACKET",
+      1,
+      "What D warm coat uses light, fluffy feathers inside the lining to trap air?"
+    ],
+    [
+      "FAKEFUR",
+      0,
+      "What F soft material looks like animal fur but didn't come from an animal?"
+    ],
+    [
+      "TRENCHCOAT",
+      1,
+      "What T long raincoat often has a belt and two rows of buttons?"
+    ],
+    [
+      "TASSEL",
+      1,
+      "What T decoration is a bunch of loose threads hanging from a knot or cord?"
+    ],
+    [
+      "SWEATERVEST",
+      1,
+      "What S warm knitted top has openings for your arms but no sleeves?"
+    ],
+    [
+      "CROSSBODYBAG",
+      1,
+      "What C bag has a strap that goes over one shoulder across the body?"
+    ],
+    [
+      "SHOULDERSTRAP",
+      0,
+      "What S long band lets you carry a bag hanging from one shoulder?"
+    ],
+    [
+      "JACKETLINING",
+      1,
+      "What J inside layer of a coat can hide seams or make the coat feel warmer?"
     ]
   ]
 }
