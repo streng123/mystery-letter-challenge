@@ -4366,6 +4366,201 @@
       "NESTINGCUPS",
       0,
       "What N cups fit one inside another, with the smallest in the middle?"
+    ],
+    [
+      "READALOUD",
+      0,
+      "What R phrase tells you to read the words so others can hear?"
+    ],
+    [
+      "MAGICSPELL",
+      0,
+      "What M set of make-believe words might turn a story character into a frog?"
+    ],
+    [
+      "COFFEETABLE",
+      0,
+      "What C low table holds drinks in front of a living room couch?"
+    ],
+    [
+      "PAPERBOWL",
+      0,
+      "What P throwaway bowl is made of the same material as a paper plate?"
+    ],
+    [
+      "TRAVELCUP",
+      0,
+      "What T cup has a lid to keep your drink from spilling on trips?"
+    ],
+    [
+      "SHAPESORTER",
+      0,
+      "What S toy asks you to fit blocks through holes with matching outlines?"
+    ],
+    [
+      "CONNECTTHEDOTS",
+      0,
+      "What C activity makes a picture by joining numbered spots in order?"
+    ],
+    [
+      "DOCTORKIT",
+      0,
+      "What D play set has the tools to pretend to give your doll a checkup?"
+    ],
+    [
+      "TEASET",
+      0,
+      "What T set has little cups, saucers, and a pot for serving tea?"
+    ],
+    [
+      "KICKSCOOTER",
+      0,
+      "What K ride rolls when you push against the ground with one foot?"
+    ],
+    [
+      "PICKUPTRUCK",
+      0,
+      "What P vehicle carries people in front and things in an open space behind?"
+    ],
+    [
+      "SHARKFIN",
+      0,
+      "What S body part can look like a triangle sticking above the sea?"
+    ],
+    [
+      "RINGBOX",
+      0,
+      "What R tiny box holds jewelry made to go around a finger?"
+    ],
+    [
+      "FOSSILHUNT",
+      0,
+      "What F search looks for ancient plants or animals preserved in rocks?"
+    ],
+    [
+      "CLAYROLLER",
+      0,
+      "What C cylinder helps flatten clay like a baker flattens dough?"
+    ],
+    [
+      "GOALS",
+      0,
+      "What G word means things you want to work toward, like reading alone?"
+    ],
+    [
+      "DUCKDOWN",
+      0,
+      "What D phrase tells you to bend so your head misses a low branch?"
+    ],
+    [
+      "THESE",
+      0,
+      "What T word fits “I want ___ two, not those across the room”?"
+    ],
+    [
+      "THOSE",
+      0,
+      "What T word fits “I can see ___ birds way over there”?"
+    ],
+    [
+      "JUMPOVER",
+      0,
+      "What J phrase means spring up and land past something standing in your way?"
+    ],
+    [
+      "GYMMAT",
+      0,
+      "What G soft pad can cushion you when you practice rolling in class?"
+    ],
+    [
+      "ATTICLADDER",
+      0,
+      "What A ladder can fold down to help you reach the space under a roof?"
+    ],
+    [
+      "COUNTRYSIDE",
+      0,
+      "What C area has more fields and farms than tall buildings and busy streets?"
+    ],
+    [
+      "MAINSTREET",
+      0,
+      "What M road through the middle of a town often has many shops?"
+    ],
+    [
+      "HIGHWAYEXIT",
+      0,
+      "What H turnoff takes you from a fast road onto a smaller one?"
+    ],
+    [
+      "BLACKINK",
+      0,
+      "What B writing liquid leaves dark marks the same color as coal?"
+    ],
+    [
+      "BOOKSHELVES",
+      0,
+      "What B rows of boards keep books in order and off the floor?"
+    ],
+    [
+      "PENCILERASER",
+      0,
+      "What P small pink piece at the end of a pencil lets you remove mistakes?"
+    ],
+    [
+      "TOESEAM",
+      1,
+      "What T little ridge near the end of a sock joins the fabric above and below the toes?"
+    ],
+    [
+      "CLAYCUTTER",
+      1,
+      "What C craft tool can press a chosen outline all the way through a flattened piece of soft clay?"
+    ],
+    [
+      "RIMTAPE",
+      2,
+      "What R strip covers spoke holes on the inside of a bicycle wheel so they don't damage the tube?"
+    ],
+    [
+      "HEATDUCT",
+      2,
+      "What H enclosed channel carries warm air from a furnace to another room?"
+    ],
+    [
+      "ARCHBRACE",
+      2,
+      "What A curved diagonal support joins a post and a beam to help steady a structure?"
+    ],
+    [
+      "YARDRAKE",
+      0,
+      "What Y tool has many thin teeth to gather leaves outside?"
+    ],
+    [
+      "DOGCRATE",
+      0,
+      "What D carrier with a door gives a dog a place to rest while traveling?"
+    ],
+    [
+      "STILTS",
+      0,
+      "What S long poles can you stand on to look much taller?"
+    ],
+    [
+      "WAVEHELLO",
+      0,
+      "What W phrase means greeting someone by moving your hand instead of speaking?"
+    ],
+    [
+      "LOVABLE",
+      0,
+      "What L word describes someone who is very easy to love?"
+    ],
+    [
+      "REUSECENTER",
+      1,
+      "What R place gives used furniture or supplies a chance to be taken and used again?"
     ]
   ]
 }
