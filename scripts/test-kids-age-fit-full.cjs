@@ -2,14 +2,16 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs'), http=require('node:http'), path=require('node:path');
 const {execFileSync}=require('node:child_process');
 const {chromium}=require('playwright');
-const root=path.resolve(__dirname,'..');
+const root=path.resolve(__dirname,'..'), prefix='/mystery-letter-challenge/';
 const mime={'.html':'text/html','.js':'text/javascript','.svg':'image/svg+xml','.webmanifest':'application/manifest+json'};
 const changed=new Set(['index.html','app.js','sw.js','kids-age-fit.js']);
 const baseline='7050133428f1385a58d8dccbf7908566f2222936';
 const old=new Map([...changed].filter(f=>f!=='kids-age-fit.js').map(f=>[f,execFileSync('git',['show',baseline+':'+f],{cwd:root})]));
 let candidate=false;
 const server=http.createServer((req,res)=>{
-  const file=new URL(req.url,'http://localhost').pathname.slice(1)||'index.html';
+  const pathname=new URL(req.url,'http://localhost').pathname;
+  if(!pathname.startsWith(prefix))return res.writeHead(404).end();
+  const file=pathname.slice(prefix.length)||'index.html';
   const full=path.resolve(root,file);
   if(!full.startsWith(root+'/')||!fs.existsSync(full)||!fs.statSync(full).isFile())return res.writeHead(404).end();
   res.setHeader('Content-Type',mime[path.extname(full)]||'application/octet-stream');
@@ -22,7 +24,7 @@ const scan=()=> {
 };
 (async()=>{
  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
- const url='http://127.0.0.1:'+server.address().port+'/';
+ const url='http://127.0.0.1:'+server.address().port+prefix;
  let browser;
  try{
   browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||'/usr/bin/chromium'});
@@ -37,7 +39,7 @@ const scan=()=> {
    const old=clueIndex.kids.A.find(row=>row[0]==='ABDICATE'&&row[2]);
    localStorage.setItem('mysteryHistory',JSON.stringify([[{
      word:'A',cat:'Saved test',d:1,clues:[{answer:old[0],text:old[2]}],
-     progress:{args:[],solved:[false],answers:['ABDI'],elapsed:11}
+     progress:{solved:[false],answers:['ABDI'],elapsed:11}
    }]]));
   });
   candidate=true;
@@ -72,7 +74,7 @@ const scan=()=> {
   await p.getByText('✓ Correct!',{exact:false}).waitFor();
   const cached=await p.evaluate(async()=> (await (await caches.open('mystery-prod-v1810')).keys()).some(x=>new URL(x.url).pathname.endsWith('/kids-age-fit.js')));
   assert(cached);
-  assert(!(await p.evaluate(async()=>await caches.keys())).includes('mystery-prod-v189'));
+  await p.waitForFunction(async()=> !(await caches.keys()).includes('mystery-prod-v189'));
   await ctx.setOffline(true);
   await p.reload();
   assert.equal(await p.locator('.revision').textContent(),'v1.8.10');
