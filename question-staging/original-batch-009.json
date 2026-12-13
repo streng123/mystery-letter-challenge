@@ -2691,6 +2691,316 @@
       "SLUSHY",
       0,
       "What S word describes snow that's partly melted and splashes like water?"
+    ],
+    [
+      "DIAMONDS",
+      0,
+      "What D card suit has red shapes like squares standing on a corner?"
+    ],
+    [
+      "CLUBS",
+      0,
+      "What C card suit has black symbols that look like leaves of clover?"
+    ],
+    [
+      "WILDCARD",
+      1,
+      "What W card is allowed to stand for any other card in some games?"
+    ],
+    [
+      "POKERFACE",
+      2,
+      "What P expression gives nothing away even when something surprises you?"
+    ],
+    [
+      "SHUFFLECARDS",
+      0,
+      "What S phrase means to mix the deck so the cards aren't in order?"
+    ],
+    [
+      "SOLITAIRE",
+      1,
+      "What S card game can be played by a single person moving cards into ordered piles?"
+    ],
+    [
+      "MATCHINGGAME",
+      0,
+      "What M game asks you to find cards with the same pictures and pair them?"
+    ],
+    [
+      "REDLIGHTGREENLIGHT",
+      0,
+      "What R game tells you when to freeze or run using traffic-light colors?"
+    ],
+    [
+      "DUCKDUCKGOOSE",
+      0,
+      "What D game has seated players and a tapper who chooses one to chase them?"
+    ],
+    [
+      "CAPTURETHEFLAG",
+      1,
+      "What C team game has players try to take an opponent's flag back to their own side?"
+    ],
+    [
+      "FOLLOWTHELEADER",
+      0,
+      "What F game asks you to copy whatever the first person in line does?"
+    ],
+    [
+      "TAGGER",
+      0,
+      "What T player tries to touch someone else to make them “it”?"
+    ],
+    [
+      "TEAMCAPTAIN",
+      0,
+      "What T player has the job of leading the group in a game?"
+    ],
+    [
+      "AWAYGAME",
+      1,
+      "What A match is played at another team's court or field, not yours?"
+    ],
+    [
+      "SCOREKEEPER",
+      1,
+      "What S person records which team got each point during a game?"
+    ],
+    [
+      "CASTLING",
+      2,
+      "What C special chess move shifts both your king and your rook in the same turn?"
+    ],
+    [
+      "PROMOTION",
+      2,
+      "What P chess rule changes a pawn into another piece when it reaches the farthest row?"
+    ],
+    [
+      "ENPASSANT",
+      2,
+      "What E special pawn capture treats an opponent's first double step as though it had advanced only one square?"
+    ],
+    [
+      "STALEMATE",
+      2,
+      "What S chess draw happens when the player to move is not in check but cannot make a legal move?"
+    ],
+    [
+      "CHESSQUEEN",
+      1,
+      "What C piece in chess moves any open distance straight or diagonally?"
+    ],
+    [
+      "CHESSKNIGHT",
+      1,
+      "What C piece in chess moves in an L and can jump over other pieces?"
+    ],
+    [
+      "CHESSROOK",
+      1,
+      "What C castle-shaped piece in chess can move any open distance straight across or up and down?"
+    ],
+    [
+      "PAWN",
+      1,
+      "What P small chess piece can move ahead one space but usually captures diagonally?"
+    ],
+    [
+      "DOMINORUN",
+      1,
+      "What D line of tiles is set up so the first one knocks over the rest in turn?"
+    ],
+    [
+      "PUZZLEBOARD",
+      1,
+      "What P flat tray can hold a partly finished jigsaw so you can move it out of the way?"
+    ],
+    [
+      "TANGRAM",
+      2,
+      "What T puzzle uses seven flat geometric pieces that can form a square or many silhouettes?"
+    ],
+    [
+      "LOGICPUZZLE",
+      1,
+      "What L puzzle gives you facts to combine to work out the only answer?"
+    ],
+    [
+      "STARTOVER",
+      0,
+      "What S phrase tells you to put the pieces back and begin again?"
+    ],
+    [
+      "WINNER",
+      0,
+      "What W person finishes ahead of everyone else in a contest?"
+    ],
+    [
+      "REMATCH",
+      1,
+      "What R game lets the same opponents play again after their first contest?"
+    ],
+    [
+      "TOURNAMENT",
+      1,
+      "What T competition has a set of games to find the best player or team?"
+    ],
+    [
+      "MEDALIST",
+      2,
+      "What M term describes an athlete awarded gold, silver, or bronze at a competition?"
+    ],
+    [
+      "TROPHYCASE",
+      0,
+      "What T glass cabinet can show awards a school has won?"
+    ],
+    [
+      "HALFTIMESHOW",
+      1,
+      "What H performance happens during the break midway through a sports game?"
+    ],
+    [
+      "TEAMMASCOT",
+      0,
+      "What T character might dress as a lion to cheer on your school team?"
+    ],
+    [
+      "MOUTHGUARD",
+      1,
+      "What M pad fits over the teeth to protect them during some sports?"
+    ],
+    [
+      "SHINGUARD",
+      1,
+      "What S pad protects the front of your lower leg when you play soccer?"
+    ],
+    [
+      "LACROSSESTICK",
+      1,
+      "What L piece of sports gear has a pocket of netting for carrying and throwing a ball?"
+    ],
+    [
+      "CROQUET",
+      2,
+      "What C lawn game is played by hitting balls with mallets through little wire arches?"
+    ],
+    [
+      "MINIATUREGOLF",
+      1,
+      "What M game has short putting holes with fun obstacles like toy windmills?"
+    ],
+    [
+      "PUTTINGGREEN",
+      1,
+      "What P area of closely cut grass has the hole you tap a golf ball toward?"
+    ],
+    [
+      "GOLFBAG",
+      0,
+      "What G tall bag holds the clubs you bring onto a course?"
+    ],
+    [
+      "TEEBOX",
+      2,
+      "What T marked area is where golfers take their first shot on a hole?"
+    ],
+    [
+      "SANDTRAP",
+      1,
+      "What S sandy hollow can make a golf ball harder to hit out?"
+    ],
+    [
+      "CHIPSHOT",
+      2,
+      "What C short golf shot hops the ball over nearby grass before it rolls on the green?"
+    ],
+    [
+      "BOWLINGSHOES",
+      0,
+      "What B shoes might you borrow so you can slide a little while bowling?"
+    ],
+    [
+      "BOWLINGSTRIKE",
+      1,
+      "What B result is when you knock down all ten pins on the first try in a frame?"
+    ],
+    [
+      "CUEBALL",
+      1,
+      "What C usually white ball do you hit directly with a stick in pool?"
+    ],
+    [
+      "POOLCUE",
+      1,
+      "What P long stick has a padded tip for striking the white ball on a pool table?"
+    ],
+    [
+      "EIGHTBALL",
+      1,
+      "What E usually black pool ball has the number eight in a white circle?"
+    ],
+    [
+      "BIRDIE",
+      1,
+      "What B nickname is given to the feathered or plastic object hit back and forth in badminton?"
+    ],
+    [
+      "BANKSHOT",
+      2,
+      "What B basketball shot hits the backboard and then drops into the basket?"
+    ],
+    [
+      "LAYUP",
+      1,
+      "What L close basketball shot is made with one hand while moving toward the basket?"
+    ],
+    [
+      "BOUNCEPASS",
+      1,
+      "What B throw sends the basketball off the floor once before it reaches a teammate?"
+    ],
+    [
+      "ALLEYOOP",
+      2,
+      "What A basketball play has one player pass high near the rim and another catch and score before landing?"
+    ],
+    [
+      "DOUBLEDRIBBLE",
+      2,
+      "What D basketball violation happens if you resume bouncing after stopping and holding the ball?"
+    ],
+    [
+      "TRAVELING",
+      2,
+      "What T basketball violation happens when a player holding the ball takes too many steps without dribbling?"
+    ],
+    [
+      "TIPOFF",
+      1,
+      "What T basketball play starts a game when the referee tosses the ball between two jumpers?"
+    ],
+    [
+      "THREEPOINTER",
+      1,
+      "What T basket is worth one more point than a normal field goal because it's made from beyond the arc?"
+    ],
+    [
+      "FOREHAND",
+      1,
+      "What F tennis stroke swings from the side of the hand that is holding the racket?"
+    ],
+    [
+      "DOUBLEFAULT",
+      2,
+      "What D tennis mistake loses a point after both attempts to serve miss?"
+    ],
+    [
+      "BREAKPOINT",
+      2,
+      "What B point in tennis will win a game for the player receiving the serve if they win it?"
     ]
   ]
 }
