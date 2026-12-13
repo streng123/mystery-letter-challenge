@@ -376,6 +376,236 @@
       "SCORELINE",
       2,
       "What S shallow groove is marked in card stock so a fold stays neat and straight?"
+    ],
+    [
+      "ORANGEZEST",
+      1,
+      "What O thin outside layer of citrus peel can be grated to add bright flavor to cakes?"
+    ],
+    [
+      "NAVELORANGE",
+      1,
+      "What N orange has a round mark that looks like a belly button at one end?"
+    ],
+    [
+      "APPLEBLOSSOM",
+      0,
+      "What A flower from a fruit tree can lead to an apple growing later?"
+    ],
+    [
+      "APPLECRISP",
+      0,
+      "What A warm dessert has baked apple slices under a crunchy crumb topping?"
+    ],
+    [
+      "APPLEBUTTER",
+      1,
+      "What A dark fruit spread is cooked until thick and doesn't have to contain dairy?"
+    ],
+    [
+      "APPLECIDER",
+      0,
+      "What A drink is pressed from apples and is often served warm in fall?"
+    ],
+    [
+      "FRUITPOP",
+      0,
+      "What F frozen snack on a stick can be made by freezing fruit juice?"
+    ],
+    [
+      "JELLYDOUGHNUT",
+      0,
+      "What J round doughnut has sweet jam inside instead of a hole?"
+    ],
+    [
+      "CREAMPUFF",
+      1,
+      "What C hollow pastry is filled with something soft like whipped cream?"
+    ],
+    [
+      "ECLAIR",
+      2,
+      "What E long pastry is made from choux dough and often filled with cream and iced with chocolate?"
+    ],
+    [
+      "OFFSETSPATULA",
+      2,
+      "What O frosting tool has a bend that lifts its handle above its flat blade?"
+    ],
+    [
+      "EGGWHITES",
+      0,
+      "What E clear parts of raw eggs turn white after cooking?"
+    ],
+    [
+      "EGGSEPARATOR",
+      1,
+      "What E kitchen tool holds the yolk while it lets the whites drain through?"
+    ],
+    [
+      "SUNNYSIDEUP",
+      1,
+      "What S style of fried egg leaves the round yolk visible on top without turning the egg over?"
+    ],
+    [
+      "OMELET",
+      0,
+      "What O dish can fold beaten cooked eggs around cheese or vegetables?"
+    ],
+    [
+      "FRIEDEGG",
+      0,
+      "What F egg is cracked into a pan and cooked without its shell?"
+    ],
+    [
+      "NONSTICKPAN",
+      1,
+      "What N pan has a special surface meant to release food without it sticking?"
+    ],
+    [
+      "OVENSAFE",
+      1,
+      "What O label tells you a dish can withstand being heated inside an oven?"
+    ],
+    [
+      "MUFFINPAN",
+      0,
+      "What M metal tray has deep round wells to bake small breakfast cakes?"
+    ],
+    [
+      "LATTICETOP",
+      2,
+      "What L pie crust has crossed strips that leave openings to see the filling?"
+    ],
+    [
+      "TUBEPAN",
+      2,
+      "What T pan has a hollow center post that helps heat reach the middle of a tall cake?"
+    ],
+    [
+      "SHEETCAKE",
+      1,
+      "What S cake is baked in a wide rectangular pan and served in squares?"
+    ],
+    [
+      "LAYERCAKE",
+      0,
+      "What L cake stacks rounds with icing or jam between them?"
+    ],
+    [
+      "CHEESECAKE",
+      0,
+      "What C smooth dessert is often made with cream cheese over a crumb crust?"
+    ],
+    [
+      "ICECREAMCAKE",
+      0,
+      "What I kind of cake stays in the freezer so its ice cream won't melt?"
+    ],
+    [
+      "CARROTCAKE",
+      0,
+      "What C spiced cake gets its name from a grated orange vegetable in the batter?"
+    ],
+    [
+      "PUFFPASTRY",
+      2,
+      "What P dough rises into light, flaky layers because steam separates many folded layers of butter and dough?"
+    ],
+    [
+      "RAISINBREAD",
+      0,
+      "What R loaf has tiny dried grapes baked inside its slices?"
+    ],
+    [
+      "DINNERROLLS",
+      0,
+      "What D small breads can people pass around to eat with their main meal?"
+    ],
+    [
+      "SELFRISINGFLOUR",
+      2,
+      "What S flour already has a leavening ingredient mixed in?"
+    ],
+    [
+      "BREADFLOUR",
+      2,
+      "What B flour usually has more protein than all-purpose flour to help make a chewy loaf?"
+    ],
+    [
+      "FLOURMILL",
+      1,
+      "What F building or machine grinds grains until they become powder for baking?"
+    ],
+    [
+      "BENCHSCRAPER",
+      2,
+      "What B flat baking tool can divide sticky dough or lift it from a work surface?"
+    ],
+    [
+      "FERMENTATION",
+      2,
+      "What F process lets yeast use sugars and release gas to make bread dough rise?"
+    ],
+    [
+      "KNEADING",
+      1,
+      "What K action presses and folds dough repeatedly, helping it become smooth and stretchy?"
+    ],
+    [
+      "BREADCRUMB",
+      0,
+      "What B tiny dry piece from a loaf can be part of a crunchy coating?"
+    ],
+    [
+      "PANKO",
+      2,
+      "What P Japanese-style crumbs are light, airy flakes often used for crisp coatings?"
+    ],
+    [
+      "GRITS",
+      1,
+      "What G warm breakfast food is made from coarsely ground corn cooked in liquid?"
+    ],
+    [
+      "PORRIDGE",
+      1,
+      "What P thick, warm breakfast food is made by simmering grain in water or milk?"
+    ],
+    [
+      "STEELCUTOATS",
+      2,
+      "What S oats are chopped into coarse pieces rather than steamed and rolled into flakes?"
+    ],
+    [
+      "VANILLAEXTRACT",
+      1,
+      "What V strong-smelling liquid can add the flavor of vanilla beans to cake batter?"
+    ],
+    [
+      "CINNAMONSUGAR",
+      0,
+      "What C topping mixes sugar with the brown spice often sprinkled on toast?"
+    ],
+    [
+      "RAVIOLI",
+      1,
+      "What R pasta pockets have a filling between two sheets, often in the shape of a square?"
+    ],
+    [
+      "TORTELLINI",
+      1,
+      "What T filled pasta is formed into little rings rather than flat squares?"
+    ],
+    [
+      "PIEROGI",
+      2,
+      "What P Eastern European dumplings are often filled with mashed potato and folded into half moons?"
+    ],
+    [
+      "DOUGHHOOK",
+      2,
+      "What D curved stand-mixer attachment stretches and kneads bread dough?"
     ]
   ]
 }
