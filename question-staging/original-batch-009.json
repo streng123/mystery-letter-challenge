@@ -3001,6 +3001,311 @@
       "BREAKPOINT",
       2,
       "What B point in tennis will win a game for the player receiving the serve if they win it?"
+    ],
+    [
+      "PASTRYCHEF",
+      1,
+      "What P kitchen worker specializes in desserts such as tarts, cakes, and croissants?"
+    ],
+    [
+      "SCHOOLCOOK",
+      0,
+      "What S worker makes hot lunches for students to eat in the cafeteria?"
+    ],
+    [
+      "TEACHERAIDE",
+      1,
+      "What T worker helps the main teacher by working with students in class?"
+    ],
+    [
+      "PRINCIPAL",
+      0,
+      "What P person is in charge of running a school?"
+    ],
+    [
+      "SCHOOLNURSE",
+      0,
+      "What S worker can give you a bandage if you scrape your knee at recess?"
+    ],
+    [
+      "ARTTEACHER",
+      0,
+      "What A person shows your class how to do things like paint or draw?"
+    ],
+    [
+      "MUSICTEACHER",
+      0,
+      "What M person teaches students to read notes and play songs?"
+    ],
+    [
+      "DANCETEACHER",
+      0,
+      "What D person shows a class how to move and step to music?"
+    ],
+    [
+      "CAMPCOUNSELOR",
+      1,
+      "What C worker leads activities and looks after a group of kids at a camp?"
+    ],
+    [
+      "TRUCKDRIVER",
+      0,
+      "What T job means steering a big truck to places where goods are delivered?"
+    ],
+    [
+      "POSTMASTER",
+      2,
+      "What P person manages the operation of a local post office?"
+    ],
+    [
+      "TRAINENGINEER",
+      1,
+      "What T worker at the controls makes a train move or stop?"
+    ],
+    [
+      "WEATHERREPORTER",
+      0,
+      "What W person on the news tells you whether to expect sun or rain?"
+    ],
+    [
+      "FILMEDITOR",
+      1,
+      "What F worker chooses which recorded shots to keep and puts them in the right order?"
+    ],
+    [
+      "NOVELIST",
+      1,
+      "What N word names a writer of long made-up stories published as books?"
+    ],
+    [
+      "AUTHOR",
+      0,
+      "What A name on a book cover tells who wrote the words?"
+    ],
+    [
+      "PROOFREADER",
+      1,
+      "What P reader checks a piece of writing for errors like typos before it's printed?"
+    ],
+    [
+      "PUBLISHER",
+      1,
+      "What P company prepares a writer's work and makes it available as a book or magazine?"
+    ],
+    [
+      "TRANSLATOR",
+      1,
+      "What T worker rewrites a letter from one language into another?"
+    ],
+    [
+      "NEWSANCHOR",
+      1,
+      "What N person presents the main stories and introduces reports during a TV newscast?"
+    ],
+    [
+      "RADIOHOST",
+      1,
+      "What R person introduces songs and talks to guests on a show heard over the air?"
+    ],
+    [
+      "FARMHAND",
+      1,
+      "What F worker helps out with day-to-day farm chores such as feeding livestock?"
+    ],
+    [
+      "COWHAND",
+      1,
+      "What C ranch worker helps move and look after a herd of cattle?"
+    ],
+    [
+      "ORCHARDIST",
+      2,
+      "What O word names someone who grows and manages trees for fruit or nuts?"
+    ],
+    [
+      "DAIRYFARMER",
+      0,
+      "What D farmer raises cows mainly to produce milk?"
+    ],
+    [
+      "POULTRYFARMER",
+      1,
+      "What P farmer raises birds such as chickens or turkeys for food?"
+    ],
+    [
+      "APIARIST",
+      2,
+      "What A word means someone who manages colonies of honeybees?"
+    ],
+    [
+      "PETGROOMER",
+      0,
+      "What P worker washes pets, brushes their coats, and can trim their fur?"
+    ],
+    [
+      "DOGSITTER",
+      0,
+      "What D person looks after your dog while you're away?"
+    ],
+    [
+      "NANNY",
+      0,
+      "What N person is hired to care for children regularly at their home?"
+    ],
+    [
+      "TOOTHFAIRY",
+      0,
+      "What T make-believe visitor might leave money under your pillow for a lost tooth?"
+    ],
+    [
+      "OPTICIAN",
+      2,
+      "What O worker fits eyeglass frames and checks that the lenses match the prescription?"
+    ],
+    [
+      "AUDIOLOGIST",
+      2,
+      "What A specialist tests hearing and helps people who have trouble hearing?"
+    ],
+    [
+      "SURVEYOR",
+      2,
+      "What S worker measures land and helps mark where a property boundary lies?"
+    ],
+    [
+      "METEOROLOGIST",
+      1,
+      "What M scientist studies the atmosphere to understand and forecast weather?"
+    ],
+    [
+      "ASTRONOMER",
+      1,
+      "What A scientist studies objects in space such as stars and planets?"
+    ],
+    [
+      "ENTOMOLOGIST",
+      2,
+      "What E scientist specializes in insects?"
+    ],
+    [
+      "ORNITHOLOGIST",
+      2,
+      "What O scientist specializes in birds?"
+    ],
+    [
+      "BOTANIST",
+      1,
+      "What B scientist specializes in plants?"
+    ],
+    [
+      "ECOLOGIST",
+      2,
+      "What E scientist studies how living things interact with each other and their surroundings?"
+    ],
+    [
+      "GEOLOGIST",
+      1,
+      "What G scientist studies rocks and the processes that shape Earth's solid surface?"
+    ],
+    [
+      "HYDROLOGIST",
+      2,
+      "What H scientist studies where water goes as it moves over land or through soil?"
+    ],
+    [
+      "SEISMOLOGIST",
+      2,
+      "What S scientist studies earthquakes and how their waves travel through Earth?"
+    ],
+    [
+      "CURATOR",
+      2,
+      "What C museum worker selects and cares for items in a collection?"
+    ],
+    [
+      "ARTRESTORER",
+      2,
+      "What A worker repairs damage to an artwork while trying to preserve the original?"
+    ],
+    [
+      "TAILOR",
+      1,
+      "What T worker adjusts clothes such as a suit so they'll fit one person properly?"
+    ],
+    [
+      "MILLINER",
+      2,
+      "What M worker designs and makes hats, traditionally especially women's hats?"
+    ],
+    [
+      "UPHOLSTERER",
+      2,
+      "What U worker puts fabric covers and fresh padding on furniture?"
+    ],
+    [
+      "CABINETMAKER",
+      1,
+      "What C woodworking job makes fitted cupboards and other fine furniture?"
+    ],
+    [
+      "WOODTURNER",
+      2,
+      "What W craftsperson shapes bowls or chair legs from wood spinning on a lathe?"
+    ],
+    [
+      "COOPER",
+      2,
+      "What C traditional craftsperson builds wooden barrels using curved boards and hoops?"
+    ],
+    [
+      "PIANOTUNER",
+      1,
+      "What P worker adjusts the strings of a keyboard instrument so each key has the right pitch?"
+    ],
+    [
+      "STONEMASON",
+      2,
+      "What S craftsperson shapes blocks of stone and fits them into a wall or building?"
+    ],
+    [
+      "ROOFER",
+      0,
+      "What R worker puts shingles on the top of a house?"
+    ],
+    [
+      "TILESETTER",
+      1,
+      "What T worker puts ceramic squares or rectangles on floors and walls?"
+    ],
+    [
+      "ARCHITECT",
+      1,
+      "What A designer draws plans for buildings that are going to be built?"
+    ],
+    [
+      "STREETSWEEPER",
+      0,
+      "What S vehicle uses large brushes to clear loose leaves and dirt from roads?"
+    ],
+    [
+      "GARBAGECOLLECTOR",
+      0,
+      "What G worker empties the trash cans people put beside the street?"
+    ],
+    [
+      "DRYCLEANER",
+      1,
+      "What D business can clean delicate clothes that shouldn't be washed in water?"
+    ],
+    [
+      "TRAVELAGENT",
+      1,
+      "What T worker helps people arrange trips by finding flights, hotels, and other bookings?"
+    ],
+    [
+      "BARISTA",
+      1,
+      "What B worker makes coffee drinks such as cappuccinos?"
     ]
   ]
 }
