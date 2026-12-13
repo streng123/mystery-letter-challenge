@@ -181,6 +181,296 @@
       "PACKFRAME",
       2,
       "What P rigid structure supports a backpack's load and helps it hold its shape?"
+    ],
+    [
+      "LOOKALIKE",
+      0,
+      "What L word means a person who looks almost exactly like somebody else?"
+    ],
+    [
+      "MISMATCH",
+      1,
+      "What M word describes two things paired together that don't go well, like wheels of different sizes?"
+    ],
+    [
+      "PAIRS",
+      0,
+      "What P groups of two do you make while sorting matching socks?"
+    ],
+    [
+      "TRIPLE",
+      1,
+      "What T word means make three times as much, like using three cups instead of one?"
+    ],
+    [
+      "GROUP",
+      0,
+      "What G word can mean several people standing together to take a photo?"
+    ],
+    [
+      "LOOSEN",
+      0,
+      "What L word means make a knot less tight so it can come apart?"
+    ],
+    [
+      "NEXTTO",
+      0,
+      "What N phrase means right beside something, like sitting beside your friend?"
+    ],
+    [
+      "NEAREST",
+      0,
+      "What N word means the shop you'd get to first because it's the shortest walk?"
+    ],
+    [
+      "STRONGEST",
+      0,
+      "What S word fits the person who can lift the most weight?"
+    ],
+    [
+      "UNTIL",
+      0,
+      "What U word fits here: “Wait ___ the bell rings, then you can go”?"
+    ],
+    [
+      "DURING",
+      0,
+      "What D word fits here: “We stayed inside ___ the storm”?"
+    ],
+    [
+      "CHANGE",
+      0,
+      "What C money does a cashier hand back when you pay more than you owe?"
+    ],
+    [
+      "TIPJAR",
+      1,
+      "What T small container lets customers leave a little extra money for the workers?"
+    ],
+    [
+      "SKIPCOUNT",
+      1,
+      "What S phrase means to count by jumps of the same size, like 3, 6, 9, 12?"
+    ],
+    [
+      "TALLYMARK",
+      1,
+      "What T short stroke is drawn for each thing counted, usually grouped into fives?"
+    ],
+    [
+      "TALLTALE",
+      1,
+      "What T story makes something sound much bigger than it really was, just for fun?"
+    ],
+    [
+      "NURSERYRHYME",
+      0,
+      "What N short rhyme for young children might start with “Jack and Jill”?"
+    ],
+    [
+      "SINGALONG",
+      0,
+      "What S kind of song time invites everyone listening to join in?"
+    ],
+    [
+      "LYRIC",
+      1,
+      "What L word describes a written line of a song rather than a note of the melody?"
+    ],
+    [
+      "SING",
+      0,
+      "What S word means to use your voice to make music with words or notes?"
+    ],
+    [
+      "TUTU",
+      0,
+      "What T stiff skirt sticks out around a ballet dancer's waist?"
+    ],
+    [
+      "PRANCE",
+      1,
+      "What P word means to step in a high, bouncy way as a proud pony might?"
+    ],
+    [
+      "LINEDANCE",
+      1,
+      "What L dance has rows of people facing the same way and doing matching steps without partners?"
+    ],
+    [
+      "FOLKDANCE",
+      2,
+      "What F dance is passed down as part of a region or community's traditions?"
+    ],
+    [
+      "ANNOUNCER",
+      1,
+      "What A person uses a microphone at a game to tell the crowd who's playing and what happened?"
+    ],
+    [
+      "SPECTATOR",
+      1,
+      "What S word means someone who watches a game without taking part?"
+    ],
+    [
+      "FOOTLIGHTS",
+      2,
+      "What F row of lamps at the front edge of a stage shines upward at the performers?"
+    ],
+    [
+      "STAGEFRIGHT",
+      1,
+      "What S feeling makes a performer's knees shake before they walk out in front of a crowd?"
+    ],
+    [
+      "STAGEPROP",
+      1,
+      "What S object, such as a fake phone, might actors pick up or use during a play?"
+    ],
+    [
+      "STAGESET",
+      1,
+      "What S scene built for a play can look like a room or a street?"
+    ],
+    [
+      "COSTUMEPARTY",
+      0,
+      "What C party might you dress like a pirate or a fairy to attend?"
+    ],
+    [
+      "WIGCAP",
+      2,
+      "What W stretchy mesh piece can keep natural hair flat under a wig?"
+    ],
+    [
+      "HAIRNET",
+      1,
+      "What H mesh covering helps keep a cook's loose hairs from falling into food?"
+    ],
+    [
+      "LIPGLOSS",
+      0,
+      "What L makeup adds shine to your lips?"
+    ],
+    [
+      "CONFETTI",
+      0,
+      "What C tiny bits of colored paper can fly through the air at a celebration?"
+    ],
+    [
+      "GARLAND",
+      1,
+      "What G long decoration made from leaves or flowers can be hung across a doorway?"
+    ],
+    [
+      "PAPERSNOWFLAKE",
+      0,
+      "What P decoration opens into a snowflake shape after you snip holes in folded paper?"
+    ],
+    [
+      "TISSUEPAPER",
+      0,
+      "What T thin, soft paper is often tucked on top of presents in gift bags?"
+    ],
+    [
+      "CREPEPAPER",
+      1,
+      "What C paper for party streamers has tiny wrinkles so it stretches when pulled?"
+    ],
+    [
+      "TEALIGHT",
+      1,
+      "What T small candle in a shallow little cup is often tucked inside a holder?"
+    ],
+    [
+      "WAXPAPER",
+      1,
+      "What W coated paper helps keep sticky candy from clinging to its wrapper?"
+    ],
+    [
+      "ALUMINUMFOIL",
+      1,
+      "What A thin, shiny metal sheet can you crimp over a dish to cover leftovers?"
+    ],
+    [
+      "BAKINGSHEET",
+      1,
+      "What B flat metal tray holds cookies in the oven?"
+    ],
+    [
+      "PARCHMENTPAPER",
+      2,
+      "What P heat-resistant paper keeps biscuits from sticking to a tray in the oven?"
+    ],
+    [
+      "RICER",
+      2,
+      "What R tool presses cooked potato through tiny holes into fine strands?"
+    ],
+    [
+      "MORTARANDPESTLE",
+      2,
+      "What M pair of tools consists of a bowl and a rounded crusher for grinding spices?"
+    ],
+    [
+      "MEASURINGSPOONS",
+      1,
+      "What M set lets you scoop exact teaspoons or tablespoons instead of guessing?"
+    ],
+    [
+      "STANDMIXER",
+      1,
+      "What S kitchen appliance uses powered beaters over a bowl without you holding the appliance?"
+    ],
+    [
+      "BAKINGSODA",
+      2,
+      "What B kitchen ingredient fizzes when it is mixed with vinegar because it is sodium bicarbonate?"
+    ],
+    [
+      "CORNSTARCH",
+      2,
+      "What C powder from maize can thicken a sauce when stirred into water and heated?"
+    ],
+    [
+      "SHORTENING",
+      2,
+      "What S solid fat used in dough helps make a pie crust tender and flaky?"
+    ],
+    [
+      "GANACHE",
+      2,
+      "What G glossy chocolate mixture is made by stirring warm cream into chocolate?"
+    ],
+    [
+      "MERINGUE",
+      2,
+      "What M foam of whipped egg whites and sugar can be baked into light, crisp cookies?"
+    ],
+    [
+      "FONDANT",
+      2,
+      "What F smooth sugar paste can be rolled out like dough to cover a cake?"
+    ],
+    [
+      "POWDEREDSUGAR",
+      1,
+      "What P finely ground sweetener can be dusted over a cake like white snow?"
+    ],
+    [
+      "PIPINGBAG",
+      1,
+      "What P cone-shaped bag can you squeeze to write with frosting?"
+    ],
+    [
+      "CANDYMOLD",
+      1,
+      "What C tray with hollow shapes can turn melted chocolate into stars or hearts?"
+    ],
+    [
+      "ICECRUSHER",
+      1,
+      "What I tool breaks large ice cubes into tiny pieces for drinks?"
     ]
   ]
 }
