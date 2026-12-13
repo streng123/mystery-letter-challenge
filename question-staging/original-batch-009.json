@@ -2561,6 +2561,136 @@
       "BATHE",
       0,
       "What B word means to wash yourself in a tub of water?"
+    ],
+    [
+      "PADDLEBOARD",
+      1,
+      "What P floating board can you stand on and move with a long paddle?"
+    ],
+    [
+      "PADDLING",
+      0,
+      "What P action moves a canoe when you push water behind you with a paddle?"
+    ],
+    [
+      "KAYAKING",
+      1,
+      "What K activity involves sitting low in a small boat and using a paddle with two blades?"
+    ],
+    [
+      "SAILCLOTH",
+      2,
+      "What S strong fabric is made for a boat's sails to catch wind without stretching too much?"
+    ],
+    [
+      "TENTSTAKE",
+      1,
+      "What T peg holds a tent or its ropes in place when pushed into the ground?"
+    ],
+    [
+      "PICNICBLANKET",
+      0,
+      "What P cloth can you spread on grass so you can sit down and eat?"
+    ],
+    [
+      "RAINFLY",
+      2,
+      "What R waterproof outer cover fits over a tent to keep rain off the inner fabric?"
+    ],
+    [
+      "GROUNDSHEET",
+      1,
+      "What G waterproof sheet can be spread under a tent to keep its floor clean?"
+    ],
+    [
+      "SLEEPINGPAD",
+      1,
+      "What S pad can go under your sleeping bag to soften hard ground?"
+    ],
+    [
+      "MOSQUITONET",
+      0,
+      "What M net can be hung above a bed to keep biting mosquitoes away?"
+    ],
+    [
+      "CAMPFIRESONG",
+      0,
+      "What C song might everyone sing while sitting around a fire at camp?"
+    ],
+    [
+      "LOGPILE",
+      0,
+      "What L stack can store cut pieces of wood until they're needed for a fire?"
+    ],
+    [
+      "WALKIETALKIE",
+      0,
+      "What W handheld radio lets friends talk when they are too far apart to shout?"
+    ],
+    [
+      "WATERCANTEEN",
+      1,
+      "What W sturdy bottle often has a strap so campers can carry their drink hands-free?"
+    ],
+    [
+      "MESSKIT",
+      2,
+      "What M small nesting set contains dishes and tools for eating and cooking while camping?"
+    ],
+    [
+      "ENAMELMUG",
+      2,
+      "What E metal cup has a glass-like coating that can chip if the cup is dropped?"
+    ],
+    [
+      "SCENICOVERLOOK",
+      2,
+      "What S stop along a road lets people look down over a valley or take in a wide view?"
+    ],
+    [
+      "LOOKOUTTOWER",
+      1,
+      "What L tall structure lets people climb to a high spot to watch over the surrounding area?"
+    ],
+    [
+      "CROSSROADS",
+      1,
+      "What C place is where two roads meet and continue across each other?"
+    ],
+    [
+      "TRAILFORK",
+      1,
+      "What T place on a hiking path offers two branches leading in different directions?"
+    ],
+    [
+      "STREAMBANK",
+      1,
+      "What S sloping land runs right along the edges of a small flowing creek?"
+    ],
+    [
+      "HEADSTREAM",
+      2,
+      "What H small upper branch of a river flows from near the source and joins larger channels downstream?"
+    ],
+    [
+      "OXBOWLAKE",
+      2,
+      "What O crescent-shaped lake can form when a river cuts off one of its loops?"
+    ],
+    [
+      "ICESCRAPER",
+      0,
+      "What I flat-edged tool helps chip frost off a car window?"
+    ],
+    [
+      "SNOWBRUSH",
+      0,
+      "What S brush can sweep loose snow off a parked car?"
+    ],
+    [
+      "SLUSHY",
+      0,
+      "What S word describes snow that's partly melted and splashes like water?"
     ]
   ]
 }
