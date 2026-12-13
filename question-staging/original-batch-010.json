@@ -4,7 +4,7 @@
     400,
     200
   ],
-  "status": "partial_reviewed",
+  "status": "editorial_reviewed",
   "coverageScope": "whole_game",
   "rows": [
     [
@@ -4721,6 +4721,291 @@
       "HARVESTFESTIVAL",
       1,
       "What H event celebrates the season when ripe crops are gathered from fields?"
+    ],
+    [
+      "BABYFOOD",
+      0,
+      "What B soft food comes in little jars for someone just learning to eat?"
+    ],
+    [
+      "BUBBLY",
+      0,
+      "What B word describes a drink with lots of tiny bubbles that pop?"
+    ],
+    [
+      "PORCHROOF",
+      0,
+      "What P roof keeps the space right outside a home's front door dry?"
+    ],
+    [
+      "JACKETPOCKET",
+      0,
+      "What J pocket keeps small things at hand in the coat you're wearing?"
+    ],
+    [
+      "COUNTINGCHIP",
+      1,
+      "What C small flat piece can represent one item when you model an adding problem?"
+    ],
+    [
+      "NUMBERCHART",
+      1,
+      "What N table lists numerals in order and helps you spot patterns as you count?"
+    ],
+    [
+      "MULTIPLICATIONCHART",
+      1,
+      "What M table shows answers such as 28 where the row for four meets the column for seven?"
+    ],
+    [
+      "SUBTRACTIONFACT",
+      1,
+      "What S bit of math knowledge is shown by a statement like “8 minus 3 equals 5”?"
+    ],
+    [
+      "PERCENTKEY",
+      1,
+      "What P button on a calculator carries a slash with a little circle on each side?"
+    ],
+    [
+      "NEGATIVEINTEGER",
+      1,
+      "What N kind of number lies to the left of zero on a number line and has no fraction part?"
+    ],
+    [
+      "OPPOSITENUMBERS",
+      1,
+      "What O pair of numbers sits the same distance from zero in different directions, like 3 and −3?"
+    ],
+    [
+      "COORDINATEPLANE",
+      2,
+      "What C flat grid uses crossed number lines to give locations with two numbers?"
+    ],
+    [
+      "YCOORDINATE",
+      2,
+      "What Y value in an ordered pair says how far above or below the horizontal axis a point lies?"
+    ],
+    [
+      "ORDEREDPAIR",
+      1,
+      "What O pair of numbers names the position of a point by giving its across value before its up-down value?"
+    ],
+    [
+      "CIRCULARSECTOR",
+      2,
+      "What C region is bounded by two radii and an arc and looks like a pizza wedge?"
+    ],
+    [
+      "CENTRALANGLE",
+      2,
+      "What C angle has its corner at the center of a circle and its rays out toward the edge?"
+    ],
+    [
+      "INSCRIBEDANGLE",
+      2,
+      "What I angle has its vertex on a circle and both sides along chords?"
+    ],
+    [
+      "ROTATIONCENTER",
+      1,
+      "What R fixed point do you turn a figure around during a geometry rotation?"
+    ],
+    [
+      "ENLARGEMENT",
+      1,
+      "What E action makes a picture larger while keeping all its proportions the same?"
+    ],
+    [
+      "SIMILARSHAPES",
+      1,
+      "What S name describes two figures with matching proportions even though they may be different sizes?"
+    ],
+    [
+      "CONGRUENTSHAPES",
+      2,
+      "What C matching figures can be moved, turned, or flipped to fit exactly on top of each other?"
+    ],
+    [
+      "SINE",
+      2,
+      "What S ratio in a right triangle divides the side opposite the chosen angle by the hypotenuse?"
+    ],
+    [
+      "TRIGONOMETRY",
+      2,
+      "What T branch of math studies how angles and side lengths are related in triangles?"
+    ],
+    [
+      "OBTUSETRIANGLE",
+      1,
+      "What O triangle has one angle wider than a right angle?"
+    ],
+    [
+      "SUPPLEMENTARYANGLES",
+      2,
+      "What S pair of angles has measures that add to 180 degrees?"
+    ],
+    [
+      "COMPLEMENTARYANGLES",
+      2,
+      "What C pair of angles has measures that add to 90 degrees?"
+    ],
+    [
+      "VERTICALANGLES",
+      2,
+      "What V pair sits across from each other where two lines cross and has equal measures?"
+    ],
+    [
+      "ALGEBRA",
+      1,
+      "What A branch of math often uses letters for unknown numbers in equations?"
+    ],
+    [
+      "QUADRATICEQUATION",
+      2,
+      "What Q equation has a squared unknown as its highest power after simplifying?"
+    ],
+    [
+      "RATEOFCHANGE",
+      2,
+      "What R quantity compares how much the output changes for a change in input?"
+    ],
+    [
+      "VARIABLES",
+      1,
+      "What V letters can stand for quantities that can take different values in math problems?"
+    ],
+    [
+      "DISTRIBUTIVEPROPERTY",
+      2,
+      "What D rule explains why multiplying 4 by a sum gives the same result as multiplying each part by 4 and adding?"
+    ],
+    [
+      "ASSOCIATIVEPROPERTY",
+      2,
+      "What A rule says you can regroup numbers when adding them without changing their order or total?"
+    ],
+    [
+      "ADDITIVEIDENTITY",
+      2,
+      "What A name describes zero because adding it to any number leaves that number unchanged?"
+    ],
+    [
+      "ROUNDING",
+      1,
+      "What R step changes a number to a nearby ten or hundred so it's easier to use?"
+    ],
+    [
+      "ESTIMATION",
+      1,
+      "What E process gives you a close idea of an amount without working out its exact value?"
+    ],
+    [
+      "AVERAGE",
+      1,
+      "What A number can be found by adding several scores and dividing by how many there are?"
+    ],
+    [
+      "MODE",
+      1,
+      "What M number appears most often in a list of data?"
+    ],
+    [
+      "PERCENTILE",
+      2,
+      "What P cutoff is a value below which roughly a given percentage of the data lies?"
+    ],
+    [
+      "STANDARDDEVIATION",
+      2,
+      "What S measure of spread is the square root of the variance?"
+    ],
+    [
+      "GRAPHTITLE",
+      1,
+      "What G heading tells readers what the bars or dots on a chart are about?"
+    ],
+    [
+      "SCATTERGRAPH",
+      2,
+      "What S plot uses one dot for each pair of measurements and can reveal relationships between the two variables?"
+    ],
+    [
+      "POPULATION",
+      1,
+      "What P term means the whole group a survey wants to learn about, not just the people asked?"
+    ],
+    [
+      "REFRACTINGTELESCOPE",
+      2,
+      "What R kind of telescope forms an image using a main lens rather than a main mirror?"
+    ],
+    [
+      "ELECTROMAGNETICSPECTRUM",
+      2,
+      "What E full range of waves includes radio waves, visible light, and X-rays?"
+    ],
+    [
+      "SOLARFLARE",
+      2,
+      "What S sudden release of energy on the Sun produces a burst of radiation?"
+    ],
+    [
+      "SUNSPOT",
+      1,
+      "What S darker patch on the Sun's visible surface is cooler than the area around it?"
+    ],
+    [
+      "ASTEROIDBELT",
+      1,
+      "What A region between Mars and Jupiter is home to many rocky objects orbiting the Sun?"
+    ],
+    [
+      "TIDALLOCKING",
+      2,
+      "What T effect explains why the Moon keeps essentially the same side facing Earth?"
+    ],
+    [
+      "KITCHENCHAIR",
+      0,
+      "What K seat might you pull up to the table for breakfast?"
+    ],
+    [
+      "SLEEVEBUTTON",
+      0,
+      "What S fastener holds a shirt sleeve closed at the wrist?"
+    ],
+    [
+      "CANDYBOWL",
+      0,
+      "What C bowl near a front door might hold sweets for visitors in costume?"
+    ],
+    [
+      "PLACEHOLDERZERO",
+      2,
+      "What P digit in 206 shows there are no tens and keeps two in the hundreds place?"
+    ],
+    [
+      "GRAVITYASSIST",
+      2,
+      "What G maneuver changes a spacecraft's speed relative to the Sun by flying past a moving planet?"
+    ],
+    [
+      "ASTRONOMICALCLOCK",
+      2,
+      "What A clock displays sky information such as Moon phases or the Sun's apparent position along with time?"
+    ],
+    [
+      "DECILE",
+      2,
+      "What D cutoff divides ordered data into groups of one tenth each?"
+    ],
+    [
+      "HELIOPAUSE",
+      2,
+      "What H boundary marks where the Sun's outward solar wind gives way to the surrounding interstellar medium?"
     ]
   ]
 }
