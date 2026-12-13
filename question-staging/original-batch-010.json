@@ -606,6 +606,241 @@
       "SHIMMER",
       1,
       "What S word means to shine with a soft, wavering light like sunlight on water?"
+    ],
+    [
+      "TOYROBOT",
+      0,
+      "What T plaything might walk across a floor with stiff legs and blinking lights?"
+    ],
+    [
+      "PROGRAMMING",
+      1,
+      "What P word means writing instructions that a computer can carry out?"
+    ],
+    [
+      "BLOCKCODE",
+      1,
+      "What B way of writing a program uses colored puzzle pieces you fit together on screen?"
+    ],
+    [
+      "DOUBLETAP",
+      0,
+      "What D touchscreen action means tapping the same spot twice quickly?"
+    ],
+    [
+      "SWIPE",
+      0,
+      "What S movement slides your finger across a screen to show the next page?"
+    ],
+    [
+      "TVREMOTE",
+      0,
+      "What T hand-held control lets you change channels from across the room?"
+    ],
+    [
+      "BATTERYPACK",
+      1,
+      "What B unit holds several cells together to supply electricity as one piece?"
+    ],
+    [
+      "BATTERYCHARGER",
+      0,
+      "What B device can bring power back to batteries made to be used again?"
+    ],
+    [
+      "CHARGINGDOCK",
+      1,
+      "What C cradle holds a device upright while it refills the device's battery?"
+    ],
+    [
+      "POWERADAPTER",
+      1,
+      "What P device can change electricity from an outlet to the type and level a small device needs?"
+    ],
+    [
+      "POWERSTRIP",
+      1,
+      "What P bar has several outlets so multiple devices can plug into one wall socket?"
+    ],
+    [
+      "CABLETIE",
+      1,
+      "What C plastic strap loops through its own head and locks around a bundle of wires?"
+    ],
+    [
+      "FLASHLIGHTBEAM",
+      0,
+      "What F narrow patch of light can you aim ahead while walking after dark?"
+    ],
+    [
+      "CAMPINGLANTERN",
+      0,
+      "What C lamp can light up a whole campsite instead of one narrow spot?"
+    ],
+    [
+      "READINGLIGHT",
+      0,
+      "What R small lamp can shine on your book without lighting the whole room?"
+    ],
+    [
+      "ELECTRODE",
+      2,
+      "What E conductor carries current into or out of a substance such as the material inside a battery?"
+    ],
+    [
+      "CLOSEDCIRCUIT",
+      2,
+      "What C path for current is complete, with no gap to stop the flow?"
+    ],
+    [
+      "CIRCUITDIAGRAM",
+      2,
+      "What C drawing uses symbols to show which electrical components are connected, without showing their physical shapes?"
+    ],
+    [
+      "SERIESCIRCUIT",
+      2,
+      "What S circuit connects devices one after another along a single path for current?"
+    ],
+    [
+      "PARALLELCIRCUIT",
+      2,
+      "What P circuit has separate branches across the same two connection points?"
+    ],
+    [
+      "RESISTANCE",
+      2,
+      "What R electrical property measures opposition to current and is measured in ohms?"
+    ],
+    [
+      "ELECTRICALINSULATOR",
+      2,
+      "What E type of material lets very little electrical current flow through it, like plastic around a wire?"
+    ],
+    [
+      "HANDCRANK",
+      1,
+      "What H handle can be turned in circles to power something without using a motor?"
+    ],
+    [
+      "DRIVEBELT",
+      2,
+      "What D flexible loop transfers turning motion between pulleys in a machine?"
+    ],
+    [
+      "TENSION",
+      2,
+      "What T force pulls along a rope or cable when the ends are pulled apart?"
+    ],
+    [
+      "SPROCKET",
+      2,
+      "What S toothed wheel fits into the links of a chain, as on a bicycle?"
+    ],
+    [
+      "RATCHET",
+      2,
+      "What R mechanism lets a wheel turn step by step in one direction while blocking reverse motion?"
+    ],
+    [
+      "SOCKETWRENCH",
+      1,
+      "What S tool uses a removable cup-shaped piece to grip and turn the head of a bolt?"
+    ],
+    [
+      "TORQUEWRENCH",
+      2,
+      "What T tool can tighten a fastener to a specified torque?"
+    ],
+    [
+      "HEXKEY",
+      1,
+      "What H small L-shaped tool turns a screw with a six-sided hole in its head?"
+    ],
+    [
+      "THUMBSCREW",
+      1,
+      "What T screw has a broad or ridged head designed to be turned without a tool?"
+    ],
+    [
+      "DRILLCHUCK",
+      2,
+      "What D piece opens and closes to grip the bit at the front of a drill?"
+    ],
+    [
+      "DRILLPRESS",
+      2,
+      "What D bench-mounted machine moves a spinning drill bit straight down toward a workpiece?"
+    ],
+    [
+      "CLAMP",
+      0,
+      "What C tool keeps two pieces from moving while glue between them dries?"
+    ],
+    [
+      "BENCHVISE",
+      2,
+      "What B tool fixed to a workbench grips an object between two jaws as you work on it?"
+    ],
+    [
+      "MEASURINGTAPE",
+      0,
+      "What M long marked strip bends so you can measure around something round?"
+    ],
+    [
+      "BUBBLELEVEL",
+      1,
+      "What B tool shows a surface is horizontal when the bubble in its vial rests between two lines?"
+    ],
+    [
+      "PLUMBBOB",
+      2,
+      "What P pointed weight hangs on a string to show a true vertical line?"
+    ],
+    [
+      "HAMMERCLAW",
+      0,
+      "What H fork-shaped end of a hammer can pull a nail back out?"
+    ],
+    [
+      "COPINGSAW",
+      2,
+      "What C hand saw with a narrow blade stretched in a U-shaped frame can follow tight curves?"
+    ],
+    [
+      "MITERJOINT",
+      2,
+      "What M joint joins two angled ends, like the meeting corners of many picture frames?"
+    ],
+    [
+      "WOODDOWEL",
+      1,
+      "What W smooth wooden rod can fit into matching holes to help join two pieces?"
+    ],
+    [
+      "TENON",
+      2,
+      "What T projecting tab on a piece of wood is shaped to fit into a matching socket?"
+    ],
+    [
+      "RASP",
+      2,
+      "What R coarse file with separate raised teeth can quickly shape wood?"
+    ],
+    [
+      "HANDPLANE",
+      2,
+      "What H tool shaves thin curls from wood when its blade is pushed along a board?"
+    ],
+    [
+      "SAFETYGLASSES",
+      0,
+      "What S clear glasses help protect your eyes from workshop dust and flying bits?"
+    ],
+    [
+      "FACESHIELD",
+      1,
+      "What F clear guard covers more of the face than safety glasses alone?"
     ]
   ]
 }
