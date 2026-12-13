@@ -606,6 +606,246 @@
       "DOUGHHOOK",
       2,
       "What D curved stand-mixer attachment stretches and kneads bread dough?"
+    ],
+    [
+      "ATOM",
+      1,
+      "What A tiny building block is the smallest unit that retains an element's chemical identity?"
+    ],
+    [
+      "ELECTRONCLOUD",
+      2,
+      "What E model shows the space around an atom's center where its electrons are likely to be found?"
+    ],
+    [
+      "ATOMICNUCLEUS",
+      2,
+      "What A very small central part of an atom contains its protons and almost all its mass?"
+    ],
+    [
+      "CATION",
+      2,
+      "What C type of ion has a positive charge?"
+    ],
+    [
+      "ANION",
+      2,
+      "What A type of ion has a negative charge?"
+    ],
+    [
+      "ATOMICNUMBER",
+      2,
+      "What A number identifies an element by showing how many protons are in each atom?"
+    ],
+    [
+      "PERIODICTABLE",
+      1,
+      "What P chart organizes elements by proton number and groups ones that behave similarly in columns?"
+    ],
+    [
+      "ELEMENT",
+      1,
+      "What E kind of pure substance is made of just one kind of atom, such as gold?"
+    ],
+    [
+      "CHEMICALFORMULA",
+      2,
+      "What C notation uses symbols and numbers to show what atoms are present, as H₂O does for water?"
+    ],
+    [
+      "METALLOID",
+      2,
+      "What M element category includes substances such as silicon with properties between those of metals and nonmetals?"
+    ],
+    [
+      "HALOGEN",
+      2,
+      "What H element group includes chlorine, bromine, and iodine in a single column of the periodic table?"
+    ],
+    [
+      "SILICON",
+      1,
+      "What S element, abundant in sand as a compound, is used to make many computer chips?"
+    ],
+    [
+      "ALUMINUM",
+      0,
+      "What A light metal is used for shiny kitchen foil?"
+    ],
+    [
+      "SILVER",
+      0,
+      "What S shiny gray metal shares its name with the award for second place?"
+    ],
+    [
+      "IRONOXIDE",
+      2,
+      "What I compound forms when iron combines with oxygen, as happens in some kinds of rust?"
+    ],
+    [
+      "BRONZE",
+      1,
+      "What B alloy mainly contains copper and tin and is also the color of a third-place medal?"
+    ],
+    [
+      "STAINLESSSTEEL",
+      1,
+      "What S metal alloy is used for spoons because it resists rust better than ordinary steel?"
+    ],
+    [
+      "GALVANIZED",
+      2,
+      "What G word describes steel given a layer of zinc to protect it from rust?"
+    ],
+    [
+      "MAGNETIC",
+      0,
+      "What M word describes a paper clip that can be pulled toward a magnet?"
+    ],
+    [
+      "ELECTRICFIELD",
+      2,
+      "What E invisible region describes the force a charge would feel at different points?"
+    ],
+    [
+      "STATICELECTRICITY",
+      1,
+      "What S effect can make a rubbed balloon stick to a wall without using a wire?"
+    ],
+    [
+      "PHYSICALCHANGE",
+      1,
+      "What P kind of change only alters form, like cutting paper, without making a new substance?"
+    ],
+    [
+      "PHYSICALPROPERTY",
+      2,
+      "What P trait like color or density can be observed without changing what a material is made of?"
+    ],
+    [
+      "BRITTLENESS",
+      2,
+      "What B trait causes something like a dry cracker to snap rather than bend?"
+    ],
+    [
+      "MALLEABILITY",
+      2,
+      "What M property lets a material be hammered into thin sheets without breaking?"
+    ],
+    [
+      "TENSILESTRENGTH",
+      2,
+      "What T property measures how much pulling stress a material can take before breaking?"
+    ],
+    [
+      "COMPRESSION",
+      2,
+      "What C action squeezes something so its parts move closer together?"
+    ],
+    [
+      "TORSION",
+      2,
+      "What T kind of loading twists a material around its length?"
+    ],
+    [
+      "ACCELERATION",
+      1,
+      "What A measurement tells how quickly a moving object's velocity changes?"
+    ],
+    [
+      "AVERAGESPEED",
+      1,
+      "What A measure divides the whole distance of a trip by the full time it took?"
+    ],
+    [
+      "SPEEDOMETER",
+      1,
+      "What S gauge shows how fast a car is moving right now?"
+    ],
+    [
+      "TERMINALVELOCITY",
+      2,
+      "What T constant downward speed can occur when air resistance balances a falling object's weight?"
+    ],
+    [
+      "SURFACETENSION",
+      2,
+      "What S effect makes water resist stretching at its surface, helping tiny insects stay on top?"
+    ],
+    [
+      "IMMISCIBLE",
+      2,
+      "What I word describes liquids such as oil and water that don't mix evenly together?"
+    ],
+    [
+      "EMULSIFIER",
+      2,
+      "What E ingredient helps two liquids like oil and water stay mixed instead of separating?"
+    ],
+    [
+      "COLLOID",
+      2,
+      "What C mixture has tiny particles dispersed through another material without quickly settling?"
+    ],
+    [
+      "MIXTURE",
+      1,
+      "What M combination such as sand and salt contains more than one substance?"
+    ],
+    [
+      "HOMOGENEOUS",
+      2,
+      "What H word describes a mixture with the same composition in every portion?"
+    ],
+    [
+      "DILUTION",
+      2,
+      "What D process reduces the concentration of a liquid mixture by adding more solvent?"
+    ],
+    [
+      "INDICATOR",
+      2,
+      "What I chemical can reveal a condition, such as whether a solution is acidic, by changing color?"
+    ],
+    [
+      "LITMUS",
+      2,
+      "What L dye used in test paper turns red in acid and blue in a base?"
+    ],
+    [
+      "CITRICACID",
+      2,
+      "What C acid helps give lemons and limes their tart taste?"
+    ],
+    [
+      "SUCROSE",
+      2,
+      "What S sugar made of glucose and fructose is familiar as table sugar?"
+    ],
+    [
+      "STARCH",
+      1,
+      "What S material stores energy in plants and is found in foods like potatoes or corn?"
+    ],
+    [
+      "PROTEIN",
+      1,
+      "What P nutrient found in beans and eggs is built from smaller parts called amino acids?"
+    ],
+    [
+      "WATERMOLECULE",
+      1,
+      "What W group of two hydrogen atoms and one oxygen atom is written H₂O?"
+    ],
+    [
+      "CONDENSE",
+      1,
+      "What C verb describes what water vapor does when it cools into drops?"
+    ],
+    [
+      "CLOUDFORMATION",
+      1,
+      "What C process begins when moisture condenses into little droplets or freezes into ice crystals in the air?"
     ]
   ]
 }
