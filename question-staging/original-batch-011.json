@@ -1711,6 +1711,341 @@
       "TASTINGMENU",
       2,
       "What T restaurant menu serves a sequence of small portions so diners can try many dishes?"
+    ],
+    [
+      "FLOODWATER",
+      1,
+      "What F water overflows onto land that is normally dry?"
+    ],
+    [
+      "RIVERSIDE",
+      0,
+      "What R place is directly alongside a river?"
+    ],
+    [
+      "CREEKBED",
+      0,
+      "What C bottom can be stony when you look through the clear water?"
+    ],
+    [
+      "WATERCURRENT",
+      1,
+      "What W movement can carry a floating leaf downstream even with no wind?"
+    ],
+    [
+      "STREAM",
+      0,
+      "What S word means a small river that flows through a field or woods?"
+    ],
+    [
+      "RIVULET",
+      2,
+      "What R word names a very small stream or a trickle flowing in a little channel?"
+    ],
+    [
+      "RIVERISLAND",
+      0,
+      "What R land has flowing water from the same river on all sides?"
+    ],
+    [
+      "SHOAL",
+      2,
+      "What S shallow area may rise from the seafloor and be difficult for deep boats to cross?"
+    ],
+    [
+      "LEVEE",
+      2,
+      "What L raised bank helps prevent a river from spreading onto nearby low land?"
+    ],
+    [
+      "FLOODWALL",
+      2,
+      "What F solid barrier blocks rising water from reaching the buildings behind it?"
+    ],
+    [
+      "FLOODGATE",
+      2,
+      "What F movable barrier can be shut to block high water from entering an area?"
+    ],
+    [
+      "CANALLOCK",
+      2,
+      "What C gated chamber raises or lowers boats by changing the level of water inside?"
+    ],
+    [
+      "CANALBOAT",
+      1,
+      "What C boat is made to travel through a narrow, human-made waterway?"
+    ],
+    [
+      "BARGE",
+      1,
+      "What B flat-bottomed boat often carries heavy loads on a river?"
+    ],
+    [
+      "FLOATINGHOME",
+      0,
+      "What F house rests on the surface of water instead of a foundation on land?"
+    ],
+    [
+      "BOATSLIP",
+      1,
+      "What B narrow space alongside a dock can hold one boat?"
+    ],
+    [
+      "SEAWALL",
+      1,
+      "What S barrier along a coast protects the land from waves?"
+    ],
+    [
+      "RIPRAP",
+      2,
+      "What R layer of large loose stones helps keep moving water from wearing away a bank?"
+    ],
+    [
+      "SHORELINE",
+      1,
+      "What S line shows where land meets a body of water?"
+    ],
+    [
+      "GORGE",
+      1,
+      "What G steep, narrow valley may have a river running far down at the bottom?"
+    ],
+    [
+      "GULLY",
+      1,
+      "What G narrow channel may be worn into a hillside by flowing rainwater?"
+    ],
+    [
+      "WASHOUT",
+      1,
+      "What W damage happens when fast-moving water carries away some of a road or path?"
+    ],
+    [
+      "CLIFFEDGE",
+      0,
+      "What C edge is at the top of a steep drop where a cliff begins?"
+    ],
+    [
+      "PLUNGEPOOL",
+      2,
+      "What P deep basin forms where a waterfall continually hits the rock below?"
+    ],
+    [
+      "CASCADE",
+      1,
+      "What C word can name water falling down a series of steep rock steps?"
+    ],
+    [
+      "RIVERMOUTH",
+      1,
+      "What R place is where a river flows into a lake, sea, or larger body of water?"
+    ],
+    [
+      "RIVERSOURCE",
+      1,
+      "What R place is where flowing water begins its journey downstream?"
+    ],
+    [
+      "SPRINGWATER",
+      0,
+      "What S water can flow naturally from the ground without anyone using a pump?"
+    ],
+    [
+      "ARTESIANWELL",
+      2,
+      "What A well taps a confined layer where pressure lifts the water up without pumping?"
+    ],
+    [
+      "PROMONTORY",
+      2,
+      "What P high point of land projects out above lower ground or into the water?"
+    ],
+    [
+      "ISLET",
+      1,
+      "What I word means a very small island?"
+    ],
+    [
+      "BARRIERISLAND",
+      2,
+      "What B long sandy island can shelter the mainland coast from waves?"
+    ],
+    [
+      "COVE",
+      1,
+      "What C small curved inlet is often sheltered by points of land on either side?"
+    ],
+    [
+      "SEASIDE",
+      0,
+      "What S place by the ocean is often where families go for a beach holiday?"
+    ],
+    [
+      "PIER",
+      0,
+      "What P raised walkway stretches from land out over the water?"
+    ],
+    [
+      "PONTOON",
+      2,
+      "What P hollow float can support a bridge or a boat's platform above the water?"
+    ],
+    [
+      "WATERCRESS",
+      1,
+      "What W peppery leafy plant grows in water or wet soil and can be eaten in salads?"
+    ],
+    [
+      "WILDRICE",
+      1,
+      "What W grain harvested from water-growing grasses is a traditional food around the Great Lakes?"
+    ],
+    [
+      "RICEPADDY",
+      1,
+      "What R field is kept flooded while rice grows in it?"
+    ],
+    [
+      "PINETREE",
+      0,
+      "What P tree has thin needles instead of broad leaves and makes woody cones?"
+    ],
+    [
+      "OAKTREE",
+      0,
+      "What O tree drops acorns you might see under it?"
+    ],
+    [
+      "MAPLETREE",
+      0,
+      "What M tree can send out sap that's made into syrup?"
+    ],
+    [
+      "BIRCHTREE",
+      0,
+      "What B tree often has white bark that can peel in thin sheets?"
+    ],
+    [
+      "WEEPINGWILLOW",
+      1,
+      "What W tree has long branches that droop toward water or the ground?"
+    ],
+    [
+      "QUAKINGASPEN",
+      2,
+      "What Q tree is named for its leaves trembling even in a light breeze?"
+    ],
+    [
+      "SPRUCETREE",
+      1,
+      "What S evergreen often has sharp, four-sided needles and hanging cones?"
+    ],
+    [
+      "LARCH",
+      2,
+      "What L conifer loses its soft needles each autumn instead of staying green all winter?"
+    ],
+    [
+      "PINECONES",
+      0,
+      "What P hard scaly shapes can fall from a pine after holding its seeds?"
+    ],
+    [
+      "DECIDUOUSTREE",
+      1,
+      "What D kind of tree loses its leaves during part of the year, then grows new ones?"
+    ],
+    [
+      "SAMARA",
+      2,
+      "What S dry winged fruit looks like a tiny spinning helicopter when it falls from a maple?"
+    ],
+    [
+      "ACORNS",
+      0,
+      "What A nuts have little caps and fall from oak trees?"
+    ],
+    [
+      "WALNUTSHELL",
+      0,
+      "What W hard covering can be cracked to reach a wrinkled nut?"
+    ],
+    [
+      "COCONUTSHELL",
+      0,
+      "What C hard brown covering under a husk holds tropical fruit flesh inside?"
+    ],
+    [
+      "PALMLEAF",
+      0,
+      "What P broad leaf from a tropical tree may look like a hand fan?"
+    ],
+    [
+      "DATEPALM",
+      1,
+      "What D tall palm produces the sweet brown fruit often sold dried?"
+    ],
+    [
+      "GRASSBLADE",
+      0,
+      "What G thin green leaf stands upright from a lawn?"
+    ],
+    [
+      "MILKWEEDPOD",
+      1,
+      "What M dry pod can split and release brown seeds with silky hairs?"
+    ],
+    [
+      "THISTLEDOWN",
+      1,
+      "What T soft fluff carries seeds away from a prickly purple-flowered plant?"
+    ],
+    [
+      "THORNS",
+      0,
+      "What T sharp points on plant stems can prick you if you touch them?"
+    ],
+    [
+      "ROSEHIP",
+      1,
+      "What R rounded fruit can form on a rose bush after its flowers fade?"
+    ],
+    [
+      "JUNIPERBERRY",
+      2,
+      "What J round blue cone looks like a berry and can be used as seasoning?"
+    ],
+    [
+      "GIANTSEQUOIA",
+      2,
+      "What G very large tree native to California is known for its huge trunk and thick reddish bark?"
+    ],
+    [
+      "CORKOAK",
+      2,
+      "What C tree has very thick bark that can be harvested to make bottle stoppers?"
+    ],
+    [
+      "EVERGREENTREE",
+      0,
+      "What E tree keeps green leaves or needles all through winter?"
+    ],
+    [
+      "BOATHOUSE",
+      0,
+      "What B building by the water keeps a boat sheltered from rain?"
+    ],
+    [
+      "TREETRIMMER",
+      1,
+      "What T worker cuts back branches to keep a tree from crowding other spaces?"
+    ],
+    [
+      "LEAFSTEM",
+      0,
+      "What L little stalk joins a leaf to the rest of the plant?"
     ]
   ]
 }
