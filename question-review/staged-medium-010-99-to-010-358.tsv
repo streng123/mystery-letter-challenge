@@ -1,0 +1,105 @@
+010:99|rewrite|What two-word M route runs through a low gap between high peaks?
+010:100|keep
+010:102|keep
+010:103|keep
+010:110|keep
+010:111|rewrite|What two-word S term describes a road you choose for its views instead of the shortest drive?
+010:114|rewrite|What two-word B plant grows near the shore and helps hold sandy dunes in place?
+010:116|keep
+010:117|rewrite|What W spinning patch of water looks as if it's circling a drain?
+010:120|keep
+010:122|keep
+010:123|rewrite|What two-word B name describes computer instructions you build by snapping pieces together on screen?
+010:127|rewrite|What two-word B power source bundles several small batteries together to work as one unit?
+010:129|rewrite|What two-word C stand holds a device while it puts energy back into its battery?
+010:130|rewrite|What two-word P box on a charger cable changes electricity from a wall outlet for a small device?
+010:131|keep
+010:132|keep
+010:143|rewrite|What two-word H handle can you turn in circles to run a device without a motor?
+010:148|keep
+010:150|rewrite|What two-word H tool, also called an Allen wrench, fits into a screw head with six sides?
+010:151|rewrite|What T fastener has a head big enough to pinch and turn with your fingers?
+010:157|rewrite|What two-word B tool uses a trapped air pocket to check whether a shelf tilts?
+010:162|keep
+010:167|keep
+010:173|rewrite|What S family word can describe your parent's new spouse's daughter from a previous relationship?
+010:176|keep
+010:180|keep
+010:181|keep
+010:186|keep
+010:189|keep
+010:190|keep
+010:198|rewrite|What two-word B nickname describes the large tent that houses the main circus show?
+010:199|keep
+010:201|keep
+010:202|keep
+010:203|keep
+010:207|keep
+010:209|keep
+010:216|keep
+010:219|keep
+010:222|rewrite|What L name describes the part of a ride that makes a full circle and briefly turns you upside down?
+010:226|keep
+010:230|keep
+010:232|keep
+010:238|rewrite|What two-word S cushion sits on a horse's back underneath the rider's seat?
+010:240|keep
+010:242|keep
+010:245|keep
+010:249|keep
+010:251|rewrite|What two-word A device catches debris in water as it circulates through a fish tank?
+010:253|keep
+010:254|rewrite|What two-word C container gives birds in a coop a steady supply of water to drink?
+010:255|keep
+010:256|keep
+010:259|keep
+010:262|keep
+010:263|keep
+010:264|keep
+010:265|keep
+010:266|keep
+010:267|keep
+010:268|keep
+010:269|keep
+010:271|keep
+010:272|keep
+010:274|keep
+010:276|keep
+010:278|keep
+010:280|keep
+010:282|keep
+010:283|keep
+010:289|keep
+010:290|keep
+010:291|keep
+010:292|accept-alias|HARDCOVER; Common name for the same type of book.
+010:295|keep
+010:298|keep
+010:299|keep
+010:300|keep
+010:302|keep
+010:303|keep
+010:310|keep
+010:311|keep
+010:314|keep
+010:315|keep
+010:316|keep
+010:318|keep
+010:320|rewrite|What two-word R phrase means about as warm or cool as the air inside your home?
+010:322|rewrite|What F scale used for many U.S. weather forecasts puts the freezing point of water at 32 degrees?
+010:324|keep
+010:333|keep
+010:335|keep
+010:338|keep
+010:339|keep
+010:344|drop-near-duplicate|Same overlapping roof piece as SHINGLES [008:411]; use one clue, with singular and plural answers handled together.
+010:346|keep
+010:347|keep
+010:349|keep
+010:350|keep
+010:351|keep
+010:352|rewrite|What two-word C pouch hangs at one hip on a strap from your opposite shoulder?
+010:354|keep
+010:355|keep
+010:357|keep
+010:358|keep
