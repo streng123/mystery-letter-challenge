@@ -9,10 +9,13 @@ function indexClue(index, row) {
 for (const row of adultBank.concat(kidsBank)) indexClue(clueIndex.adult, row);
 const easyEdits = new Map();
 const easyAlternatives = new Map();
+const expansionAliases = new Map();
 function acceptsAnswer(clue, input, difficulty) {
   const typed = norm(input);
   if (typed === clue.answer) return true;
-  if (audience !== 'kids' || difficulty !== 0) return false;
+  if (audience !== 'kids') return false;
+  if (expansionAliases.get(JSON.stringify([clue.answer,difficulty,clue.text]))?.includes(typed)) return true;
+  if (difficulty !== 0) return false;
   return easyAlternatives.get(clue.text)?.includes(typed) ?? false;
 }
 if (typeof kidsEasyEdits !== 'undefined') {
@@ -44,6 +47,13 @@ for (const row of kidsSources) {
 if (typeof kidsMediumPromotions !== 'undefined') {
   for (const [answer, clue] of kidsMediumPromotions) {
     indexClue(clueIndex.kids, [answer, null, clue, null]);
+  }
+}
+if (typeof reviewedKidsExpansion !== 'undefined') {
+  for (const [answer,tier,clue,aliases] of reviewedKidsExpansion) {
+    const row=[answer,null,null,null]; row[tier+1]=clue;
+    (clueIndex.kids[answer[0]] ??= []).push(row);
+    if (aliases.length) expansionAliases.set(JSON.stringify([answer,tier,clue]),aliases);
   }
 }
 if(typeof triviaShortlist!=='undefined')for(const [answer,q] of triviaShortlist){const list=clueIndex.adult[answer[0]]??=[];list.push([answer,null,q,q])}
