@@ -1,0 +1,105 @@
+010:61|rewrite|What two-word L thin yellow part of a sour fruit's peel can be grated into cake batter for flavor?
+010:65|rewrite|What two-word S mark on a map shows how far an inch on paper would be in the real world?
+010:67|rewrite|What two-word T direction points to Earth's geographic North Pole, which is not quite where a compass points?
+010:68|rewrite|What two-word M direction does the marked end of a compass needle usually point toward?
+010:69|drop-near-duplicate|CARDINALPOINTS at 003:190 already tests the same set of four directions and accepts the common term.
+010:72|rewrite|What M imaginary line on a globe connects places with the same longitude from one pole to the other?
+010:79|rewrite|What C dead-end street often has a wide circle for turning cars around?
+010:81|rewrite|What two-word M divider separates lanes moving in opposite directions on a divided roadway?
+010:82|rewrite|What two-word R grooves at the side of a highway make a buzzing warning when tires roll over them?
+010:83|rewrite|What two-word C short ramp through a sidewalk edge lets wheelchairs roll down to street level?
+010:84|rewrite|What T trail beside a canal was once used by horses pulling boats from the shore?
+010:85|rewrite|What two-word B trail is meant for people riding horses rather than driving cars?
+010:90|rewrite|What two-word R piece lies across the bottom of a train track and holds the rails apart?
+010:91|rewrite|What two-word T circular platform rotates a locomotive so it can face the other way?
+010:95|rewrite|What T vehicle rolls on rubber tires but gets electricity from wires overhead?
+010:96|rewrite|What F cable railway pairs two cars so one can go downhill as the other climbs?
+010:104|rewrite|What S thick accumulated cover builds in layers as winter storms leave more flakes on the ground?
+010:105|rewrite|What S boundary on a mountain separates the white upper slopes from lower slopes where snow does not last as long?
+010:106|rewrite|What T height marks where tall woody plants stop growing on the side of a mountain?
+010:109|rewrite|What two-word F layer forms a roof over a woodland where the tallest branches and leaves spread out?
+010:115|rewrite|What W foamy patch appears on top of a wind-driven wave?
+010:136|rewrite|What E conducting part lets electricity enter or leave a substance, such as the material inside a battery?
+010:137|rewrite|What two-word C electrical loop has no gaps, so current can flow around it?
+010:138|rewrite|What two-word C drawing uses symbols and lines to show how electrical parts are connected?
+010:139|rewrite|What two-word S kind of electrical loop gives current only one path through each device in order?
+010:140|rewrite|What two-word P electrical arrangement gives current separate paths, like different branches of a road?
+010:141|rewrite|What R electrical property tells how strongly a material opposes the flow of current?
+010:142|rewrite|What two-word E material, such as the plastic around a wire, keeps current from flowing through it easily?
+010:144|rewrite|What two-word D flexible part loops around pulleys so that one can make the other turn?
+010:145|keep
+010:146|rewrite|What S toothed wheel fits into the links of a bicycle chain?
+010:147|drop-near-duplicate|The one-way wrench motion is already covered by RATCHETING at 008:350.
+010:149|rewrite|What two-word T hand tool shows or signals when a bolt is tightened to a set turning force?
+010:152|rewrite|What two-word D part grips a bit at the front of a power tool?
+010:153|rewrite|What two-word D stationary shop machine lowers a spinning bit in a straight line to make a hole?
+010:155|rewrite|What two-word B tool bolted to a worktable uses two strong jaws to hold a piece steady?
+010:158|rewrite|What two-word P pointed weight on a string helps a builder check whether a wall is truly upright?
+010:160|rewrite|What two-word C hand tool uses a thin blade in a U-shaped frame to cut tight curves in wood?
+010:161|accept-alias|MITREJOINT; Standard alternate spelling.
+010:163|rewrite|What T shaped wooden tab fits into a matching socket on another piece?
+010:164|rewrite|What R rough file has raised teeth for shaping wood?
+010:165|rewrite|What two-word H tool peels thin curls from a board to leave the surface flat and smooth?
+010:175|rewrite|What G person chosen at a child's baptism may promise to help guide and support the child?
+010:200|rewrite|What two-word F fluffy dress-up scarf is made from plumes?
+010:205|rewrite|What two-word S theater worker calls lighting and sound cues and keeps the show running in order?
+010:206|rewrite|What two-word G lounge do performers use to wait before their turn onstage?
+010:210|rewrite|What two-word F theater light keeps its bright circle aimed at a performer as they move?
+010:211|rewrite|What S panel lets a technician adjust several microphones at once during a live performance?
+010:212|rewrite|What T screen displays lines near a camera lens so the speaker can read while looking ahead?
+010:213|keep
+010:233|rewrite|What W device uses moving air to lift water from a well?
+010:235|rewrite|What two-word C metal grid across a farm road lets vehicles pass but is hard for cows to step across?
+010:237|rewrite|What two-word T space in a stable holds saddles and bridles?
+010:252|rewrite|What two-word A piece in an aquarium makes lots of tiny bubbles from the tube attached to a pump?
+010:270|keep
+010:273|rewrite|What H farm term means a young female cow that has not had her first calf?
+010:301|keep
+010:305|keep
+010:306|rewrite|What C horse gait is usually quicker than a trot but slower than a gallop?
+010:307|keep
+010:313|move-medium|Everyday new-use idea with an accessible example of making a pencil holder from a jar.
+010:321|rewrite|What two-word H measure tells how hot it feels outside when warm air is also humid?
+010:326|rewrite|What two-word F adjective describes food dried by turning its ice into vapor without melting it first?
+010:327|rewrite|What two-word F effect leaves dry white patches on frozen food after moisture escapes from its surface?
+010:329|rewrite|What two-word C system warms several rooms from one main source instead of having a separate heater in each?
+010:330|rewrite|What R metal unit gives warmth to a room as steam or hot water flows through it?
+010:331|keep
+010:340|rewrite|What two-word L open shaft brings sunlight down to the lower parts of a building?
+010:342|hold-drop|Specialized roof hardware name is hard to infer without giving away most of it.
+010:343|rewrite|What S board covers the flat underside of a roof where it sticks past the wall?
+010:345|rewrite|What two-word R sloping beam runs beneath the surface it supports above an attic?
+010:367|rewrite|What two-word P list keeps documents in order while they wait for a machine to put them on paper?
+010:368|rewrite|What two-word T replaceable container holds the fine powder that a laser printer puts on paper?
+010:376|rewrite|What two-word P handheld remote moves to the next slide while a speaker stands across the room?
+010:378|rewrite|What two-word D device shows a live image of a paper worksheet on a classroom screen?
+010:398|rewrite|What T record shows an employer how many hours someone worked each day?
+010:416|keep
+010:419|keep
+010:423|rewrite|What H official in an old kingdom might publicly announce a ruler's news or a visitor's arrival?
+010:425|rewrite|What two-word W stamped mark can hold an envelope closed after the melted material cools?
+010:426|rewrite|What P writing surface was traditionally made from prepared animal skin?
+010:434|keep
+010:442|keep
+010:444|rewrite|What P newer book in a series tells events that happened before the first book's story?
+010:453|rewrite|What three-word D layout makes a single picture fill both facing pages of an open book?
+010:464|rewrite|What two-word V window covering has horizontal slats that can tilt or lift together?
+010:467|rewrite|What V short fabric decoration hangs across the top of a window and may hide the curtain rod?
+010:473|rewrite|What B digging machine uses a hinged arm and bucket that pulls dirt toward the cab?
+010:493|keep
+010:496|rewrite|What two-word M floating object secured to the bottom gives a boat a place to tie up?
+010:497|rewrite|What two-word D short fitting with two horns is fixed to a pier for tying up a boat?
+010:499|rewrite|What C kind of boat has two long hulls joined next to each other?
+010:503|rewrite|What two-word C cargo vessel holds stacks of giant boxes that can be moved straight onto trucks?
+010:506|rewrite|What S nautical word means the right side of a boat when you face the front?
+010:507|rewrite|What G walkway helps passengers step from a pier onto a ship?
+010:515|drop-near-duplicate|QUARRY at 006:581 already tests the same open-pit stone extraction concept.
+010:521|hold-drop|Specialist gem-cut term is not fairly guessable without trade or hobby context.
+010:529|rewrite|What B person searches the shore for shells or interesting things the waves left behind?
+010:533|rewrite|What S rock forms from mud and tends to split into thin layers?
+010:535|rewrite|What two-word T record of ancient life preserves signs like footprints rather than bones or shells?
+010:536|rewrite|What two-word S rock category includes sandstone made when layers of sand harden together?
+010:537|rewrite|What two-word I rock category includes stone made when melted material cools and hardens?
+010:538|rewrite|What two-word M rock category includes stone transformed by heat or pressure without melting completely?
+010:541|rewrite|What O natural glass can form when lava cools too quickly for large crystals to grow?
+010:543|rewrite|What S stone can feel slippery like a bar of soap because it is rich in talc?

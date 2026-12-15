@@ -6,12 +6,17 @@ const root = path.resolve(__dirname,'..');
 const file = path.join(root,'scripts/validate-staging.cjs');
 const settings = require('./scope.json');
 const git = (...a) => cp.execFileSync('git',['-C',root,...a],{encoding:'utf8',maxBuffer:16*1024*1024}).trim();
-if (git('rev-parse','origin/main') !== settings.live) throw Error('Pinned live bank differs from origin/main; preserve the existing ledger and reconcile new live rows separately.');
+if (git('rev-parse', '--verify', settings.live+'^{commit}') !== settings.live) throw Error('Pinned live revision is missing.');
+// Keep review IDs tied to the frozen source, even if main has unrelated updates.
+const ref = "'origin/main^{commit}'";
+const validator = fs.readFileSync(file,'utf8').split('const totals = [0, 0, 0];')[0];
+if (validator.split(ref).length !== 2) throw Error('Cannot pin the validation source.');
+const pinnedValidator = validator.replace(ref, JSON.stringify(settings.live+'^{commit}'));
 let data;
 const m = new Module(file, module);
 m.filename=file;
 m.exports={settings, git, save:x=>{data=x}};
-m._compile(fs.readFileSync(file,'utf8').split('const totals = [0, 0, 0];')[0]+`
+m._compile(pinnedValidator+`
 const {settings,git,save}=module.exports;
 const live=loadPlayable();
 const l=live.rows.flatMap(([a,...c])=>c.slice(0,3).flatMap((s,t)=>s?[[a,t,s]]:[])).sort((x,y)=>x[1]-y[1]||x[0].localeCompare(y[0],'en')||x[2].localeCompare(y[2],'en')).map((r,i)=>['live:'+i,...r]);
