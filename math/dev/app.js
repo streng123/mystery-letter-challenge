@@ -26,3 +26,25 @@ function makeScratchPad(game,index,persist){
  for(const name of ['touchstart','touchmove'])canvas.addEventListener(name,e=>{if(e.cancelable)e.preventDefault()},{passive:false});
  canvas.addEventListener('contextmenu',e=>e.preventDefault());panel.addEventListener('toggle',()=>{if(panel.open)draw();else if(dirty){dirty=false;active=null;persist()}});draw();return panel
 }
+
+(function installKeyboardLetters(){
+ const source=$('tiles'),overlay=document.createElement('div');overlay.id='keyboardLetters';overlay.hidden=true;overlay.setAttribute('aria-hidden','true');document.body.append(overlay);
+ let frame=0,keyboard=false,baseline=window.innerHeight;
+ function sync(){
+  const vv=window.visualViewport,top=vv?.offsetTop||0;
+  const focused=document.activeElement?.matches('#problemList input');
+  if(!focused&&!keyboard)baseline=Math.max(window.innerHeight,vv?.height||0);
+  keyboard=!!(vv&&(Math.max(baseline,window.innerHeight)-vv.height>100));
+  if(source.hidden){overlay.hidden=true;return}
+  const rect=source.getBoundingClientRect();
+  if(!focused&&!keyboard&&rect.top>=top-1){overlay.hidden=true;return}
+  if(overlay.innerHTML!==source.innerHTML)overlay.innerHTML=source.innerHTML;
+  overlay.style.top=top+'px';overlay.style.left=(vv?.offsetLeft||0)+'px';overlay.style.width=(vv?.width||document.documentElement.clientWidth)+'px';overlay.hidden=false;
+ }
+ function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;sync()})}
+ document.addEventListener('focusin',schedule);document.addEventListener('focusout',schedule);
+ window.visualViewport?.addEventListener('resize',schedule);window.visualViewport?.addEventListener('scroll',schedule);
+ window.addEventListener('resize',schedule);window.addEventListener('scroll',schedule,{passive:true});
+ new MutationObserver(schedule).observe(source,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']});
+ sync();
+})();
