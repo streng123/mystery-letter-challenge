@@ -36,7 +36,7 @@ const day=()=>new Date().toDateString(), weak=()=>all.filter(x=>d.stats[x.es]?.n
 const paths=['M2 5L9 2L15 5L22 2V19L15 22L9 19L2 22ZM9 2V19M15 5V22','M4 7H20V21H4ZM8 3H16M9 14L11 16L16 11','M4 4H20V14Q12 26 4 14ZM4 6H1Q1 13 4 13M20 6H23Q23 13 20 13M12 18V22M7 22H17','M3 21V16H7V21ZM10 21V10H14V21ZM17 21V3H21V21Z']
 const btn=(label,action,cls='')=>`<button class="${cls}" onclick="${action}">${label}</button>`
 function show(html,tab=-1){
- window.speechSynthesis?.cancel()
+ stopVoice()
  app.innerHTML=(tab<0?'':`<header><img src="lion.svg" alt=""><span>Spanish Safari</span><b>⭐ ${d.stars}</b></header>`)+html+'<div role=status id="voice"></div>'+(temp?'Progress is temporary in this browser.':'')+(tab<0?'':'<nav>'+['Map','Practice','Rewards','Parents'].map((s,i)=>btn(`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="${paths[i]}"/></svg>${s}`,['home()','practice()','rewards()','parents()'][i],tab===i?'on':'')).join('')+'</nav>')
  window.scrollTo(0,0)
 }
@@ -59,9 +59,38 @@ function rewards(){
  show('<div class=panel><h1>Safari stickers</h1><p>Finish each destination to collect its sticker.</p><div class=grid>'+worlds.map((w,i)=>'<div class=card><span class=big>'+(w.ids.every(j=>d.done.includes(j))?['🦁','🦋','🦉','🐢','🐬','🦜'][i]:'🔒')+'</span>'+w.name+'</div>').join('')+'</div></div>',2)
 }
 function parents(){
- show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><label class=list style="display:block"><input type=checkbox ${d.slow?'checked':''} onchange="d.slow=this.checked;save()"> Slower Spanish audio</label>${btn('Test voice','speak(\'¡Hola!\')','wide')}<small>Uses your device’s Spanish voice. Offline audio depends on installed voices.</small></div><h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No microphone or account needed. · v1.0</p></div>`,3)
+ show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><label class="row list">Voice<select onchange="d.device=this.value==='device';save();speak('¡Hola!')"><option value="built">Mexican Spanish</option><option value="device" ${d.device?'selected':''}>Device voice</option></select></label><label class=list style="display:block"><input type=checkbox ${d.slow?'checked':''} onchange="d.slow=this.checked;save()"> Slower Spanish audio</label>${btn('Test voice','speak(\'¡Hola!\')','wide')}<small>The built-in Mexican Spanish voice works offline after download. Your device’s voice is the backup.</small></div><h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No microphone or account needed. · v1.1</p></div>`,3)
 }
-function speak(s){
+// Mexican Spanish clips synthesized with Piper es_MX-ald-medium.
+const clipOffsets={"rojo": [0, 4903], "azul": [4903, 9335], "verde": [9335, 16118], "amarillo": [16118, 24155], "morado": [24155, 30155], "negro": [30155, 38662], "uno": [38662, 41840], "dos": [41840, 46272], "tres": [46272, 52585], "cuatro": [52585, 57488], "cinco": [57488, 65212], "seis": [65212, 69174], "siete": [69174, 78935], "ocho": [78935, 87913], "nueve": [87913, 94696], "diez": [94696, 100539], "león": [100539, 105128], "elefante": [105128, 114106], "jirafa": [114106, 124181], "mono": [124181, 129867], "cebra": [129867, 137747], "cocodrilo": [137747, 144844], "manzana": [144844, 150687], "plátano": [150687, 161075], "pan": [161075, 165507], "queso": [165507, 171820], "leche": [171820, 179074], "fresa": [179074, 185857], "mamá": [185857, 191230], "papá": [191230, 198484], "abuela": [198484, 206208], "abuelo": [206208, 212051], "hermana": [212051, 219775], "hermano": [219775, 227185], "ojo": [227185, 231461], "oreja": [231461, 237931], "nariz": [237931, 244087], "boca": [244087, 251184], "mano": [251184, 257497], "pie": [257497, 262400], "camiseta": [262400, 272318], "pantalones": [272318, 280669], "vestido": [280669, 292154], "zapato": [292154, 304580], "gorra": [304580, 312304], "calcetines": [312304, 321909], "sol": [321909, 326028], "lluvia": [326028, 335006], "nube": [335006, 341006], "nieve": [341006, 347789], "viento": [347789, 357550], "arcoíris": [357550, 364647], "libros": [364647, 370647], "lápiz": [370647, 376647], "mochila": [376647, 386722], "regla": [386722, 395073], "tijeras": [395073, 403267], "cuaderno": [403267, 408326], "correr": [408326, 413699], "nadar": [413699, 420482], "bailar": [420482, 426952], "dormir": [426952, 430601], "leer": [430601, 436601], "cantar": [436601, 445579], "cama": [445579, 452833], "puerta": [452833, 459460], "silla": [459460, 469221], "llave": [469221, 477101], "ventana": [477101, 489370], "espejo": [489370, 499915], "árbol": [499915, 503877], "flor": [503877, 507369], "luna": [507369, 511958], "estrella": [511958, 520309], "piedra": [520309, 526936], "ola": [526936, 531055], "El león duerme": [531055, 538309], "El mono come": [538309, 551675], "El elefante camina": [551675, 565825], "La cebra corre": [565825, 574803], "La manzana es roja": [574803, 584564], "El plátano es amarillo": [584564, 598714], "El árbol es verde": [598714, 607378], "La mochila es azul": [607378, 619647], "Me gusta nadar": [619647, 629408], "Me gusta leer": [629408, 639640], "Me gusta cantar": [639640, 651596], "Me gusta bailar": [651596, 663081], "Buenos días": [663081, 671118], "Me llamo Luna": [671118, 682133], "Mucho gusto": [682133, 694402], "Hasta luego": [694402, 702753], "Agua, por favor": [702753, 715649], "Quiero un taco": [715649, 726821], "Quiero leche": [726821, 735955], "Muchas gracias": [735955, 746343], "¿Cuánto cuesta?": [746343, 755007], "Quiero dos manzanas": [755007, 765395], "Una bolsa, por favor": [765395, 777821], "¡Hasta pronto!": [777821, 788993], "¡Hola!": [788993, 792798]}
+const player=new Audio()
+let generation=0,activeURL,pack
+const voiceReady=fetch('./voice-v1.bin').then(r=>{
+ if(!r.ok)throw Error('Voice unavailable')
+ return r.blob()
+}).then(b=>{if(b.size===792798)pack=b}).catch(()=>{})
+function stopVoice(){
+ generation++
+ window.speechSynthesis?.cancel()
+ player.pause()
+ if(activeURL){URL.revokeObjectURL(activeURL);activeURL=null}
+}
+async function speak(s){
+ stopVoice()
+ const token=generation,range=clipOffsets[s]
+ if(d.device||!range)return deviceVoice(s)
+ if(!pack)await voiceReady
+ if(token!==generation)return
+ if(!pack)return deviceVoice(s)
+ try{
+  activeURL=URL.createObjectURL(pack.slice(...range,'audio/mpeg'))
+  player.src=activeURL
+  player.preservesPitch=true
+  player.defaultPlaybackRate=player.playbackRate=d.slow?.78:1
+  await player.play()
+ }catch{if(token===generation)deviceVoice(s)}
+}
+function deviceVoice(s){
  const msg=document.getElementById('voice'),fail=()=>msg.textContent='Audio unavailable. Check your Spanish voice settings.'
  try{speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(s),voices=speechSynthesis.getVoices();let v=voices.find(x=>/^es[-_]MX/i.test(x.lang))||voices.find(x=>/^es/i.test(x.lang));u.lang=v?.lang||'es-MX';if(v)u.voice=v;u.rate=d.slow?.6:.85;u.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))fail()};speechSynthesis.speak(u)}catch{fail()}
 }

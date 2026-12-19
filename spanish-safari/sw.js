@@ -1,10 +1,11 @@
-const key='spanish-safari-v1'
-self.oninstall=e=>e.waitUntil(caches.open(key).then(c=>c.addAll(['./','./index.html','./lion.svg','./app.js','./icon.png','./manifest.webmanifest'])).then(()=>self.skipWaiting()))
-self.onactivate=e=>e.waitUntil(self.clients.claim())
+const key='spanish-safari-v2'
+self.oninstall=e=>e.waitUntil(caches.open(key).then(c=>c.addAll(['./voice-v1.bin','./','./index.html','./lion.svg','./app.js','./icon.png','./manifest.webmanifest'].map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting()))
+self.onactivate=e=>e.waitUntil(caches.delete('spanish-safari-v1').then(()=>self.clients.claim()))
 self.onfetch=e=>{
  if(!e.request.url.startsWith(self.registration.scope)||e.request.method!=='GET')return
+ if(e.request.url.endsWith('/voice-v1.bin')){e.respondWith(caches.open(key).then(async c=>await c.match(e.request)||fetch(e.request)));return}
  e.respondWith(fetch(e.request,{cache:'no-cache'}).then(async r=>{
- if(r.ok){const c=await caches.open(key);await c.put(e.request,r.clone())}
+ if(r.ok&& !e.request.url.endsWith('/voice-v1.bin')){const c=await caches.open(key);await c.put(e.request,r.clone())}
  return r
  }).catch(async()=>{const c=await caches.open(key);return await c.match(e.request)||await c.match('./')}))
 }
