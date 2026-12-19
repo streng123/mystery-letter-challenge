@@ -1,0 +1,78 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name=apple-mobile-web-app-capable content=yes><meta name="theme-color" content="#5953d9">
+<meta name="apple-mobile-web-app-title" content="Loop &amp; Learn">
+<link rel="apple-touch-icon" sizes="180x180" href="./rainbow-180.png">
+<link rel="icon" href="./rainbow-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<title>Loop & Learn</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#f5f6fc;color:#232e53;font:16px ui-rounded,"Avenir Next",system-ui,sans-serif;user-select:none;-webkit-user-select:none}
+header{background:white;border-bottom:1px solid #e1e4f1}
+main,.bar{width:min(1120px,94%);margin:auto}
+.bar,.row,nav,button,.group,.actions,footer,.brand{display:flex;align-items:center;gap:9px}
+.bar,.row,footer{justify-content:space-between}
+.bar{height:80px}.brand{font-size:23px;font-weight:850;letter-spacing:-1px}
+button{font:inherit;font-size:15px;font-weight:650;color:#505b7b;border:0;border-radius:12px;background:transparent;justify-content:center;cursor:pointer;padding:0 16px;min-height:44px;touch-action:manipulation}
+button:active{transform:scale(.96)}button:disabled{opacity:.4;cursor:default}
+svg{display:block;overflow:visible;flex:none}
+nav button.on,.soft{color:#5049c6;background:#edecff}
+nav{gap:4px}.group{background:#e8ebf5;border-radius:14px;padding:4px;gap:0}.group button{min-height:36px;font-size:14px}.group .on{background:white;box-shadow:0 2px 5px #20265b12;color:#36349f}
+#pencil{border:1px solid #dce0ef;padding:0 12px;font-size:14px}
+.switch{width:32px;height:19px;background:#b9bfd2;border-radius:20px;padding:3px}.switch:before{content:'';display:block;width:13px;height:13px;background:white;border-radius:50%}
+.on .switch{background:#5752d8}.on .switch:before{margin-left:auto}
+h1{font-size:clamp(23px,3vw,32px);letter-spacing:-1px;margin:0;font-weight:800}
+#heading{margin:26px 0 18px}
+#progress{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:650;color:#67718f}
+#choices{display:grid;grid-template-columns:repeat(13,1fr);gap:8px}
+#choices button{height:clamp(46px,6.8vh,61px);padding:0;background:white;color:#28365d;border:1px solid #dfe3ef;box-shadow:0 2px 1px #25295a08;position:relative}
+#choices button.on,.primary{background:#5953d9;color:white;border-color:#5953d9;box-shadow:0 3px 0 #3935a9}
+#choices svg{width:90%;height:85%}
+#choices.words{grid-template-columns:repeat(6,1fr)}
+.done:after{content:'✓';position:absolute;right:4px;top:3px;color:#008065;font-size:11px;background:#d4f9e8;border-radius:50%;width:15px}
+#book{margin-top:24px;background:#fffefa;border:1px solid #dee1ee;border-radius:22px;box-shadow:0 4px white,0 5px #d7dbec,0 10px 24px #2429610b;overflow:hidden}
+#controls{background:white;border-bottom:1px solid #e6e8ef;padding:14px 20px}
+.actions button{padding:0 10px}
+#pad{position:relative;height:clamp(290px,42svh,530px);touch-action:none;overflow:hidden;cursor:crosshair;background:linear-gradient(to right,transparent 7%,#f4b6ba 7%,#f4b6ba calc(7% + 1px),transparent calc(7% + 1px))}
+#pad>svg,canvas{position:absolute;width:100%;height:100%;inset:0;pointer-events:none}
+#pad:before{content:'';position:absolute;width:6%;height:100%;background:radial-gradient(circle,#e5e7f0 6px,#d6dae6 7px,transparent 8px) center top/100% 33.333%}
+#tip{display:flex;align-items:center;gap:10px;color:#566284;font-size:15px;font-weight:550;line-height:1.4}
+footer{padding:22px 0 28px}.primary{min-width:125px;height:48px}.actions{gap:6px}
+[hidden]{display:none!important}
+@media(max-width:940px){button{padding:0 10px}.brand{font-size:19px}nav button{font-size:14px}.bar{gap:2px}#choices{gap:5px}}
+@media(max-width:760px){.bar{height:auto;flex-wrap:wrap;padding:10px 0;gap:8px}nav{order:3;width:100%;justify-content:center}nav button{flex:1;padding:0 3px;white-space:nowrap}#heading{margin:15px 0}#controls{padding:10px;flex-wrap:wrap}.actions button{font-size:0;gap:0}#choices{display:flex;overflow:auto;padding-bottom:5px}#choices button{min-width:49px}#choices.words button{min-width:90px}#book{margin-top:12px}#progress{font-size:12px}#tip{font-size:13px}#case button{font-size:12px;padding:0 7px}#pad{height:40svh}footer{padding-top:16px}.group button{padding:0 8px}.primary{min-width:90px}#watch{font-size:14px;padding:0 8px}}
+@media(max-width:500px){#progress{display:none}#controls .actions button{padding:0 5px}#controls .actions{gap:1px}#pad:before{display:none}#controls{gap:3px}.brand{font-size:18px}#pencil{font-size:12px}}
+@media(max-height:750px) and (min-width:761px){.bar{height:61px}#heading{margin:12px 0}#book{margin-top:14px}#controls{padding:8px 15px}#pad{height:40svh;min-height:225px}footer{padding:14px 0}}
+#custom{margin:0 0 16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#custom input,#custom select{height:46px;font:inherit;border:1px solid #cbd0e5;border-radius:12px;padding:0 12px;background:white;color:inherit;min-width:0;user-select:text;-webkit-user-select:text}
+#entry{flex:1 1 220px}#saved{max-width:220px}#custom button{min-height:44px}
+#custom .primary{height:44px}#notice{flex-basis:100%;font-size:14px;color:#414880}
+#remove{color:#944058;padding:0 6px}
+#choices.words{max-height:150px;overflow:auto;padding-bottom:4px}
+#choices.words button{overflow:hidden}
+@media(max-width:760px){#entry{flex-basis:100%}#custom{gap:6px}#custom button{font-size:14px}#saved{flex:auto}}
+</style>
+<header><div class=bar><div class=brand><svg width=44 height=43 viewBox="0 0 46 44"><path d="M2 35C30 44 25 14 12 23S21 49 39 33" fill=none stroke="#5953d9" stroke-width=3 stroke-linecap="round"/><g transform="rotate(38 30 18)" stroke="#263256" stroke-width=1.7 stroke-linejoin=round><rect x=25 y=0 width=11 height=29 rx=3 fill="#ff9394"/><path d="M25 8h11v18l-5.5 9-5.5-9Z" fill="#ffcb56"/><path d="M25 26h11l-5.5 9Z" fill="#ffebce"/><path d="M29 32h3l-1.5 3Z" fill="#263256"/><path d="M25 6h11v4H25Z" fill="white"/></g></svg>Loop &amp; Learn</div>
+<nav><button data-i=book>Letters</button><button data-i=words>Words</button><button data-i=pen>Free write</button></nav>
+<button id=pencil role=switch>Pencil only <span class=switch></span></button></div></header>
+<main><div id=heading class=row><div class=actions><h1 id=title></h1><span id=progress></span></div><div class=group id=case><button>Lowercase</button><button>Uppercase</button></div></div>
+<form id=custom hidden autocomplete=off>
+<input id=entry aria-label="Custom word or name" placeholder="Enter a word or name" autocapitalize=off autocorrect=off spellcheck=false enterkeyhint=go>
+<button class=soft type=submit>Practice</button>
+<button class=primary type=button id=keep>Save &amp; practice</button>
+<select id=saved aria-label="Saved words and names"></select>
+<button type=button id=remove hidden>Remove</button>
+<span id=notice role=status hidden></span>
+</form><div id=choices></div>
+<section id=book><div class=row id=controls><button id=watch class=soft></button><div class=group id=mode><button data-i=trace>Trace</button><button data-i=pen>Write</button></div><div class=actions><button id=undo aria-label=Undo data-i=undo>Undo</button><button id=clear aria-label=Clear data-i=clear>Clear</button></div></div>
+<div id=pad><svg id=paper></svg><canvas></canvas></div></section>
+<footer><div id=tip aria-live=polite></div><div class=actions id=move><button id=back aria-label=Previous data-i=left></button><button id=next class=primary>Next</button></div></footer></main>
+<script src=letters.js></script><script src=app.js></script><script>
+if('serviceWorker' in navigator){
+ navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg=>{
+ let last=Date.now()
+ document.addEventListener('visibilitychange',()=>{
+ if(!document.hidden&&Date.now()-last>86400000){last=Date.now();reg.update().catch(()=>{})}
+ })
+ }).catch(()=>console.warn('Offline practice is unavailable.'))
+}
+</script></html>
