@@ -106,7 +106,7 @@ function rewards(){
  show('<div class=panel><h1>Safari stickers</h1><p>Finish each destination to collect its sticker.</p><div class=grid>'+worlds.map((w,i)=>'<div class=card><span class=big>'+(w.ids.every(j=>d.done.includes(j))?stickers[i]:'🔒')+'</span>'+w.name+'</div>').join('')+'</div></div>',2)
 }
 function parents(){
- show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><h2>Spanish voice</h2><label>Listen to<select id="sample" style="display:block;max-width:100%;width:100%;margin:8px auto 16px" onchange="previewVoice()"><option>La manzana es roja</option><option>amarillo</option><option>jirafa</option><option>Buenos días</option><option>¿Cuánto cuesta?</option></select></label><label>Voice<select id="voices" style="display:block;max-width:100%;width:100%;margin-top:8px" onchange="previewVoice()"></select></label>${speedPicker(true)}<div class="grid">${btn('▶ Replay','previewVoice()')}${btn('Use voice','useVoice()','go')}</div><small id="voiceNote" role="status"></small><small style="margin-top:12px">Device voices vary by browser and may need internet. Both built-in voices work offline.</small></div>${speechSettings()}<h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No account needed. · v1.4</p></div>`,3)
+ show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><h2>Spanish voice</h2><label>Listen to<select id="sample" style="display:block;max-width:100%;width:100%;margin:8px auto 16px" onchange="previewVoice()"><option>La manzana es roja</option><option>amarillo</option><option>jirafa</option><option>Buenos días</option><option>¿Cuánto cuesta?</option></select></label><label>Voice<select id="voices" style="display:block;max-width:100%;width:100%;margin-top:8px" onchange="previewVoice()"></select></label>${speedPicker(true)}<div class="grid">${btn('▶ Replay','previewVoice()')}${btn('Use voice','useVoice()','go')}</div><small id="voiceNote" role="status"></small><small style="margin-top:12px">Device voices vary by browser and may need internet. Both built-in voices work offline.</small></div>${speechSettings()}<h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No account needed. · v1.4.1</p></div>`,3)
  refreshVoices()
 }
 // Mexican Spanish clips synthesized with Piper es_MX-ald-medium.
@@ -123,7 +123,10 @@ const voiceReady=fetch('./voice-v1.bin').then(r=>{
 }).then(b=>{if(b.size===792798)pack=b}).catch(()=>{})
 function stopVoice(){
  generation++
- window.speechSynthesis?.cancel()
+ try{
+  const synth=window.speechSynthesis
+  if(synth?.speaking||synth?.pending)synth.cancel()
+ }catch{}
  player.pause()
  if(activeURL){URL.revokeObjectURL(activeURL);activeURL=null}
 }
@@ -300,13 +303,21 @@ const speedPicker=(preview=false)=>`<label class="row list">Speed<select aria-la
 function speechSettings(){
  return `<div class=card><h2>Listening & speaking</h2><label class="row list">Instructions<select onchange="d.guide=this.value;save()">${[['','Off'],['en','English'],['es','Spanish']].map(([v,label])=>'<option value="'+v+'" '+((d.guide||'')===v?'selected':'')+'>'+label+'</option>').join('')}</select></label><p class=info>Uses the device voice at the start of each activity.</p><h3>Microphone practice</h3>${Recognition?`<p class=info>Optional for Repeat after me and Name the picture. Your browser may send audio to its speech service. Spanish Safari saves no recordings or transcripts. The game checks words, not accent or pronunciation quality.</p><p class=info>Only tapping the microphone starts listening. Reloading turns this option off.</p>${btn(micAllowed?'Turn off microphone practice':'Enable for this session','switchMic(this)',micAllowed?'mint':'')}`:'<p>Speech recognition is unavailable here. Say the answer aloud and compare it with the example.</p>'}</div>`
 }
-function stopMic(){
+function stopMic(cancel=true){
  clearTimeout(micTimer)
  const r=recognizer
  recognizer=null
- if(r)try{r.abort()}catch{}
  const b=document.querySelector('#mic')
  if(b){b.textContent='🎙 Say it';b.classList.remove('activeMic');b.setAttribute('aria-pressed','false')}
+ if(r&&cancel)try{r.abort()}catch{}
+}
+function handsFree(note='Microphone off. Say it aloud and tap Listen to compare.'){
+ micAllowed=false
+ const msg=document.querySelector('#msg')
+ if(msg){msg.dataset.listening='no';msg.textContent=note}
+ document.querySelector('#mic')?.remove()
+ document.querySelector('#withoutMic')?.remove()
+ stopMic()
 }
 function quiet(){
  stopMic();stopVoice()
@@ -327,32 +338,55 @@ function toggleMic(){
  const msg=document.querySelector('#msg'),b=document.querySelector('#mic')
  if(!micAllowed||!Recognition||!b)return
  if(recognizer){quiet();return}
- stopVoice()
+ const fallback=' Keep practicing with Listen and Next.'
  let r
- const again='Say it aloud, then tap Listen to compare. You can keep going.'
  function end(note){
   if(r!==recognizer)return
-  stopMic();msg.dataset.listening='no';msg.textContent=note
+  // A single final result, error or end already closes the recognition session.
+  // Avoid calling back into the native recognizer during its terminal events.
+  stopMic(false)
+  msg.dataset.listening='no'
+  msg.textContent=note
+ }
+ function watch(ms,note){
+  clearTimeout(micTimer)
+  micTimer=setTimeout(()=>{if(r===recognizer)handsFree(note+fallback)},ms)
  }
  try{
+  stopVoice()
   r=new Recognition();recognizer=r
-  r.lang='es-MX';r.continuous=false;r.interimResults=false;r.maxAlternatives=4
-  r.onstart=()=>{if(r===recognizer)msg.textContent='Listening…'}
+  r.lang='es-MX';r.continuous=false;r.interimResults=false
+  r.onstart=()=>{
+   if(r!==recognizer)return
+   msg.textContent='Listening… Say it now.'
+   watch(8000,'The microphone timed out.')
+  }
+  r.onspeechend=()=>{
+   if(r!==recognizer)return
+   msg.textContent='Checking…'
+   watch(3500,'No answer came back.')
+  }
   r.onresult=e=>{
    if(r!==recognizer)return
-   const heard=Array.from(e.results[0]||[],a=>a.transcript)
-   if(heard.some(s=>matches(s,x))){
+   const result=e.results?.[e.resultIndex||0]
+   if(result?.isFinal===false)return
+   if(Array.from(result||[]).some(a=>typeof a?.transcript==='string'&&matches(a.transcript,x))){
     document.querySelector('#answerText').textContent=x.es
     end('⭐ ¡Muy bien! I heard “'+x.es+'”.')
    }else end('Good try! Tap Listen, then give it another go.')
   }
-  r.onerror=e=>end(e.error==='no-speech'?'I didn’t hear you. Try again when you’re ready.':(e.error==='not-allowed'?'Microphone access is off. ':'Speech recognition unavailable. ')+again)
-  r.onend=()=>end('Let’s try again. Tap the microphone when ready.')
+  r.onerror=e=>{
+   if(r!==recognizer)return
+   if(e.error==='no-speech'||e.error==='aborted')return end('I didn’t hear you. Tap Say it to try again.')
+   stopMic(false)
+   handsFree((['not-allowed','service-not-allowed'].includes(e.error)?'Microphone access is off.':'Speech recognition unavailable.')+fallback)
+  }
+  r.onend=()=>end('Tap Say it to retry, or keep going.')
   b.textContent='■ Stop';b.classList.add('activeMic');b.setAttribute('aria-pressed','true')
   msg.dataset.listening='yes';msg.textContent='Starting microphone…'
-  micTimer=setTimeout(()=>end('Time for a breath! Try again when ready.'),15000)
+  watch(5000,'The microphone didn’t start.')
   r.start()
- }catch{stopMic();msg.dataset.listening='no';msg.textContent=again}
+ }catch{handsFree('Microphone unavailable.'+fallback)}
 }
 function instruct(en,es,play=true){
  const resume=()=>{if(play)speak(x.es)}
@@ -374,7 +408,7 @@ function hint(){
 }
 function talkRound(){
  const name=stage==='name'
- frame(`<h2>${name?(x.id<12?'Name the picture':'Say the phrase'):'Repeat after me'}</h2><div class="card talk"><span class=big>${x.pic}</span><strong id=answerText lang=es>${name?'¿…?':x.es}</strong><small>${x.en}</small><div class="row talkButtons">${btn('🔊 Listen','hint()','mint')}${micAllowed&&Recognition?'<button class=go id=mic aria-pressed=false onclick="toggleMic()">🎙 Say it</button>':''}</div>${!micAllowed||!Recognition?'<small>Say it out loud. Tap Listen to check yourself.</small>':''}</div><div id=talkStatus></div>${btn(k+1===items.length?'Finish':'Next ›','advance()','wide go')}${speedPicker()}`)
+ frame(`<h2>${name?(x.id<12?'Name the picture':'Say the phrase'):'Repeat after me'}</h2><div class="card talk"><span class=big>${x.pic}</span><strong id=answerText lang=es>${name?'¿…?':x.es}</strong><small>${x.en}</small><div class="row talkButtons">${btn('🔊 Listen','hint()','mint')}${micAllowed&&Recognition?'<button class=go id=mic aria-pressed=false onclick="toggleMic()">🎙 Say it</button>':''}</div>${!micAllowed||!Recognition?'<small>Say it out loud. Tap Listen to check yourself.</small>':''}</div><div id=talkStatus></div>${micAllowed&&Recognition?'<button class="flat" id="withoutMic" onclick="handsFree()">Continue without mic</button>':''}${btn(k+1===items.length?'Finish':'Next ›','advance()','wide go')}${speedPicker()}`)
  document.getElementById('talkStatus').append(document.getElementById('msg'))
  instruct(name?'Say it in Spanish.':'Listen and repeat after me.',name?'Dilo en español.':'Escucha y repite.',!name)
 }
