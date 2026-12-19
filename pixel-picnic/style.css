@@ -173,3 +173,12 @@ footer{margin-top:auto}
 [data-skin="glow"] .ant-abdomen{box-shadow:0 0 5px #effaaa,inset 0 0 4px #fff}
 .win-art{position:relative}.celebration{position:absolute;inset:50%;pointer-events:none}.celebration i{position:absolute;width:8px;height:8px;border-radius:1px;background:var(--c);animation:confetti .8s var(--delay) cubic-bezier(.2,.7,.6,1) both}
 @keyframes confetti{0%{opacity:0;transform:scale(.2)}20%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(200deg)}}
+/* 2.1: compact world map and individual chapter paths */
+.map-progress{margin:14px 0 3px;color:#c7d8c3;font-size:14px}.map-progress strong{color:var(--text);font-size:20px}.map-progress .chapter-progress{margin-top:8px}
+.map-heading{font-size:17px;margin:17px 0 9px}.world-map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.world-card{display:flex;flex-direction:column;align-items:stretch;gap:8px;min-width:0;padding:10px;background:#2f4d3c;border:1px solid #5c7b63;text-align:left;border-radius:15px;color:var(--text)}
+.world-card.active{outline:2px solid var(--mint);outline-offset:-2px}.world-card .art-thumb{display:block;width:100%;aspect-ratio:1.65;object-fit:contain;image-rendering:pixelated;border-radius:9px;background:#ead3a2}
+.world-card strong{display:block;font-size:14px;line-height:1.15}.world-card small{display:block;color:#c9d9bd;font-size:12px;margin:5px 0}.world-card .chapter-progress{margin:5px 0 0}
+.world-level-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-top:14px}
+.world-level{padding:5px;min-width:0;display:flex;align-items:center;flex-direction:column;background:#325644;border:1px solid #66836b;border-radius:10px;font-size:12px;gap:4px}
+.world-level .art-thumb{width:100%;aspect-ratio:1;image-rendering:pixelated;border-radius:5px;background:#d5c49d}.world-level:disabled .art-thumb{background:#203c31}.world-level.current{outline:2px solid var(--mint)}.world-level.done{border-color:#92b36c;color:var(--mint)}.world-level span{font-weight:800}
