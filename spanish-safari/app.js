@@ -36,6 +36,7 @@ const day=()=>new Date().toDateString(), weak=()=>all.filter(x=>d.stats[x.es]?.n
 const paths=['M2 5L9 2L15 5L22 2V19L15 22L9 19L2 22ZM9 2V19M15 5V22','M4 7H20V21H4ZM8 3H16M9 14L11 16L16 11','M4 4H20V14Q12 26 4 14ZM4 6H1Q1 13 4 13M20 6H23Q23 13 20 13M12 18V22M7 22H17','M3 21V16H7V21ZM10 21V10H14V21ZM17 21V3H21V21Z']
 const btn=(label,action,cls='')=>`<button class="${cls}" onclick="${action}">${label}</button>`
 function show(html,tab=-1){
+ stopMic()
  stopVoice()
  app.innerHTML=(tab<0?'':`<header><img src="lion.svg" alt=""><span>Spanish Safari</span><b>⭐ ${d.stars}</b></header>`)+html+'<div role=status id="voice"></div>'+(temp?'Progress is temporary in this browser.':'')+(tab<0?'':'<nav>'+['Map','Practice','Rewards','Parents'].map((s,i)=>btn(`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="${paths[i]}"/></svg>${s}`,['home()','practice()','rewards()','parents()'][i],tab===i?'on':'')).join('')+'</nav>')
  window.scrollTo(0,0)
@@ -98,18 +99,22 @@ function world(i){
  show(`<div class=panel><span class=big>${w.icon}</span><h1>${w.name}</h1>${i>openWorld()?'<p>Finish '+worlds[i-1].name+' to unlock these lessons.</p><p>'+w.ids.map(j=>lessons[j].title).join(' · ')+'</p>'+btn('Continue safari','start(next())','go'):w.ids.map(j=>btn((d.done.includes(j)?'✓ ':'')+lessons[j].title,'start('+j+')','wide')).join('')}</div>`,0)
 }
 function practice(){
- show(`<div class=panel><h1>Practice</h1>${btn((d.day===day()?'✓ Daily challenge complete':'☀️ Daily challenge')+'<small>Five questions · one bonus star per day</small>',"start(-1,'daily')",'wide mint')}${weak().length?btn('Review tricky words ('+weak().length+')',"start(-1,'review')",'wide'):''}<h2>Pick a topic</h2><select id=topic style="max-width:100%">${lessons.map((l,i)=>'<option value="'+i+'">'+l.title+'</option>').join('')}</select><div class=grid>${['Listen & repeat','Picture match','Memory match','Spelling','Build a sentence','Missing word','Role-play'].map((s,i)=>btn(s,"choose("+i+")")).join('')}</div><p class=info>Sentence games use phrase topics. Role-play takes you to Fiesta Town.</p></div>`,1)
+ show(`<div class=panel><h1>Practice</h1>${btn((d.day===day()?'✓ Daily challenge complete':'☀️ Daily challenge')+'<small>Five questions · one bonus star per day</small>',"start(-1,'daily')",'wide mint')}${weak().length?btn('Review tricky words ('+weak().length+')',"start(-1,'review')",'wide'):''}<h2>Pick a topic</h2><select id=topic onchange="topicId=+this.value;document.querySelector('.speechGames button:last-of-type').textContent=topicId<12?'🖼 Name the picture':'💬 Say the phrase'" style="max-width:100%">${lessons.map((l,i)=>'<option value="'+i+'" '+(topicId===i?'selected':'')+'>'+l.title+'</option>').join('')}</select><div class="card speechGames"><h2>Listen & speak</h2>${btn('🎧 Listening challenge',"start(topicId,'ears')","wide mint")}${btn('🗣 Repeat after me',"start(topicId,'repeat')","wide")}${btn(topicId<12?'🖼 Name the picture':'💬 Say the phrase',"start(topicId,'name')","wide")}<small>${micAllowed?'Tap the mic in a speaking game to try it.':'No microphone needed. '+(Recognition?'Optional microphone in Parents.':'Speech recognition unavailable here.')}</small></div><h2>More games</h2><div class=grid>${['Flashcards','Picture match' ,'Memory match','Spelling','Build a sentence','Missing word','Role-play'].map((s,i)=>btn(s,"choose("+i+")")).join('')}</div><p class=info>Sentence games use phrase topics. Role-play takes you to Fiesta Town.</p></div>`,1)
 }
 function choose(i){let j=+document.querySelector('#topic').value;if(i===3&&j>=12)i=4;if(i===6&&j<15)j=15;if((i===4||i===5)&&j<12)j=12;start(j,['learn','quiz','memory','spell','build','gap','role'][i])}
 function rewards(){
  show('<div class=panel><h1>Safari stickers</h1><p>Finish each destination to collect its sticker.</p><div class=grid>'+worlds.map((w,i)=>'<div class=card><span class=big>'+(w.ids.every(j=>d.done.includes(j))?stickers[i]:'🔒')+'</span>'+w.name+'</div>').join('')+'</div></div>',2)
 }
 function parents(){
- show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><h2>Spanish voice</h2><label>Listen to<select id="sample" style="display:block;max-width:100%;width:100%;margin:8px auto 16px" onchange="previewVoice()"><option>La manzana es roja</option><option>amarillo</option><option>jirafa</option><option>Buenos días</option><option>¿Cuánto cuesta?</option></select></label><label>Voice<select id="voices" style="display:block;max-width:100%;width:100%;margin-top:8px" onchange="previewVoice()"></select></label><label class=list style="display:block"><input type=checkbox ${d.slow?'checked':''} onchange="d.slow=this.checked;save();previewVoice()"> Slower Spanish audio</label><div class="grid">${btn('▶ Replay','previewVoice()')}${btn('Use voice','useVoice()','go')}</div><small id="voiceNote" role="status"></small><small style="margin-top:12px">Device voices vary by browser and may need internet. The built-in voice works offline.</small></div><h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No microphone or account needed. · v1.3</p></div>`,3)
+ show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><h2>Spanish voice</h2><label>Listen to<select id="sample" style="display:block;max-width:100%;width:100%;margin:8px auto 16px" onchange="previewVoice()"><option>La manzana es roja</option><option>amarillo</option><option>jirafa</option><option>Buenos días</option><option>¿Cuánto cuesta?</option></select></label><label>Voice<select id="voices" style="display:block;max-width:100%;width:100%;margin-top:8px" onchange="previewVoice()"></select></label>${speedPicker(true)}<div class="grid">${btn('▶ Replay','previewVoice()')}${btn('Use voice','useVoice()','go')}</div><small id="voiceNote" role="status"></small><small style="margin-top:12px">Device voices vary by browser and may need internet. Both built-in voices work offline.</small></div>${speechSettings()}<h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No account needed. · v1.4</p></div>`,3)
  refreshVoices()
 }
 // Mexican Spanish clips synthesized with Piper es_MX-ald-medium.
 const clipOffsets={"rojo": [0, 4903], "azul": [4903, 9335], "verde": [9335, 16118], "amarillo": [16118, 24155], "morado": [24155, 30155], "negro": [30155, 38662], "uno": [38662, 41840], "dos": [41840, 46272], "tres": [46272, 52585], "cuatro": [52585, 57488], "cinco": [57488, 65212], "seis": [65212, 69174], "siete": [69174, 78935], "ocho": [78935, 87913], "nueve": [87913, 94696], "diez": [94696, 100539], "león": [100539, 105128], "elefante": [105128, 114106], "jirafa": [114106, 124181], "mono": [124181, 129867], "cebra": [129867, 137747], "cocodrilo": [137747, 144844], "manzana": [144844, 150687], "plátano": [150687, 161075], "pan": [161075, 165507], "queso": [165507, 171820], "leche": [171820, 179074], "fresa": [179074, 185857], "mamá": [185857, 191230], "papá": [191230, 198484], "abuela": [198484, 206208], "abuelo": [206208, 212051], "hermana": [212051, 219775], "hermano": [219775, 227185], "ojo": [227185, 231461], "oreja": [231461, 237931], "nariz": [237931, 244087], "boca": [244087, 251184], "mano": [251184, 257497], "pie": [257497, 262400], "camiseta": [262400, 272318], "pantalones": [272318, 280669], "vestido": [280669, 292154], "zapato": [292154, 304580], "gorra": [304580, 312304], "calcetines": [312304, 321909], "sol": [321909, 326028], "lluvia": [326028, 335006], "nube": [335006, 341006], "nieve": [341006, 347789], "viento": [347789, 357550], "arcoíris": [357550, 364647], "libros": [364647, 370647], "lápiz": [370647, 376647], "mochila": [376647, 386722], "regla": [386722, 395073], "tijeras": [395073, 403267], "cuaderno": [403267, 408326], "correr": [408326, 413699], "nadar": [413699, 420482], "bailar": [420482, 426952], "dormir": [426952, 430601], "leer": [430601, 436601], "cantar": [436601, 445579], "cama": [445579, 452833], "puerta": [452833, 459460], "silla": [459460, 469221], "llave": [469221, 477101], "ventana": [477101, 489370], "espejo": [489370, 499915], "árbol": [499915, 503877], "flor": [503877, 507369], "luna": [507369, 511958], "estrella": [511958, 520309], "piedra": [520309, 526936], "ola": [526936, 531055], "El león duerme": [531055, 538309], "El mono come": [538309, 551675], "El elefante camina": [551675, 565825], "La cebra corre": [565825, 574803], "La manzana es roja": [574803, 584564], "El plátano es amarillo": [584564, 598714], "El árbol es verde": [598714, 607378], "La mochila es azul": [607378, 619647], "Me gusta nadar": [619647, 629408], "Me gusta leer": [629408, 639640], "Me gusta cantar": [639640, 651596], "Me gusta bailar": [651596, 663081], "Buenos días": [663081, 671118], "Me llamo Luna": [671118, 682133], "Mucho gusto": [682133, 694402], "Hasta luego": [694402, 702753], "Agua, por favor": [702753, 715649], "Quiero un taco": [715649, 726821], "Quiero leche": [726821, 735955], "Muchas gracias": [735955, 746343], "¿Cuánto cuesta?": [746343, 755007], "Quiero dos manzanas": [755007, 765395], "Una bolsa, por favor": [765395, 777821], "¡Hasta pronto!": [777821, 788993], "¡Hola!": [788993, 792798]}
+// Kokoro-82M v1.0, ef_dora, Latin American Spanish phonemes
+const doraIndex={"rojo": [0, 5948], "azul": [5948, 12040], "verde": [12040, 17988], "amarillo": [17988, 25088], "morado": [25088, 31612], "negro": [31612, 37848], "uno": [37848, 43220], "dos": [43220, 48592], "tres": [48592, 54108], "cuatro": [54108, 60344], "cinco": [60344, 66580], "seis": [66580, 71664], "siete": [71664, 77756], "ocho": [77756, 83704], "nueve": [83704, 89652], "diez": [89652, 95168], "león": [95168, 101260], "elefante": [101260, 108936], "jirafa": [108936, 115892], "mono": [115892, 121408], "cebra": [121408, 127212], "cocodrilo": [127212, 135176], "manzana": [135176, 142132], "plátano": [142132, 148944], "pan": [148944, 154460], "queso": [154460, 160408], "leche": [160408, 166500], "fresa": [166500, 172736], "mamá": [172736, 178684], "papá": [178684, 184920], "abuela": [184920, 191444], "abuelo": [191444, 197824], "hermana": [197824, 204492], "hermano": [204492, 211016], "ojo": [211016, 216820], "oreja": [216820, 223632], "nariz": [223632, 229868], "boca": [229868, 236104], "mano": [236104, 241620], "pie": [241620, 246272], "camiseta": [246272, 254236], "pantalones": [254236, 262200], "vestido": [262200, 269444], "zapato": [269444, 276400], "gorra": [276400, 282348], "calcetines": [282348, 290312], "sol": [290312, 295396], "lluvia": [295396, 301344], "nube": [301344, 307292], "nieve": [307292, 313240], "viento": [313240, 319764], "arcoíris": [319764, 327152], "libros": [327152, 333676], "lápiz": [333676, 339768], "mochila": [339768, 346580], "regla": [346580, 352528], "tijeras": [352528, 359340], "cuaderno": [359340, 366152], "correr": [366152, 372244], "nadar": [372244, 378480], "bailar": [378480, 385004], "dormir": [385004, 391240], "leer": [391240, 397044], "cantar": [397044, 403712], "cama": [403712, 409372], "puerta": [409372, 415896], "silla": [415896, 421988], "llave": [421988, 427936], "ventana": [427936, 434892], "espejo": [434892, 441848], "árbol": [441848, 447796], "flor": [447796, 453312], "luna": [453312, 458972], "estrella": [458972, 466360], "piedra": [466360, 472596], "ola": [472596, 477968], "El león duerme": [477968, 487228], "El mono come": [487228, 495912], "El elefante camina": [495912, 506612], "La cebra corre": [506612, 515296], "La manzana es roja": [515296, 526860], "El plátano es amarillo": [526860, 539720], "El árbol es verde": [539720, 549988], "La mochila es azul": [549988, 560544], "Me gusta nadar": [560544, 569948], "Me gusta leer": [569948, 579496], "Me gusta cantar": [579496, 589476], "Me gusta bailar": [589476, 599312], "Buenos días": [599312, 607852], "Me llamo Luna": [607852, 616824], "Mucho gusto": [616824, 625796], "Hasta luego": [625796, 633904], "Agua, por favor": [633904, 643884], "Quiero un taco": [643884, 653144], "Quiero leche": [653144, 661396], "Muchas gracias": [661396, 670944], "¿Cuánto cuesta?": [670944, 679916], "Quiero dos manzanas": [679916, 690904], "Una bolsa, por favor": [690904, 702612], "¡Hasta pronto!": [702612, 711152], "¡Hola!": [711152, 716668]}
+let dora
+const doraReady=fetch('./dora.bin').then(r=>r.ok?r.blob():null).then(b=>{if(b?.size===716668)dora=b}).catch(()=>{})
 const player=new Audio()
 let generation=0,activeURL,pack
 const voiceReady=fetch('./voice-v1.bin').then(r=>{
@@ -130,8 +135,8 @@ const voiceId=v=>JSON.stringify([v.voiceURI,v.name,v.lang])
 function refreshVoices(){
  const select=document.getElementById('voices')
  if(!select)return
- const previous=select.value||d.voice||'auto',list=spanishVoices()
- select.replaceChildren(new Option('Automatic · '+(list[0]?.name||'Device Spanish'),'auto'))
+ const previous=select.value||d.voice||'dora',list=spanishVoices()
+ select.replaceChildren(new Option('Dora · Built-in','dora'),new Option('Automatic · '+(list[0]?.name||'Device Spanish'),'auto'))
  for(const v of list)select.add(new Option(v.name+' · '+v.lang,voiceId(v)))
  select.add(new Option('Mexican Spanish · Built-in','built'))
  select.value=previous
@@ -141,7 +146,7 @@ function refreshVoices(){
 function voiceNote(){
  const select=document.getElementById('voices')
  if(!select)return
- const active=Array.from(select.options).find(o=>o.value===(d.voice||'auto'))
+ const active=Array.from(select.options).find(o=>o.value===(d.voice||'dora'))
  document.getElementById('voiceNote').textContent=!active?'Saved voice unavailable. Using automatic selection.':active.selected?'Current voice · '+active.text:'Preview only. Tap Use voice to save.'
 }
 function previewVoice(){
@@ -154,18 +159,21 @@ function useVoice(){
  voiceNote()
 }
 window.speechSynthesis?.addEventListener?.('voiceschanged',refreshVoices)
-async function speak(s,choice=d.voice||'auto'){
+async function speak(s,choice=d.voice||'dora'){
+ if(recognizer)quiet()
  stopVoice()
- const token=generation,range=clipOffsets[s]
- if(choice!=='built'||!range)return deviceVoice(s,choice,token)
- if(!pack)await voiceReady
+ const modern=choice==='dora',token=generation,range=(modern?doraIndex:clipOffsets)[s]
+ if((!modern&&choice!=='built')||!range)return deviceVoice(s,choice,token)
+ if(modern&&!dora)await doraReady
+ if(!modern&&!pack)await voiceReady
  if(token!==generation)return
- if(!pack)return deviceVoice(s,'built')
+ const sound=modern?dora:pack
+ if(!sound)return deviceVoice(s,'built')
  try{
-  activeURL=URL.createObjectURL(pack.slice(...range,'audio/mpeg'))
+  activeURL=URL.createObjectURL(sound.slice(...range,'audio/mpeg'))
   player.src=activeURL
   player.preservesPitch=true
-  player.defaultPlaybackRate=player.playbackRate=d.slow?.78:1
+  player.defaultPlaybackRate=player.playbackRate=[1,.82,.68][speed()]
   await player.play()
  }catch{if(token===generation)deviceVoice(s,'built')}
 }
@@ -175,7 +183,7 @@ function deviceVoice(s,choice='auto',token=generation){
   if(token!==generation)return
   if(choice!=='built'&&!document.getElementById('voices')&&clipOffsets[s]){
    msg.textContent='Device voice unavailable. Playing built-in audio.'
-   speak(s,'built')
+   speak(s,'dora')
   }else msg.textContent='Audio unavailable. Try another voice under Parents.'
  }
  try{
@@ -185,7 +193,7 @@ function deviceVoice(s,choice='auto',token=generation){
   const u=new SpeechSynthesisUtterance(s)
   u.lang=v?.lang||'es-MX'
   if(v)u.voice=v
-  u.rate=d.slow?.74:1
+  u.rate=[1,.78,.60][speed()]
   u.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))fail()}
   speechSynthesis.speak(u)
  }catch{fail()}
@@ -194,6 +202,7 @@ let id,mode,stage,items,k,x,miss,score,locked,tiles,used,first,matched
 function start(j,m='lesson'){
  id=j;mode=m;k=score=0
  items=j>=0?lessons[j].words.slice():m==='review'?shuffle(weak()):shuffle(all.filter(x=>x.id===0||d.done.includes(x.id))).slice(0,5)
+ if(['name','ears'].includes(m))items=shuffle(items)
  stage=m==='lesson'?'learn':m
  if(stage==='memory')return memory()
  round()
@@ -210,6 +219,8 @@ const prompts=[
 function round(){
  x=items[k];miss=locked=false
  let list=lessons[x.id].words,kind=stage==='lesson'?(id>=15?'role':id>=12?'build':'quiz'):stage
+ if(kind==='repeat'||kind==='name')return talkRound()
+ if(kind==='ears')return earsRound(list)
  if(kind==='learn'){
  frame(`<h2>${lessons[id].title}</h2><small>Listen, then say it out loud</small><div class=card><span class=big>${x.pic}</span><h1 lang=es>${x.es}</h1><p>${x.en}</p>${btn('🔊 Listen again','speak(x.es)','mint')}</div>${btn(k+1<items.length?'Next ›':mode==='lesson'?'Let’s play!':'Finish','advance()','go wide')}`)
  }else if(['build','spell','gap'].includes(kind)){
@@ -221,9 +232,10 @@ function round(){
  }else{
  let role=kind==='role'||(x.id>=15&&kind!=='quiz'),choices=shuffle([x,...shuffle(list.filter(y=>x!==y)).slice(0,1+d.level)])
  frame((role?'<h2>'+prompts[x.id-15][list.indexOf(x)]+'</h2><span class=big>'+x.pic+'</span>':'<h2>Find the picture</h2>'+audioBtn())+'<div class="'+(role?'':'grid')+'">'+choices.map(y=>btn(role?y.es:'<span class=big>'+y.pic+'</span>'+y.en,'pick(this,'+(y===x)+')',role?'wide':'')).join('')+'</div>')
- if(role)return
+ if(role)return instruct('Choose what you would say.','Elige lo que dirías.',false)
  }
- speak(x.es)
+ const guide=kind==='learn'?['Listen and repeat.','Escucha y repite.']:kind==='spell'?['Spell the word.','Deletrea la palabra.']:kind==='build'?['Build the sentence.','Forma la oración.']:kind==='gap'?['Find the missing word.','Busca la palabra que falta.']:['Find the picture.','Busca la imagen.']
+ instruct(...guide)
 }
 function tile(b,i){
  if(locked)return
@@ -241,7 +253,7 @@ function record(y,ok){
 function pick(b,ok){
  if(locked)return
  let msg=document.querySelector('#msg')
- if(!ok){miss=true;b.className+=' bad';b.disabled=true;msg.textContent='Try again · '+x.es+' = '+x.en;speak(x.es);return}
+ if(!ok){miss=true;b.className+=' bad';b.disabled=true;msg.textContent=stage==='ears'?'Listen again and try another answer.':'Try again · '+x.es+' = '+x.en;speak(x.es);return}
  locked=true;b.classList.add('good');record(x,!miss);speak(x.es)
  msg.textContent=(miss?'¡Bien! ':'⭐ ¡Muy bien! ')+x.es+' · '+x.en
  document.querySelector('#forward').innerHTML=btn(k+1===items.length?'Finish':'Next ›','advance()','go wide')
@@ -258,13 +270,14 @@ function finish(){
  if(bonus){d.day=day();d.stars++}save()
  if(newWorld)return home(lessons[id].w)
  let n=next()
- show(`<div class="panel game"><img src=lion.svg width=144 alt=""><h1>¡Excelente!</h1>${mode==='lesson'?'<h2>✓ '+lessons[id].title+' complete!</h2><small>'+worlds[lessons[id].w].name+' · '+worlds[lessons[id].w].ids.filter(j=>d.done.includes(j)).length+' of 3 lessons</small>':''}<p>${stage==='learn'?'You practiced '+items.length+' items.':score+' of '+items.length+' on the first try.'}</p>${bonus?'<p>⭐ Daily bonus earned!</p>':''}${mode==='lesson'&&n>=0?btn('Next · '+lessons[n].title,'start(next())','go wide'):btn('Practice games','practice()','go wide')}${weak().length?btn('Review tricky words',"start(-1,'review')",'wide'):''}${btn('Back to map','home()','wide')}</div>`)
+ show(`<div class="panel game"><img src=lion.svg width=144 alt=""><h1>¡Excelente!</h1>${mode==='lesson'?'<h2>✓ '+lessons[id].title+' complete!</h2><small>'+worlds[lessons[id].w].name+' · '+worlds[lessons[id].w].ids.filter(j=>d.done.includes(j)).length+' of 3 lessons</small>':''}<p>${['learn','repeat','name'].includes(stage)?'You practiced '+items.length+' items.':score+' of '+items.length+' on the first try.'}</p>${bonus?'<p>⭐ Daily bonus earned!</p>':''}${mode==='lesson'&&n>=0?btn('Next · '+lessons[n].title,'start(next())','go wide'):btn('Practice games','practice()','go wide')}${weak().length?btn('Review tricky words',"start(-1,'review')",'wide'):''}${btn('Back to map','home()','wide')}</div>`)
 }
 function memory(){
  items=shuffle(items).slice(0,4).map(y=>({...y}));first=null;matched=0;locked=false;k=0
  let cards=shuffle(items.flatMap((y,i)=>[i,i+4]))
  frame('<h2>Match Spanish to English</h2><small>Tap two cards to make a pair.</small><div class=grid>'+cards.map(i=>btn(i<4?items[i].es:items[i-4].pic+' '+items[i-4].en,'pair(this,'+i+')')).join('')+'</div>')
  document.querySelector('progress').value=0;document.querySelector('.row small').textContent='0 / 4'
+ instruct('Match each Spanish card to its English pair.','Busca las parejas en español e inglés.',false)
 }
 function pair(b,i){
  if(locked||first?.b===b)return
@@ -279,5 +292,101 @@ function pair(b,i){
  items[a.i%4].missed=y.missed=true;b.className=a.b.className='bad';locked=true;setTimeout(()=>{b.className=a.b.className='';if(app.contains(b))locked=false},650)
  }
 }
+// Speech recognition is opt-in for the current page session only.
+const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition
+let micAllowed=false,recognizer=null,micTimer,topicId=0
+const speed=()=>d.speed??(d.slow?1:0)
+const speedPicker=(preview=false)=>`<label class="row list">Speed<select aria-label="Spanish playback speed" onchange="d.speed=+this.value;save();${preview?'previewVoice()':"if(stage!=='name')speak(x.es)"}">${['Normal','Slow','Extra slow'].map((name,i)=>'<option value="'+i+'" '+(speed()===i?'selected':'')+'>'+name+'</option>').join('')}</select></label>`
+function speechSettings(){
+ return `<div class=card><h2>Listening & speaking</h2><label class="row list">Instructions<select onchange="d.guide=this.value;save()">${[['','Off'],['en','English'],['es','Spanish']].map(([v,label])=>'<option value="'+v+'" '+((d.guide||'')===v?'selected':'')+'>'+label+'</option>').join('')}</select></label><p class=info>Uses the device voice at the start of each activity.</p><h3>Microphone practice</h3>${Recognition?`<p class=info>Optional for Repeat after me and Name the picture. Your browser may send audio to its speech service. Spanish Safari saves no recordings or transcripts. The game checks words, not accent or pronunciation quality.</p><p class=info>Only tapping the microphone starts listening. Reloading turns this option off.</p>${btn(micAllowed?'Turn off microphone practice':'Enable for this session','switchMic(this)',micAllowed?'mint':'')}`:'<p>Speech recognition is unavailable here. Say the answer aloud and compare it with the example.</p>'}</div>`
+}
+function stopMic(){
+ clearTimeout(micTimer)
+ const r=recognizer
+ recognizer=null
+ if(r)try{r.abort()}catch{}
+ const b=document.querySelector('#mic')
+ if(b){b.textContent='🎙 Say it';b.classList.remove('activeMic');b.setAttribute('aria-pressed','false')}
+}
+function quiet(){
+ stopMic();stopVoice()
+ const m=document.querySelector('#msg')
+ if(m?.dataset.listening==='yes'){m.textContent='Paused. Tap the microphone to try again.';m.dataset.listening='no'}
+}
+window.addEventListener('pagehide',quiet)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)quiet()})
+function normalized(s){
+ return s.toLowerCase().normalize('NFC').replace(/[áéíóúü]/g,c=>'aeiouu'['áéíóúü'.indexOf(c)]).replace(/[¿?¡!.,;:]/g,'').trim().replace(/\s+/g,' ')
+}
+function matches(s,y){
+ let a=normalized(s),b=normalized(y.es)
+ if(y.id===1&&a===String(lessons[1].words.indexOf(y)+1))return true
+ return a===b||(['el','la','los','las','un','una'].some(t=>a===t+' '+b)&&y.id<12)
+}
+function toggleMic(){
+ const msg=document.querySelector('#msg'),b=document.querySelector('#mic')
+ if(!micAllowed||!Recognition||!b)return
+ if(recognizer){quiet();return}
+ stopVoice()
+ let r
+ const again='Say it aloud, then tap Listen to compare. You can keep going.'
+ function end(note){
+  if(r!==recognizer)return
+  stopMic();msg.dataset.listening='no';msg.textContent=note
+ }
+ try{
+  r=new Recognition();recognizer=r
+  r.lang='es-MX';r.continuous=false;r.interimResults=false;r.maxAlternatives=4
+  r.onstart=()=>{if(r===recognizer)msg.textContent='Listening…'}
+  r.onresult=e=>{
+   if(r!==recognizer)return
+   const heard=Array.from(e.results[0]||[],a=>a.transcript)
+   if(heard.some(s=>matches(s,x))){
+    document.querySelector('#answerText').textContent=x.es
+    end('⭐ ¡Muy bien! I heard “'+x.es+'”.')
+   }else end('Good try! Tap Listen, then give it another go.')
+  }
+  r.onerror=e=>end(e.error==='no-speech'?'I didn’t hear you. Try again when you’re ready.':(e.error==='not-allowed'?'Microphone access is off. ':'Speech recognition unavailable. ')+again)
+  r.onend=()=>end('Let’s try again. Tap the microphone when ready.')
+  b.textContent='■ Stop';b.classList.add('activeMic');b.setAttribute('aria-pressed','true')
+  msg.dataset.listening='yes';msg.textContent='Starting microphone…'
+  micTimer=setTimeout(()=>end('Time for a breath! Try again when ready.'),15000)
+  r.start()
+ }catch{stopMic();msg.dataset.listening='no';msg.textContent=again}
+}
+function instruct(en,es,play=true){
+ const resume=()=>{if(play)speak(x.es)}
+ if(!d.guide||k!==0||!window.speechSynthesis)return resume()
+ const token=generation
+ let done=false
+ function after(){if(done||generation!==token)return;done=true;resume()}
+ try{
+  const u=new SpeechSynthesisUtterance(d.guide==='es'?es:en)
+  u.lang=d.guide==='es'?'es-MX':'en-US';u.rate=.92
+  u.onend=u.onerror=after
+  speechSynthesis.speak(u)
+  setTimeout(after,6500)
+ }catch{after()}
+}
+function hint(){
+ document.getElementById('answerText').textContent=x.es
+ speak(x.es)
+}
+function talkRound(){
+ const name=stage==='name'
+ frame(`<h2>${name?(x.id<12?'Name the picture':'Say the phrase'):'Repeat after me'}</h2><div class="card talk"><span class=big>${x.pic}</span><strong id=answerText lang=es>${name?'¿…?':x.es}</strong><small>${x.en}</small><div class="row talkButtons">${btn('🔊 Listen','hint()','mint')}${micAllowed&&Recognition?'<button class=go id=mic aria-pressed=false onclick="toggleMic()">🎙 Say it</button>':''}</div>${!micAllowed||!Recognition?'<small>Say it out loud. Tap Listen to check yourself.</small>':''}</div><div id=talkStatus></div>${btn(k+1===items.length?'Finish':'Next ›','advance()','wide go')}${speedPicker()}`)
+ document.getElementById('talkStatus').append(document.getElementById('msg'))
+ instruct(name?'Say it in Spanish.':'Listen and repeat after me.',name?'Dilo en español.':'Escucha y repite.',!name)
+}
+function earsRound(list){
+ const choices=shuffle([x,...shuffle(list.filter(y=>y!==x)).slice(0,1+d.level)])
+ frame(`<h2>What did you hear?</h2>${btn('🔊 Listen again','speak(x.es)','mint')}<div class=grid>${choices.map(y=>btn('<span class=big>'+y.pic+'</span>'+y.en,'pick(this,'+(y===x)+')')).join('')}</div>${speedPicker()}`)
+ const f=document.getElementById('forward')
+ f.after(document.querySelector('.game label'))
+ instruct('Listen and choose the matching answer.','Escucha y elige la respuesta correcta.')
+}
+
 home()
 if(location.protocol==='https:'||location.hostname==='localhost')navigator.serviceWorker?.register('./sw.js').catch(()=>document.querySelector('#voice').textContent='Offline setup failed. Reopen while connected.')
+
+function switchMic(button){micAllowed=!micAllowed;button.textContent=micAllowed?'Turn off microphone practice':'Enable for this session';button.classList.toggle('mint',micAllowed)}
