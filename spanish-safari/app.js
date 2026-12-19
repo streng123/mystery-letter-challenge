@@ -107,7 +107,7 @@ function rewards(){
  show('<div class=panel><h1>Safari stickers</h1><p>Finish each destination to collect its sticker.</p><div class=grid>'+worlds.map((w,i)=>'<div class=card><span class=big>'+(w.ids.every(j=>d.done.includes(j))?stickers[i]:'🔒')+'</span>'+w.name+'</div>').join('')+'</div></div>',2)
 }
 function parents(){
- show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><h2>Spanish voice</h2><label>Listen to<select id="sample" style="display:block;max-width:100%;width:100%;margin:8px auto 16px" onchange="previewVoice()"><option>La manzana es roja</option><option>amarillo</option><option>jirafa</option><option>Buenos días</option><option>¿Cuánto cuesta?</option></select></label><label>Voice<select id="voices" style="display:block;max-width:100%;width:100%;margin-top:8px" onchange="previewVoice()"></select></label>${speedPicker(true)}<div class="grid">${btn('▶ Replay','previewVoice()')}${btn('Use voice','useVoice()','go')}</div><small id="voiceNote" role="status"></small><small style="margin-top:12px">Device voices vary by browser and may need internet. Both built-in voices work offline.</small></div>${speechSettings()}<h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No account needed. · v1.4.4</p></div>`,3)
+ show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><h2>Spanish voice</h2><label>Listen to<select id="sample" style="display:block;max-width:100%;width:100%;margin:8px auto 16px" onchange="previewVoice()"><option>La manzana es roja</option><option>amarillo</option><option>jirafa</option><option>Buenos días</option><option>¿Cuánto cuesta?</option></select></label><label>Voice<select id="voices" style="display:block;max-width:100%;width:100%;margin-top:8px" onchange="previewVoice()"></select></label>${speedPicker(true)}<div class="grid">${btn('▶ Replay','previewVoice()')}${btn('Use voice','useVoice()','go')}</div><small id="voiceNote" role="status"></small><small style="margin-top:12px">Device voices vary by browser and may need internet. Both built-in voices work offline.</small></div>${speechSettings()}<h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No account needed. · v1.4.5</p></div>`,3)
  refreshVoices()
 }
 // Mexican Spanish clips synthesized with Piper es_MX-ald-medium.
@@ -150,6 +150,7 @@ function releaseCapture(){
  }
  job.input?.disconnect()
  job.stream?.getTracks().forEach(t=>t.stop())
+ if(job.oldMode)try{navigator.audioSession.type=job.oldMode}catch{}
 }
 function discardTake(){
  releaseCapture()
@@ -161,7 +162,7 @@ function compareBox(){
  if(!canRecord())return
  const msg=document.getElementById('msg')
  if(!document.querySelector('#compare'))msg.insertAdjacentHTML('afterend','<div id="compare"></div>')
- document.querySelector('#compare').innerHTML=btn('Record & compare','recordTake()','mint')+'<small>4 seconds · On this device only · Clears on Next</small>'
+ document.querySelector('#compare').innerHTML=btn('Record & compare','recordTake()','mint')+'<small>4 seconds · Retries once if muted · Clears on Next</small>'
 }
 function offerCheck(note){
  const msg=document.querySelector('#msg')
@@ -172,12 +173,12 @@ function offerCheck(note){
  compareBox()
 }
 let inputReady,loadedEngine
-async function recordTake(){
+async function recordTake(recover=false){
  if(capture)return
  const box=document.querySelector('#compare'),msg=document.querySelector('#msg')
  if(!box||!micAllowed)return
  stopMic();stopVoice();take=null
- const job=capture={length:0,blocks:[],peak:0}
+ const job=capture={length:0,blocks:[],peak:0,recover}
  function fail(note){
   if(capture!==job)return
   releaseCapture()
@@ -187,6 +188,11 @@ async function recordTake(){
  box.innerHTML=btn('Cancel','cancelTake()')
  job.timer=setTimeout(()=>fail('Microphone access timed out. Check permission or tap Next.'),12000)
  try{
+  if(appleSpeech&&ctx){
+   const old=ctx
+   ctx=null
+   old.close().catch(()=>{})
+  }
   const c=audioEngine()
   if(loadedEngine!==c){
    loadedEngine=c
@@ -194,7 +200,13 @@ async function recordTake(){
   }
   await Promise.all([inputReady,speechClosed])
   if(capture!==job)return
-  const stream=await navigator.mediaDevices.getUserMedia({audio:true})
+  if(appleSpeech){
+   try{if(navigator.audioSession){
+    job.oldMode=navigator.audioSession.type
+    navigator.audioSession.type='play-and-record'
+   }}catch{}
+  }
+  const stream=await navigator.mediaDevices.getUserMedia({audio:recover?{echoCancellation:false,noiseSuppression:false,autoGainControl:false}:true})
   if(capture!==job){stream.getTracks().forEach(t=>t.stop());return}
   job.stream=stream
   if(c.state!=='running')await c.resume()
@@ -203,8 +215,15 @@ async function recordTake(){
   job.input=c.createMediaStreamSource(stream)
   const n=job.node=new AudioWorkletNode(c,'safari-input')
   n.onprocessorerror=()=>fail('Microphone input stopped. Tap Record & compare to retry.')
+  const track=stream.getAudioTracks()[0]
   n.port.onmessage=({data})=>{
    if(capture!==job)return
+   if(!job.length && (track.muted||!data.some(v=>v!==0)))return
+   if(!job.length){
+    msg.textContent='Recording… Say it now.'
+    clearTimeout(job.timer)
+    job.timer=setTimeout(finishTake,4200)
+   }
    job.blocks.push(data)
    job.length+=data.length
    let peak=0
@@ -218,9 +237,15 @@ async function recordTake(){
   n.connect(c.destination)
   clearTimeout(job.timer)
   msg.dataset.state='listening'
-  msg.textContent='Recording… Say it now.'
+  msg.textContent='Waiting for microphone input…'
   box.innerHTML='<meter aria-label="Microphone level" style="display:block;width:80%;height:24px;margin:0 auto 8px" max="1" value="0"></meter>'+btn('■ Finish recording','finishTake()','go activeMic')
-  job.timer=setTimeout(finishTake,4200)
+  job.timer=setTimeout(()=>{
+   if(capture!==job)return
+   if(!recover){
+    releaseCapture()
+    recordTake(true)
+   }else fail('No mic signal. Fully close the app and reopen it, or tap Next.')
+  },2000)
  }catch(e){fail(e.name==='NotAllowedError'?'Allow microphone access to record.':'Couldn’t start recording. Tap Record & compare to retry.')}
 }
 function finishTake(){
@@ -228,13 +253,13 @@ function finishTake(){
  if(!job?.context)return
  releaseCapture()
  if(!job.length)return offerCheck('The microphone sent no audio. Try recording again.')
- if(job.peak<.001)return offerCheck('The recording was silent. Check your microphone or headset.')
+ if(job.peak<.00005)return offerCheck('No clear audio captured. Try again when the meter moves.')
  const c=job.context
  take=c.createBuffer(1,job.length,c.sampleRate)
  const samples=take.getChannelData(0)
  let pos=0
  for(const block of job.blocks){samples.set(block,pos);pos+=block.length}
- const gain=Math.min(8,.9/job.peak)
+ const gain=Math.min(24,.9/job.peak)
  for(let i=0;i<samples.length;i++)samples[i]*=gain
  const msg=document.querySelector('#msg')
  msg.dataset.state='listening'
@@ -440,6 +465,8 @@ function pair(b,i){
 }
 // Speech recognition is opt-in for the current page session only.
 const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition
+// WebKit 321436: start on the spoken cue’s end and let recognition finish naturally.
+const appleSpeech=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform))
 let speechClosed=Promise.resolve(),submitSpeech,spoken=new Set()
 let micAllowed=false,recognizer=null,micTimer,topicId=0
 const speed=()=>d.speed??(d.slow?1:0)
@@ -547,11 +574,12 @@ async function toggleMic(retry=false){
   clearTimeout(settle)
   status(heard?'Checking “'+heard+'”…':'Checking your answer…','listening')
   b.textContent='Checking…'
-  watch(3500,'No answer came back.')
+  watch(appleSpeech?6500:3500,'No answer came back.')
   try{r.stop()}catch{feedback(true)}
  }
  try{
-  r=new Recognition();recognizer=r;submitSpeech=submit
+  r=new Recognition();recognizer=r
+  submitSpeech=appleSpeech?()=>{quiet();status('Stopped. Tap Say it when ready.','retry')}:submit
   let resolveClosed,closing=false
   speechClosed=new Promise(resolve=>{resolveClosed=resolve})
   function closeSession(){
@@ -560,13 +588,13 @@ async function toggleMic(retry=false){
    clearTimeout(expiry)
    setTimeout(resolveClosed,180)
   }
-  const expiry=setTimeout(closeSession,9500)
+  const expiry=setTimeout(closeSession,appleSpeech?25000:9500)
   r.releaseSoon=()=>setTimeout(closeSession,700)
   r.lang='es-MX';r.continuous=false;r.interimResults=true
   r.onstart=()=>{
    if(r!==recognizer||finishing||heard)return
-   status('Listening… Say it now, then tap Done.','listening')
-   watch(8000,'The microphone timed out.')
+   status(appleSpeech?'Listening… Say it once, then pause.':'Listening… Say it now, then tap Done.','listening')
+   watch(appleSpeech?12000:8000,'The microphone timed out.')
   }
   r.onspeechstart=()=>{
    sawSpeech=true
@@ -575,7 +603,7 @@ async function toggleMic(retry=false){
   r.onspeechend=()=>{
    if(r!==recognizer||finishing)return
    status(heard?'Checking “'+heard+'”…':'Checking your answer…','listening')
-   watch(3500,'No answer came back.')
+   watch(appleSpeech?6500:3500,'No answer came back.')
   }
   r.onresult=e=>{
    if(r!==recognizer)return
@@ -584,10 +612,15 @@ async function toggleMic(retry=false){
    if(!text)return
    clearTimeout(lateEnd)
    heard=text
-   if(results.every(part=>part.isFinal!==false))return feedback()
+   if(results.every(part=>part.isFinal!==false)){
+    if(!appleSpeech||closing)return feedback()
+    status('I heard “'+heard+'” …','listening')
+    watch(4500,'Checking your answer…')
+    return
+   }
    status('Hearing “'+heard+'”…','listening')
    clearTimeout(settle)
-   if(!finishing)settle=setTimeout(submit,matches(heard,x)?650:1800)
+   if(!appleSpeech&&!finishing)settle=setTimeout(submit,matches(heard,x)?650:1800)
   }
   r.onerror=e=>{
    if(r!==recognizer)return
@@ -615,10 +648,26 @@ async function toggleMic(retry=false){
    clearTimeout(micTimer)
    lateEnd=setTimeout(()=>feedback(),450)
   }
-  b.textContent='✓ Done';b.classList.add('activeMic');b.setAttribute('aria-pressed','true')
+  b.textContent=appleSpeech?'Cancel':'✓ Done';b.classList.add('activeMic');b.setAttribute('aria-pressed','true')
   msg.dataset.listening='yes';status('Starting microphone…','listening')
   watch(5000,'The microphone didn’t start.')
-  r.start()
+  const begin=()=>{
+   if(r!==recognizer||ticket!==generation||!b.isConnected||!micAllowed||document.hidden)return
+   status('Starting microphone…','listening')
+   watch(5000,'The microphone didn’t start.')
+   try{r.start()}catch{end('Microphone unavailable. Tap Say it to retry.')}
+  }
+  if(appleSpeech&&window.speechSynthesis&&window.SpeechSynthesisUtterance){
+   const cue=new SpeechSynthesisUtterance('Tu turno.')
+   cue.lang='es-MX'
+   const v=spanishVoices().find(v=>v.localService)
+   if(v){cue.voice=v;cue.lang=v.lang}
+   cue.onend=begin
+   cue.onerror=()=>{if(r===recognizer)end('Voice cue interrupted. Tap Say it to retry.')}
+   status('Wait for “Tu turno” and the listening message.','listening')
+   watch(5000,'Voice cue interrupted.')
+   speechSynthesis.speak(cue)
+  }else begin()
  }catch{handsFree('Microphone unavailable.'+fallback)}
 }
 function instruct(en,es,play=true){
@@ -648,6 +697,7 @@ function talkRound(){
   compareBox()
   msg.textContent='Tap Say it, then repeat the Spanish aloud.'
   if(name)msg.textContent='Tap Say it, then answer in Spanish.'
+  if(appleSpeech)msg.textContent='Tap Say it. Wait for “Tu turno” (your turn), then speak and pause.'
  }else if(Recognition)msg.textContent='Mic off · Enable for this session in Parents.'
  else msg.textContent='Speech recognition unavailable in this browser.'
  instruct(name?'Say it in Spanish.':'Listen and repeat after me.',name?'Dilo en español.':'Escucha y repite.',!name)

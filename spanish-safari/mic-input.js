@@ -9,6 +9,10 @@ class SafariInput extends AudioWorkletProcessor {
  process(inputs){
   const input=inputs[0]?.[0]
   if(!input)return true
+  if(!this.started){
+   if(!input.some(v=>v!==0))return true
+   this.started=true
+  }
   for(let i=0;i<input.length&&this.remaining;i++){
    this.block[this.used++]=input[i]
    this.remaining--
