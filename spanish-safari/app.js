@@ -106,7 +106,7 @@ function rewards(){
  show('<div class=panel><h1>Safari stickers</h1><p>Finish each destination to collect its sticker.</p><div class=grid>'+worlds.map((w,i)=>'<div class=card><span class=big>'+(w.ids.every(j=>d.done.includes(j))?stickers[i]:'🔒')+'</span>'+w.name+'</div>').join('')+'</div></div>',2)
 }
 function parents(){
- show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><h2>Spanish voice</h2><label>Listen to<select id="sample" style="display:block;max-width:100%;width:100%;margin:8px auto 16px" onchange="previewVoice()"><option>La manzana es roja</option><option>amarillo</option><option>jirafa</option><option>Buenos días</option><option>¿Cuánto cuesta?</option></select></label><label>Voice<select id="voices" style="display:block;max-width:100%;width:100%;margin-top:8px" onchange="previewVoice()"></select></label>${speedPicker(true)}<div class="grid">${btn('▶ Replay','previewVoice()')}${btn('Use voice','useVoice()','go')}</div><small id="voiceNote" role="status"></small><small style="margin-top:12px">Device voices vary by browser and may need internet. Both built-in voices work offline.</small></div>${speechSettings()}<h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No account needed. · v1.4.1</p></div>`,3)
+ show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><h2>Spanish voice</h2><label>Listen to<select id="sample" style="display:block;max-width:100%;width:100%;margin:8px auto 16px" onchange="previewVoice()"><option>La manzana es roja</option><option>amarillo</option><option>jirafa</option><option>Buenos días</option><option>¿Cuánto cuesta?</option></select></label><label>Voice<select id="voices" style="display:block;max-width:100%;width:100%;margin-top:8px" onchange="previewVoice()"></select></label>${speedPicker(true)}<div class="grid">${btn('▶ Replay','previewVoice()')}${btn('Use voice','useVoice()','go')}</div><small id="voiceNote" role="status"></small><small style="margin-top:12px">Device voices vary by browser and may need internet. Both built-in voices work offline.</small></div>${speechSettings()}<h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No account needed. · v1.4.2</p></div>`,3)
  refreshVoices()
 }
 // Mexican Spanish clips synthesized with Piper es_MX-ald-medium.
@@ -203,6 +203,7 @@ function deviceVoice(s,choice='auto',token=generation){
 }
 let id,mode,stage,items,k,x,miss,score,locked,tiles,used,first,matched
 function start(j,m='lesson'){
+ spoken.clear()
  id=j;mode=m;k=score=0
  items=j>=0?lessons[j].words.slice():m==='review'?shuffle(weak()):shuffle(all.filter(x=>x.id===0||d.done.includes(x.id))).slice(0,5)
  if(['name','ears'].includes(m))items=shuffle(items)
@@ -222,7 +223,7 @@ const prompts=[
 function round(){
  x=items[k];miss=locked=false
  let list=lessons[x.id].words,kind=stage==='lesson'?(id>=15?'role':id>=12?'build':'quiz'):stage
- if(kind==='repeat'||kind==='name')return talkRound()
+ if(kind==='repeat'||kind==='name'||(kind==='learn'&&micAllowed&&Recognition))return talkRound()
  if(kind==='ears')return earsRound(list)
  if(kind==='learn'){
  frame(`<h2>${lessons[id].title}</h2><small>Listen, then say it out loud</small><div class=card><span class=big>${x.pic}</span><h1 lang=es>${x.es}</h1><p>${x.en}</p>${btn('🔊 Listen again','speak(x.es)','mint')}</div>${btn(k+1<items.length?'Next ›':mode==='lesson'?'Let’s play!':'Finish','advance()','go wide')}`)
@@ -273,7 +274,7 @@ function finish(){
  if(bonus){d.day=day();d.stars++}save()
  if(newWorld)return home(lessons[id].w)
  let n=next()
- show(`<div class="panel game"><img src=lion.svg width=144 alt=""><h1>¡Excelente!</h1>${mode==='lesson'?'<h2>✓ '+lessons[id].title+' complete!</h2><small>'+worlds[lessons[id].w].name+' · '+worlds[lessons[id].w].ids.filter(j=>d.done.includes(j)).length+' of 3 lessons</small>':''}<p>${['learn','repeat','name'].includes(stage)?'You practiced '+items.length+' items.':score+' of '+items.length+' on the first try.'}</p>${bonus?'<p>⭐ Daily bonus earned!</p>':''}${mode==='lesson'&&n>=0?btn('Next · '+lessons[n].title,'start(next())','go wide'):btn('Practice games','practice()','go wide')}${weak().length?btn('Review tricky words',"start(-1,'review')",'wide'):''}${btn('Back to map','home()','wide')}</div>`)
+ show(`<div class="panel game"><img src=lion.svg width=144 alt=""><h1>¡Excelente!</h1>${mode==='lesson'?'<h2>✓ '+lessons[id].title+' complete!</h2><small>'+worlds[lessons[id].w].name+' · '+worlds[lessons[id].w].ids.filter(j=>d.done.includes(j)).length+' of 3 lessons</small>':''}<p>${['learn','repeat','name'].includes(stage)?'You practiced '+items.length+' items.':score+' of '+items.length+' on the first try.'}</p>${spoken.size&&['name','repeat','learn'].includes(stage)?'<p class="card">🎙 '+spoken.size+' spoken '+(spoken.size===1?'match':'matches')+'!</p>':''}${bonus?'<p>⭐ Daily bonus earned!</p>':''}${mode==='lesson'&&n>=0?btn('Next · '+lessons[n].title,'start(next())','go wide'):btn('Practice games','practice()','go wide')}${weak().length?btn('Review tricky words',"start(-1,'review')",'wide'):''}${btn('Back to map','home()','wide')}</div>`)
 }
 function memory(){
  items=shuffle(items).slice(0,4).map(y=>({...y}));first=null;matched=0;locked=false;k=0
@@ -297,6 +298,7 @@ function pair(b,i){
 }
 // Speech recognition is opt-in for the current page session only.
 const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition
+let submitSpeech,spoken=new Set()
 let micAllowed=false,recognizer=null,micTimer,topicId=0
 const speed=()=>d.speed??(d.slow?1:0)
 const speedPicker=(preview=false)=>`<label class="row list">Speed<select aria-label="Spanish playback speed" onchange="d.speed=+this.value;save();${preview?'previewVoice()':"if(stage!=='name')speak(x.es)"}">${['Normal','Slow','Extra slow'].map((name,i)=>'<option value="'+i+'" '+(speed()===i?'selected':'')+'>'+name+'</option>').join('')}</select></label>`
@@ -306,7 +308,7 @@ function speechSettings(){
 function stopMic(cancel=true){
  clearTimeout(micTimer)
  const r=recognizer
- recognizer=null
+ recognizer=null;submitSpeech=null
  const b=document.querySelector('#mic')
  if(b){b.textContent='🎙 Say it';b.classList.remove('activeMic');b.setAttribute('aria-pressed','false')}
  if(r&&cancel)try{r.abort()}catch{}
@@ -314,7 +316,7 @@ function stopMic(cancel=true){
 function handsFree(note='Microphone off. Say it aloud and tap Listen to compare.'){
  micAllowed=false
  const msg=document.querySelector('#msg')
- if(msg){msg.dataset.listening='no';msg.textContent=note}
+ if(msg){msg.dataset.state='retry';msg.dataset.listening='no';msg.textContent=note}
  document.querySelector('#mic')?.remove()
  document.querySelector('#withoutMic')?.remove()
  stopMic()
@@ -322,7 +324,7 @@ function handsFree(note='Microphone off. Say it aloud and tap Listen to compare.
 function quiet(){
  stopMic();stopVoice()
  const m=document.querySelector('#msg')
- if(m?.dataset.listening==='yes'){m.textContent='Paused. Tap the microphone to try again.';m.dataset.listening='no'}
+ if(m?.dataset.listening==='yes'){m.dataset.state='retry';m.textContent='Paused. Tap the microphone to try again.';m.dataset.listening='no'}
 }
 window.addEventListener('pagehide',quiet)
 document.addEventListener('visibilitychange',()=>{if(document.hidden)quiet()})
@@ -337,53 +339,87 @@ function matches(s,y){
 function toggleMic(){
  const msg=document.querySelector('#msg'),b=document.querySelector('#mic')
  if(!micAllowed||!Recognition||!b)return
- if(recognizer){quiet();return}
+ if(recognizer){submitSpeech?.();return}
  const fallback=' Keep practicing with Listen and Next.'
- let r
- function end(note){
-  if(r!==recognizer)return
-  // A single final result, error or end already closes the recognition session.
-  // Avoid calling back into the native recognizer during its terminal events.
-  stopMic(false)
-  msg.dataset.listening='no'
+ let r,heard='',finishing=false,settle
+ function status(note,state){
+  msg.dataset.state=state
   msg.textContent=note
+ }
+ function end(note,state='retry',cancel=false){
+  if(r!==recognizer)return
+  clearTimeout(settle)
+  stopMic(cancel)
+  msg.dataset.listening='no'
+  status(note,state)
+ }
+ function feedback(cancel=false){
+  if(r!==recognizer)return
+  if(!heard)return end('I didn’t catch any words. Tap Say it and speak after “Listening”.','retry',cancel)
+  const ok=matches(heard,x)
+  if(ok){
+   spoken.add(k)
+   document.querySelector('#answerText').textContent=x.es
+   end('✓ ¡Muy bien! I heard “'+heard+'”.','match',cancel)
+  }else{
+   end('Good try! I heard “'+heard+'”. Try “'+x.es+'”.','retry',cancel)
+  }
  }
  function watch(ms,note){
   clearTimeout(micTimer)
-  micTimer=setTimeout(()=>{if(r===recognizer)handsFree(note+fallback)},ms)
+  micTimer=setTimeout(()=>{
+   if(r!==recognizer)return
+   if(heard)return feedback(true)
+   handsFree(note+fallback)
+  },ms)
+ }
+ function submit(){
+  if(r!==recognizer||finishing)return
+  finishing=true
+  clearTimeout(settle)
+  status(heard?'Checking “'+heard+'”…':'Checking your answer…','listening')
+  b.textContent='Checking…'
+  watch(3500,'No answer came back.')
+  try{r.stop()}catch{feedback(true)}
  }
  try{
   stopVoice()
-  r=new Recognition();recognizer=r
-  r.lang='es-MX';r.continuous=false;r.interimResults=false
+  r=new Recognition();recognizer=r;submitSpeech=submit
+  r.lang='es-MX';r.continuous=false;r.interimResults=true
   r.onstart=()=>{
-   if(r!==recognizer)return
-   msg.textContent='Listening… Say it now.'
+   if(r!==recognizer||finishing||heard)return
+   status('Listening… Say it now, then tap Done.','listening')
    watch(8000,'The microphone timed out.')
   }
+  r.onspeechstart=()=>{
+   if(r===recognizer&&!finishing&&!heard)status('I hear your voice…','listening')
+  }
   r.onspeechend=()=>{
-   if(r!==recognizer)return
-   msg.textContent='Checking…'
+   if(r!==recognizer||finishing)return
+   status(heard?'Checking “'+heard+'”…':'Checking your answer…','listening')
    watch(3500,'No answer came back.')
   }
   r.onresult=e=>{
    if(r!==recognizer)return
-   const result=e.results?.[e.resultIndex||0]
-   if(result?.isFinal===false)return
-   if(Array.from(result||[]).some(a=>typeof a?.transcript==='string'&&matches(a.transcript,x))){
-    document.querySelector('#answerText').textContent=x.es
-    end('⭐ ¡Muy bien! I heard “'+x.es+'”.')
-   }else end('Good try! Tap Listen, then give it another go.')
+   const results=Array.from(e.results||[])
+   const text=results.map(part=>part[0]?.transcript||'').join(' ').trim().replace(/\s+/g,' ')
+   if(!text)return
+   heard=text
+   if(results.every(part=>part.isFinal!==false))return feedback()
+   status('Hearing “'+heard+'”…','listening')
+   clearTimeout(settle)
+   if(!finishing)settle=setTimeout(submit,matches(heard,x)?650:1800)
   }
   r.onerror=e=>{
    if(r!==recognizer)return
-   if(e.error==='no-speech'||e.error==='aborted')return end('I didn’t hear you. Tap Say it to try again.')
+   if(e.error==='no-speech'||e.error==='aborted')return feedback()
    stopMic(false)
-   handsFree((['not-allowed','service-not-allowed'].includes(e.error)?'Microphone access is off.':'Speech recognition unavailable.')+fallback)
+   const why={'not-allowed':'Microphone access is off.','service-not-allowed':'Speech recognition is blocked.','network':'Speech service couldn’t connect.','audio-capture':'Microphone unavailable.','language-not-supported':'Spanish recognition unavailable.'}
+   handsFree((why[e.error]||'Speech recognition unavailable.')+fallback)
   }
-  r.onend=()=>end('Tap Say it to retry, or keep going.')
-  b.textContent='■ Stop';b.classList.add('activeMic');b.setAttribute('aria-pressed','true')
-  msg.dataset.listening='yes';msg.textContent='Starting microphone…'
+  r.onend=()=>feedback()
+  b.textContent='✓ Done';b.classList.add('activeMic');b.setAttribute('aria-pressed','true')
+  msg.dataset.listening='yes';status('Starting microphone…','listening')
   watch(5000,'The microphone didn’t start.')
   r.start()
  }catch{handsFree('Microphone unavailable.'+fallback)}
@@ -408,8 +444,14 @@ function hint(){
 }
 function talkRound(){
  const name=stage==='name'
- frame(`<h2>${name?(x.id<12?'Name the picture':'Say the phrase'):'Repeat after me'}</h2><div class="card talk"><span class=big>${x.pic}</span><strong id=answerText lang=es>${name?'¿…?':x.es}</strong><small>${x.en}</small><div class="row talkButtons">${btn('🔊 Listen','hint()','mint')}${micAllowed&&Recognition?'<button class=go id=mic aria-pressed=false onclick="toggleMic()">🎙 Say it</button>':''}</div>${!micAllowed||!Recognition?'<small>Say it out loud. Tap Listen to check yourself.</small>':''}</div><div id=talkStatus></div>${micAllowed&&Recognition?'<button class="flat" id="withoutMic" onclick="handsFree()">Continue without mic</button>':''}${btn(k+1===items.length?'Finish':'Next ›','advance()','wide go')}${speedPicker()}`)
- document.getElementById('talkStatus').append(document.getElementById('msg'))
+ frame(`<h2>${name?(x.id<12?'Name the picture':'Say the phrase'):'Repeat after me'}</h2><div class="card talk"><span class=big>${x.pic}</span><strong id=answerText lang=es>${name?'¿…?':x.es}</strong><small>${x.en}</small><div class="row talkButtons">${btn('🔊 Listen','hint()','mint')}${micAllowed&&Recognition?'<button class=go id=mic aria-pressed=false onclick="toggleMic()">🎙 Say it</button>':''}</div>${!micAllowed||!Recognition?'<small>Say it out loud. Tap Listen to check yourself.</small>':''}</div><div id=talkStatus></div>${micAllowed&&Recognition?'<button class="flat" id="withoutMic" onclick="handsFree()">Continue without mic</button>':''}${btn(k+1===items.length?(mode==='lesson'?'Let’s play!':'Finish'):'Next ›','advance()','wide go')}${speedPicker()}`)
+ const msg=document.getElementById('msg')
+ document.getElementById('talkStatus').append(msg)
+ if(micAllowed&&Recognition){
+  msg.textContent='Tap Say it, then repeat the Spanish aloud.'
+  if(name)msg.textContent='Tap Say it, then answer in Spanish.'
+ }else if(Recognition)msg.textContent='Mic off · Enable for this session in Parents.'
+ else msg.textContent='Speech recognition unavailable in this browser.'
  instruct(name?'Say it in Spanish.':'Listen and repeat after me.',name?'Dilo en español.':'Escucha y repite.',!name)
 }
 function earsRound(list){
