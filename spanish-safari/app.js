@@ -40,12 +40,58 @@ function show(html,tab=-1){
  app.innerHTML=(tab<0?'':`<header><img src="lion.svg" alt=""><span>Spanish Safari</span><b>⭐ ${d.stars}</b></header>`)+html+'<div role=status id="voice"></div>'+(temp?'Progress is temporary in this browser.':'')+(tab<0?'':'<nav>'+['Map','Practice','Rewards','Parents'].map((s,i)=>btn(`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="${paths[i]}"/></svg>${s}`,['home()','practice()','rewards()','parents()'][i],tab===i?'on':'')).join('')+'</nav>')
  window.scrollTo(0,0)
 }
-function home(){
+const stickers=['🦁','🦋','🦉','🐢','🐬','🦜']
+function home(arrival=-1){
  let n=next()
  show(`<div class=hero><svg viewBox="0 0 400 200" preserveAspectRatio="none"><circle cx="300" cy="91" r="78" fill="#ffed91"/><path fill="#eab560" d="M0 160L90 115L150 145L237 101L350 154L400 110V200H0"/><path fill="#ffe7a0" d="M0 148Q130 202 240 165T400 143V200H0"/><path fill="#648a55" d="M374 152l3-59-24-20 6-1 19 12 10-21 4 1-10 28 4 60"/><path fill="#779f50" d="M329 74Q334 54 356 55Q374 30 405 46V74Z"/></svg><img src="lion.svg" alt="Leo the lion"><h1>¡Hola!</h1><p>${n<0?'You finished the safari!':'Up next · '+lessons[n].title}</p>${btn(n<0?'Play again ›':n?'Continue ›':'Start safari ›','start('+Math.max(0,n)+')','go')}</div>
  <div class=trail><svg viewBox="0 0 400 838" preserveAspectRatio="none"><path d="M90 -20V75 C90 155 310 132 310 209 S90 263 90 343 S310 397 310 477 S90 531 90 611 S310 665 310 745V850" fill="none" stroke="#fff6d9" stroke-width="26"/><path d="M90 -20V75 C90 155 310 132 310 209 S90 263 90 343 S310 397 310 477 S90 531 90 611 S310 665 310 745V850" fill="none" stroke="#d3b485" stroke-width="4" stroke-dasharray="9 10"/></svg>${worlds.map(({icon,name,ids},i)=>{
  let a='world('+i+')',count=ids.filter(j=>d.done.includes(j)).length
- return `<div class=stop><span class=leaf style="${i%2?'left':'right'}:1%;top:80%">${['🌵','🌴','🪨','🌿','🌺','🌴'][i]}</span>${btn(icon,a,'coin '+(i===openWorld()&&count<3?'current':''))}${btn('<small>'+(i>openWorld()?'🔒 Level '+(i+1):count===3?'✓ Complete':count+' of 3 lessons')+'</small>'+name,a,'tag')}</div>`}).join('')}</div>`,0)
+ let arriving=arrival>=0&&i===arrival+1
+ return `<div class="stop ${count===3?'done':''} ${arriving?'arrived':''}"><span class=leaf style="${i%2?'left':'right'}:1%;top:80%">${['🌵','🌴','🪨','🌿','🌺','🌴'][i]}</span>${btn(icon,a,'coin '+(i===openWorld()&&count<3?'current':''))}${arriving?btn('<small>Level '+(i+1)+' unlocked!</small>'+name+'<strong>Start '+lessons[n].title+' ›</strong>','start('+n+')','tag go'):btn('<small>'+(i>openWorld()?'🔒 Level '+(i+1):count===3?'✓ Complete':count+' of 3 lessons')+'</small>'+name,a,'tag')}</div>`}).join('')}</div>`,0)
+ if(arrival>=0)celebrate(arrival)
+}
+function celebrate(i){
+ const stops=app.querySelectorAll('.stop'),from=stops[i],to=stops[i+1]
+ const banner=document.createElement('section')
+ banner.className='victory'
+ banner.setAttribute('role','status')
+ banner.innerHTML=`<div class=award>${stickers[i]}</div><div><small>LEVEL ${i+1} COMPLETE · 3/3 ✓</small><h2>${worlds[i].name}</h2><small>Sticker earned! · ${score}/${items.length} first try</small></div>`
+ from.append(banner)
+ if(!to){
+  banner.classList.add('final')
+  banner.insertAdjacentHTML('beforeend','<div><h1>Safari complete!</h1><p>All 18 lessons and 6 stickers!</p>'+btn('See my stickers','rewards()','go')+'</div>')
+ }
+ const trail=from.parentElement
+ app.querySelector('.hero').remove()
+ stops.forEach((stop,j)=>{if(j<i)stop.style.display='none'})
+ const path=trail.querySelector('svg')
+ trail.classList.add('journey')
+ function fit(){
+  trail.style.paddingTop=(banner.offsetHeight+18)+'px'
+  path.style.top=(banner.offsetHeight+10-i*134)+'px'
+  path.style.clipPath='inset('+(i*134+8)+'px 0 0)'
+ }
+ fit()
+ if(window.ResizeObserver){
+  const observer=new ResizeObserver(()=>{if(banner.isConnected)fit();else observer.disconnect()})
+  observer.observe(banner)
+ }
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+ const navHeight=app.querySelector('nav').offsetHeight
+ const visible=innerHeight-navHeight
+ const height=to?banner.offsetHeight+268:banner.offsetHeight+134
+ if(banner.getBoundingClientRect().top+height>visible)window.scrollTo(0,Math.max(0,banner.getBoundingClientRect().top-10))
+ if(!to)return
+ const target=to.querySelector('.tag')
+ target.focus({preventScroll:true})
+ const lion=document.createElement('img')
+ lion.src='lion.svg';lion.alt='';lion.className='explorer'
+ const dest=to.querySelector('.coin')
+ dest.append(lion)
+ if(reduced||!lion.animate)return
+ const a=from.querySelector('.coin').getBoundingClientRect(),b=dest.getBoundingClientRect()
+ const dx=a.left-b.left,dy=a.top-b.top
+ lion.animate([{transform:`translate(${dx}px,${dy}px) scale(.8)`},{transform:`translate(${dx*.52}px,${dy*.6}px) scale(1.15)`},{transform:'translate(0,0)'}],{duration:1050,delay:500,fill:'backwards',easing:'ease-in-out'})
 }
 function world(i){
  let w=worlds[i]
@@ -56,10 +102,10 @@ function practice(){
 }
 function choose(i){let j=+document.querySelector('#topic').value;if(i===3&&j>=12)i=4;if(i===6&&j<15)j=15;if((i===4||i===5)&&j<12)j=12;start(j,['learn','quiz','memory','spell','build','gap','role'][i])}
 function rewards(){
- show('<div class=panel><h1>Safari stickers</h1><p>Finish each destination to collect its sticker.</p><div class=grid>'+worlds.map((w,i)=>'<div class=card><span class=big>'+(w.ids.every(j=>d.done.includes(j))?['🦁','🦋','🦉','🐢','🐬','🦜'][i]:'🔒')+'</span>'+w.name+'</div>').join('')+'</div></div>',2)
+ show('<div class=panel><h1>Safari stickers</h1><p>Finish each destination to collect its sticker.</p><div class=grid>'+worlds.map((w,i)=>'<div class=card><span class=big>'+(w.ids.every(j=>d.done.includes(j))?stickers[i]:'🔒')+'</span>'+w.name+'</div>').join('')+'</div></div>',2)
 }
 function parents(){
- show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><h2>Spanish voice</h2><label>Listen to<select id="sample" style="display:block;max-width:100%;width:100%;margin:8px auto 16px" onchange="previewVoice()"><option>La manzana es roja</option><option>amarillo</option><option>jirafa</option><option>Buenos días</option><option>¿Cuánto cuesta?</option></select></label><label>Voice<select id="voices" style="display:block;max-width:100%;width:100%;margin-top:8px" onchange="previewVoice()"></select></label><label class=list style="display:block"><input type=checkbox ${d.slow?'checked':''} onchange="d.slow=this.checked;save();previewVoice()"> Slower Spanish audio</label><div class="grid">${btn('▶ Replay','previewVoice()')}${btn('Use voice','useVoice()','go')}</div><small id="voiceNote" role="status"></small><small style="margin-top:12px">Device voices vary by browser and may need internet. The built-in voice works offline.</small></div><h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No microphone or account needed. · v1.2</p></div>`,3)
+ show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><h2>Spanish voice</h2><label>Listen to<select id="sample" style="display:block;max-width:100%;width:100%;margin:8px auto 16px" onchange="previewVoice()"><option>La manzana es roja</option><option>amarillo</option><option>jirafa</option><option>Buenos días</option><option>¿Cuánto cuesta?</option></select></label><label>Voice<select id="voices" style="display:block;max-width:100%;width:100%;margin-top:8px" onchange="previewVoice()"></select></label><label class=list style="display:block"><input type=checkbox ${d.slow?'checked':''} onchange="d.slow=this.checked;save();previewVoice()"> Slower Spanish audio</label><div class="grid">${btn('▶ Replay','previewVoice()')}${btn('Use voice','useVoice()','go')}</div><small id="voiceNote" role="status"></small><small style="margin-top:12px">Device voices vary by browser and may need internet. The built-in voice works offline.</small></div><h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No microphone or account needed. · v1.3</p></div>`,3)
  refreshVoices()
 }
 // Mexican Spanish clips synthesized with Piper es_MX-ald-medium.
@@ -208,10 +254,11 @@ function advance(){
 }
 function finish(){
  let bonus=mode==='daily'&&d.day!==day(),newWorld=false
- if(mode==='lesson'&&!d.done.includes(id)){d.done.push(id);newWorld=d.done.length%3===0}
+ if(mode==='lesson'&&!d.done.includes(id)){d.done.push(id);newWorld=worlds[lessons[id].w].ids.every(j=>d.done.includes(j))}
  if(bonus){d.day=day();d.stars++}save()
+ if(newWorld)return home(lessons[id].w)
  let n=next()
- show(`<div class="panel game"><img src=lion.svg width=144 alt=""><h1>¡Excelente!</h1><p>${stage==='learn'?'You practiced '+items.length+' items.':score+' of '+items.length+' on the first try.'}</p>${bonus?'<p>⭐ Daily bonus earned!</p>':''}${newWorld?'<h2>New sticker unlocked!</h2>':''}${mode==='lesson'&&n>=0?btn('Next · '+lessons[n].title,'start(next())','go wide'):btn('Practice games','practice()','go wide')}${weak().length?btn('Review tricky words',"start(-1,'review')",'wide'):''}${btn('Back to map','home()','wide')}</div>`)
+ show(`<div class="panel game"><img src=lion.svg width=144 alt=""><h1>¡Excelente!</h1>${mode==='lesson'?'<h2>✓ '+lessons[id].title+' complete!</h2><small>'+worlds[lessons[id].w].name+' · '+worlds[lessons[id].w].ids.filter(j=>d.done.includes(j)).length+' of 3 lessons</small>':''}<p>${stage==='learn'?'You practiced '+items.length+' items.':score+' of '+items.length+' on the first try.'}</p>${bonus?'<p>⭐ Daily bonus earned!</p>':''}${mode==='lesson'&&n>=0?btn('Next · '+lessons[n].title,'start(next())','go wide'):btn('Practice games','practice()','go wide')}${weak().length?btn('Review tricky words',"start(-1,'review')",'wide'):''}${btn('Back to map','home()','wide')}</div>`)
 }
 function memory(){
  items=shuffle(items).slice(0,4).map(y=>({...y}));first=null;matched=0;locked=false;k=0
