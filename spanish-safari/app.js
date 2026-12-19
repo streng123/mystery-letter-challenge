@@ -107,7 +107,7 @@ function rewards(){
  show('<div class=panel><h1>Safari stickers</h1><p>Finish each destination to collect its sticker.</p><div class=grid>'+worlds.map((w,i)=>'<div class=card><span class=big>'+(w.ids.every(j=>d.done.includes(j))?stickers[i]:'🔒')+'</span>'+w.name+'</div>').join('')+'</div></div>',2)
 }
 function parents(){
- show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><h2>Spanish voice</h2><label>Listen to<select id="sample" style="display:block;max-width:100%;width:100%;margin:8px auto 16px" onchange="previewVoice()"><option>La manzana es roja</option><option>amarillo</option><option>jirafa</option><option>Buenos días</option><option>¿Cuánto cuesta?</option></select></label><label>Voice<select id="voices" style="display:block;max-width:100%;width:100%;margin-top:8px" onchange="previewVoice()"></select></label>${speedPicker(true)}<div class="grid">${btn('▶ Replay','previewVoice()')}${btn('Use voice','useVoice()','go')}</div><small id="voiceNote" role="status"></small><small style="margin-top:12px">Device voices vary by browser and may need internet. Both built-in voices work offline.</small></div>${speechSettings()}<h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No account needed. · v1.4.3</p></div>`,3)
+ show(`<div class=panel><h1>Parent dashboard</h1><p>${d.done.length} of 18 lessons complete<br>${Object.keys(d.stats).length} of ${all.length} items tried</p><div class=card><label class=row>Difficulty<select onchange="d.level=+this.value;save()">${['Easy · 2 choices','Regular · 3','Hard · 4'].map((v,i)=>'<option '+(i===d.level?'selected':'')+' value="'+i+'">'+v+'</option>').join('')}</select></label><h2>Spanish voice</h2><label>Listen to<select id="sample" style="display:block;max-width:100%;width:100%;margin:8px auto 16px" onchange="previewVoice()"><option>La manzana es roja</option><option>amarillo</option><option>jirafa</option><option>Buenos días</option><option>¿Cuánto cuesta?</option></select></label><label>Voice<select id="voices" style="display:block;max-width:100%;width:100%;margin-top:8px" onchange="previewVoice()"></select></label>${speedPicker(true)}<div class="grid">${btn('▶ Replay','previewVoice()')}${btn('Use voice','useVoice()','go')}</div><small id="voiceNote" role="status"></small><small style="margin-top:12px">Device voices vary by browser and may need internet. Both built-in voices work offline.</small></div>${speechSettings()}<h2>Needs practice</h2>${weak().map(x=>'<div class="list row">'+x.es+' · '+x.en+'</div>').join('')||'<p>No tricky words yet.</p>'}<h2>First-try scores</h2>${lessons.map(l=>{let a=l.words.map(x=>d.stats[x.es]).filter(Boolean);return '<div class="row list">'+l.title+'<small>'+a.reduce((s,x)=>s+x.right,0)+' / '+a.reduce((s,x)=>s+x.tries,0)+'</small></div>'}).join('')}<p class=info>Progress stays in this browser on this device. No account needed. · v1.4.4</p></div>`,3)
  refreshVoices()
 }
 // Mexican Spanish clips synthesized with Piper es_MX-ald-medium.
@@ -143,7 +143,12 @@ function releaseCapture(){
  capture=null
  if(!job)return
  clearTimeout(job.timer)
- if(job.rec?.state==='recording')try{job.rec.stop()}catch{}
+ if(job.node){
+  job.node.port.onmessage=null
+  job.node.port.close()
+  job.node.disconnect()
+ }
+ job.input?.disconnect()
  job.stream?.getTracks().forEach(t=>t.stop())
 }
 function discardTake(){
@@ -151,68 +156,90 @@ function discardTake(){
  take=null
  document.querySelector('#compare')?.remove()
 }
+const canRecord=()=>!!(navigator.mediaDevices?.getUserMedia&&window.AudioWorkletNode)
+function compareBox(){
+ if(!canRecord())return
+ const msg=document.getElementById('msg')
+ if(!document.querySelector('#compare'))msg.insertAdjacentHTML('afterend','<div id="compare"></div>')
+ document.querySelector('#compare').innerHTML=btn('Record & compare','recordTake()','mint')+'<small>4 seconds · On this device only · Clears on Next</small>'
+}
 function offerCheck(note){
  const msg=document.querySelector('#msg')
  if(!msg)return
  msg.dataset.listening='no'
  msg.dataset.state='retry'
  msg.textContent=note
- if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){msg.textContent='No transcript. Tap Listen to compare, or try Safari.';return}
- if(!document.querySelector('#compare'))msg.insertAdjacentHTML('afterend','<div id="compare"></div>')
- const box=document.querySelector('#compare')
- box.innerHTML='<small>Check the mic with a 4-second recording. It stays on this device and clears when you move on.</small>'+btn('Record & compare','recordTake()','mint')
+ compareBox()
 }
+let inputReady,loadedEngine
 async function recordTake(){
- if(capture){finishTake();return}
+ if(capture)return
  const box=document.querySelector('#compare'),msg=document.querySelector('#msg')
- if(!box)return
+ if(!box||!micAllowed)return
  stopMic();stopVoice();take=null
- const job=capture={}
+ const job=capture={length:0,blocks:[],peak:0}
  function fail(note){
   if(capture!==job)return
   releaseCapture()
   offerCheck(note)
  }
- msg.textContent='Waiting for microphone access…'
+ msg.textContent='Opening microphone…'
  box.innerHTML=btn('Cancel','cancelTake()')
  job.timer=setTimeout(()=>fail('Microphone access timed out. Check permission or tap Next.'),12000)
  try{
   const c=audioEngine()
+  if(loadedEngine!==c){
+   loadedEngine=c
+   inputReady=c.audioWorklet.addModule('./mic-input.js').catch(err=>{loadedEngine=null;throw err})
+  }
+  await Promise.all([inputReady,speechClosed])
+  if(capture!==job)return
   const stream=await navigator.mediaDevices.getUserMedia({audio:true})
   if(capture!==job){stream.getTracks().forEach(t=>t.stop());return}
   job.stream=stream
-  const rec=job.rec=new MediaRecorder(stream),chunks=[]
-  rec.ondataavailable=e=>{if(capture===job&&e.data.size)chunks.push(e.data)}
-  rec.onerror=()=>fail('Recording stopped. Check access to the microphone.')
-  rec.onstop=async()=>{
+  if(c.state!=='running')await c.resume()
+  if(capture!==job)return
+  job.context=c
+  job.input=c.createMediaStreamSource(stream)
+  const n=job.node=new AudioWorkletNode(c,'safari-input')
+  n.onprocessorerror=()=>fail('Microphone input stopped. Tap Record & compare to retry.')
+  n.port.onmessage=({data})=>{
    if(capture!==job)return
-   stream.getTracks().forEach(t=>t.stop())
-   try{
-    const sample=await c.decodeAudioData(await new Blob(chunks,{type:rec.mimeType}).arrayBuffer())
-    if(capture!==job)return
-    if(!sample.getChannelData(0).some(v=>Math.abs(v)>.003))return fail('The recording was silent. Check which microphone is connected.')
-    take=sample
-    releaseCapture()
-    msg.dataset.state='listening'
-    msg.textContent='Audio captured. Compare your voice with Listen above.'
-    box.innerHTML=btn('▶ Hear myself','playTake()','mint')+btn('Record again','recordTake()','flat')
-   }catch{fail('Couldn’t play this recording. Try again or tap Next.')}
+   job.blocks.push(data)
+   job.length+=data.length
+   let peak=0
+   for(const value of data)peak=Math.max(peak,Math.abs(value))
+   job.peak=Math.max(job.peak,peak)
+   const meter=box.querySelector('meter')
+   meter.value=Math.min(1,Math.max(peak*6,meter.value*.82))
+   if(job.length>=c.sampleRate*4)finishTake()
   }
-  rec.start()
+  job.input.connect(n)
+  n.connect(c.destination)
   clearTimeout(job.timer)
   msg.dataset.state='listening'
   msg.textContent='Recording… Say it now.'
-  box.innerHTML=btn('■ Finish recording','finishTake()','activeMic')
-  job.timer=setTimeout(finishTake,4000)
- }catch(e){fail(e.name==='NotAllowedError'?'Microphone access is blocked. Allow microphone access to record.':'Couldn’t open the microphone. You can still tap Next.')}
+  box.innerHTML='<meter aria-label="Microphone level" style="display:block;width:80%;height:24px;margin:0 auto 8px" max="1" value="0"></meter>'+btn('■ Finish recording','finishTake()','go activeMic')
+  job.timer=setTimeout(finishTake,4200)
+ }catch(e){fail(e.name==='NotAllowedError'?'Allow microphone access to record.':'Couldn’t start recording. Tap Record & compare to retry.')}
 }
 function finishTake(){
  const job=capture
- if(!job?.rec||job.rec.state!=='recording')return
- clearTimeout(job.timer)
- document.querySelector('#msg').textContent='Getting your recording ready…'
- job.timer=setTimeout(cancelTake,4000)
- try{job.rec.stop()}catch{cancelTake()}
+ if(!job?.context)return
+ releaseCapture()
+ if(!job.length)return offerCheck('The microphone sent no audio. Try recording again.')
+ if(job.peak<.001)return offerCheck('The recording was silent. Check your microphone or headset.')
+ const c=job.context
+ take=c.createBuffer(1,job.length,c.sampleRate)
+ const samples=take.getChannelData(0)
+ let pos=0
+ for(const block of job.blocks){samples.set(block,pos);pos+=block.length}
+ const gain=Math.min(8,.9/job.peak)
+ for(let i=0;i<samples.length;i++)samples[i]*=gain
+ const msg=document.querySelector('#msg')
+ msg.dataset.state='listening'
+ msg.textContent='Compare your voice with Listen above.'
+ document.querySelector('#compare').innerHTML=btn('▶ Hear myself','playTake()','mint')+btn('Record again','recordTake()','flat')
 }
 function cancelTake(){
  releaseCapture()
@@ -223,7 +250,6 @@ function playTake(){
  stopVoice()
  playBuffer(take)
 }
-
 function stopVoice(){
  if(source){try{source.stop()}catch{}source=null}
  generation++
@@ -275,6 +301,8 @@ async function speak(s,choice=d.voice||'dora'){
  const separate=micAllowed||(speed()===0&&!!window.webkitSpeechRecognition)
  let engine
  if(separate)try{engine=audioEngine()}catch{}
+ if(micAllowed)await speechClosed
+ if(token!==generation)return
  if(modern&&!dora)await doraReady
  if(!modern&&!pack)await voiceReady
  if(token!==generation)return
@@ -412,12 +440,12 @@ function pair(b,i){
 }
 // Speech recognition is opt-in for the current page session only.
 const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition
-let submitSpeech,spoken=new Set()
+let speechClosed=Promise.resolve(),submitSpeech,spoken=new Set()
 let micAllowed=false,recognizer=null,micTimer,topicId=0
 const speed=()=>d.speed??(d.slow?1:0)
 const speedPicker=(preview=false)=>`<label class="row list">Speed<select aria-label="Spanish playback speed" onchange="d.speed=+this.value;save();${preview?'previewVoice()':"if(stage!=='name')speak(x.es)"}">${['Normal','Slow','Extra slow'].map((name,i)=>'<option value="'+i+'" '+(speed()===i?'selected':'')+'>'+name+'</option>').join('')}</select></label>`
 function speechSettings(){
- return `<div class=card><h2>Listening & speaking</h2><label class="row list">Instructions<select onchange="d.guide=this.value;save()">${[['','Off'],['en','English'],['es','Spanish']].map(([v,label])=>'<option value="'+v+'" '+((d.guide||'')===v?'selected':'')+'>'+label+'</option>').join('')}</select></label><p class=info>Uses the device voice at the start of each activity.</p><h3>Microphone practice</h3>${Recognition?`<p class=info>Optional for Repeat after me and Name the picture. Your browser may send audio to its speech service. Spanish Safari saves no recordings or transcripts. The game checks words, not accent or pronunciation quality. Record & compare uses temporary audio on this device only.</p><p class=info>Only tapping the microphone starts listening. Reloading turns this option off.</p>${btn(micAllowed?'Turn off microphone practice':'Enable for this session','switchMic(this)',micAllowed?'mint':'')}`:'<p>Speech recognition is unavailable here. Say the answer aloud and compare it with the example.</p>'}</div>`
+ return `<div class=card><h2>Listening & speaking</h2><label class="row list">Instructions<select onchange="d.guide=this.value;save()">${[['','Off'],['en','English'],['es','Spanish']].map(([v,label])=>'<option value="'+v+'" '+((d.guide||'')===v?'selected':'')+'>'+label+'</option>').join('')}</select></label><p class=info>Uses the device voice at the start of each activity.</p><h3>Microphone practice</h3>${Recognition?`<p class=info>Optional for Repeat after me and Name the picture. Your browser may send audio to its speech service. Spanish Safari saves no recordings or transcripts. The game checks words, not accent or pronunciation quality. Record & compare uses temporary audio on this device only.</p><p class=info>Say it retries once if interrupted before speech. Record & compare starts a separate mic check. Reloading turns this option off.</p>${btn(micAllowed?'Turn off microphone practice':'Enable for this session','switchMic(this)',micAllowed?'mint':'')}`:'<p>Speech recognition is unavailable here. Say the answer aloud and compare it with the example.</p>'}</div>`
 }
 function stopMic(cancel=true){
  clearTimeout(micTimer)
@@ -425,7 +453,10 @@ function stopMic(cancel=true){
  recognizer=null;submitSpeech=null
  const b=document.querySelector('#mic')
  if(b){b.textContent='🎙 Say it';b.classList.remove('activeMic');b.setAttribute('aria-pressed','false')}
- if(r&&cancel)try{r.abort()}catch{}
+ if(r){
+  r.releaseSoon?.()
+  if(cancel)try{r.abort()}catch{}
+ }
 }
 function handsFree(note='Microphone off. Say it aloud and tap Listen to compare.'){
  discardTake()
@@ -456,10 +487,20 @@ function matches(s,y){
  if(y.id===1&&a===String(lessons[1].words.indexOf(y)+1))return true
  return a===b||(['el','la','los','las','un','una'].some(t=>a===t+' '+b)&&y.id<12)
 }
-function toggleMic(){
+async function toggleMic(retry=false){
  const msg=document.querySelector('#msg'),b=document.querySelector('#mic')
  if(!micAllowed||!Recognition||!b)return
  if(recognizer){submitSpeech?.();return}
+ if(b.disabled)return
+ b.disabled=true
+ const wasPlaying=!!source||!player.paused||window.speechSynthesis?.speaking
+ stopVoice()
+ const ticket=generation
+ msg.textContent='Getting ready…'
+ await speechClosed
+ if(wasPlaying||retry)await new Promise(resolve=>setTimeout(resolve,retry?450:250))
+ b.disabled=false
+ if(ticket!==generation||!b.isConnected||!micAllowed||document.hidden||capture)return
  const fallback=' Keep practicing with Listen and Next.'
  discardTake()
  let sawSpeech=false,lateEnd
@@ -510,8 +551,17 @@ function toggleMic(){
   try{r.stop()}catch{feedback(true)}
  }
  try{
-  stopVoice()
   r=new Recognition();recognizer=r;submitSpeech=submit
+  let resolveClosed,closing=false
+  speechClosed=new Promise(resolve=>{resolveClosed=resolve})
+  function closeSession(){
+   if(closing)return
+   closing=true
+   clearTimeout(expiry)
+   setTimeout(resolveClosed,180)
+  }
+  const expiry=setTimeout(closeSession,9500)
+  r.releaseSoon=()=>setTimeout(closeSession,700)
   r.lang='es-MX';r.continuous=false;r.interimResults=true
   r.onstart=()=>{
    if(r!==recognizer||finishing||heard)return
@@ -543,6 +593,11 @@ function toggleMic(){
    if(r!==recognizer)return
    if(e.error==='no-speech'||e.error==='aborted'){
     if(heard)return feedback()
+    if(e.error==='aborted'&&!retry&&!finishing&&!sawSpeech&&!document.hidden){
+     end('Restarting the microphone…','listening')
+     toggleMic(true)
+     return
+    }
     end('', 'retry')
     offerCheck(e.error==='aborted'?'Speech recognition stopped early.':'No speech detected. Try a mic check below.')
     return
@@ -553,6 +608,7 @@ function toggleMic(){
    offerCheck(why[e.error]||'Speech recognition unavailable.')
   }
   r.onend=()=>{
+   closeSession()
    if(r!==recognizer)return
    clearTimeout(settle)
    if(heard)return feedback()
@@ -589,6 +645,7 @@ function talkRound(){
  const msg=document.getElementById('msg')
  document.getElementById('talkStatus').append(msg)
  if(micAllowed&&Recognition){
+  compareBox()
   msg.textContent='Tap Say it, then repeat the Spanish aloud.'
   if(name)msg.textContent='Tap Say it, then answer in Spanish.'
  }else if(Recognition)msg.textContent='Mic off · Enable for this session in Parents.'
