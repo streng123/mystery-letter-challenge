@@ -259,3 +259,4 @@ body[data-plate=fest3] .platter{background:radial-gradient(#ffeebb,#da723d)}
 .direct-pick>input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:.01;z-index:3;cursor:pointer;touch-action:manipulation}
 .direct-pick:focus-within{outline:2px solid #fff}
 input#testTap{vertical-align:middle}
+.direct-pick:has(input[aria-disabled=true]):not(.empty){opacity:.4}
