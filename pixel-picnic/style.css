@@ -206,3 +206,13 @@ body[data-plate=fest2] .platter{background:radial-gradient(#fff5bc,#86cb85)}
 body[data-plate=fest3] .platter{background:radial-gradient(#ffeebb,#da723d)}
 .burst i:nth-child(3n){border-radius:50%;box-shadow:0 0 7px gold}
 @media(prefers-reduced-motion:reduce){.scouts,.burst i{animation:none!important}}
+
+/* Queue changes must never resize the plate or the tap targets. */
+.pantry .sectionhead{display:grid;grid-template-columns:1fr auto 1fr;height:28px;white-space:nowrap}
+#hint{justify-self:end}
+#cancelQueue{grid-column:2;height:28px;padding:0 9px;font-size:12px}
+#cancelQueue[hidden]{display:block;visibility:hidden;pointer-events:none}
+.message{height:36px;min-height:36px;line-height:15px;padding-top:5px}
+.basket,.preview,.slot{min-height:0;flex-shrink:0}
+@media(max-width:360px){.message{font-size:11px}.pantry .sectionhead h2{font-size:13px}}
+.pantry button:active:not(:disabled){transform:none}
