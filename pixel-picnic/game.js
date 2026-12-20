@@ -20,7 +20,7 @@ function rng(seed){return ()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;ret
 function outside(board){const N=Math.sqrt(board.length);let seen=new Set(),q=[];function add(x,y){if(x<0||y<0||x>=N||y>=N)return;let i=y*N+x;if(!board[i]&&!seen.has(i)){seen.add(i);q.push(i)}}for(let i=0;i<N;i++){add(i,0);add(i,N-1);add(0,i);add(N-1,i)}for(let k=0;k<q.length;k++){let i=q[k],x=i%N,y=Math.floor(i/N);add(x+1,y);add(x-1,y);add(x,y+1);add(x,y-1)}return seen}
 function accessible(board,locks={}){const N=Math.sqrt(board.length);const seen=outside(board),out=[];board.forEach((c,i)=>{if(!c||board[locks[i]])return;const x=i%N,y=Math.floor(i/N);if(x===0||x===N-1||y===0||y===N-1||seen.has(i-N)||seen.has(i+N)||(x>0&&seen.has(i-1))||(x<N-1&&seen.has(i+1)))out.push(i)});return out}
 function classicArt(level){let variant=level<36?Math.floor(level/art.length):3,a=level<36?art[level%art.length]:extraArt[level-36],board=Array(N*N).fill(null);a[1].forEach((row,y)=>{[...row].forEach((c,x)=>{if(c==='.')return;let yy=y+Math.floor((N-a[1].length)/2),xx=x;if(variant===1)xx=N-1-x;if(variant===2){xx=N-1-x;yy=N-1-yy}if(variant===1&&c==='R')c='V';if(variant===2&&c==='Y')c='O';board[yy*N+xx]=c})});return {board,name:a[0]+(variant===1?' · twist':variant===2?' · remix':'')}}
-function build(level,legacy=false){if(level>=68)return makeRecipe(Math.floor((level-68)/12),(level-68)%12,0,0,legacy);if(level>=48)return buildBig(level);const variant=level<36?Math.floor(level/art.length):3,{board,name}=classicArt(level),random=rng(level*871+941);let temp=board.slice(),solution=[];while(temp.some(Boolean)){let choices=accessible(temp),cs=[...new Set(choices.map(i=>temp[i]))];let color=cs[Math.floor(random()*cs.length)];let target=Math.min(variant===0?18:variant===1?12:variant===2?9:8,3+Math.floor(random()*12));let n=0;while(n<target){let i=accessible(temp).find(i=>temp[i]===color);if(i===undefined)break;temp[i]=null;n++}solution.push({color,n})}
+function build(level,legacy=false){if(level>=152)return challenge(level);if(level>=68)return makeRecipe(Math.floor((level-68)/12),(level-68)%12,0,0,legacy);if(level>=48)return buildBig(level);const variant=level<36?Math.floor(level/art.length):3,{board,name}=classicArt(level),random=rng(level*871+941);let temp=board.slice(),solution=[];while(temp.some(Boolean)){let choices=accessible(temp),cs=[...new Set(choices.map(i=>temp[i]))];let color=cs[Math.floor(random()*cs.length)];let target=Math.min(variant===0?18:variant===1?12:variant===2?9:8,3+Math.floor(random()*12));let n=0;while(n<target){let i=accessible(temp).find(i=>temp[i]===color);if(i===undefined)break;temp[i]=null;n++}solution.push({color,n})}
 let laneCount=level<3?3:4,lanes=Array.from({length:laneCount},()=>[]);solution.forEach((t,i)=>{let l=Math.floor(random()*laneCount);if(i===0)l=0;lanes[l].push({...t,id:i})});return {board,lanes,solution,name,slots:level<12?4:level<36?3:2,total:board.filter(Boolean).length}}
 
 const BIG_NAMES=['Lemon tea','Cherry sundae','Rainbow roll','Hot cocoa','Strawberry shortcake','Stack of waffles','Berry smoothie','Corn on the cob','Picnic sandwich','Fruit bowl','Chocolate cake','Garden feast','Lemon meringue','Blueberry pancakes','Dumpling basket','Spaghetti dinner','Chocolate sundae','Tropical fruit plate','Birthday cake','Picnic banquet'];
@@ -282,7 +282,7 @@ function buildDaily(date){
  return {...b,daily:true,date,covered:true}
 }
 function dailyStreak(records,today){let d=dayIndex(today);if(!records[dayKey(d)])d--;let n=0;while(records[dayKey(d)]){n++;d--}return n}
-function artPreview(level,legacy=false){return level>=68?(legacy?recipeArt:freshRecipeArt)(Math.floor((level-68)/12),(level-68)%12):level<48?classicArt(level):bigArt(level-48)}
+function artPreview(level,legacy=false){if(level>=152){const k=level-152,i=k*31%84;return freshRecipeArt(Math.floor(i/12),i%12,121+k*371,17+Math.floor(k/14))}return level>=68?(legacy?recipeArt:freshRecipeArt)(Math.floor((level-68)/12),(level-68)%12):level<48?classicArt(level):bigArt(level-48)}
 function bestStreak(records){let best=0,run=0,last=-Infinity;for(const day of Object.keys(records).sort()){const d=dayIndex(day);if(!Number.isFinite(d))continue;run=d===last+1?run+1:1;last=d;best=Math.max(best,run)}return best}
 function achievementList(done,records,dailyRecords,total=TOTAL){
  const n=done.size,cl=Object.values(records).filter(r=>r.clean).length,ds=bestStreak(dailyRecords),big=[...done].filter(i=>i>=48&&i<60).length,chef=[...done].filter(i=>i>=60&&i<68).length;
@@ -328,15 +328,44 @@ function reserveMarch(path,earliest,step,reservations,release,size){
  return {start,arrival};
 }
 
-function choose(state,lane){if(!state.lanes[lane]?.length||state.tray.length>=state.capacity)return false;state.tray.push(state.lanes[lane].shift());return true}
-function one(state){let acc=accessible(state.board,state.locks);for(let j=0;j<state.tray.length;j++){let t=state.tray[j],i=acc.find(i=>state.board[i]===t.color);if(i!==undefined){state.board[i]=null;t.n--;if(t.n===0){if(t.next){t.color=t.next.color;t.n=t.next.n;delete t.next;t.phase=1}else state.tray.splice(j,1)}return i}}return -1}
-const TOTAL=68+WORLDS.length*12;
+const trails=['Frost Fair','Rainbow Café','Key Kitchen','Double Helpings','Snow Day','Treasure Tarts','Final Feast'];
+function challenge(id,layer=0){
+ const k=id-152,w=Math.floor(k/14),seed=121+k*371+layer*919,r=rng(seed),idx=(k*31+layer*17)%84;
+ const art=freshRecipeArt(Math.floor(idx/12),idx%12,seed,17+w);
+ const board=art.board.slice(),ice={},solution=[],lanes=Array.from({length:w<3?4:5},()=>[]);
+ if([0,4,6].includes(w))board.forEach((c,i)=>{if(c&&r()<.14)ice[i]=true});
+ const temp={board,ice:{...ice},tray:[]},total=board.filter(Boolean).length+Object.keys(ice).length;
+ let key=-1,keyMove;
+ if([2,5,6].includes(w))key=accessible(board)[0];
+ while(board.some(Boolean)){
+  const open=accessible(board),wild=[1,4,5,6].includes(w)&&solution.length%6===0;
+  const color=wild?'W':board[open[Math.floor(r()*open.length)]],limit=wild?6:9+Math.floor(r()*11);
+  let n=0;while(n<limit){const i=accessible(board).find(i=>wild||board[i]===color);if(i===undefined)break;if(temp.ice[i])delete temp.ice[i];else board[i]=null;n++}
+  const t={color,n,id:solution.length};solution.push(t);
+  const count=lanes.length-(key>=0&&board[key]||key>=0&&!lanes.flat().length?1:0);
+  let lane=!t.id?0:Math.floor(r()*count);
+  if(key>=0&&!board[key]&&!temp.ice[key]&&keyMove===undefined)keyMove=t.id;
+  if(key>=0&&t.id<=keyMove)lane%=lanes.length-1;
+  if(key>=0&&t.id===keyMove+1)lane=lanes.length-1;
+  lanes[lane].push({...t})
+ }
+
+ return {...art,world:trails[w],solution,lanes,total,slots:w<4?4:3,ice,key,layer,second:!layer&&[3,6].includes(w),challenge:true}
+}
+function blocked(st,i){return st.key>=0&&!!st.board[st.key]&&i===st.lanes.length-1}
+function freshState(b){return {board:b.board.slice(),lanes:JSON.parse(JSON.stringify(b.lanes)),tray:[],capacity:b.slots,...(b.locks?{locks:b.locks}:{}),...(b.challenge?{ice:{...b.ice},key:b.key,layer:b.layer}:{})}}
+
+colors.W=['Rainbow','#9e63bd'];
+function choose(state,lane){if(blocked(state,lane))return false;if(!state.lanes[lane]?.length||state.tray.length>=state.capacity)return false;state.tray.push(state.lanes[lane].shift());return true}
+function one(state,bite){let acc=accessible(state.board,state.locks);for(let j=0;j<state.tray.length;j++){let t=state.tray[j],i=acc.find(i=>t.color==='W'||state.board[i]===t.color);if(i===undefined&&state.ice&&!state.board.includes(t.color))i=acc[0];if(i!==undefined){if(bite)bite.wild=t.color==="W";if(state.ice?.[i])delete state.ice[i];else state.board[i]=null;t.n--;if(t.n===0){if(t.next){t.color=t.next.color;t.n=t.next.n;delete t.next;t.phase=1}else state.tray.splice(j,1)}return i}}return -1}
+const TOTAL=250;
 function validSnapshot(info,st){
  if(!st||!Array.isArray(st.board)||st.board.length!==info.board.length||!Array.isArray(st.lanes)||st.lanes.length!==info.lanes.length||!Array.isArray(st.tray)||st.capacity!==info.slots||st.tray.length>st.capacity)return false;
  if(st.board.some((c,i)=>c!==null&&c!==info.board[i]))return false;
  if(JSON.stringify(st.locks||{})!==JSON.stringify(info.locks||{}))return false;
  const totals={},used=new Set();
  for(const c of st.board)if(c)totals[c]=(totals[c]||0)+1;
+ if(info.challenge){if(st.key!==info.key||st.layer!==info.layer||!st.ice)return false;for(const i of Object.keys(st.ice)){if(!info.ice[i]||!st.board[i])return false;totals[st.board[i]]++}}
  const available={};
  for(const t of [...st.tray,...st.lanes.flat()]){
  const src=t&&info.solution[t.id],part=t?.phase===1?src?.next:src;
@@ -344,32 +373,70 @@ function validSnapshot(info,st){
  if(t.phase!==1&&src.next){if(!t.next||t.next.color!==src.next.color||t.next.n!==src.next.n)return false;available[t.next.color]=(available[t.next.color]||0)+t.next.n}else if(t.next)return false;
  used.add(t.id);available[t.color]=(available[t.color]||0)+t.n
  }
- return Object.keys(colors).every(c=>(totals[c]||0)===(available[c]||0))
+ if(info.challenge)return Object.values(totals).reduce((a,b)=>a+b,0)===Object.values(available).reduce((a,b)=>a+b,0);return Object.keys(colors).every(c=>(totals[c]||0)===(available[c]||0))
 }
 function hintMove(st){
  const clone=o=>JSON.parse(JSON.stringify(o));
- const options=st.lanes.map((l,i)=>l.length?i:-1).filter(i=>i>=0).sort((a,b)=>st.lanes[a][0].id-st.lanes[b][0].id);
+ const options=st.lanes.map((l,i)=>l.length&&!blocked(st,i)?i:-1).filter(i=>i>=0).sort((a,b)=>st.lanes[a][0].id-st.lanes[b][0].id);
  const open=new Set(accessible(st.board,st.locks).map(i=>st.board[i]));
  for(const first of options){
   const v=clone(st);let lane=first;
-  while(lane>=0&&choose(v,lane)){while(one(v)>=0){}if(!v.board.some(Boolean))return first;if(v.tray.length>=v.capacity)break;lane=v.lanes.map((l,i)=>l.length?i:-1).filter(i=>i>=0).sort((a,b)=>v.lanes[a][0].id-v.lanes[b][0].id)[0]??-1}
+  while(lane>=0&&choose(v,lane)){while(one(v)>=0){}if(!v.board.some(Boolean))return first;if(v.tray.length>=v.capacity)break;lane=v.lanes.map((l,i)=>l.length&&!blocked(v,i)?i:-1).filter(i=>i>=0).sort((a,b)=>v.lanes[a][0].id-v.lanes[b][0].id)[0]??-1}
  }
- return options.find(i=>open.has(st.lanes[i][0].color))??options[0]??-1
+ let best=-1,score=-Infinity;for(const i of options){const v=clone(st);if(!choose(v,i))continue;let n=0;while(one(v)>=0)n++;if(v.tray.length>=v.capacity)continue;
+ const moves=v.lanes.filter((l,j)=>l.length&&!blocked(v,j)&&accessible(v.board,v.locks).some(x=>v.board[x]===l[0].color||l[0].color==='W')).length;
+ const value=moves*10+n-v.tray.length*15;if(value>score){score=value;best=i}}return best
 }
-if(typeof module!=='undefined')module.exports={build,choose,one,TOTAL,accessible,validSnapshot,hintMove,buildDaily,dailyStreak,dayKey,dayIndex,artPreview,achievementList,bestStreak,antPath,buildEndless,WORLDS,reserveMarch};
+if(typeof module!=='undefined')module.exports={build,choose,one,TOTAL,accessible,validSnapshot,hintMove,buildDaily,dailyStreak,dayKey,dayIndex,artPreview,achievementList,bestStreak,antPath,buildEndless,WORLDS,reserveMarch,challenge,freshState,blocked};
 if(typeof document!=='undefined'){
 const $=id=>document.getElementById(id);let saved={};try{saved=JSON.parse(localStorage.getItem('picnic-v1')||'{}')}catch{}let level=Math.min(TOTAL-1,Math.max(-2,saved.level??0)),unlocked=Math.min(47,Math.max(level>=0&&level<48?level:0,saved.unlocked||0)),bigUnlocked=Math.min(59,Math.max(48,level>=48&&level<60?level:48,saved.bigUnlocked||48)),chefUnlocked=Math.min(67,Math.max(60,level>=60&&level<68?level:60,saved.chefUnlocked||60)),done=new Set(saved.done||[]),sound=saved.sound!==false,speed=[1,2,4].includes(saved.speed)?saved.speed:(saved.fast?2:1),state,info,history=[],busy=false,finished=false,ctx,run=0;const modal=$('modal');let date=localDay(),stats={},records=saved.records||{},dailyRecords=saved.dailyRecords||{};
-const pendingVisuals=new Set(),marchReservations=new Map(),biteRelease=new Map();
+let finishing=false;const thawing=new Set(),pendingVisuals=new Set(),marchReservations=new Map(),biteRelease=new Map();
 let queued=[],haptics=saved.haptics!==false,skin=saved.skin||"classic",endlessSpec=saved.endlessSpec||"easy:1",endlessWins=saved.endlessWins||0;
-const newWorldOpen=i=>i>=68&&((i-68)%12===0||done.has(i)||done.has(i-1));
+const newWorldOpen=i=>i>=152?((i-152)%14===0||done.has(i)||done.has(i-1)):i>=68&&((i-68)%12===0||done.has(i)||done.has(i-1));
 const skins=[["classic","Classic",0],["striped","Striped",5],["spotted","Spotted",15],["gold","Golden collar",30],["glow","Glow",60]];
 let checkpoint=null,progress=saved.progress&&typeof saved.progress==='object'?saved.progress:{},storageWarning=false;
 function keyFor(l,d=localDay()){return l===-1?'daily:'+d:l===-2?'endless:'+d:'level:'+l}
 for(const old of [saved.classicCheckpoint,saved.bigCheckpoint,saved.chefCheckpoint,saved.dailyCheckpoint,saved.checkpoint])if(old&&Array.isArray(old.history)){const k=keyFor(old.level,old.date);if(!progress[k])progress[k]=old}
 const legacyLevels=new Set(Array.isArray(saved.legacyLevels)?saved.legacyLevels:!saved.schema?[...done,...Object.values(progress).map(p=>p?.level),level].filter(i=>Number.isInteger(i)&&i>=68&&i<TOTAL):[]);
 function getCheckpoint(l,d=localDay()){return progress[keyFor(l,d)]||null}
+const shopItems=[['bee','Honey stripes','ant',25],['ruby','Ruby spots','ant',40],['sky','Blue porcelain','plate',25],['rose','Rose glass','plate',40],['lake','Moonlit lake','background',30],['peach','Sunset','background',45],['star','Starlight','ant',-1]];
+let wallet=Number.isSafeInteger(saved.wallet)?saved.wallet:done.size*5,owned=new Set(saved.owned||[]),autoFinish=!!saved.autoFinish,weekly=saved.weekly||{},looks={ant:'classic',plate:'classic',background:'classic',...saved.looks};
+function monday(){let n=dayIndex(localDay());return dayKey(n-(n+3)%7)}
+function weekTargets(){const n=Math.floor(dayIndex(monday())/7);return [0,1,2].map(j=>152+14*((n+j*2)%7))}
+function styleGame(){for(const group of ['ant','plate','background'])document.body.dataset[group]=looks[group]}
+function rewards(){
+ const key=monday(),targets=weekTargets(),cleared=weekly[key]||[];
+ show('<div class="menu-title"><h2>Picnic shop</h2><button class="iconbtn" id="exitShop" aria-label="Close shop">×</button></div><p class="balance">● '+wallet+' coins</p><p>Earn 5 coins for each new numbered puzzle and 3 for a new daily.</p><section class="chapter"><h3>Weekly picnic · '+cleared.length+'/3</h3><p>Clear these three levels this week for 20 coins and the Starlight ant. Resets Monday.</p><div class="endless-options" id="week"></div></section><div id="shelf"></div>');
+ $('exitShop').onclick=close;
+ for(const i of targets){let b=document.createElement('button');b.textContent=(i+1)+(cleared.includes(i)?' ✓':'');b.onclick=()=>{close();const cp=getCheckpoint(i);start(i,cp?.finished?null:cp)};$('week').append(b)}
+ for(const group of ['ant','plate','background']){
+ const title=document.createElement('h3');title.textContent={ant:'Ant accents',plate:'Plates',background:'Backgrounds'}[group];$('shelf').append(title);
+ for(const [id,name,type,cost] of [['classic','Original',group,0],...shopItems]){
+ if(group!==type)continue;const row=document.createElement('div'),b=document.createElement('button'),label=document.createElement('span');row.className='settingrow';label.textContent=name;
+ const has=id==='classic'||owned.has(id);b.textContent=looks[group]===id?'Equipped':has?'Equip':cost<0?'Weekly prize':cost+' coins';b.disabled=looks[group]===id||!has&&(cost<0||wallet<cost);
+ b.onclick=()=>{if(!has){if(!confirm('Spend '+cost+' coins on '+name+'?'))return;wallet-=cost;owned.add(id)}looks[group]=id;styleGame();save();const y=modal.scrollTop;rewards();modal.scrollTop=y};row.append(label,b);$('shelf').append(row)
+ }}
+}
+$('shop').onclick=rewards;styleGame();
+function checkBackup(x){
+ if(!x||x.schema!==22||!Number.isInteger(x.level)||x.level< -2||x.level>=TOTAL||!Array.isArray(x.done)||x.done.some(i=>!Number.isInteger(i)||i<0||i>=TOTAL)||!Array.isArray(x.legacyLevels)||!Array.isArray(x.owned)||!Number.isSafeInteger(x.wallet)||!x.progress||!x.records||!x.dailyRecords||!x.weekly||!/^((easy|medium|hard):[0-9]+(:v21)?)$/.test(x.endlessSpec))throw Error();
+ for(const [k,cp] of Object.entries(x.progress)){
+ const l=cp.level;if(!Number.isInteger(l)||l< -2||l>=TOTAL||keyFor(l,cp.date)!==k||!Array.isArray(cp.history))throw Error();
+ if(l===-2&&cp.date!==x.endlessSpec||l===-1&&!/^\d{4}-\d\d-\d\d$/.test(cp.date))throw Error();
+ const b=l===-2?buildEndless(cp.date):l===-1?buildDaily(cp.date):l>=152&&cp.state.layer===1?challenge(l,1):build(l,x.legacyLevels.includes(l));
+ if(![cp.state,...cp.history].every(st=>validSnapshot(b,st)))throw Error()
+ }
+ if(!x.looks||typeof x.looks!=='object'||!Array.isArray(x.owned)||!Object.values(x.records).every(v=>v&&typeof v==='object')||!Object.values(x.dailyRecords).every(v=>v&&typeof v==='object'))throw Error();for(const v of Object.values(x.weekly))if(!Array.isArray(v))throw Error();
+}
+function backupControls(){
+ $('auto').onclick=()=>{autoFinish=!autoFinish;$('auto').textContent=autoFinish?'On':'Off';save()};
+ $('backup').onclick=()=>{save();if(storageWarning)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([localStorage.getItem('picnic-v1')],{type:'application/json'}));a.download='Pixel-Picnic-'+localDay()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)};
+ $('restore').onclick=()=>$('fileIn').click();
+ $('fileIn').onchange=async e=>{try{const f=e.target.files[0];if(!f)return;if(f.size>6000000)throw Error();const raw=await f.text();if(/[<>&]|\\u00(3c|3e|26)/i.test(raw))throw Error();const x=JSON.parse(raw);checkBackup(x);if(confirm('Replace this device’s progress with the backup containing '+x.done.length+' completed levels?')){localStorage.setItem('picnic-v1',JSON.stringify(x));location.reload()}}catch{$('backupMsg').textContent='Could not restore this backup. Your current save is unchanged.'}}
+}
+
 function save(){
- const data={schema:21,legacyLevels:[...legacyLevels],level,unlocked,bigUnlocked,chefUnlocked,done:[...done],sound,speed,haptics,skin,endlessSpec,endlessWins,progress,records,dailyRecords};
+ const data={schema:22,wallet,owned:[...owned],looks,weekly,autoFinish,legacyLevels:[...legacyLevels],level,unlocked,bigUnlocked,chefUnlocked,done:[...done],sound,speed,haptics,skin,endlessSpec,endlessWins,progress,records,dailyRecords};
  try{localStorage.setItem('picnic-v1',JSON.stringify(data));storageWarning=false}
  catch(e){storageWarning=true;$('message').textContent='Device storage is full. This move may not survive reopening.'}
 }
@@ -388,58 +455,64 @@ function persist(snapshot=state,pending=false){
 let lastBuzz=0;function buzz(){if(haptics&&navigator.vibrate&&Date.now()-lastBuzz>180){lastBuzz=Date.now();try{navigator.vibrate(8)}catch{}}}
 function tone(freq=440){if(!sound)return;try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')ctx.resume();let o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime;o.type='triangle';o.frequency.setValueAtTime(freq,t);o.frequency.exponentialRampToValueAtTime(freq*.72,t+.075);g.gain.setValueAtTime(.035,t);g.gain.exponentialRampToValueAtTime(.001,t+.08);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.085)}catch{}}
 const copy=o=>JSON.parse(JSON.stringify(o));
-function start(l,resume=null,day=localDay()){run++;queued=[];level=l;date=day;info=l===-2?buildEndless(date):l===-1?buildDaily(date):build(l,legacyLevels.has(l));if(l===-2)endlessSpec=day;hideCritter();let restored=resume&&resume.level===l&&(l>=0||resume.date===date)&&validSnapshot(info,resume.state);state=restored?copy(resume.state):{board:info.board.slice(),lanes:copy(info.lanes),tray:[],capacity:info.slots,...(info.locks?{locks:info.locks}:{})};history=restored&&Array.isArray(resume.history)?resume.history.filter(h=>validSnapshot(info,h)):[];stats=restored&&resume.stats?{...resume.stats}:{moves:history.length,hints:0,undos:0,tracked:!restored||history.length===0};busy=false;finished=false;$('board').style.setProperty('--grid',Math.sqrt(info.board.length));$('board').classList.toggle('large',l>=48||l<0);$('board').replaceChildren(...info.board.map(c=>{let el=document.createElement('div');el.className='pixel'+(c?'':' empty');if(c)el.style.setProperty('--c',colors[c][1]);return el}));$('level').textContent=l===-2?'Endless':l===-1?'Daily':String(l+1).padStart(2,'0');$('dish').textContent=info.name;$('difficulty').textContent=l===-2?'Endless · '+date.split(':')[0]:l===-1?'Daily · '+date.slice(5):l>=68?info.world+' · '+info.size+'×'+info.size:l>=60?'Chef’s Table · '+info.size+'×'+info.size:l<3?'First bites':l<12?'Casual picnic':l<24?'Brain food':l<36?'Master chef':l<48?'Picnic expert':l<54?'Big Picnic · '+info.size+'×'+info.size:'Big Picnic · Hidden stacks';$('message').textContent=restored&&history.length?'Welcome back! Your puzzle is saved.':(info.locks&&Object.keys(info.locks).length)?'Eat the exposed key pixel to release the locked bites.':(info.solution.some(t=>t.next))?'Two-color ants eat their first color, then the second.':'Pick an ant. Match colors from the outside in.';settle(0,true,!!(restored&&resume.pending));persist();render()}
+function start(l,resume=null,day=localDay()){run++;queued=[];level=l;date=day;info=l>=152&&resume?.state?.layer===1?challenge(l,1):l===-2?buildEndless(date):l===-1?buildDaily(date):build(l,legacyLevels.has(l));if(l===-2)endlessSpec=day;hideCritter();let restored=resume&&resume.level===l&&(l>=0||resume.date===date)&&validSnapshot(info,resume.state);state=restored?copy(resume.state):freshState(info);history=restored&&Array.isArray(resume.history)?resume.history.filter(h=>validSnapshot(info,h)):[];stats=restored&&resume.stats?{...resume.stats}:{moves:history.length,hints:0,undos:0,tracked:!restored||history.length===0};busy=false;finished=false;$('board').style.setProperty('--grid',Math.sqrt(info.board.length));$('board').classList.toggle('large',l>=48||l<0);$('board').replaceChildren(...info.board.map(c=>{let el=document.createElement('div');el.className='pixel'+(c?'':' empty');if(c)el.style.setProperty('--c',colors[c][1]);return el}));$('level').textContent=l===-2?'Endless':l===-1?'Daily':String(l+1).padStart(2,'0');$('dish').textContent=info.name;$('difficulty').textContent=l===-2?'Endless · '+date.split(':')[0]:l===-1?'Daily · '+date.slice(5):l>=68?info.world+' · '+info.size+'×'+info.size:l>=60?'Chef’s Table · '+info.size+'×'+info.size:l<3?'First bites':l<12?'Casual picnic':l<24?'Brain food':l<36?'Master chef':l<48?'Picnic expert':l<54?'Big Picnic · '+info.size+'×'+info.size:'Big Picnic · Hidden stacks';$('message').textContent=restored&&history.length?'Welcome back! Your puzzle is saved.':(info.locks&&Object.keys(info.locks).length)?'Eat the exposed key pixel to release the locked bites.':(info.solution.some(t=>t.next))?'Two-color ants eat their first color, then the second.':'Pick an ant. Match colors from the outside in.';if(info.challenge)$('message').textContent=[info.layer?'Layer 2 of 2':info.second?'Layer 1 of 2':'',info.key>=0?'Eat the gold key to open the last stack.':'',Object.keys(info.ice).length?'Ice takes two bites.':'',info.solution.some(t=>t.color==='W')?'Rainbow eats any color.':''].filter(Boolean).join(' · ');settle(0,true,!!(restored&&resume.pending));persist();render()}
 function tokenText(t){return colors[t.color][0]+(t.next?' → '+colors[t.next.color][0]:'')}
-function tokenStyle(el,t){el.style.setProperty('--c',colors[t.color][1]);if(t.next){el.classList.add('dual');el.style.setProperty('--next',colors[t.next.color][1])}}
-function card(t,active,lane){if(!t){let e=document.createElement('div');e.className=active?'basket empty':'preview empty';e.textContent='—';return e}let el=document.createElement(active?'button':'div');el.className=active?'basket':'preview';tokenStyle(el,t);if(active){el.innerHTML='<span class="basket-top">'+critterHTML()+'<b>'+t.n+(t.next?'<small class="second-count">+'+t.next.n+'</small>':'')+'</b></span><small>'+tokenText(t)+'</small>';el.setAttribute('aria-label',tokenText(t)+' ant, '+t.n+' pixels'+(t.next?', then '+t.next.n+' pixels':''));const pending=queued.filter(j=>j===lane).length;el.disabled=finished||(!busy&&state.tray.length>=state.capacity)||(busy&&(queued.length>=3||pending>=state.lanes[lane].length));if(pending){el.classList.add('queued');el.dataset.queue=pending+' queued'}el.onclick=()=>busy?queuePick(lane):play(lane)}else el.textContent=tokenText(t)+' · '+t.n+(t.next?'+'+t.next.n:'');return el}
+function tokenStyle(el,t){if(t.color==='W')el.classList.add('rainbow');el.style.setProperty('--c',colors[t.color][1]);if(t.next){el.classList.add('dual');el.style.setProperty('--next',colors[t.next.color][1])}}
+function card(t,active,lane){if(!t){let e=document.createElement('div');e.className=active?'basket empty':'preview empty';e.textContent='—';return e}let el=document.createElement(active?'button':'div');el.className=active?'basket':'preview';tokenStyle(el,t);if(active){el.innerHTML='<span class="basket-top">'+critterHTML()+'<b>'+t.n+(t.next?'<small class="second-count">+'+t.next.n+'</small>':'')+'</b></span><small>'+tokenText(t)+'</small>';el.setAttribute('aria-label',tokenText(t)+' ant, '+t.n+' pixels'+(t.next?', then '+t.next.n+' pixels':''));const pending=queued.filter(j=>j===lane).length;if(blocked(state,lane)){el.innerHTML='🔒<small>Key</small>';el.setAttribute('aria-label','Locked stack');el.disabled=true;return el}el.disabled=finished||(!busy&&state.tray.length>=state.capacity)||(busy&&(queued.length>=3||pending>=state.lanes[lane].length));if(pending){el.classList.add('queued');el.dataset.queue=pending+' queued'}el.onclick=()=>busy?queuePick(lane):play(lane)}else el.textContent=tokenText(t)+' · '+t.n+(t.next?'+'+t.next.n:'');return el}
 function mysteryCard(){const el=document.createElement("div");el.className="preview covered";el.textContent="? · Mystery";return el}
-function updateProgress(){let left=state.board.filter(Boolean).length+pendingVisuals.size,pct=Math.round(100*(1-left/info.total));$('progress').textContent=pct+'% cleared';$('remaining').textContent=left+' left';$('bar').style.width=pct+'%'}
-function render(){updateProgress();$('slotcount').textContent=state.tray.length+' / '+state.capacity;$('slots').style.gridTemplateColumns='repeat('+state.capacity+', minmax(0,1fr))';$('slots').replaceChildren(...Array.from({length:state.capacity},(_,i)=>{let t=state.tray[i],el=document.createElement('div');el.className='slot'+(t?' filled':'');if(t){tokenStyle(el,t);el.innerHTML=critterHTML()+'<span>'+t.n+(t.next?'<small class="second-count">+'+t.next.n+'</small>':'')+'</span><span class="basketLabel">'+tokenText(t)+'</span>';el.setAttribute('aria-label',tokenText(t)+' '+t.n+' remaining'+(t.next?', then '+t.next.n:''))}else el.textContent='+';return el}));$('lanes').style.gridTemplateColumns='repeat('+state.lanes.length+', minmax(0,1fr))';$('lanes').replaceChildren(...state.lanes.map((all,i)=>{const ts=all.slice(queued.filter(j=>j===i).length);let l=document.createElement('div');l.className='lane';let third=info.covered&&ts[2]?document.createElement('div'):card(ts[2],false,i);if(info.covered&&ts[2]){third.className='preview covered';third.textContent='? · '+(ts.length-2)+' more'}l.append(card(ts[0],true,i),info.mystery&&ts[1]?mysteryCard():card(ts[1],false,i),third);return l}));$('undo').disabled=!history.length||busy;$('levels').disabled=busy;$('daily').disabled=busy;$('restart').disabled=busy;$('gallery').disabled=busy;$('settings').disabled=busy;$('help').disabled=busy;$('hint').disabled=busy||finished;$('speed').textContent=(speed+'×')+' Speed';Array.from($('board').children).forEach((el,i)=>{el.classList.toggle('gone',!state.board[i]&&!!info.board[i]&&!pendingVisuals.has(i));el.classList.toggle('locked-bite',!!state.board[i]&&!!state.board[info.locks?.[i]]);el.classList.toggle('key-bite',!!state.board[i]&&Object.values(info.locks||{}).includes(i))});$('platter').dataset.skin=skin;document.querySelector('.app').dataset.skin=skin;$('queueStatus').textContent=queued.length?queued.length+' queued':busy?'Marching…':''}
+function updateProgress(){let left=state.board.filter(Boolean).length+Object.keys(state.ice||{}).length+pendingVisuals.size,pct=Math.round(100*(1-left/info.total));$('progress').textContent=pct+'% cleared';$('remaining').textContent=left+' left';$('bar').style.width=pct+'%'}
+function render(){updateProgress();$('slotcount').textContent=state.tray.length+' / '+state.capacity;$('slots').style.gridTemplateColumns='repeat('+state.capacity+', minmax(0,1fr))';$('slots').replaceChildren(...Array.from({length:state.capacity},(_,i)=>{let t=state.tray[i],el=document.createElement('div');el.className='slot'+(t?' filled':'');if(t){tokenStyle(el,t);el.innerHTML=critterHTML()+'<span>'+t.n+(t.next?'<small class="second-count">+'+t.next.n+'</small>':'')+'</span><span class="basketLabel">'+tokenText(t)+'</span>';el.setAttribute('aria-label',tokenText(t)+' '+t.n+' remaining'+(t.next?', then '+t.next.n:''))}else el.textContent='+';return el}));$('lanes').style.gridTemplateColumns='repeat('+state.lanes.length+', minmax(0,1fr))';$('lanes').replaceChildren(...state.lanes.map((all,i)=>{const ts=all.slice(queued.filter(j=>j===i).length);let l=document.createElement('div');l.className='lane';let third=info.covered&&ts[2]?document.createElement('div'):card(ts[2],false,i);if(info.covered&&ts[2]){third.className='preview covered';third.textContent='? · '+(ts.length-2)+' more'}l.append(card(ts[0],true,i),info.mystery&&ts[1]?mysteryCard():card(ts[1],false,i),third);return l}));$('shop').disabled=busy;$('undo').disabled=!history.length||busy;$('levels').disabled=busy;$('daily').disabled=busy;$('restart').disabled=busy;$('gallery').disabled=busy;$('settings').disabled=busy;$('help').disabled=busy;$('hint').disabled=busy||finished;$('speed').textContent=(speed+'×')+' Speed';Array.from($('board').children).forEach((el,i)=>{el.classList.toggle('gone',!state.board[i]&&!!info.board[i]&&!pendingVisuals.has(i));el.classList.toggle('locked-bite',!!state.board[i]&&!!state.board[info.locks?.[i]]);el.classList.toggle('frozen',!!state.ice?.[i]||thawing.has(i));el.classList.toggle('key-bite',!!state.board[i]&&(i===state.key||Object.values(info.locks||{}).includes(i)))});$('platter').dataset.skin=skin;document.querySelector('.app').dataset.skin=skin;$('cancelQueue').hidden=!queued.length;$('queueStatus').textContent=queued.length?queued.length+' queued':busy?'Marching…':''}
 function antMarkup(){return '<span class="ant-body"><span class="ant-legs"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="ant-abdomen"></span><span class="ant-thorax"></span><span class="ant-head"></span><span class="ant-feelers"></span></span>'}
 function critterHTML(){return '<span class="critter-icon mini-ant" aria-hidden="true">'+antMarkup()+'</span>'}
 function hideCritter(){
- pendingVisuals.clear();marchReservations.clear();biteRelease.clear();$('marchers')?.replaceChildren();$('crumbs')?.replaceChildren()
+ pendingVisuals.clear();thawing.clear();marchReservations.clear();biteRelease.clear();$('marchers')?.replaceChildren();$('crumbs')?.replaceChildren()
 }
 function biteCrumb(i,color){
  const cell=$('board').children[i],platter=$('platter'),p=platter.getBoundingClientRect(),r=cell.getBoundingClientRect();
  const crumb=document.createElement('span');crumb.className='crumb';crumb.style.cssText='--c:'+colors[color][1]+';left:'+(r.left+r.width/2-p.left-platter.clientLeft)+'px;top:'+(r.top+r.height/2-p.top-platter.clientTop)+'px';$('crumbs').append(crumb);setTimeout(()=>crumb.remove(),550)
 }
-async function animateBite(i,color,token){
+async function animateBite(i,color,token,thaw=false){
+ if(thaw)thawing.add(i);
  const cell=$('board').children[i];pendingVisuals.add(i);
- if(matchMedia('(prefers-reduced-motion: reduce)').matches){pendingVisuals.delete(i);cell.classList.add('gone');return}
- const path=antPath(state.board,i),n=Math.sqrt(state.board.length),rate=speed,step=Math.max(22,Math.max(58,390/Math.max(1,path.length-1))/rate),planned=reserveMarch(path,performance.now(),step,marchReservations,biteRelease,n);
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){pendingVisuals.delete(i);thawing.delete(i);cell.classList.remove('frozen');if(!thaw)cell.classList.add('gone');return}
+ const path=antPath(state.board,i),n=Math.sqrt(state.board.length),rate=finishing?4:speed,step=Math.max(22,Math.max(58,390/Math.max(1,path.length-1))/rate),planned=reserveMarch(path,performance.now(),step,marchReservations,biteRelease,n);
  biteRelease.set(i,planned.arrival);
  const delay=Math.max(0,planned.start-performance.now());if(delay)await new Promise(r=>setTimeout(r,delay));
  if(token!==run)return;
  const platter=$('platter'),pr=platter.getBoundingClientRect(),b=$('board'),r0=b.children[0].getBoundingClientRect(),r1=b.children[1].getBoundingClientRect(),ry=b.children[n].getBoundingClientRect(),dx=r1.left-r0.left,dy=ry.top-r0.top;
  const x0=r0.left+r0.width/2-pr.left-platter.clientLeft,y0=r0.top+r0.height/2-pr.top-platter.clientTop,sz=Math.max(12,Math.min(25,dx*1.55));
- const ant=document.createElement('div');ant.className='march-ant';ant.style.setProperty('--c',colors[color][1]);ant.style.setProperty('--leg-time',Math.max(100,320/rate)+'ms');ant.style.setProperty('--leg-delay',-Math.max(100,320/rate)/2+'ms');ant.style.setProperty('--chomp-time',Math.max(80,240/rate)+'ms');ant.style.width=sz+'px';ant.style.height=sz*.58+'px';ant.innerHTML=antMarkup();$('marchers').append(ant);
+ const ant=document.createElement('div');ant.className=color==='W'?'march-ant wild':'march-ant';ant.style.setProperty('--c',colors[color][1]);ant.style.setProperty('--leg-time',Math.max(100,320/rate)+'ms');ant.style.setProperty('--leg-delay',-Math.max(100,320/rate)/2+'ms');ant.style.setProperty('--chomp-time',Math.max(80,240/rate)+'ms');ant.style.width=sz+'px';ant.style.height=sz*.58+'px';ant.innerHTML=antMarkup();$('marchers').append(ant);
  const points=path.map(([x,y])=>[Math.max(sz/2,Math.min(platter.clientWidth-sz/2,x0+x*dx)),Math.max(sz*.29,Math.min(platter.clientHeight-sz*.29,y0+y*dy))]);
  let prevAngle=null;
  const frames=points.map(([x,y],j)=>{const a=points[Math.min(points.length-1,j+1)],z=points[j===points.length-1?Math.max(0,j-1):j];let angle=Math.atan2(a[1]-z[1],a[0]-z[0])*180/Math.PI;if(prevAngle!==null){while(angle-prevAngle>180)angle-=360;while(angle-prevAngle<-180)angle+=360}prevAngle=angle;return {transform:'translate('+(x-sz/2)+'px,'+(y-sz*.29)+'px) rotate('+angle+'deg)',offset:points.length===1?0:j/(points.length-1)}});if(frames.length===1)frames.push({...frames[0],offset:1});
  try{if(typeof ant.animate==='function')await ant.animate(frames,{duration:Math.max(150,step*(path.length-1)),easing:'linear',fill:'forwards'}).finished;else {ant.style.transform=frames[frames.length-1].transform;await new Promise(r=>setTimeout(r,Math.max(150,step*(path.length-1))))}}catch{}
  if(token!==run||!ant.isConnected)return;
- pendingVisuals.delete(i);cell.classList.add('gone');updateProgress();if(i%3===0)tone(360+i%19*13);buzz();biteCrumb(i,color);ant.classList.add('chewing');
+ pendingVisuals.delete(i);thawing.delete(i);cell.classList.remove('frozen');if(!thaw)cell.classList.add('gone');updateProgress();if(i%3===0)tone(360+i%19*13);buzz();biteCrumb(i,color);ant.classList.add('chewing');
  try{if(typeof ant.animate==='function')await ant.animate([{opacity:1},{opacity:1,offset:.55},{opacity:0}],{duration:Math.max(120,525/rate),fill:'forwards'}).finished;else await new Promise(r=>setTimeout(r,Math.max(120,525/rate)))}catch{}
  ant.remove()
 }
+$('cancelQueue').onclick=()=>{queued.pop();render()};
 function queuePick(lane){if(!busy||finished||queued.length>=3||queued.filter(x=>x===lane).length>=state.lanes[lane].length)return;queued.push(lane);render()}
 async function play(lane){
  if(busy||finished)return;
  let prev=copy(state);if(!choose(state,lane))return;
- history.push(prev);stats.moves++;busy=true;let token=++run;const finalState=copy(state);while(one(finalState)>=0){}persist(finalState,true);render();$('message').textContent='Ants on the march…';let n=0;const original=state.board.slice(),marches=[];marchReservations.clear();biteRelease.clear();
+ history.push(prev);stats.moves++;busy=true;let token=++run;const finalState=copy(state);while(one(finalState)>=0){}finishing=autoFinish&&!finalState.board.some(Boolean);persist(finalState,true);render();$('message').textContent='Ants on the march…';let n=0;const original=state.board.slice(),marches=[];marchReservations.clear();biteRelease.clear();
  for(;;){
-  if(token!==run)return;let i=one(state);if(i<0)break;n++;
-  marches.push(animateBite(i,original[i],token));
+  if(token!==run)return;const bite={};let i=one(state,bite);if(i<0)break;n++;
+  if(state.board[i]){await animateBite(i,bite.wild?"W":original[i],token,true)}else marches.push(animateBite(i,bite.wild?"W":original[i],token));
   if(n%((level>=48||level===-1)?3:2)===1){render()}
-  await new Promise(r=>setTimeout(r,Math.max(30,Math.round(120/speed))))
+  await new Promise(r=>setTimeout(r,Math.max(30,Math.round(120/(finishing?4:speed)))))
  }
  await Promise.all(marches);if(token!==run)return;
  busy=false;hideCritter();settle(n);persist();if(finished)queued=[];render();if(!finished&&queued.length){const next=queued.shift();render();play(next)}
 }
 function settle(n,resuming=false,recovered=false){
  if(!state.board.some(Boolean)){
+  if(info.second){const oldStats={...stats};start(level,{level,state:freshState(challenge(level,1)),history:[],stats:oldStats});$('message').textContent='Second helping! Clear this picture to finish.';return}
   finished=true;
+  let earned=level>=0&&!done.has(level)?5:level===-1&&!dailyRecords[date]?3:0,prize=false;
+  if((!resuming||recovered)&&weekTargets().includes(level)){const list=weekly[monday()]??=[];if(!list.includes(level)){list.push(level);if(list.length===3){earned+=20;prize=!owned.has('star');owned.add('star')}}}
+  wallet+=earned;
   const earnedBefore=new Set(achievementList(done,records,dailyRecords).filter(a=>a.count>=a.target).map(a=>a.id));
   if(level>=0){done.add(level);if(level<48)unlocked=Math.max(unlocked,Math.min(47,level+1));else if(level<60)bigUnlocked=Math.max(bigUnlocked,Math.min(59,level+1));else if(level<68)chefUnlocked=Math.max(chefUnlocked,Math.min(67,level+1))}
   const arr=level===-2?{}:level===-1?dailyRecords:records,key=level<0?date:String(level),old=arr[key],clean=stats.tracked&&stats.hints===0&&stats.undos===0&&stats.moves>0;
@@ -449,17 +522,18 @@ function settle(n,resuming=false,recovered=false){
   $('daily').classList.toggle('completed',!!dailyRecords[localDay()]);
   const newAwards=achievementList(done,records,dailyRecords).filter(a=>a.count>=a.target&&!earnedBefore.has(a.id));
   let description=level===-2?'Endless picnic complete · '+endlessWins+' cleared':level===-1?'Daily puzzle complete · '+dailyStreak(dailyRecords,localDay())+' day streak':info.name+' is all gone. Nicely done.';
+  if(earned)description+=' · +'+earned+' coins';if(prize)description+=' · Starlight unlocked!';
   let badges='<div class="result-stats"><span><b>'+stats.moves+'</b> moves</span><span><b>'+stats.hints+'</b> hints</span><span><b>'+stats.undos+'</b> undos</span></div>'+(clean?'<p class="clean-medal">✦ Perfect picnic — no hints or undos!</p>':'')+(arr[key]?.best?'<p>Best: '+arr[key].best+' moves</p>':'');
   show('<div class="center"><div id="winArt" class="win-art"></div><h2>Picnic cleared!</h2><p>'+description+'</p>'+badges+(newAwards.length?'<div class="award-unlocked">Achievement unlocked: '+newAwards.map(a=>a.name).join(', ')+'</div>':'')+'</div><button class="primary" id="next">'+(level===-2?'New endless puzzle':level===-1||level===TOTAL-1?'Choose another puzzle':'Next puzzle')+'</button><button class="secondary" id="again">Play again</button>');
   $('winArt').append(makeThumbnail(info.board,false));if(!resuming){$('winArt').classList.add('pop-in');const conf=document.createElement('div');conf.className='celebration';conf.setAttribute('aria-hidden','true');for(let i=0;i<18;i++){const el=document.createElement('i');el.style.cssText='--x:'+Math.cos(i*2.4)*105+'px;--y:'+Math.sin(i*2.4)*90+'px;--delay:'+i*18+'ms;--c:'+Object.values(colors)[i%11][1];conf.append(el)}$('winArt').append(conf)}
   $('next').onclick=()=>{close();if(level===-2)newEndless(date.split(':')[0]);else if(level===-1||level===TOTAL-1)levels();else start(level+1,getCheckpoint(level+1))};
   $('again').onclick=()=>{close();start(level,null,date)}
  }
- else if(state.tray.length>=state.capacity||!state.lanes.some(l=>l.length)){finished=true;$('message').textContent='Tray jammed — undo or restart.';show('<h2>Tray jammed!</h2><p>Your baskets can’t reach their colors yet. Undo your last pick or try a new order.</p><button class="primary" id="retryUndo">Undo last pick</button><button class="secondary" id="retry">Restart puzzle</button>');$('retry').onclick=()=>{close();start(level,null,date)};$('retryUndo').onclick=()=>{close();undo()}}
+ else if(state.tray.length>=state.capacity||!state.lanes.some((l,i)=>l.length&&!blocked(state,i))){finished=true;$('message').textContent='Tray jammed — undo or restart.';show('<h2>Tray jammed!</h2><p>Your baskets can’t reach their colors yet. Undo your last pick or try a new order.</p><button class="primary" id="retryUndo">Undo last pick</button><button class="secondary" id="retry">Restart puzzle</button>');$('retry').onclick=()=>{close();start(level,null,date)};$('retryUndo').onclick=()=>{close();undo()}}
  else if(!resuming)$('message').textContent=n?'Nice! '+n+' pixels munched.':'That color is still blocked. Try another basket.'
 }
 function undo(){if(busy||!history.length)return;state=history.pop();stats.undos++;finished=false;$('message').textContent='Last pick undone.';persist();render()}
-function show(html){$('modalbody').innerHTML=html;if(!modal.open)modal.showModal()}
+function show(html){modal.scrollTop=0;$('modalbody').innerHTML=html;if(!modal.open)modal.showModal()}
 function close(){if(modal.open)modal.close()}
 function makeThumbnail(board,locked=false){
  const n=Math.sqrt(board.length),canvas=document.createElement('canvas');canvas.width=n;canvas.height=n;
@@ -476,9 +550,9 @@ function gallery(tab='collection',filter='all'){
   const awards=achievementList(done,records,dailyRecords),earned=awards.filter(a=>a.count>=a.target).length;
   content.innerHTML='<p>'+earned+' of '+awards.length+' achievements earned</p><div class="award-list">'+awards.map(a=>'<div class="award-card '+(a.count>=a.target?'earned':'')+'"><div class="award-icon">'+a.icon+'</div><div class="award-info"><strong>'+a.name+'</strong><small>'+a.goal+'</small><div class="award-track"><i style="width:'+Math.min(100,a.count/a.target*100)+'%"></i></div></div><span>'+Math.min(a.count,a.target)+'/'+a.target+'</span></div>').join('')+'</div>';return
  }
- content.innerHTML='<div class="collection-count"><strong>'+found+' / '+TOTAL+'</strong> pictures collected</div><div class="collection-track"><i style="width:'+found/TOTAL*100+'%"></i></div><label class="filter-label">Show <select id="galleryFilter"><option value="all">All artwork</option><option value="collected">Collected artwork</option><option value="classic">Classic Picnic</option><option value="big">Big Picnic</option><option value="chef">Chef’s Table</option>'+WORLDS.map((w,i)=>'<option value="world'+i+'">'+w[0]+'</option>').join('')+'</select></label><div class="art-gallery" id="artGallery"></div>';
+ content.innerHTML='<div class="collection-count"><strong>'+found+' / '+TOTAL+'</strong> pictures collected</div><div class="collection-track"><i style="width:'+found/TOTAL*100+'%"></i></div><label class="filter-label">Show <select id="galleryFilter"><option value="all">All artwork</option><option value="collected">Collected artwork</option><option value="classic">Classic Picnic</option><option value="big">Big Picnic</option><option value="chef">Chef’s Table</option>'+WORLDS.concat(trails.map(n=>[n])).map((w,i)=>'<option value="world'+i+'">'+w[0]+'</option>').join('')+'</select></label><div class="art-gallery" id="artGallery"></div>';
  $('galleryFilter').value=filter;$('galleryFilter').onchange=()=>gallery('collection',$('galleryFilter').value);
- const list=Array.from({length:TOTAL},(_,i)=>i).filter(i=>filter==='all'||(filter==='collected'&&done.has(i))||(filter==='classic'&&i<48)||(filter==='big'&&i>=48&&i<60)||(filter==='chef'&&i>=60&&i<68)||(filter==='world'+Math.floor((i-68)/12)&&i>=68));
+ const list=Array.from({length:TOTAL},(_,i)=>i).filter(i=>filter==='all'||(filter==='collected'&&done.has(i))||(filter==='classic'&&i<48)||(filter==='big'&&i>=48&&i<60)||(filter==='chef'&&i>=60&&i<68)||(filter==='world'+(i>=152?7+Math.floor((i-152)/14):Math.floor((i-68)/12))&&i>=68));
  if(!list.length){$('artGallery').innerHTML='<p class="collection-empty">Clear a puzzle to collect its artwork.</p>';return}
  for(const i of list){
   const unlocked=done.has(i),a=artPreview(i,legacyLevels.has(i)),el=document.createElement(unlocked?'button':'div');el.className='art-card '+(unlocked?'collected':'locked');el.append(makeThumbnail(a.board,!unlocked));const label=document.createElement('span');label.textContent=unlocked?a.name:'Level '+(i+1);el.append(label);
@@ -497,7 +571,8 @@ function dailyStart(){close();const day=localDay();start(-1,getCheckpoint(-1,day
 function newEndless(mode){const seed=(Date.now()^Math.floor(Math.random()*0xffffffff))>>>0;const spec=mode+':'+seed+':v21';close();start(-2,null,spec)}
 const chapters=[
  ['Classic Picnic','Start here · 15×15',0,48,'Easy'],['Big Picnic','Two-color ants',48,60,'Medium'],['Chef’s Table','Big plates · 31×31',60,68,'Hard'],
- ...WORLDS.map((w,i)=>[w[0],w[1],68+i*12,80+i*12,['Easy','Easy','Medium','Medium','Hard','Hard','Expert'][i]])
+ ...WORLDS.map((w,i)=>[w[0],w[1],68+i*12,80+i*12,['Easy','Easy','Medium','Medium','Hard','Hard','Expert'][i]]),
+ ...trails.map((name,i)=>[name,['Break the ice','Rainbow ants','Unlock the last stack','Two pictures per puzzle','Ice and rainbows','Key and rainbow ants','Two layers, keys and ice'][i],152+i*14,166+i*14,i<3?'Medium':i<6?'Hard':'Expert'])
 ];
 function isOpen(i){return i<48?i<=unlocked:i<60?i<=bigUnlocked:i<68?i<=chefUnlocked:newWorldOpen(i)}
 function launchLevel(i){close();start(i,getCheckpoint(i))}
@@ -519,6 +594,6 @@ function levels(){
 $('daily').onclick=()=>{const today=localDay();if(dailyRecords[today]&&getCheckpoint(-1,today)?.finished){close();start(-1,null,today)}else dailyStart()};
 $('undo').onclick=undo;$('levels').onclick=levels;$('restart').onclick=()=>{show('<h2>Restart this puzzle?</h2><p>Your current moves will be cleared.</p><button class="primary" id="yes">Restart</button><button class="secondary" id="no">Keep playing</button>');$('yes').onclick=()=>{close();start(level,null,date)};$('no').onclick=close};
 $('speed').onclick=()=>{speed=speed===4?1:speed*2;save();render()};$('hint').onclick=()=>{stats.hints++;persist();const idx=hintMove(state);if(idx>=0){$('lanes').children[idx].querySelector('.basket')?.classList.add('hinted');$('message').textContent='Try the highlighted ant next.'}else $('message').textContent='Try undoing a pick to free your tray.'};
-$('help').onclick=()=>{show('<h2>How to play</h2><p>Tap a colored ant at the front of any stack. Queue up to three more picks while the ants march. Its number is how many pixels it can munch.</p><p>Ants march out and eat matching pixels that can be reached from the outside. As layers disappear, new colors become available.</p><p>Blocked ants wait on the serving tray. Don’t fill every slot without freeing one! Clear every pixel to win.</p><p><strong>Big Picnic:</strong> striped ants eat their first color, then change to the second. In later levels, the third preview is concealed.</p><p><strong>Daily Picnic:</strong> a different locally dated puzzle each day. Complete it to build a streak. Mystery previews hide the next color until it reaches the front. Gold-outlined key bites release matching locked pixels. A perfect picnic means finishing without using hints or undo.</p><button id="got" class="primary">Let’s play</button>');$('got').onclick=close};
-$('settings').onclick=()=>{show('<h2>Settings</h2><div class="settingrow"><span>Sound effects</span><button id="audio">'+(sound?'On':'Off')+'</button></div><div class="settingrow"><span>Animation speed</span><button id="rate">'+(speed+'×')+'</button></div><div class="settingrow"><span>Haptics (supported devices)</span><button id="haptic">'+(haptics?'On':'Off')+'</button></div><div class="settingrow"><label for="skin">Ant appearance</label><select id="skin">'+skins.map(([id,name,n])=>'<option value="'+id+'" '+(done.size<n?'disabled':'')+'>'+name+(done.size<n?' · '+n+' clears':'')+'</option>').join('')+'</select></div><p>Your selected move is saved before the ants begin their march. Finished levels and undo history remain on this device. Up to 10 recent unfinished puzzles are retained. Open in Safari and add to Home Screen to play like an app.</p><button class="secondary" id="checkUpdate">Check for updates</button><p id="updateResult" role="status"></p><button class="primary" id="closeSettings">Done</button><p style="font-size:12px;text-align:center">Version 2.1</p>');$('audio').onclick=()=>{sound=!sound;save();$('audio').textContent=sound?'On':'Off';if(sound)tone()};$('haptic').onclick=()=>{haptics=!haptics;save();$('haptic').textContent=haptics?'On':'Off';buzz()};$('skin').value=skin;$('skin').onchange=()=>{skin=$('skin').value;save();render()};$('rate').onclick=()=>{speed=speed===4?1:speed*2;save();$('rate').textContent=speed+'×';render()};$('checkUpdate').onclick=async()=>{const el=$('updateResult');el.textContent='Checking…';try{const r=await fetch('./version.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const data=await r.json();if(data.version==='2.1'){el.textContent='You’re up to date.'}else{el.textContent='Update available. Reopening…';const reg=await navigator.serviceWorker?.getRegistration();if(reg)await reg.update();location.reload()}}catch{el.textContent='Unable to check while offline.'}};$('closeSettings').onclick=close};modal.addEventListener('click',e=>{if(e.target===modal)close()});$('daily').classList.toggle('completed',!!dailyRecords[localDay()]);const initialDate=level===-2?endlessSpec:localDay();start(level,getCheckpoint(level,initialDate),initialDate);
+$('help').onclick=()=>{show('<h2>How to play</h2><p>In challenge worlds, ice needs two matching bites. Rainbow ants can eat any exposed color. If a color runs out, its remaining ants can eat any color too. Eat the gold key to open the locked stack. Double Helpings and Final Feast have two pictures. Undo stays within the current picture.</p><p>Tap a colored ant at the front of any stack. Queue up to three more picks while the ants march. Its number is how many pixels it can munch.</p><p>Ants march out and eat matching pixels that can be reached from the outside. As layers disappear, new colors become available.</p><p>Blocked ants wait on the serving tray. Don’t fill every slot without freeing one! Clear every pixel to win.</p><p><strong>Big Picnic:</strong> striped ants eat their first color, then change to the second. In later levels, the third preview is concealed.</p><p><strong>Daily Picnic:</strong> a different locally dated puzzle each day. Complete it to build a streak. Mystery previews hide the next color until it reaches the front. Gold-outlined key bites release matching locked pixels. A perfect picnic means finishing without using hints or undo.</p><button id="got" class="primary">Let’s play</button>');$('got').onclick=close};
+$('settings').onclick=()=>{show('<h2>Settings</h2><div class="settingrow"><span>Sound effects</span><button id="audio">'+(sound?'On':'Off')+'</button></div><div class="settingrow"><span>Animation speed</span><button id="rate">'+(speed+'×')+'</button></div><div class="settingrow"><span>Haptics (supported devices)</span><button id="haptic">'+(haptics?'On':'Off')+'</button></div><div class="settingrow"><label for="skin">Ant appearance</label><select id="skin">'+skins.map(([id,name,n])=>'<option value="'+id+'" '+(done.size<n?'disabled':'')+'>'+name+(done.size<n?' · '+n+' clears':'')+'</option>').join('')+'</select></div><div class="settingrow"><span>Speed up final move</span><button id="auto">'+(autoFinish?'On':'Off')+'</button></div><button class="secondary" id="backup">Download backup</button><button class="secondary" id="restore">Restore backup</button><input hidden type="file" accept=".json,application/json" id="fileIn"><small id="backupMsg"></small><p>Your selected move is saved before the ants begin their march. Finished levels and undo history remain on this device. Up to 10 recent unfinished puzzles are retained. Open in Safari and add to Home Screen to play like an app.</p><button class="secondary" id="checkUpdate">Check for updates</button><p id="updateResult" role="status"></p><button class="primary" id="closeSettings">Done</button><p style="font-size:12px;text-align:center">Version 2.2</p>');backupControls();$('audio').onclick=()=>{sound=!sound;save();$('audio').textContent=sound?'On':'Off';if(sound)tone()};$('haptic').onclick=()=>{haptics=!haptics;save();$('haptic').textContent=haptics?'On':'Off';buzz()};$('skin').value=skin;$('skin').onchange=()=>{skin=$('skin').value;save();render()};$('rate').onclick=()=>{speed=speed===4?1:speed*2;save();$('rate').textContent=speed+'×';render()};$('checkUpdate').onclick=async()=>{const el=$('updateResult');el.textContent='Checking…';try{const r=await fetch('./version.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const data=await r.json();if(data.version==='2.2'){el.textContent='You’re up to date.'}else{el.textContent='Update available. Reopening…';const reg=await navigator.serviceWorker?.getRegistration();if(reg)await reg.update();location.reload()}}catch{el.textContent='Unable to check while offline.'}};$('closeSettings').onclick=close};modal.addEventListener('click',e=>{if(e.target===modal)close()});$('daily').classList.toggle('completed',!!dailyRecords[localDay()]);const initialDate=level===-2?endlessSpec:localDay();start(level,getCheckpoint(level,initialDate),initialDate);
 }
