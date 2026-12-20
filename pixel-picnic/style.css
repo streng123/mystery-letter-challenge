@@ -216,3 +216,42 @@ body[data-plate=fest3] .platter{background:radial-gradient(#ffeebb,#da723d)}
 .basket,.preview,.slot{min-height:0;flex-shrink:0}
 @media(max-width:360px){.message{font-size:11px}.pantry .sectionhead h2{font-size:13px}}
 .pantry button:active:not(:disabled){transform:none}
+
+/* Let the food fill the available square, keeping the controls stationary. */
+@media(max-width:500px){
+ .app{padding:calc(5px + env(safe-area-inset-top)) 6px calc(5px + env(safe-area-inset-bottom));gap:6px}
+ header{padding:0 2px}
+ .brand small,.trayhelp{display:none}
+ .brand h1{margin:0;font-size:20px}
+ .brandicon{width:30px;height:30px;font-size:21px;border-radius:10px}
+ .stage{padding:5px 5px 3px;border-radius:18px}
+ .stagehead{gap:4px;padding-inline:2px}
+ .levelpill{min-width:59px;padding:9px 6px;font-size:14px}
+ .dish span{font-size:16px;line-height:17px}
+ .dish small{font-size:10px;letter-spacing:.6px;display:block;margin-top:2px}
+ .progressrow{margin:4px 5px 5px;font-size:11px}
+ .platter{border-width:3px;border-radius:17px;max-height:none}
+ .board{width:min(98%,98cqh);max-width:none;padding:1px}
+ .message{padding:4px 2px 0;line-height:14px;font-size:12px;height:32px;min-height:32px}
+ .tray,.pantry{padding:4px 7px 6px;border-radius:14px}
+ .sectionhead{margin-bottom:4px}
+ .sectionhead h2{font-size:14px}
+ .slot{height:40px}
+ .slot.filled{gap:2px 4px;font-size:16px}
+ .slot .basketLabel{font-size:9px}
+ .basket{height:48px}
+ .lane{gap:3px}
+ .preview{height:18px;padding-top:0;line-height:14px}
+ .footbtn{min-height:40px;padding:6px 2px;font-size:12px}
+}
+@media(max-width:500px) and (max-height:740px){
+ .app{gap:5px}
+ .tray{display:flex;align-items:center;gap:6px}
+ .tray .sectionhead{flex-direction:column;gap:1px;margin:0;width:46px;text-align:center}
+ .tray h2{font-size:11px;line-height:11px}
+ .tray #slotcount{font-size:11px}
+ .slots{flex:1;gap:4px;min-width:0}
+ .slot.filled{font-size:14px;column-gap:2px}
+ .slot .mini-ant{width:20px;height:12px}
+ .message{font-size:11px}
+}
