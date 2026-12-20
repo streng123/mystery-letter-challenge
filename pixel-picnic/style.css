@@ -187,3 +187,22 @@ body[data-ant=bee] .ant-abdomen{border:2px dashed #ffe567}body[data-ant=ruby] .a
 @media(max-width:420px){.brand small{display:none}.brand h1{font-size:19px}.headeractions{gap:5px}.brand{gap:5px}.dailybtn{padding-inline:7px}.brandicon{width:31px;height:31px}.sectionhead h2{font-size:14px}}
 @media(max-width:350px){.brandicon{display:none}.brand h1{font-size:17px}#queueStatus{display:none}}
 .wild .ant-abdomen{background:linear-gradient(90deg,#e44857,#ffdc54,#3bb677,#4588fd)}.wild .ant-head{background:#f26c76}
+
+.pixel[data-coat=honey]{box-shadow:inset 0 0 0 2px #ffb000;background-image:linear-gradient(135deg,transparent 42%,#ffe582 43% 55%,transparent 56%)}
+.pixel[data-coat=shell]{background:#704637;box-shadow:inset 2px 2px #b87950,inset -2px -2px #422722}
+.pixel.secret{background:#394958;box-shadow:inset 0 0 0 1px #627483;background-image:radial-gradient(#bcdad7 15%,transparent 18%)}
+.earth{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:24px 18px;background:radial-gradient(#8a573d 1px,transparent 2px) 0 0/13px 11px,#76432e;border-radius:18px;border-top:7px solid #94c965;padding:18px 12px}
+.earth:before,.earth:after{content:'';position:absolute;z-index:-1;background:#42261f;inset:46% 20%;border-radius:20px}
+.earth:after{inset:0 48% 50%}
+.den{background:#41241c;border-radius:40%;box-shadow:0 -3px #542d1f,0 3px #995e42;text-align:center;color:#ffdfb0;padding:8px 0;line-height:1.1}
+.den span{display:block;height:24px;font-size:19px}.den small{font-size:11px;color:inherit}.lit{background:radial-gradient(#ac622e,#5c301a);color:white}
+.scouts{position:absolute;top:50%;font-size:14px;line-height:18px;animation:trail 9s linear infinite}
+@keyframes trail{from{transform:translate(340%,-50%)}to{transform:translate(-110%,-50%)}}
+#party{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}#party button{background:#ffe299;border-radius:12px;color:#243c30;padding:12px 0;font-weight:800}
+body[data-ant=royal] .ant-abdomen{border:2px solid gold;box-shadow:0 0 5px #ffb900}
+body[data-plate=fest0] .platter{background:radial-gradient(#fff,#94cfe4)}
+body[data-plate=fest1] .platter{background:radial-gradient(#ffeddf,#ec96ba)}
+body[data-plate=fest2] .platter{background:radial-gradient(#fff5bc,#86cb85)}
+body[data-plate=fest3] .platter{background:radial-gradient(#ffeebb,#da723d)}
+.burst i:nth-child(3n){border-radius:50%;box-shadow:0 0 7px gold}
+@media(prefers-reduced-motion:reduce){.scouts,.burst i{animation:none!important}}
