@@ -255,3 +255,7 @@ body[data-plate=fest3] .platter{background:radial-gradient(#ffeebb,#da723d)}
  .slot .mini-ant{width:20px;height:12px}
  .message{font-size:11px}
 }
+.direct-pick{position:relative;cursor:pointer;touch-action:manipulation;text-align:center;-webkit-user-select:none;user-select:none}
+.direct-pick>input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:.01;z-index:3;cursor:pointer;touch-action:manipulation}
+.direct-pick:focus-within{outline:2px solid #fff}
+input#testTap{vertical-align:middle}
