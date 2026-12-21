@@ -260,3 +260,13 @@ body[data-plate=fest3] .platter{background:radial-gradient(#ffeebb,#da723d)}
 .direct-pick:focus-within{outline:2px solid #fff}
 input#testTap{vertical-align:middle}
 .direct-pick:has(input[aria-disabled=true]):not(.empty){opacity:.4}
+#boosts{padding:0;height:28px;color:var(--mint);white-space:nowrap}
+.pantry h2{display:flex;align-items:center;white-space:nowrap}
+@media(max-width:475px){#queueStatus{display:none}}
+.den{position:relative;overflow:hidden;padding-bottom:20px}
+.worker{position:absolute;bottom:0;left:6%;font:normal 14px/18px sans-serif;animation:forage var(--pace) linear var(--delay) infinite}
+.worker b{position:absolute;top:-4px;left:0;font-size:9px;animation:carry var(--pace) linear var(--delay) infinite}
+@keyframes forage{0%{left:80%}45%,50%{left:6%;transform:scaleX(1)}51%{left:6%;transform:scaleX(-1)}95%,100%{left:80%;transform:scaleX(-1)}}
+@keyframes carry{0%,46%,97%,100%{opacity:0}50%,94%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.worker,.worker b{animation:none}}
+.slots.five{gap:3px}.slots.five .slot{font-size:14px;gap:2px}.slots.five .basketLabel{font-size:8px;white-space:nowrap;overflow:hidden}.slots.five .slot.dual .critter-icon{display:none}

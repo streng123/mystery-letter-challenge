@@ -20,7 +20,7 @@ function rng(seed){return ()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;ret
 function outside(board){const N=Math.sqrt(board.length);let seen=new Set(),q=[];function add(x,y){if(x<0||y<0||x>=N||y>=N)return;let i=y*N+x;if(!board[i]&&!seen.has(i)){seen.add(i);q.push(i)}}for(let i=0;i<N;i++){add(i,0);add(i,N-1);add(0,i);add(N-1,i)}for(let k=0;k<q.length;k++){let i=q[k],x=i%N,y=Math.floor(i/N);add(x+1,y);add(x-1,y);add(x,y+1);add(x,y-1)}return seen}
 function accessible(board,locks={}){const N=Math.sqrt(board.length);const seen=outside(board),out=[];board.forEach((c,i)=>{if(!c||board[locks[i]])return;const x=i%N,y=Math.floor(i/N);if(x===0||x===N-1||y===0||y===N-1||seen.has(i-N)||seen.has(i+N)||(x>0&&seen.has(i-1))||(x<N-1&&seen.has(i+1)))out.push(i)});return out}
 function classicArt(level){let variant=level<36?Math.floor(level/art.length):3,a=level<36?art[level%art.length]:extraArt[level-36],board=Array(N*N).fill(null);a[1].forEach((row,y)=>{[...row].forEach((c,x)=>{if(c==='.')return;let yy=y+Math.floor((N-a[1].length)/2),xx=x;if(variant===1)xx=N-1-x;if(variant===2){xx=N-1-x;yy=N-1-yy}if(variant===1&&c==='R')c='V';if(variant===2&&c==='Y')c='O';board[yy*N+xx]=c})});return {board,name:a[0]+(variant===1?' · twist':variant===2?' · remix':'')}}
-function build(level,legacy=false){if(level>=152)return challenge(level);if(level>=68)return makeRecipe(Math.floor((level-68)/12),(level-68)%12,0,0,legacy);if(level>=48)return buildBig(level);const variant=level<36?Math.floor(level/art.length):3,{board,name}=classicArt(level),random=rng(level*871+941);let temp=board.slice(),solution=[];while(temp.some(Boolean)){let choices=accessible(temp),cs=[...new Set(choices.map(i=>temp[i]))];let color=cs[Math.floor(random()*cs.length)];let target=Math.min(variant===0?18:variant===1?12:variant===2?9:8,3+Math.floor(random()*12));let n=0;while(n<target){let i=accessible(temp).find(i=>temp[i]===color);if(i===undefined)break;temp[i]=null;n++}solution.push({color,n})}
+function build(level,legacy=false,original=false){if(!original&&specialArt(level))return challenge(level,0,banquet(level));if(level>=152)return challenge(level);if(level>=68)return makeRecipe(Math.floor((level-68)/12),(level-68)%12,0,0,legacy);if(level>=48)return buildBig(level);const variant=level<36?Math.floor(level/art.length):3,{board,name}=classicArt(level),random=rng(level*871+941);let temp=board.slice(),solution=[];while(temp.some(Boolean)){let choices=accessible(temp),cs=[...new Set(choices.map(i=>temp[i]))];let color=cs[Math.floor(random()*cs.length)];let target=Math.min(variant===0?18:variant===1?12:variant===2?9:8,3+Math.floor(random()*12));let n=0;while(n<target){let i=accessible(temp).find(i=>temp[i]===color);if(i===undefined)break;temp[i]=null;n++}solution.push({color,n})}
 let laneCount=level<3?3:4,lanes=Array.from({length:laneCount},()=>[]);solution.forEach((t,i)=>{let l=Math.floor(random()*laneCount);if(i===0)l=0;lanes[l].push({...t,id:i})});return {board,lanes,solution,name,slots:level<12?4:level<36?3:2,total:board.filter(Boolean).length}}
 
 const BIG_NAMES=['Lemon tea','Cherry sundae','Rainbow roll','Hot cocoa','Strawberry shortcake','Stack of waffles','Berry smoothie','Corn on the cob','Picnic sandwich','Fruit bowl','Chocolate cake','Garden feast','Lemon meringue','Blueberry pancakes','Dumpling basket','Spaghetti dinner','Chocolate sundae','Tropical fruit plate','Birthday cake','Picnic banquet'];
@@ -287,7 +287,7 @@ function buildDaily(date){
  return {...b,daily:true,date,covered:true}
 }
 function dailyStreak(records,today){let d=dayIndex(today);if(!records[dayKey(d)])d--;let n=0;while(records[dayKey(d)]){n++;d--}return n}
-function artPreview(level,legacy=false){if(level>=250)return gardenArt(level);if(level>=152){const k=level-152,i=k*31%84;return freshRecipeArt(Math.floor(i/12),i%12,121+k*371,17+Math.floor(k/14))}return level>=68?(legacy?recipeArt:freshRecipeArt)(Math.floor((level-68)/12),(level-68)%12):level<48?classicArt(level):bigArt(level-48)}
+function artPreview(level,legacy=false){if(specialArt(level))return banquet(level);if(level>=250)return gardenArt(level);if(level>=152){const k=level-152,i=k*31%84;return freshRecipeArt(Math.floor(i/12),i%12,121+k*371,17+Math.floor(k/14))}return level>=68?(legacy?recipeArt:freshRecipeArt)(Math.floor((level-68)/12),(level-68)%12):level<48?classicArt(level):bigArt(level-48)}
 function bestStreak(records){let best=0,run=0,last=-Infinity;for(const day of Object.keys(records).sort()){const d=dayIndex(day);if(!Number.isFinite(d))continue;run=d===last+1?run+1:1;last=d;best=Math.max(best,run)}return best}
 function achievementList(done,records,dailyRecords,total=TOTAL){
  const n=done.size,cl=Object.values(records).filter(r=>r.clean).length,ds=bestStreak(dailyRecords),big=[...done].filter(i=>i>=48&&i<60).length,chef=[...done].filter(i=>i>=60&&i<68).length;
@@ -336,9 +336,40 @@ function reserveMarch(path,earliest,step,reservations,release,size){
 }
 
 const trails=['Frost Fair','Rainbow Café','Key Kitchen','Double Helpings','Snow Day','Treasure Tarts','Final Feast'];
-function challenge(id,layer=0){
- const garden=id>=250,k=id-152,w=garden?Math.floor((id-250)/25):Math.floor(k/14),seed=121+k*371+layer*919,r=rng(seed),idx=(k*31+layer*17)%84;
- const art=garden?gardenArt(id):freshRecipeArt(Math.floor(idx/12),idx%12,seed,17+w);
+function specialArt(id){return id>=0&&((id+1)%25===0||id>=300&&id%5===0)}
+function banquet(id){
+ const boss=(id+1)%25===0,idx=boss?(id+1)/25-1:(id-300)/5;
+ const form=idx%10,v=Math.floor(idx/10)+(boss?4:0),size=boss?31+2*Math.floor(idx/7):21+v*2;
+ const main='RVGPBO'[v],name=['Cherry','Rose','Matcha','Plum','Blueberry','Mango'][v]+' '+['waffle','parfait','crepe','tart','macarons','milkshake','pancakes','meringue','bento','fondue'][form],board=Array(size*size).fill(null),r=rng(id*811);
+ function draw(c,fn){for(let y=0;y<size;y++)for(let x=0;x<size;x++)if(fn((x+.5)*25/size,(y+.5)*25/size))board[y*size+x]=c}
+ function e(c,x,y,rx,ry){draw(c,(u,v)=>((u-x)/rx)**2+((v-y)/ry)**2<=1)}
+ function box(c,x,y,w,h){draw(c,(u,v)=>u>=x&&u<x+w&&v>=y&&v<y+h)}
+ function ln(c,x,y,X,Y,w=1){draw(c,(u,v)=>{let t=Math.max(0,Math.min(1,((u-x)*(X-x)+(v-y)*(Y-y))/((X-x)**2+(Y-y)**2||1)));return (u-x-t*(X-x))**2+(v-y-t*(Y-y))**2<(w/2)**2})}
+ function p(c,pts){draw(c,(x,y)=>{let inside=false;for(let i=0,j=pts.length-1;i<pts.length;j=i++){const [a,b]=pts[i],[c,d]=pts[j];if((b>y)!=(d>y)&&x<(c-a)*(y-b)/(d-b)+a)inside=!inside}return inside})}
+ function leaf(x,y){p('D',[[x-3,y],[x,y-2.7],[x+3,y-1],[x+1,y+1]]);ln('G',x-2,y,x+2,y-1,.8)}
+ function fruit(c,x,y,rx=2.1){e(c,x,y,rx,rx*.95);e(c==='R'?'V':'C',x-rx*.38,y-rx*.35,rx*.26,rx*.24)}
+ function crumbs(x,y,w,h,n,c){for(let i=0;i<n;i++)e(c,x+r()*w,y+r()*h,.55,.55)}
+ function plate(){e('B',12.5,13,11.6,10.6);e('C',12.5,13,10.3,9.1)}
+ switch(form){
+ case 0:plate();e('T',12,12,9,9);e('Y',12,12,8,8);draw('T',(x,y)=>(x-12)**2+(y-12)**2<60&&(x%3<.9||y%3<.9));box('C',10,10,5,4);fruit(main,7,8,3);fruit(main,16,16,3);break;
+ case 1:box('B',8,22,9,1.5);box('B',11,17,3,6);for(let j=0;j<5;j++)e(['B',main,'C',main,'C'][j],12,16-2*j,5+j,3);for(let j=0;j<4;j++)fruit(main,6+j*4,6+j%2);break;
+ case 2:p('T',[[2,8],[23,8],[13,24]]);p('Y',[[4,9],[21,8],[12,21]]);for(let j=0;j<4;j++)fruit(main,5+j*5,7+(j%2)*2,3);fruit('C',12,4,3);ln('K',8,15,17,12,1.5);break;
+ case 3:e('T',12,13,11,10);e('C',12,12,10,9);for(let j=0;j<12;j++)fruit(main,12+7*Math.sin(j*.524),12+6*Math.cos(j*.524),2.4);fruit('Y',12,12,4);leaf(13,9);break;
+ case 4:for(let j=0;j<3;j++){let x=10+j%2*4,y=19-j*7;e('K',x,y,8,4);e(main,x,y-1,8,3.5);box('C',x-8,y,16,1.5);crumbs(x-5,y-3,10,2,7,'Y')}break;
+ case 5:ln('R',15,10,20,1,2);p('B',[[4,8],[21,8],[18,23],[7,23]]);p(main,[[6,10],[19,10],[17,22],[8,22]]);ln('C',8,12,10,20,1.5);for(let j=0;j<3;j++)e('C',12,9-j*2,10-j*3,2);fruit('R',12,3);break;
+ case 6:for(let j=0;j<4;j++){e('T',12,18-j*3,11,4);e('Y',12,17-j*3,11,3)}e(main,12,8,8,3);box(main,6,8,2,9);box(main,14,8,3,6);fruit(main,9,5);fruit(main,14,4);break;
+ case 7:plate();for(let j=0;j<5;j++){e(j%2?main:'C',12,18-3*j,10-j*1.6,3);crumbs(9,16-j*3,6,2,3,'Y')}fruit(main,12,4);break;
+ case 8:box('K',1,3,23,19);box('T',2,4,21,17);for(let x of [7,18])for(let y of [8,17]){e('C',x,y,5,4);fruit(x===7&&y===8?'Y':main,x,y,3)}break;
+ case 9:for(let x of [4,12,20]){ln('T',12,16,x,2,1.5);fruit(main,x,6,3)}e('R',12,17,10,6);e('C',12,14,11,4);e('K',12,14,10,3);fruit(main,10,13);break
+ }
+ leaf(16,5);
+ if(boss){for(let x of [3,21]){fruit('Y',x,21,2.6);fruit(main,x,20,1.5)}}
+ return {board,name,size,boss,world:boss?'★ Boss feast':gardens[Math.floor((id-250)/25)]}
+}
+
+function challenge(id,layer=0,artwork=null){
+ const garden=!!artwork||id>=250,k=id-152,w=artwork?.boss?Math.min(6,Math.floor(id/75)):garden?Math.floor((id-250)/25):Math.floor(k/14),seed=121+k*371+layer*919,r=rng(seed),idx=(k*31+layer*17)%84;
+ const art=artwork|| (garden?gardenArt(id):freshRecipeArt(Math.floor(idx/12),idx%12,seed,17+w));
  const board=art.board.slice(),ice={},solution=[],lanes=Array.from({length:w<3?4:5},()=>[]);
  if(garden){
  const cells=board.map((c,i)=>c?i:-1).filter(i=>i>=0);
@@ -361,14 +392,14 @@ function challenge(id,layer=0){
   lanes[lane].push({...t})
  }
 
- return {...art,world:garden?art.world:trails[w],covered:garden&&w>=5||undefined,solution,lanes,total,slots:w<4?4:3,ice,key,layer,second:!garden&&!layer&&[3,6].includes(w),challenge:true}
+ return {...art,edition:artwork?31:undefined,world:garden?art.world:trails[w],covered:garden&&w>=5||undefined,solution,lanes,total,slots:w<4?4:3,ice,key,layer,second:!garden&&!layer&&[3,6].includes(w),challenge:true}
 }
 function blocked(st,i){return st.key>=0&&!!st.board[st.key]&&i===st.lanes.length-1}
 function freshState(b){return {board:b.board.slice(),lanes:JSON.parse(JSON.stringify(b.lanes)),tray:[],capacity:b.slots,...(b.locks?{locks:b.locks}:{}),...(b.challenge?{ice:{...b.ice},key:b.key,layer:b.layer}:{})}}
 
 colors.W=['Rainbow','#9e63bd'];
-function choose(state,lane){if(blocked(state,lane))return false;if(!state.lanes[lane]?.length||state.tray.length>=state.capacity)return false;state.tray.push(state.lanes[lane].shift());return true}
-function one(state,bite){let acc=accessible(state.board,state.locks);for(let j=0;j<state.tray.length;j++){let t=state.tray[j],i=acc.find(i=>t.color==='W'||flavor(state,i)===t.color);if(i===undefined&&state.ice&&!state.board.includes(t.color)&&!(t.color==='K'&&Object.values(state.ice).includes('shell')))i=acc[0];if(i!==undefined){if(bite)bite.wild=t.color==="W";if(state.ice?.[i])delete state.ice[i];else state.board[i]=null;t.n--;if(t.n===0){if(t.next){t.color=t.next.color;t.n=t.next.n;delete t.next;t.phase=1}else state.tray.splice(j,1)}return i}}return -1}
+function choose(state,lane){if(blocked(state,lane))return false;if(!state.lanes[lane]?.length||state.tray.length>=state.capacity)return false;if(state.armed){state.wildId=state.lanes[lane][0].id;delete state.armed}state.tray.push(state.lanes[lane].shift());return true}
+function one(state,bite){let acc=accessible(state.board,state.locks);for(let j=0;j<state.tray.length;j++){let t=state.tray[j],i=acc.find(i=>t.id===state.wildId||t.color==='W'||flavor(state,i)===t.color);if(i===undefined&&(state.ice||state.wildId!=null)&&!state.board.includes(t.color)&&!(t.color==='K'&&Object.values(state.ice||{}).includes('shell')))i=acc[0];if(i!==undefined){if(bite)bite.wild=t.color==="W"||t.id===state.wildId;if(state.ice?.[i])delete state.ice[i];else state.board[i]=null;t.n--;if(t.n===0){if(t.next){t.color=t.next.color;t.n=t.next.n;delete t.next;t.phase=1}else state.tray.splice(j,1)}return i}}return -1}
 const gardens=['Honey Hollow','Chocolate Coast','Secret Orchard','Soda Springs','Candy Canyon','Moon Market','Frosted Fields','Midnight Bakery','Festival Pier','Royal Banquet'];
 function gardenArt(id){
  const k=id-250,w=Math.floor(k/25),form=k%10,v=Math.floor(k/10)%5,size=17+w+Math.floor(k%25/5),r=rng(id*13573),board=Array(size*size).fill(null);
@@ -402,7 +433,8 @@ function flavor(st,i){return st.ice?.[i]==='shell'?'K':st.board[i]}
 
 const TOTAL=500;
 function validSnapshot(info,st){
- if(!st||!Array.isArray(st.board)||st.board.length!==info.board.length||!Array.isArray(st.lanes)||st.lanes.length!==info.lanes.length||!Array.isArray(st.tray)||st.capacity!==info.slots||st.tray.length>st.capacity)return false;
+ if(!st||!Array.isArray(st.board)||st.board.length!==info.board.length||!Array.isArray(st.lanes)||st.lanes.length!==info.lanes.length||!Array.isArray(st.tray)||st.capacity!==info.slots+(st.extra===true?1:0)||st.tray.length>st.capacity)return false;
+ if(st.wildId!=null&&(!Number.isInteger(st.wildId)||st.wildId< -1||st.wildId>=info.solution.length))return false;
  if(st.board.some((c,i)=>c!==null&&c!==info.board[i]))return false;
  if(JSON.stringify(st.locks||{})!==JSON.stringify(info.locks||{}))return false;
  const totals={},used=new Set();
@@ -415,7 +447,7 @@ function validSnapshot(info,st){
  if(t.phase!==1&&src.next){if(!t.next||t.next.color!==src.next.color||t.next.n!==src.next.n)return false;available[t.next.color]=(available[t.next.color]||0)+t.next.n}else if(t.next)return false;
  used.add(t.id);available[t.color]=(available[t.color]||0)+t.n
  }
- if(info.challenge)return Object.values(totals).reduce((a,b)=>a+b,0)===Object.values(available).reduce((a,b)=>a+b,0);return Object.keys(colors).every(c=>(totals[c]||0)===(available[c]||0))
+ if(info.challenge||st.wildId!=null)return Object.values(totals).reduce((a,b)=>a+b,0)===Object.values(available).reduce((a,b)=>a+b,0);return Object.keys(colors).every(c=>(totals[c]||0)===(available[c]||0))
 }
 function hintMove(st){
  const clone=o=>JSON.parse(JSON.stringify(o));
@@ -449,7 +481,7 @@ function festival(){
 }
 function nest(){
  const {q,ids,clears}=festival(),rank=ranks.reduce((a,b)=>a+b,0);
- show('<div class="menu-title"><h2>My colony</h2><button class="iconbtn" id="leave" aria-label="Close">×</button></div><p class="balance">● '+wallet+' coins · '+rank+'/12 upgrades</p><div class="earth">'+rooms.map((name,i)=>'<div class="den '+(ranks[i]?'lit':'')+'"><span>'+(['🍓','🥚','🍄','👑'][i]).repeat(ranks[i])+'</span><small>'+name+'</small></div>').join('')+'<div class="scouts">'+('🐜　🐜　🐜')+'</div></div><p>Max out all four rooms to earn the Royal ant. Upgrades decorate your colony.</p><div id="builds"></div><section class="chapter"><h3>'+seasons[q]+' festival · '+clears.length+'/5</h3><p>Clear these five puzzles this season for 30 coins and the '+seasons[q]+' plate. Through '+['February','May','August','November'][q]+'.</p><div id="party"></div></section><button class="primary" id="store">Visit shop</button>');
+ show('<div class="menu-title"><h2>My colony</h2><button class="iconbtn" id="leave" aria-label="Close">×</button></div><p class="balance">● '+wallet+' coins · '+rank+'/12 upgrades</p><div class="earth">'+rooms.map((name,i)=>'<div class="den '+(ranks[i]?'lit':'')+'"><span>'+(['🍓','🥚','🍄','👑'][i]).repeat(ranks[i])+'</span><small>'+name+'</small>'+Array.from({length:ranks[i]},(_,j)=>'<i aria-hidden="true" class="worker" style="--delay:-'+(j*2+i)+'s;--pace:'+(5+i)+'s">🐜<b>'+['🍒','🥚','🌱','⭐'][i]+'</b></i>').join('')+'</div>').join('')+'<div class="scouts">'+('🐜　🐜　🐜')+'</div></div><p>Max out all four rooms to earn the Royal ant. Each upgrade brings another worker.</p><div id="builds"></div><section class="chapter"><h3>'+seasons[q]+' festival · '+clears.length+'/5</h3><p>Clear these five puzzles this season for 30 coins and the '+seasons[q]+' plate. Through '+['February','May','August','November'][q]+'.</p><div id="party"></div></section><button class="primary" id="store">Visit shop</button>');
  $('leave').onclick=close;$('store').onclick=rewards;
  rooms.forEach((name,i)=>{
  const row=document.createElement('div'),b=document.createElement('button'),cost=fees[ranks[i]];
@@ -458,8 +490,38 @@ function nest(){
  });
  for(const i of ids){const b=document.createElement('button');b.textContent=(i+1)+(clears.includes(i)?' ✓':'');b.onclick=()=>{close();const cp=getCheckpoint(i);start(i,cp?.finished?null:cp)};$('party').append(b)}
 }
+let goals=saved.goals||{};todayGoals();
+function todayGoals(){
+ if(goals.day!==localDay())goals={day:localDay(),wins:0,daily:false,combo:false};
+ return goals
+}
+function missionPanel(){
+ const m=todayGoals();
+ return '<section class="chapter"><h3>Daily missions</h3><p>Coins arrive automatically. Resets at midnight.</p>'+
+ [[m.wins>=3,'Finish 3 puzzles · '+Math.min(3,m.wins)+'/3',6],[m.daily,'Clear the daily puzzle',5],[m.combo,'Finish with a best combo of 5+',5]].map(([yes,label,n])=>'<p>'+(yes?'✓ ':'○ ')+label+' · +'+n+'</p>').join('')+'</section>'
+}
+function boosts(){
+ const opts=[['shuffle','Shuffle','Deal the remaining ants into new stacks. Locked stacks stay put.',state.shuffled||state.lanes.filter((_,i)=>!blocked(state,i)).flat().length<2],
+ ['extra','Extra space','Add a serving tray slot.',state.extra],
+ ['rain','Rainbow ant','Your next pick eats any exposed color.',state.wildId!=null||state.armed]];
+ show('<div class="menu-title"><h2>Power-ups</h2><button class="iconbtn" id="leaveBoost" aria-label="Close">×</button></div><p>Free once per puzzle. Undo reverses a power-up. Using one costs the perfect medal. Clear three picks in a row without leaving the selected ants waiting for a combo bonus on completion.</p>'+opts.map(([id,name,desc,used])=>'<section class="chapter"><button class="primary" id="'+id+'" '+(used?'disabled':'')+'>'+name+(used?' · '+(id==='rain'&&state.armed?'Ready':'Unavailable'):'')+'</button><p>'+desc+'</p></section>').join('')+missionPanel());
+ $('leaveBoost').onclick=close;
+ for(const [id,name,desc,used] of opts)$(id).onclick=()=>{
+  if(used||busy||finished)return;
+  history.push(copy(state));
+  if(id==='shuffle'){
+   const piles=state.lanes.filter((_,i)=>!blocked(state,i)),pool=piles.flat().sort((a,b)=>a.id-b.id);
+   const first=piles.findIndex(l=>l[0]===pool[0]);piles.forEach(l=>l.length=0);
+   pool.forEach((t,i)=>piles[(first+1+i)%piles.length].push(t));state.shuffled=true
+  }else if(id==='extra'){state.capacity++;state.extra=true}
+  else state.armed=true;
+  stats.assisted=true;close();persist();render();$('message').textContent=id==='rain'?'Rainbow ready! Pick any ant.':name+' applied.'
+ }
+}
+$('boosts').onclick=boosts;
+
 function nestLink(){
- const b=document.createElement('button');b.className='secondary';b.textContent='My colony · '+seasons[festival().q]+' festival';b.onclick=nest;modal.querySelector('.menu-title').after(b)
+ const b=document.createElement('button');b.className='secondary';b.textContent='My colony · '+seasons[festival().q]+' festival';b.onclick=nest;modal.querySelector('.menu-title').after(b);b.insertAdjacentHTML('afterend',missionPanel())
 }
 
 const shopItems=[['royal','Royal','ant',-1],...seasons.map((n,i)=>['fest'+i,n,'plate',-1]),['bee','Honey stripes','ant',25],['ruby','Ruby spots','ant',40],['sky','Blue porcelain','plate',25],['rose','Rose glass','plate',40],['lake','Moonlit lake','background',30],['peach','Sunset','background',45],['star','Starlight','ant',-1]];
@@ -482,11 +544,12 @@ function rewards(){
 }
 $('shop').onclick=rewards;styleGame();
 function checkBackup(x){
- if(!x||![22,30].includes(x.schema)||(x.ranks!==undefined&&(!Array.isArray(x.ranks)||x.ranks.length!==4||x.ranks.some(n=>!Number.isInteger(n)||n<0||n>3)))||!Number.isInteger(x.level)||x.level< -2||x.level>=TOTAL||!Array.isArray(x.done)||x.done.some(i=>!Number.isInteger(i)||i<0||i>=TOTAL)||!Array.isArray(x.legacyLevels)||!Array.isArray(x.owned)||!Number.isSafeInteger(x.wallet)||!x.progress||!x.records||!x.dailyRecords||!x.weekly||!/^(climb:[0-9]+:[1-9][0-9]{0,8}|(easy|medium|hard):[0-9]+(:v21)?)$/.test(x.endlessSpec))throw Error();
+ if(x?.goals&&(!Number.isSafeInteger(x.goals.wins)||x.goals.wins<0||typeof x.goals.day!=='string'))throw Error();
+ if(!x||![22,30,31].includes(x.schema)||(x.ranks!==undefined&&(!Array.isArray(x.ranks)||x.ranks.length!==4||x.ranks.some(n=>!Number.isInteger(n)||n<0||n>3)))||!Number.isInteger(x.level)||x.level< -2||x.level>=TOTAL||!Array.isArray(x.done)||x.done.some(i=>!Number.isInteger(i)||i<0||i>=TOTAL)||!Array.isArray(x.legacyLevels)||!Array.isArray(x.owned)||!Number.isSafeInteger(x.wallet)||!x.progress||!x.records||!x.dailyRecords||!x.weekly||!/^(climb:[0-9]+:[1-9][0-9]{0,8}|(easy|medium|hard):[0-9]+(:v21)?)$/.test(x.endlessSpec))throw Error();
  for(const [k,cp] of Object.entries(x.progress)){
  const l=cp.level;if(!Number.isInteger(l)||l< -2||l>=TOTAL||keyFor(l,cp.date)!==k||!Array.isArray(cp.history))throw Error();
  if(l===-2&&cp.date!==x.endlessSpec||l===-1&&!/^\d{4}-\d\d-\d\d$/.test(cp.date))throw Error();
- const b=l===-2?buildEndless(cp.date):l===-1?buildDaily(cp.date):l>=152&&cp.state.layer===1?challenge(l,1):build(l,x.legacyLevels.includes(l));
+ const b=l===-2?buildEndless(cp.date):l===-1?buildDaily(cp.date):l>=152&&cp.state.layer===1?challenge(l,1):build(l,x.legacyLevels.includes(l),cp.edition!==31);
  if(![cp.state,...cp.history].every(st=>validSnapshot(b,st)))throw Error()
  }
  if(!x.looks||typeof x.looks!=='object'||!Array.isArray(x.owned)||!Object.values(x.records).every(v=>v&&typeof v==='object')||!Object.values(x.dailyRecords).every(v=>v&&typeof v==='object'))throw Error();for(const v of Object.values(x.weekly))if(!Array.isArray(v))throw Error();
@@ -499,12 +562,12 @@ function backupControls(){
 }
 
 function save(){
- const data={schema:30,ranks,wallet,owned:[...owned],looks,weekly,autoFinish,legacyLevels:[...legacyLevels],level,unlocked,bigUnlocked,chefUnlocked,done:[...done],sound,speed,haptics,skin,endlessSpec,endlessWins,progress,records,dailyRecords};
+ const data={schema:31,goals,ranks,wallet,owned:[...owned],looks,weekly,autoFinish,legacyLevels:[...legacyLevels],level,unlocked,bigUnlocked,chefUnlocked,done:[...done],sound,speed,haptics,skin,endlessSpec,endlessWins,progress,records,dailyRecords};
  try{localStorage.setItem('picnic-v1',JSON.stringify(data));storageWarning=false}
  catch(e){storageWarning=true;$('message').textContent='Device storage is full. This move may not survive reopening.'}
 }
 function persist(snapshot=state,pending=false){
- checkpoint={level,date:level<0?date:null,state:copy(snapshot),history:copy(history),finished:pending?false:finished,pending,stats:{...stats}};
+ checkpoint={edition:info.edition||30,level,date:level<0?date:null,state:copy(snapshot),history:copy(history),finished:pending?false:finished,pending,stats:{...stats}};
  const k=keyFor(level,date);delete progress[k];
  // Retain unfinished puzzles even when playing a different level. Completed ones can be replayed from scratch.
  if(history.length||finished||stats.hints||stats.moves||stats.undos)progress[k]=checkpoint;
@@ -563,13 +626,13 @@ function setupTap(){
 let lastBuzz=0;function buzz(){if(haptics&&navigator.vibrate&&Date.now()-lastBuzz>180){lastBuzz=Date.now();try{navigator.vibrate(8)}catch{}}}
 function tone(freq=440){if(!sound)return;try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')ctx.resume();let o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime;o.type='triangle';o.frequency.setValueAtTime(freq,t);o.frequency.exponentialRampToValueAtTime(freq*.72,t+.075);g.gain.setValueAtTime(.035,t);g.gain.exponentialRampToValueAtTime(.001,t+.08);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.085)}catch{}}
 const copy=o=>JSON.parse(JSON.stringify(o));
-function start(l,resume=null,day=localDay()){run++;queued=[];level=l;date=day;info=l>=152&&resume?.state?.layer===1?challenge(l,1):l===-2?buildEndless(date):l===-1?buildDaily(date):build(l,legacyLevels.has(l));if(l===-2)endlessSpec=day;hideCritter();let restored=resume&&resume.level===l&&(l>=0||resume.date===date)&&validSnapshot(info,resume.state);state=restored?copy(resume.state):freshState(info);history=restored&&Array.isArray(resume.history)?resume.history.filter(h=>validSnapshot(info,h)):[];stats=restored&&resume.stats?{...resume.stats}:{moves:history.length,hints:0,undos:0,tracked:!restored||history.length===0};busy=false;finished=false;$('board').style.setProperty('--grid',Math.sqrt(info.board.length));$('board').classList.toggle('large',l>=48||l<0);$('board').replaceChildren(...info.board.map(c=>{let el=document.createElement('div');el.className='pixel'+(c?'':' empty');if(c)el.style.setProperty('--c',colors[c][1]);return el}));$('level').textContent=l===-2?'Endless':l===-1?'Daily':String(l+1).padStart(2,'0');$('dish').textContent=info.name;$('difficulty').textContent=l===-2?info.step?'Climb · '+info.step:'Endless · '+date.split(':')[0]:l===-1?'Daily · '+date.slice(5):l>=68?info.world+' · '+info.size+'×'+info.size:l>=60?'Chef’s Table · '+info.size+'×'+info.size:l<3?'First bites':l<12?'Casual picnic':l<24?'Brain food':l<36?'Master chef':l<48?'Picnic expert':l<54?'Big Picnic · '+info.size+'×'+info.size:'Big Picnic · Hidden stacks';$('message').textContent=restored&&history.length?'Welcome back! Your puzzle is saved.':(info.locks&&Object.keys(info.locks).length)?'Eat the exposed key pixel to release the locked bites.':(info.solution.some(t=>t.next))?'Two-color ants eat their first color, then the second.':'Pick an ant. Match colors from the outside in.';if(info.garden)$('message').textContent=[Object.values(info.ice).includes('honey')?'Honey takes two bites.':'',Object.values(info.ice).includes('shell')?'Cocoa cracks shells.':'',info.hidden?'Hidden colors show at the edge.':'',info.key>=0?'Eat the key.':''].filter(Boolean).join(' ')||'Clear the remaining bites.';else if(info.challenge)$('message').textContent=[info.layer?'Layer 2 of 2':info.second?'Layer 1 of 2':'',info.key>=0?'Eat the gold key to open the last stack.':'',Object.keys(info.ice).length?'Ice takes two bites.':'',info.solution.some(t=>t.color==='W')?'Rainbow eats any color.':''].filter(Boolean).join(' · ');settle(0,true,!!(restored&&resume.pending));persist();render()}
+function start(l,resume=null,day=localDay()){run++;queued=[];level=l;date=day;info=l>=152&&resume?.state?.layer===1?challenge(l,1):l===-2?buildEndless(date):l===-1?buildDaily(date):build(l,legacyLevels.has(l),!!resume&&resume.edition!==31);if(l===-2)endlessSpec=day;hideCritter();let restored=resume&&resume.level===l&&(l>=0||resume.date===date)&&validSnapshot(info,resume.state);state=restored?copy(resume.state):freshState(info);history=restored&&Array.isArray(resume.history)?resume.history.filter(h=>validSnapshot(info,h)):[];stats=restored&&resume.stats?{...resume.stats}:{moves:history.length,hints:0,undos:0,tracked:!restored||history.length===0};busy=false;finished=false;$('board').style.setProperty('--grid',Math.sqrt(info.board.length));$('board').classList.toggle('large',info.boss||l>=48||l<0);$('board').replaceChildren(...info.board.map(c=>{let el=document.createElement('div');el.className='pixel'+(c?'':' empty');if(c)el.style.setProperty('--c',colors[c][1]);return el}));$('level').textContent=info.boss?'★ '+(l+1):l===-2?'Endless':l===-1?'Daily':String(l+1).padStart(2,'0');$('dish').textContent=info.name;$('difficulty').textContent=info.boss?'Boss feast · '+info.size+'×'+info.size:l===-2?info.step?'Climb · '+info.step:'Endless · '+date.split(':')[0]:l===-1?'Daily · '+date.slice(5):l>=68?info.world+' · '+info.size+'×'+info.size:l>=60?'Chef’s Table · '+info.size+'×'+info.size:l<3?'First bites':l<12?'Casual picnic':l<24?'Brain food':l<36?'Master chef':l<48?'Picnic expert':l<54?'Big Picnic · '+info.size+'×'+info.size:'Big Picnic · Hidden stacks';$('message').textContent=restored&&history.length?'Welcome back! Your puzzle is saved.':(info.locks&&Object.keys(info.locks).length)?'Eat the exposed key pixel to release the locked bites.':(info.solution.some(t=>t.next))?'Two-color ants eat their first color, then the second.':'Pick an ant. Match colors from the outside in.';if(info.garden)$('message').textContent=[Object.values(info.ice).includes('honey')?'Honey takes two bites.':'',Object.values(info.ice).includes('shell')?'Cocoa cracks shells.':'',info.hidden?'Hidden colors show at the edge.':'',info.key>=0?'Eat the key.':''].filter(Boolean).join(' ')||'Clear the remaining bites.';else if(info.challenge)$('message').textContent=[info.layer?'Layer 2 of 2':info.second?'Layer 1 of 2':'',info.key>=0?'Eat the gold key to open the last stack.':'',Object.keys(info.ice).length?'Ice takes two bites.':'',info.solution.some(t=>t.color==='W')?'Rainbow eats any color.':''].filter(Boolean).join(' · ');settle(0,true,!!(restored&&resume.pending));persist();render()}
 function tokenText(t){return colors[t.color][0]+(t.next?' → '+colors[t.next.color][0]:'')}
 function tokenStyle(el,t){if(t.color==='W')el.classList.add('rainbow');el.style.setProperty('--c',colors[t.color][1]);if(t.next){el.classList.add('dual');el.style.setProperty('--next',colors[t.next.color][1])}}
 function card(t,active,lane){if(!t){let e=document.createElement('div');e.className=active?'basket empty':'preview empty';e.textContent='—';return e}let el=document.createElement(active?'button':'div');el.className=active?'basket':'preview';tokenStyle(el,t);if(active){el.innerHTML='<span class="basket-top">'+critterHTML()+'<b>'+t.n+(t.next?'<small class="second-count">+'+t.next.n+'</small>':'')+'</b></span><small>'+tokenText(t)+'</small>';el.setAttribute('aria-label',tokenText(t)+' ant, '+t.n+' pixels'+(t.next?', then '+t.next.n+' pixels':''));const pending=queued.filter(j=>j===lane).length;if(blocked(state,lane)){el.innerHTML='🔒<small>Key</small>';el.setAttribute('aria-label','Locked stack');el.disabled=true;return el}el.disabled=finished||(!busy&&state.tray.length>=state.capacity)||(busy&&(queued.length>=3||pending>=state.lanes[lane].length));if(pending){el.classList.add('queued');el.dataset.queue=pending+' queued'}const pick=()=>busy?queuePick(lane):play(lane);el.onclick=pick}else el.textContent=tokenText(t)+' · '+t.n+(t.next?'+'+t.next.n:'');return el}
 function mysteryCard(){const el=document.createElement("div");el.className="preview covered";el.textContent="? · Mystery";return el}
 function updateProgress(){let left=state.board.filter(Boolean).length+Object.keys(state.ice||{}).length+pendingVisuals.size+thawing.size,pct=Math.round(100*(1-left/info.total));$('progress').textContent=pct+'% cleared';$('remaining').textContent=left+' left';$('bar').style.width=pct+'%'}
-function render(){updateProgress();$('slotcount').textContent=state.tray.length+' / '+state.capacity;$('slots').style.gridTemplateColumns='repeat('+state.capacity+', minmax(0,1fr))';$('slots').replaceChildren(...Array.from({length:state.capacity},(_,i)=>{let t=state.tray[i],el=document.createElement('div');el.className='slot'+(t?' filled':'');if(t){tokenStyle(el,t);el.innerHTML=critterHTML()+'<span>'+t.n+(t.next?'<small class="second-count">+'+t.next.n+'</small>':'')+'</span><span class="basketLabel">'+tokenText(t)+'</span>';el.setAttribute('aria-label',tokenText(t)+' '+t.n+' remaining'+(t.next?', then '+t.next.n:''))}else el.textContent='+';return el}));$('lanes').style.gridTemplateColumns='repeat('+state.lanes.length+', minmax(0,1fr))';const rack=$('lanes');while(rack.children.length>state.lanes.length)rack.lastChild.remove();state.lanes.forEach((all,i)=>{const ts=all.slice(queued.filter(j=>j===i).length);let l=rack.children[i];if(!l){l=document.createElement('div');l.className='lane';rack.append(l)}let third=info.covered&&ts[2]?document.createElement('div'):card(ts[2],false,i);if(info.covered&&ts[2]){third.className='preview covered';third.textContent='? · '+(ts.length-2)+' more'}while(l.children.length>1)l.lastChild.remove();updatePick(l,card(ts[0],true,i),i);l.append(info.mystery&&ts[1]?mysteryCard():card(ts[1],false,i),third)});$('shop').disabled=busy;$('undo').disabled=!history.length||busy;$('levels').disabled=busy;$('daily').disabled=busy;$('restart').disabled=busy;$('gallery').disabled=busy;$('settings').disabled=busy;$('help').disabled=busy;$('hint').disabled=busy||finished;$('speed').textContent=(speed+'×')+' Speed';const edge=info.hidden?new Set(accessible(state.board)):null;Array.from($('board').children).forEach((el,i)=>{el.classList.toggle('gone',!state.board[i]&&!!info.board[i]&&!pendingVisuals.has(i));el.classList.toggle('locked-bite',!!state.board[i]&&!!state.board[info.locks?.[i]]);if(info.garden){el.classList.toggle('secret',!!edge&&!!state.board[i]&&!edge.has(i));el.dataset.coat=(thawing.has(i)?info.ice[i]:state.ice[i])||''}el.classList.toggle('frozen',!info.garden&&(!!state.ice?.[i]||thawing.has(i)));el.classList.toggle('key-bite',!!state.board[i]&&(i===state.key||Object.values(info.locks||{}).includes(i)))});$('platter').dataset.skin=skin;document.querySelector('.app').dataset.skin=skin;$('cancelQueue').hidden=!queued.length;$('queueStatus').textContent=queued.length?queued.length+' queued':busy?'Marching…':''}
+function render(){updateProgress();$('slotcount').textContent=state.tray.length+' / '+state.capacity;$('slots').style.gridTemplateColumns='repeat('+state.capacity+', minmax(0,1fr))';$('slots').replaceChildren(...Array.from({length:state.capacity},(_,i)=>{let t=state.tray[i],el=document.createElement('div');el.className='slot'+(t?' filled':'');if(t){tokenStyle(el,t);el.innerHTML=critterHTML()+'<span>'+t.n+(t.next?'<small class="second-count">+'+t.next.n+'</small>':'')+'</span><span class="basketLabel">'+tokenText(t)+'</span>';el.setAttribute('aria-label',tokenText(t)+' '+t.n+' remaining'+(t.next?', then '+t.next.n:''))}else el.textContent='+';return el}));$('lanes').style.gridTemplateColumns='repeat('+state.lanes.length+', minmax(0,1fr))';const rack=$('lanes');while(rack.children.length>state.lanes.length)rack.lastChild.remove();state.lanes.forEach((all,i)=>{const ts=all.slice(queued.filter(j=>j===i).length);let l=rack.children[i];if(!l){l=document.createElement('div');l.className='lane';rack.append(l)}let third=info.covered&&ts[2]?document.createElement('div'):card(ts[2],false,i);if(info.covered&&ts[2]){third.className='preview covered';third.textContent='? · '+(ts.length-2)+' more'}while(l.children.length>1)l.lastChild.remove();updatePick(l,card(ts[0],true,i),i);l.append(info.mystery&&ts[1]?mysteryCard():card(ts[1],false,i),third)});$('boosts').disabled=busy||finished;$('boosts').textContent=state.armed?'🌈 Ready':'⚡ Boosts';$('slots').classList.toggle('five',state.capacity>4);$('shop').disabled=busy;$('undo').disabled=!history.length||busy;$('levels').disabled=busy;$('daily').disabled=busy;$('restart').disabled=busy;$('gallery').disabled=busy;$('settings').disabled=busy;$('help').disabled=busy;$('hint').disabled=busy||finished;$('speed').textContent=(speed+'×')+' Speed';const edge=info.hidden?new Set(accessible(state.board)):null;Array.from($('board').children).forEach((el,i)=>{el.classList.toggle('gone',!state.board[i]&&!!info.board[i]&&!pendingVisuals.has(i));el.classList.toggle('locked-bite',!!state.board[i]&&!!state.board[info.locks?.[i]]);if(info.garden){el.classList.toggle('secret',!!edge&&!!state.board[i]&&!edge.has(i));el.dataset.coat=(thawing.has(i)?info.ice[i]:state.ice[i])||''}el.classList.toggle('frozen',!info.garden&&(!!state.ice?.[i]||thawing.has(i)));el.classList.toggle('key-bite',!!state.board[i]&&(i===state.key||Object.values(info.locks||{}).includes(i)))});$('platter').dataset.skin=skin;document.querySelector('.app').dataset.skin=skin;$('cancelQueue').hidden=!queued.length;$('queueStatus').textContent=queued.length?queued.length+' queued':busy?'Marching…':''}
 function antMarkup(){return '<span class="ant-body"><span class="ant-legs"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="ant-abdomen"></span><span class="ant-thorax"></span><span class="ant-head"></span><span class="ant-feelers"></span></span>'}
 function critterHTML(){return '<span class="critter-icon mini-ant" aria-hidden="true">'+antMarkup()+'</span>'}
 function hideCritter(){
@@ -616,9 +679,11 @@ async function play(lane){
   const prev=copy(state);
   if(!choose(state,lane))break;
   history.push(prev);stats.moves++;
-  const finalState=copy(state);while(one(finalState)>=0){}
+  const selected=state.tray.at(-1).id,finalState=copy(state);while(one(finalState)>=0){}
+  state.combo=finalState.combo=finalState.tray.some(t=>t.id===selected)?0:(state.combo||0)+1;
+  state.bestCombo=finalState.bestCombo=Math.max(state.combo,state.bestCombo||0);
   finishing=autoFinish&&!finalState.board.some(Boolean);
-  persist(finalState,true);render();$('message').textContent='Ants on the march…';
+  persist(finalState,true);render();$('message').textContent=state.combo>=3?'✦ '+state.combo+' pick combo!':'Ants on the march…';
   const original=state.board.slice();
   for(;;){
    if(token!==run)return;
@@ -642,39 +707,51 @@ async function play(lane){
 }
 function settle(n,resuming=false,recovered=false){
  if(!state.board.some(Boolean)){
-  if(info.second){const oldStats={...stats};start(level,{level,state:freshState(challenge(level,1)),history:[],stats:oldStats});$('message').textContent='Second helping! Clear this picture to finish.';return}
+  if(info.second){const oldStats={...stats},nextLayer=freshState(challenge(level,1));
+  for(const k of ['combo','bestCombo','extra','armed','shuffled'])if(state[k])nextLayer[k]=state[k];
+  if(state.extra)nextLayer.capacity++;if(state.wildId!=null)nextLayer.wildId=-1;
+  start(level,{level,state:nextLayer,history:[],stats:oldStats});$('message').textContent='Second helping! Clear this picture to finish.';return}
   finished=true;
   let earned=level>=0&&!done.has(level)?5:level===-1&&!dailyRecords[date]?3:0,prize=false;
   if((!resuming||recovered)&&weekTargets().includes(level)){const list=weekly[monday()]??=[];if(!list.includes(level)){list.push(level);if(list.length===3){earned+=20;prize=!owned.has('star');owned.add('star')}}}
   let special='';
   if(!resuming||recovered){
+   const m=todayGoals(),best=state.bestCombo||0;
+   let bonus=0;
+   if(++m.wins===3)bonus+=6;
+   if(level===-1&&!m.daily){m.daily=true;bonus+=5}
+   if(best>=5&&!m.combo){m.combo=true;bonus+=5}
+   if(bonus)special+=' · Missions +'+bonus;
+   if(best>=3){const coins=Math.min(5,Math.floor(best/3));bonus+=coins;special+=' · Best combo '+best+' (+'+coins+')'}
+   if(info.boss&&!(weekly.bosses||[]).includes(level)){(weekly.bosses??=[]).push(level);bonus+=10;special+=' · Boss +10'}
+   earned+=bonus;
    const f=festival();
    if(f.ids.includes(level)&&!f.clears.includes(level)){
     weekly[f.key]=[...f.clears,level];
-    if(f.clears.length===4){earned+=30;owned.add('fest'+f.q);special=' · '+seasons[f.q]+' plate unlocked!'}
-    else special=' · Festival '+(f.clears.length+1)+'/5'
+    if(f.clears.length===4){earned+=30;owned.add('fest'+f.q);special+=' · '+seasons[f.q]+' plate unlocked!'}
+    else special+=' · Festival '+(f.clears.length+1)+'/5'
    }
    if(level===-2&&date.startsWith('climb:'))earned+=2
   }
   wallet+=earned;
   const earnedBefore=new Set(achievementList(done,records,dailyRecords).filter(a=>a.count>=a.target).map(a=>a.id));
   if(level>=0){done.add(level);if(level<48)unlocked=Math.max(unlocked,Math.min(47,level+1));else if(level<60)bigUnlocked=Math.max(bigUnlocked,Math.min(59,level+1));else if(level<68)chefUnlocked=Math.max(chefUnlocked,Math.min(67,level+1))}
-  const arr=level===-2?{}:level===-1?dailyRecords:records,key=level<0?date:String(level),old=arr[key],clean=stats.tracked&&stats.hints===0&&stats.undos===0&&stats.moves>0;
+  const arr=level===-2?{}:level===-1?dailyRecords:records,key=level<0?date:String(level),old=arr[key],clean=!stats.assisted&&stats.tracked&&stats.hints===0&&stats.undos===0&&stats.moves>0;
   if(stats.tracked&&stats.moves>0&&(!resuming||!old))arr[key]={best:old?Math.min(old.best,stats.moves):stats.moves,clean:!!(clean||old?.clean)};else if(level===-1&&!old)arr[key]={best:stats.moves||history.length,clean:false};
   if(level===-2&&(!resuming||recovered))endlessWins++;if(!resuming){tone(740);setTimeout(()=>tone(980),100);buzz()}
   $('message').textContent='Picnic cleared!';
   $('daily').classList.toggle('completed',!!dailyRecords[localDay()]);
   const newAwards=achievementList(done,records,dailyRecords).filter(a=>a.count>=a.target&&!earnedBefore.has(a.id));
   let description=level===-2?'Endless picnic complete · '+endlessWins+' cleared':level===-1?'Daily puzzle complete · '+dailyStreak(dailyRecords,localDay())+' day streak':info.name+' is all gone. Nicely done.';
-  description+=special;if(earned)description+=' · +'+earned+' coins';if(prize)description+=' · Starlight unlocked!';
-  let badges='<div class="result-stats"><span><b>'+stats.moves+'</b> moves</span><span><b>'+stats.hints+'</b> hints</span><span><b>'+stats.undos+'</b> undos</span></div>'+(clean?'<p class="clean-medal">✦ Perfect picnic — no hints or undos!</p>':'')+(arr[key]?.best?'<p>Best: '+arr[key].best+' moves</p>':'');
+  description+=special;if(earned)description+=' · Total +'+earned+' coins';if(prize)description+=' · Starlight unlocked!';
+  let badges='<div class="result-stats"><span><b>'+stats.moves+'</b> moves</span><span><b>'+stats.hints+'</b> hints</span><span><b>'+stats.undos+'</b> undos</span></div>'+(clean?'<p class="clean-medal">✦ Perfect picnic — no hints, boosts or undos!</p>':'')+(arr[key]?.best?'<p>Best: '+arr[key].best+' moves</p>':'');
   show('<div class="center"><div id="winArt" class="win-art"></div><h2>Picnic cleared!</h2><p>'+description+'</p>'+badges+(newAwards.length?'<div class="award-unlocked">Achievement unlocked: '+newAwards.map(a=>a.name).join(', ')+'</div>':'')+'</div><button class="primary" id="next">'+(level===-2?(info.step?'Climb to round '+(info.step+1):'New endless puzzle'):level===-1||level===TOTAL-1?'Choose another puzzle':'Next puzzle')+'</button><button class="secondary" id="again">Play again</button>');
   $('winArt').append(makeThumbnail(info.board,false));if(!resuming){$('winArt').classList.add('pop-in');const conf=document.createElement('div');conf.className='celebration burst';conf.setAttribute('aria-hidden','true');for(let i=0;i<32;i++){const el=document.createElement('i');el.style.cssText='--x:'+Math.cos(i*2.4)*105+'px;--y:'+Math.sin(i*2.4)*90+'px;--delay:'+i*18+'ms;--c:'+Object.values(colors)[i%11][1];conf.append(el)}$('winArt').append(conf)}
   $('next').onclick=()=>{close();if(level===-2)newEndless(date.split(':')[0],(info.step||0)+1);else if(level===-1||level===TOTAL-1)levels();else start(level+1,getCheckpoint(level+1))};
   $('again').onclick=()=>{close();start(level,null,date)}
  }
  else if(state.tray.length>=state.capacity||!state.lanes.some((l,i)=>l.length&&!blocked(state,i))){finished=true;$('message').textContent='Tray jammed — undo or restart.';show('<h2>Tray jammed!</h2><p>Your baskets can’t reach their colors yet. Undo your last pick or try a new order.</p><button class="primary" id="retryUndo">Undo last pick</button><button class="secondary" id="retry">Restart puzzle</button>');$('retry').onclick=()=>{close();start(level,null,date)};$('retryUndo').onclick=()=>{close();undo()}}
- else if(!resuming)$('message').textContent=n?'Nice! '+n+' pixels munched.':'That color is still blocked. Try another basket.'
+ else if(!resuming)$('message').textContent=state.combo>=3?'✦ '+state.combo+' pick combo · +'+Math.min(5,Math.floor(state.combo/3))+' coins on clear':n?'Nice! '+n+' pixels munched.':'That color is still blocked. Try another basket.'
 }
 function undo(){if(busy||!history.length)return;state=history.pop();stats.undos++;finished=false;$('message').textContent='Last pick undone.';persist();render()}
 function show(html){modal.scrollTop=0;$('modalbody').innerHTML=html;if(!modal.open)modal.showModal()}
@@ -726,7 +803,7 @@ function worldDetail(idx){
  const ch=chapters[idx],n=Array.from({length:ch[3]-ch[2]},(_,i)=>ch[2]+i),count=n.filter(i=>done.has(i)).length;
  show('<div class="menu-title"><h2>'+ch[0]+'</h2><button class="iconbtn" id="backWorld" aria-label="Back to world map">×</button></div><p>'+ch[1]+' · '+count+'/'+n.length+' completed</p><div class="chapter-progress"><i style="width:'+100*count/n.length+'%"></i></div><button class="primary" id="playNextWorld">'+(count===n.length?'Replay world':'Continue level '+(nextInChapter(ch)+1))+'</button><div class="world-level-grid" id="worldGrid"></div><button id="backWorld2" class="secondary">All worlds</button>');
  $('backWorld').onclick=$('backWorld2').onclick=levels;$('playNextWorld').onclick=()=>launchLevel(nextInChapter(ch));
- for(const i of n){const b=document.createElement('button'),complete=done.has(i),open=isOpen(i);b.className='world-level'+(complete?' done':'')+(i===level?' current':'');b.disabled=!open;b.setAttribute('aria-label','Level '+(i+1)+(complete?', completed':!open?', locked':''));b.append(makeThumbnail(artPreview(i,legacyLevels.has(i)).board,!complete));const label=document.createElement('span');label.textContent=(i+1)+(records[i]?.clean?' ✦':complete?' ✓':getCheckpoint(i)?.history?.length?' ◷':!open?' 🔒':'');b.append(label);b.onclick=()=>launchLevel(i);$('worldGrid').append(b)}
+ for(const i of n){const b=document.createElement('button'),complete=done.has(i),open=isOpen(i);b.className='world-level'+(complete?' done':'')+(i===level?' current':'');b.disabled=!open;b.setAttribute('aria-label','Level '+(i+1)+(complete?', completed':!open?', locked':''));b.append(makeThumbnail(artPreview(i,legacyLevels.has(i)).board,!complete));const label=document.createElement('span');label.textContent=((i+1)%25===0?'★ ':'')+(i+1)+(records[i]?.clean?' ✦':complete?' ✓':getCheckpoint(i)?.history?.length?' ◷':!open?' 🔒':'');b.append(label);b.onclick=()=>launchLevel(i);$('worldGrid').append(b)}
 }
 function levels(){
  const today=localDay(),completed=!!dailyRecords[today],streak=dailyStreak(dailyRecords,today),active=chapters.findIndex(c=>level>=c[2]&&level<c[3]);
@@ -740,5 +817,5 @@ $('daily').onclick=()=>{const today=localDay();if(dailyRecords[today]&&getCheckp
 $('undo').onclick=undo;$('levels').onclick=levels;$('restart').onclick=()=>{show('<h2>Restart this puzzle?</h2><p>Your current moves will be cleared.</p><button class="primary" id="yes">Restart</button><button class="secondary" id="no">Keep playing</button>');$('yes').onclick=()=>{close();start(level,null,date)};$('no').onclick=close};
 $('speed').onclick=()=>{speed=speed===4?1:speed*2;save();render()};$('hint').onclick=()=>{stats.hints++;persist();const idx=hintMove(state);if(idx>=0){$('lanes').children[idx].querySelector('.basket')?.classList.add('hinted');$('message').textContent='Try the highlighted ant next.'}else $('message').textContent='Try undoing a pick to free your tray.'};
 $('help').onclick=()=>{show('<h2>How to play</h2><p>Honey needs two matching bites. Cocoa ants crack chocolate shells to reveal the food underneath. Hidden bites reveal their colors along the edge. In challenge worlds, ice needs two matching bites. Rainbow ants can eat any exposed color. If a color runs out, its remaining ants can eat any color too. Eat the gold key to open the locked stack. Double Helpings and Final Feast have two pictures. Undo stays within the current picture.</p><p>Tap a colored ant at the front of any stack. Queue up to three more picks while the ants march. Its number is how many pixels it can munch.</p><p>Ants march out and eat matching pixels that can be reached from the outside. As layers disappear, new colors become available.</p><p>Blocked ants wait on the serving tray. Don’t fill every slot without freeing one! Clear every pixel to win.</p><p><strong>Big Picnic:</strong> striped ants eat their first color, then change to the second. In later levels, the third preview is concealed.</p><p><strong>Daily Picnic:</strong> a different locally dated puzzle each day. Complete it to build a streak. Mystery previews hide the next color until it reaches the front. Gold-outlined key bites release matching locked pixels. A perfect picnic means finishing without using hints or undo.</p><button id="got" class="primary">Let’s play</button>');$('got').onclick=close};
-$('settings').onclick=()=>{show('<h2>Settings</h2><div class="settingrow"><span>Sound effects</span><button id="audio">'+(sound?'On':'Off')+'</button></div><div class="settingrow"><span>Animation speed</span><button id="rate">'+(speed+'×')+'</button></div><div class="settingrow"><span>Haptics</span><button id="testTap">Test tap</button><button id="haptic">'+(haptics?'On':'Off')+'</button></div><div class="settingrow"><label for="skin">Ant appearance</label><select id="skin">'+skins.map(([id,name,n])=>'<option value="'+id+'" '+(done.size<n?'disabled':'')+'>'+name+(done.size<n?' · '+n+' clears':'')+'</option>').join('')+'</select></div><div class="settingrow"><span>Speed up final move</span><button id="auto">'+(autoFinish?'On':'Off')+'</button></div><button class="secondary" id="backup">Download backup</button><button class="secondary" id="restore">Restore backup</button><input hidden type="file" accept=".json,application/json" id="fileIn"><small id="backupMsg"></small><p>Your selected move is saved before the ants begin their march. Finished levels and undo history remain on this device. Up to 10 recent unfinished puzzles are retained. Open in Safari and add to Home Screen to play like an app.</p><button class="secondary" id="checkUpdate">Check for updates</button><p id="updateResult" role="status"></p><button class="primary" id="closeSettings">Done</button><p style="font-size:12px;text-align:center">Version 3.0.5</p>');backupControls();$('audio').onclick=()=>{sound=!sound;save();$('audio').textContent=sound?'On':'Off';if(sound)tone()};setupTap();$('skin').value=skin;$('skin').onchange=()=>{skin=$('skin').value;save();render()};$('rate').onclick=()=>{speed=speed===4?1:speed*2;save();$('rate').textContent=speed+'×';render()};$('checkUpdate').onclick=async()=>{const el=$('updateResult');el.textContent='Checking…';try{const r=await fetch('./version.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const data=await r.json();if(data.version==='3.0.5'){el.textContent='You’re up to date.'}else{el.textContent='Update available. Reopening…';const reg=await navigator.serviceWorker?.getRegistration();if(reg)await reg.update();location.reload()}}catch{el.textContent='Unable to check while offline.'}};$('closeSettings').onclick=close};modal.addEventListener('click',e=>{if(e.target===modal)close()});$('daily').classList.toggle('completed',!!dailyRecords[localDay()]);const initialDate=level===-2?endlessSpec:localDay();start(level,getCheckpoint(level,initialDate),initialDate);
+$('settings').onclick=()=>{show('<h2>Settings</h2><div class="settingrow"><span>Sound effects</span><button id="audio">'+(sound?'On':'Off')+'</button></div><div class="settingrow"><span>Animation speed</span><button id="rate">'+(speed+'×')+'</button></div><div class="settingrow"><span>Haptics</span><button id="testTap">Test tap</button><button id="haptic">'+(haptics?'On':'Off')+'</button></div><div class="settingrow"><label for="skin">Ant appearance</label><select id="skin">'+skins.map(([id,name,n])=>'<option value="'+id+'" '+(done.size<n?'disabled':'')+'>'+name+(done.size<n?' · '+n+' clears':'')+'</option>').join('')+'</select></div><div class="settingrow"><span>Speed up final move</span><button id="auto">'+(autoFinish?'On':'Off')+'</button></div><button class="secondary" id="backup">Download backup</button><button class="secondary" id="restore">Restore backup</button><input hidden type="file" accept=".json,application/json" id="fileIn"><small id="backupMsg"></small><p>Your selected move is saved before the ants begin their march. Finished levels and undo history remain on this device. Up to 10 recent unfinished puzzles are retained. Open in Safari and add to Home Screen to play like an app.</p><button class="secondary" id="checkUpdate">Check for updates</button><p id="updateResult" role="status"></p><button class="primary" id="closeSettings">Done</button><p style="font-size:12px;text-align:center">Version 3.1</p>');backupControls();$('audio').onclick=()=>{sound=!sound;save();$('audio').textContent=sound?'On':'Off';if(sound)tone()};setupTap();$('skin').value=skin;$('skin').onchange=()=>{skin=$('skin').value;save();render()};$('rate').onclick=()=>{speed=speed===4?1:speed*2;save();$('rate').textContent=speed+'×';render()};$('checkUpdate').onclick=async()=>{const el=$('updateResult');el.textContent='Checking…';try{const r=await fetch('./version.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const data=await r.json();if(data.version==='3.1'){el.textContent='You’re up to date.'}else{el.textContent='Update available. Reopening…';const reg=await navigator.serviceWorker?.getRegistration();if(reg)await reg.update();location.reload()}}catch{el.textContent='Unable to check while offline.'}};$('closeSettings').onclick=close};modal.addEventListener('click',e=>{if(e.target===modal)close()});$('daily').classList.toggle('completed',!!dailyRecords[localDay()]);const initialDate=level===-2?endlessSpec:localDay();start(level,getCheckpoint(level,initialDate),initialDate);
 }
