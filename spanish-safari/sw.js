@@ -1,6 +1,6 @@
-const key='spanish-safari-v11'
+const key='spanish-safari-v12'
 self.oninstall=e=>e.waitUntil(caches.open(key).then(c=>c.addAll(['./dora.bin','./voice-v1.bin','./','./index.html','./lion.svg','./app.js','./icon.png','./manifest.webmanifest'].map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting()))
-self.onactivate=e=>e.waitUntil(caches.delete('spanish-safari-v10').then(()=>self.clients.claim()))
+self.onactivate=e=>e.waitUntil(caches.delete('spanish-safari-v11').then(()=>self.clients.claim()))
 self.onfetch=e=>{
  if(!e.request.url.startsWith(self.registration.scope)||e.request.method!=='GET')return
  if(e.request.url.endsWith('.bin')){e.respondWith(caches.open(key).then(async c=>await c.match(e.request)||fetch(e.request)));return}
