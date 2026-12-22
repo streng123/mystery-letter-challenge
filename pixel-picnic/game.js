@@ -643,18 +643,61 @@ function biteCrumb(i,color){
  const crumb=document.createElement('span');crumb.className='crumb';crumb.style.cssText='--c:'+colors[color][1]+';left:'+(r.left+r.width/2-p.left-platter.clientLeft)+'px;top:'+(r.top+r.height/2-p.top-platter.clientTop)+'px';$('crumbs').append(crumb);setTimeout(()=>crumb.remove(),550)
 }
 // One clock for the whole column. Finish a walk only after painting its destination.
+const surface=document.createElement('canvas');
+surface.style.cssText='width:100%;height:100%;display:block;pointer-events:none';
+surface.setAttribute('aria-hidden','true');
+const ink=surface.getContext('2d');
+function paintColumn(now){
+ if(!ink||!surface.isConnected)return;
+ const w=surface.clientWidth,h=surface.clientHeight,d=Math.min(2,devicePixelRatio||1);
+ if(!w||!h)return;
+ if(surface.width!==Math.round(w*d)||surface.height!==Math.round(h*d)){
+  surface.width=Math.round(w*d);surface.height=Math.round(h*d)
+ }
+ ink.setTransform(d,0,0,d,0,0);ink.clearRect(0,0,w,h);
+ for(const job of activeMarches){
+  const a=job.ant;
+  if(a.x==null||job.token!==run)continue;
+  const c=ink,s=a.size/22,walk=a.quiet?0:Math.sin(now*.03+a.id)*1.6,body=colors[a.color][1];
+  c.save();c.globalAlpha=a.alpha;c.translate(a.x*w,a.y*h);c.rotate(a.angle);c.scale(s,s);
+  c.lineCap='round';c.lineWidth=1.4;c.strokeStyle='#34251c';
+  for(const side of [-1,1]){
+   for(let j=-1;j<=1;j++){
+    const shift=side*walk*(j===0?-1:1);
+    c.beginPath();c.moveTo(j*2,0);c.lineTo(j*4+shift,side*5);c.lineTo(j*6+shift,side*7);c.stroke()
+   }
+   c.beginPath();c.moveTo(7,side);c.lineTo(10,side*4);c.lineTo(12,side*5);c.stroke()
+  }
+  function oval(x,y,rx,ry,fill,edge='#302016'){
+   c.beginPath();c.ellipse(x,y,rx,ry,0,0,Math.PI*2);c.fillStyle=fill;c.fill();if(edge){c.strokeStyle=edge;c.stroke()}
+  }
+  const wild=a.color==='W',accent=looks.ant;
+  if(skin==='glow'||accent==='star'){c.shadowColor='#ffe47a';c.shadowBlur=5}
+  oval(-6,0,5,4.2,wild?'#ff638f':body,accent==='royal'?'#ffd44b':'#302016');
+  c.shadowBlur=0;
+  if(skin==='striped'||accent==='bee')for(const x of [-8,-5])oval(x,0,.8,3.4,accent==='bee'?'#ffe276':'#513825',null);
+  if(skin==='spotted'||accent==='ruby')for(const y of [-1.7,1.7])oval(-6,y,1.2,1.2,accent==='ruby'?'#fe2242':'white',null);
+  oval(1,0,3.1,3.2,wild?'#ffd457':body,skin==='gold'?'#ffce36':'#302016');
+  const head=7+(a.chew&&!a.quiet?walk*.6:0);
+  oval(head,0,3.7,3.6,wild?'#36bdda':body);
+  for(const y of [-1.55,1.55])oval(head+1,y,1,1,'#23160e',null);
+  oval(-7,-2,1.8,.65,'#ffffffaa',null);c.restore()
+ }
+}
+
 const activeMarches=new Set();
 let marchFrame=0;
 function tickMarch(now){
  marchFrame=0;
  for(const job of activeMarches){
   if(job.token!==run||!job.ant.isConnected){activeMarches.delete(job);job.resolve();continue}
-  if(job.last){activeMarches.delete(job);job.resolve();continue}
   const dt=Math.max(0,Math.min(64,now-job.time));
   job.elapsed+=dt;job.time=now;
   const fraction=Math.min(1,job.elapsed/job.duration);
   job.paint(fraction);job.last=fraction===1
  }
+ paintColumn(now);
+ for(const job of activeMarches)if(job.last){activeMarches.delete(job);job.resolve()}
  if(activeMarches.size)marchFrame=requestAnimationFrame(tickMarch)
 }
 function marchTween(ant,token,duration,paint){
@@ -668,7 +711,6 @@ function marchTween(ant,token,duration,paint){
 async function animateBite(i,color,token,thaw=false){
  if(thaw)thawing.add(i);
  const cell=$('board').children[i];if(!thaw)pendingVisuals.add(i);
- if(matchMedia('(prefers-reduced-motion: reduce)').matches){(thaw?thawing:pendingVisuals).delete(i);cell.classList.remove('frozen');cell.dataset.coat='';if(!thaw)cell.classList.add('gone');return}
  const path=antPath(state.board,i),n=Math.sqrt(state.board.length),rate=finishing?4:speed,step=Math.max(22,Math.max(58,390/Math.max(1,path.length-1))/rate),planned=reserveMarch(path,performance.now(),step,marchReservations,biteRelease,n);
  biteRelease.set(i,planned.arrival);
  const delay=Math.max(0,planned.start-performance.now());if(delay)await new Promise(r=>setTimeout(r,delay));
@@ -676,8 +718,12 @@ async function animateBite(i,color,token,thaw=false){
  const platter=$('platter'),pr=platter.getBoundingClientRect(),b=$('board'),rect=b.getBoundingClientRect(),style=getComputedStyle(b);
  const pad=parseFloat(style.paddingLeft)||0,gap=parseFloat(style.columnGap)||0;
  const dx=(rect.width-2*pad+gap)/n,dy=(rect.height-2*pad+gap)/n;
- const x0=rect.left-pr.left-platter.clientLeft+pad+(dx-gap)/2,y0=rect.top-pr.top-platter.clientTop+pad+(dy-gap)/2,sz=Math.max(15,Math.min(25,dx*1.55));
- const ant=document.createElement('div');ant.className=color==='W'?'march-ant wild':'march-ant';ant.style.setProperty('--c',colors[color][1]);ant.style.setProperty('--leg-time',Math.max(100,320/rate)+'ms');ant.style.setProperty('--leg-delay',-Math.max(100,320/rate)/2+'ms');ant.style.setProperty('--chomp-time',Math.max(80,240/rate)+'ms');ant.style.width=sz+'px';ant.style.height=sz*.58+'px';ant.innerHTML=antMarkup();$('marchers').append(ant);
+ const x0=rect.left-pr.left-platter.clientLeft+pad+(dx-gap)/2,y0=rect.top-pr.top-platter.clientTop+pad+(dy-gap)/2,sz=Math.max(18,Math.min(25,dx*1.55));
+ const ant=ink?{id:i,color,size:sz,alpha:1,quiet:matchMedia('(prefers-reduced-motion: reduce)').matches,get isConnected(){return surface.isConnected}}:document.createElement('div');
+ if(ink){if(!surface.isConnected)$('marchers').append(surface)}
+ else{
+ant.className=color==='W'?'march-ant wild':'march-ant';ant.style.setProperty('--c',colors[color][1]);ant.style.setProperty('--leg-time',Math.max(100,320/rate)+'ms');ant.style.setProperty('--leg-delay',-Math.max(100,320/rate)/2+'ms');ant.style.setProperty('--chomp-time',Math.max(80,240/rate)+'ms');ant.style.width=sz+'px';ant.style.height=sz*.58+'px';ant.innerHTML=antMarkup();$('marchers').append(ant);
+ }
  const right=platter.clientWidth-sz/2,bottom=platter.clientHeight-sz/2;
  const points=path.map(([x,y])=>[Math.max(sz/2,Math.min(right,x0+x*dx)),Math.max(sz/2,Math.min(bottom,y0+y*dy))]);
  const angles=points.map(([x,y],j)=>{
@@ -688,12 +734,13 @@ async function animateBite(i,color,token,thaw=false){
   const pos=fraction*(points.length-1),j=Math.floor(pos),k=Math.min(j+1,points.length-1),t=pos-j;
   const x=points[j][0]+(points[k][0]-points[j][0])*t,y=points[j][1]+(points[k][1]-points[j][1])*t;
   const delta=angles[k]-angles[j],angle=angles[j]+Math.atan2(Math.sin(delta),Math.cos(delta))*t;
-  ant.style.transform='translate('+(x-sz/2)+'px,'+(y-sz*.29)+'px) rotate('+angle+'rad)'
+  if(ink){ant.x=x/(right+sz/2);ant.y=y/(bottom+sz/2);ant.angle=angle}
+  else ant.style.transform='translate('+(x-sz/2)+'px,'+(y-sz*.29)+'px) rotate('+angle+'rad)'
  });
  if(token!==run||!ant.isConnected)return;
- (thaw?thawing:pendingVisuals).delete(i);cell.classList.remove('frozen');cell.dataset.coat='';if(!thaw)cell.classList.add('gone');updateProgress();if(i%3===0)tone(360+i%19*13);buzz();biteCrumb(i,color);ant.classList.add('chewing');
- await marchTween(ant,token,Math.max(120,525/rate),t=>{ant.style.opacity=Math.min(1,(1-t)/.45)});
- ant.remove()
+ (thaw?thawing:pendingVisuals).delete(i);cell.classList.remove('frozen');cell.dataset.coat='';if(!thaw)cell.classList.add('gone');updateProgress();if(i%3===0)tone(360+i%19*13);buzz();if(!ant.quiet)biteCrumb(i,color);if(ink)ant.chew=true;else ant.classList.add('chewing');
+ await marchTween(ant,token,Math.max(120,525/rate),t=>{if(ink)ant.alpha=Math.min(1,(1-t)/.45);else ant.style.opacity=Math.min(1,(1-t)/.45)});
+ if(!ink)ant.remove()
 }
 $('cancelQueue').onclick=()=>{queued.pop();render()};
 let wakeMarch=null;
@@ -850,5 +897,5 @@ $('daily').onclick=()=>{const today=localDay();if(dailyRecords[today]&&getCheckp
 $('undo').onclick=undo;$('levels').onclick=levels;$('restart').onclick=()=>{show('<h2>Restart this puzzle?</h2><p>Your current moves will be cleared.</p><button class="primary" id="yes">Restart</button><button class="secondary" id="no">Keep playing</button>');$('yes').onclick=()=>{close();start(level,null,date)};$('no').onclick=close};
 $('speed').onclick=()=>{speed=speed===4?1:speed*2;save();render()};$('hint').onclick=()=>{stats.hints++;persist();const idx=hintMove(state);if(idx>=0){$('lanes').children[idx].querySelector('.basket')?.classList.add('hinted');$('message').textContent='Try the highlighted ant next.'}else $('message').textContent='Try undoing a pick to free your tray.'};
 $('help').onclick=()=>{show('<h2>How to play</h2><p>Honey needs two matching bites. Cocoa ants crack chocolate shells to reveal the food underneath. Hidden bites reveal their colors along the edge. In challenge worlds, ice needs two matching bites. Rainbow ants can eat any exposed color. If a color runs out, its remaining ants can eat any color too. Eat the gold key to open the locked stack. Double Helpings and Final Feast have two pictures. Undo stays within the current picture.</p><p>Tap a colored ant at the front of any stack. Queue up to three more picks while the ants march. Its number is how many pixels it can munch.</p><p>Ants march out and eat matching pixels that can be reached from the outside. As layers disappear, new colors become available.</p><p>Blocked ants wait on the serving tray. Don’t fill every slot without freeing one! Clear every pixel to win.</p><p><strong>Big Picnic:</strong> striped ants eat their first color, then change to the second. In later levels, the third preview is concealed.</p><p><strong>Daily Picnic:</strong> a different locally dated puzzle each day. Complete it to build a streak. Mystery previews hide the next color until it reaches the front. Gold-outlined key bites release matching locked pixels. A perfect picnic means finishing without using hints or undo.</p><button id="got" class="primary">Let’s play</button>');$('got').onclick=close};
-$('settings').onclick=()=>{show('<h2>Settings</h2><div class="settingrow"><span>Sound effects</span><button id="audio">'+(sound?'On':'Off')+'</button></div><div class="settingrow"><span>Animation speed</span><button id="rate">'+(speed+'×')+'</button></div><div class="settingrow"><span>Haptics</span><button id="testTap">Test tap</button><button id="haptic">'+(haptics?'On':'Off')+'</button></div><div class="settingrow"><label for="skin">Ant appearance</label><select id="skin">'+skins.map(([id,name,n])=>'<option value="'+id+'" '+(done.size<n?'disabled':'')+'>'+name+(done.size<n?' · '+n+' clears':'')+'</option>').join('')+'</select></div><div class="settingrow"><span>Speed up final move</span><button id="auto">'+(autoFinish?'On':'Off')+'</button></div><button class="secondary" id="backup">Download backup</button><button class="secondary" id="restore">Restore backup</button><input hidden type="file" accept=".json,application/json" id="fileIn"><small id="backupMsg"></small><p>Your selected move is saved before the ants begin their march. Finished levels and undo history remain on this device. Up to 10 recent unfinished puzzles are retained. Open in Safari and add to Home Screen to play like an app.</p><button class="secondary" id="checkUpdate">Check for updates</button><p id="updateResult" role="status"></p><button class="primary" id="closeSettings">Done</button><p style="font-size:12px;text-align:center">Version 3.1.1</p>');backupControls();$('audio').onclick=()=>{sound=!sound;save();$('audio').textContent=sound?'On':'Off';if(sound)tone()};setupTap();$('skin').value=skin;$('skin').onchange=()=>{skin=$('skin').value;save();render()};$('rate').onclick=()=>{speed=speed===4?1:speed*2;save();$('rate').textContent=speed+'×';render()};$('checkUpdate').onclick=async()=>{const el=$('updateResult');el.textContent='Checking…';try{const r=await fetch('./version.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const data=await r.json();if(data.version==='3.1.1'){el.textContent='You’re up to date.'}else{el.textContent='Update available. Reopening…';const reg=await navigator.serviceWorker?.getRegistration();if(reg)await reg.update();location.reload()}}catch{el.textContent='Unable to check while offline.'}};$('closeSettings').onclick=close};modal.addEventListener('click',e=>{if(e.target===modal)close()});$('daily').classList.toggle('completed',!!dailyRecords[localDay()]);const initialDate=level===-2?endlessSpec:localDay();start(level,getCheckpoint(level,initialDate),initialDate);
+$('settings').onclick=()=>{show('<h2>Settings</h2><div class="settingrow"><span>Sound effects</span><button id="audio">'+(sound?'On':'Off')+'</button></div><div class="settingrow"><span>Animation speed</span><button id="rate">'+(speed+'×')+'</button></div><div class="settingrow"><span>Haptics</span><button id="testTap">Test tap</button><button id="haptic">'+(haptics?'On':'Off')+'</button></div><div class="settingrow"><label for="skin">Ant appearance</label><select id="skin">'+skins.map(([id,name,n])=>'<option value="'+id+'" '+(done.size<n?'disabled':'')+'>'+name+(done.size<n?' · '+n+' clears':'')+'</option>').join('')+'</select></div><div class="settingrow"><span>Speed up final move</span><button id="auto">'+(autoFinish?'On':'Off')+'</button></div><button class="secondary" id="backup">Download backup</button><button class="secondary" id="restore">Restore backup</button><input hidden type="file" accept=".json,application/json" id="fileIn"><small id="backupMsg"></small><p>Your selected move is saved before the ants begin their march. Finished levels and undo history remain on this device. Up to 10 recent unfinished puzzles are retained. Open in Safari and add to Home Screen to play like an app.</p><button class="secondary" id="checkUpdate">Check for updates</button><p id="updateResult" role="status"></p><button class="primary" id="closeSettings">Done</button><p style="font-size:12px;text-align:center">Version 3.1.2</p>');backupControls();$('audio').onclick=()=>{sound=!sound;save();$('audio').textContent=sound?'On':'Off';if(sound)tone()};setupTap();$('skin').value=skin;$('skin').onchange=()=>{skin=$('skin').value;save();render()};$('rate').onclick=()=>{speed=speed===4?1:speed*2;save();$('rate').textContent=speed+'×';render()};$('checkUpdate').onclick=async()=>{const el=$('updateResult');el.textContent='Checking…';try{const r=await fetch('./version.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const data=await r.json();if(data.version==='3.1.2'){el.textContent='You’re up to date.'}else{el.textContent='Update available. Reopening…';const reg=await navigator.serviceWorker?.getRegistration();if(reg)await reg.update();location.reload()}}catch{el.textContent='Unable to check while offline.'}};$('closeSettings').onclick=close};modal.addEventListener('click',e=>{if(e.target===modal)close()});$('daily').classList.toggle('completed',!!dailyRecords[localDay()]);const initialDate=level===-2?endlessSpec:localDay();start(level,getCheckpoint(level,initialDate),initialDate);
 }

@@ -271,3 +271,6 @@ input#testTap{vertical-align:middle}
 @media(prefers-reduced-motion:reduce){.worker,.worker b{animation:none}}
 .slots.five{gap:3px}.slots.five .slot{font-size:14px;gap:2px}.slots.five .basketLabel{font-size:8px;white-space:nowrap;overflow:hidden}.slots.five .slot.dual .critter-icon{display:none}
 .march-ant{will-change:auto;filter:none}.march-ant .ant-abdomen,.march-ant .ant-head{border-color:#392719}
+.lanes:has(.lane:nth-child(5)) .basket.dual .critter-icon,.slots.five .slot.dual .critter-icon{display:inline-block;width:16px;height:10px}
+.lanes:has(.lane:nth-child(5)) .basket.dual .basket-top b{font-size:14px}
+.lanes:has(.lane:nth-child(5)) .basket.dual .second-count{font-size:9px}
