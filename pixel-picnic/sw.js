@@ -1,4 +1,4 @@
-const CACHE='picnic-v3-1',FILES=['./','./index.html','./style.css?v=3.1','./game.js?v=3.1','./manifest.webmanifest','./icon-192.png','./icon-512.png','./version.json'];
+const CACHE='picnic-v3-1-1',FILES=['./','./index.html','./style.css?v=3.1.1','./game.js?v=3.1.1','./manifest.webmanifest','./icon-192.png','./icon-512.png','./version.json'];
 const scope=new URL(self.registration.scope);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(file=>new Request(new URL(file,scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('picnic-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

@@ -270,3 +270,4 @@ input#testTap{vertical-align:middle}
 @keyframes carry{0%,46%,97%,100%{opacity:0}50%,94%{opacity:1}}
 @media(prefers-reduced-motion:reduce){.worker,.worker b{animation:none}}
 .slots.five{gap:3px}.slots.five .slot{font-size:14px;gap:2px}.slots.five .basketLabel{font-size:8px;white-space:nowrap;overflow:hidden}.slots.five .slot.dual .critter-icon{display:none}
+.march-ant{will-change:auto;filter:none}.march-ant .ant-abdomen,.march-ant .ant-head{border-color:#392719}
