@@ -1,4 +1,4 @@
-const keys8=['reel','reelLists','reelFeedback','reelCosts','onlyPlans','hideSeen','reelSkip'];
+const keys8=['reel','reelLists','reelFeedback','reelCosts','onlyPlans','hideSeen','reelSkip','limits10'];
 function snapshot8(){
  return Object.fromEntries(keys8.filter(k=>localStorage.getItem(k)!==null).map(k=>[k,JSON.parse(localStorage.getItem(k))]))
 }
@@ -9,7 +9,7 @@ function combine8(old,data){
  for(const k of keys8){
  if(!(k in data))continue;
  const v=data[k];
- if(k==='reelSkip'){if(!Array.isArray(v)||v.some(t=>!options9.includes(t)))throw Error();result[k]=v}else if(k==='reel'){
+ if(k==='limits10'){if(!Array.isArray(v)||v.length!==2||!years10[v[0]]||!Number.isInteger(v[0])||![0,5,6,6.5,7,7.5,8,8.5,9].includes(v[1]))throw Error();result[k]=v}else if(k==='reelSkip'){if(!Array.isArray(v)||v.some(t=>!options9.includes(t)))throw Error();result[k]=v}else if(k==='reel'){
  if(!Array.isArray(v)||v.some(s=>!services.includes(s)))throw Error();
  result[k]=[...new Set([...(old[k]||[]),...v])]
  }else if(k==='onlyPlans'||k==='hideSeen'){
@@ -55,4 +55,5 @@ $('file8').onchange=async e=>{
  action('Confirm import',()=>{try{commit8(combine8(snapshot8(),d));location.reload()}catch{report.textContent='Import failed. Check available storage.'}},report).className='primary'
  }catch{report.textContent='Choose a valid Reelpick JSON backup.'}
 };
+
 

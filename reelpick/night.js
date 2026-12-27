@@ -71,9 +71,9 @@ function play(deck,two){
  hits.forEach(x=>{card(x,night);saveButtons(x,night)});
  action('New round',nightSetup,night);return
  }
- const x=deck[index];stage((two?'PLAYER '+(player+1):'SOLO')+' · '+(index+1)+' / '+deck.length);
+ const x=deck[index];remember10(x);stage((two?'PLAYER '+(player+1):'SOLO')+' · '+(index+1)+' / '+deck.length);
  const tile=node('div','',night);tile.className='swipe';poster(x,tile);
- node('h2',x.t,tile);node('p',[x.year,x.s,x.min&&x.min+' min',...(x.themes||[]).slice(0,2),x.g].filter(Boolean).join(' · '),tile);
+ node('h2',x.t,tile);node('p',[x.year,percent10(x),x.s,x.min&&x.min+' min',...(x.themes||[]).slice(0,2),x.g].filter(Boolean).join(' · '),tile);
  const row=node('div','',night);row.className='row';
  function vote(yes){if(!tile.isConnected)return;if(yes)votes[player].add(x.id);index++;show()}
  action('← Pass',()=>vote(false),row);action('Details',()=>openTitle(x),row);action('Yes →',()=>vote(true),row).className='primary';
@@ -93,12 +93,26 @@ $('count7').textContent=library.size.toLocaleString()+' QUIZ TITLES'
 
 const options9=['Horror','Crime','Thriller','War','Romance','Animation','Documentary','Supernatural','Revenge','Outlaws','Heist','Conspiracy','Survival','Investigation','Coming of age','Competition'];
 let excluded9=JSON.parse(localStorage.getItem('reelSkip')||'[]');
-function allowed9(x){return !excluded9.some(tag=>x.tags?.includes(tag)||x.themes?.includes(tag))}
-function filterLabel(){ $('filters9').textContent='Filters'+(excluded9.length?' · '+excluded9.length:'') }
+const years10=['All years','Before 1980','1980s','1990s','2000s','2010s','2020s'];
+let limits10=JSON.parse(localStorage.getItem('limits10')||'[0,0]');
+function allowed9(x){
+ const [era,min]=limits10,y=parseInt(x.year);
+ if(min&&!(scores10[x.id]>=min))return false;
+ if(era&&(!y||(era===1?y>=1980:Math.floor(y/10)*10!==1960+10*era)))return false;
+ return !excluded9.some(tag=>x.tags?.includes(tag)||x.themes?.includes(tag))}
+function filterLabel(){const n=excluded9.length+limits10.filter(Boolean).length;$('filters9').textContent='Filters'+(n?' · '+n:'')}
 filterLabel();
 $('filters9').onclick=()=>{
  const d=$('options9'),draft=new Set(excluded9);
- d.replaceChildren();node('h2','Skip these topics',d);
+ d.replaceChildren();node('h2','Recommendation filters',d);
+ function select10(label,values,index){
+ const l=node('label',label,d),el=node('select','',l);
+ values.forEach(v=>node('option',v,el));el.selectedIndex=index;return el
+ }
+ const thresholds=[0,5,6,6.5,7,7.5,8,8.5,9];
+ const year=select10('Release year',years10,limits10[0]),rating=select10('IMDb minimum',thresholds.map(n=>n?n+' +':'Any rating'),thresholds.indexOf(limits10[1]));
+ node('p','IMDb scores are a catalog snapshot. A minimum skips unrated titles.',d);
+ node('h3','Skip these topics',d);
  node('p','Applies to Pick for me, Movie Night, For you and More like this. Tags can miss individual scenes. Search still shows all results.',d);
  const box=node('div','',d);box.className='tags9';
  function draw(){
@@ -110,6 +124,7 @@ $('filters9').onclick=()=>{
  }
  draw();
  const bar=node('div','',d);bar.className='row';
- action('Reset',()=>{draft.clear();draw()},bar);action('Cancel',()=>d.close(),bar);
- action('Apply',()=>{excluded9=[...draft];localStorage.setItem('reelSkip',JSON.stringify(excluded9));filterLabel();d.close();if($('heading').textContent==='For you')discover('For you');else if($('heading').textContent.startsWith('More like '))render()},bar).className='primary';d.showModal()
+ action('Reset',()=>{draft.clear();year.selectedIndex=rating.selectedIndex=0;draw()},bar);action('Cancel',()=>d.close(),bar);
+ action('Apply',()=>{limits10=[year.selectedIndex,thresholds[rating.selectedIndex]];localStorage.setItem("limits10",JSON.stringify(limits10));excluded9=[...draft];localStorage.setItem('reelSkip',JSON.stringify(excluded9));filterLabel();d.close();if($('heading').textContent==='For you')discover('For you');else if($('heading').textContent.startsWith('More like '))render()},bar).className='primary';d.showModal()
 };
+

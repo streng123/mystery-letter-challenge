@@ -1,3 +1,15 @@
+const recent10=JSON.parse(localStorage.getItem('recent10')||'[]');
+function remember10(x){
+ if(recent10.includes(x.id))recent10.splice(recent10.indexOf(x.id),1);
+ recent10.unshift(x.id);recent10.length=Math.min(80,recent10.length);
+ localStorage.setItem('recent10',JSON.stringify(recent10))
+}
+function percent10(x){
+ const item=library.get(x.id);
+ if(!item||!profile().genres.size)return '';
+ const score=affinity(item).score+[...new Set(item.tags||[])].reduce((a,t)=>a+Math.tanh((profile().genres.get(t)||0)/3),0)+(preferences[x.id]?.like?1:0);
+ return Math.round(50+48*Math.tanh(score/6))+'% match'
+}
 const $=id=>document.getElementById(id), services=['Netflix','Hulu','Prime Video','Disney+','HBO Max','Apple TV','Peacock','Paramount+'], genres=['All','Mystery','Comedy','Adventure','Drama','Family'];
 const data=[
 ['Wednesday','Derry Girls','One Piece','Ozark','Hilda'],
@@ -32,9 +44,9 @@ function poster(x,parent){
 }
 function card(x,parent=$('list')){
  const a=node('article','',parent);a.className='tile';poster(x,a);const body=node('div','',a);
- node('small',x.type==='movie'?'MOVIE':'SERIES',body);node('h3',x.t,body);
- node('p',[x.year,x.g,x.min&&x.min+' min',x.s&&(x.checked?'Listed · ':'Suggested · ')+x.s].filter(Boolean).join(' · '),body);
- if(x.why)node('p',x.why,body).className='why';const b=node('button','Where to watch →',body);b.setAttribute('aria-label','Where to watch '+x.t);a.onclick=()=>openTitle(x)
+ node('small',[x.type==='movie'?'MOVIE':'SERIES',percent10(x)].filter(Boolean).join(' · '),body);node('h3',x.t,body);
+ node('p',[x.year,scores10[x.id]&&"★ "+scores10[x.id]+" IMDb",x.g,x.min&&x.min+' min',x.s&&(x.checked?'Listed · ':'Suggested · ')+x.s].filter(Boolean).join(' · '),body);
+ if(x.why&&parent===$('list'))remember10(x);if(x.why)node('p',x.why,body).className='why';const b=node('button','Where to watch →',body);b.setAttribute('aria-label','Where to watch '+x.t);a.onclick=()=>openTitle(x)
 }
 function pool(){return data.filter(x=>(!mine.length||mine.includes(x.s))&&(genre==='All'||genre===x.g))}
 let onlyPlans=localStorage.getItem('onlyPlans')==='1';
@@ -133,7 +145,7 @@ function ask(items,step,answers){
  back()
 }
 function rank(x,who,base=affinity(x).score){
- let score=base+Math.random()*1.5+(mine.includes(x.s)?2:0);
+ let score=base-(recent10.includes(x.id)?12:0)+Math.random()*1.5+(mine.includes(x.s)?2:0);
  if(who==='Date night'&&has(x,/Romance|Comedy/))score+=2;
  if(who==='Friends'&&has(x,/Comedy|Action/))score+=2;
  for(const tag of new Set(x.tags)){
@@ -162,7 +174,7 @@ function choose(items,answers){
  if(queue.length)action('Check more titles',next).className='primary';
  if(unknown.length)action('Retry unavailable checks',()=>{queue.unshift(...unknown.splice(0));next()});
  }else{
- last=ready.shift();panel('Your pick',answers[0].toUpperCase());
+ last=ready.shift();remember10(last);panel('Your pick',answers[0].toUpperCase());
  card({...last,why:affinity(last).why||answers.filter(Boolean).slice(0,3).join(' · ')},quiz);saveButtons(last,quiz);node('p',[last.age,last.s?'Listed on '+last.s:'Open for streaming options',last.type==='series'?'Season coverage varies':''].filter(Boolean).join(' · '),quiz);
  feedback(last,quiz);
  if(ready.length||queue.length)action('Pick another',next).className='primary'
@@ -400,7 +412,7 @@ function affinity(x,seed){
 }
 function tabs(active){
  $('discover').replaceChildren();
- for(const name of ['Home','Trending','New releases','For you','Leaving soon','Compare costs']){
+ for(const name of ['Home','Trending','New releases','For you','Coming soon','Leaving soon','Compare costs']){
  const button=action(name,()=>name==='Home'?render():discover(name),$('discover'));
  button.className=name===active?'on':''
  }
@@ -430,6 +442,10 @@ async function discover(mode,seed){
  $('heading').textContent=seed?'More like '+seed.t:mode;
  grid.replaceChildren();panelInfo.replaceChildren();$('discover').scrollIntoView({block:'start'});
  if(mode==='Compare costs')return costs(token);
+ if(mode==='Coming soon'){
+ node('p','Upcoming U.S. streaming premieres by date and provider.',panelInfo);
+ external('Movies & shows on JustWatch ↗','https://www.justwatch.com/us/upcoming',panelInfo);return
+ }
  if(mode==='Leaving soon'){
  node('p','See the next two weeks of departures by service. Confirm the last day in your streaming app.',panelInfo);
  external('Open StreamScope calendar ↗','https://streamscope.app/leaving',panelInfo);
@@ -442,7 +458,7 @@ async function discover(mode,seed){
  if(token!==seq)return
  }
  rows=related(seed);
- panelInfo.textContent=seed?'Shared themes, cast, directors or genres · Watched and disliked titles hidden':Object.keys(preferences).length?'Based on your feedback, credits and saved services. Open a title to confirm availability.':'Like or dislike titles to personalize these suggestions.'
+ panelInfo.textContent=seed?'Shared themes, cast, directors or genres · Watched and disliked titles hidden':Object.keys(preferences).length?'Match scores estimate taste from ratings, genres, themes and credits. Streaming access is checked separately.':'Like or dislike titles to personalize these suggestions.'
  }else{
  panelInfo.textContent='Loading current titles…';
  const feeds=await Promise.allSettled(['movie','series'].map(t=>get(api+'/catalog/'+t+'/top.json')));
@@ -513,4 +529,5 @@ function costs(token){
  inputs.forEach(el=>el.oninput=()=>out.replaceChildren())
 }
 render();if(!localStorage.getItem('reel'))$('services').click();
+
 
