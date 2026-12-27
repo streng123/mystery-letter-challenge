@@ -89,7 +89,7 @@ function feedback(x,parent,after){
  p[k]=!p[k];if(k==='seen')p.when=p.seen?Date.now():null;p.type=x.type||p.type;if(k==='like'&&p.like)p.no=false;if(k==='no'&&p.no)p.like=false;
  p.tags=library.get(x.id)?.tags||x.tags||[];p.t=x.t;p.people=credits[x.id]||p.people;
  if(p.like||p.no||p.seen)preferences[x.id]=p;else delete preferences[x.id];
- localStorage.setItem('reelFeedback',JSON.stringify(preferences));update();after?.()
+ profile9=null;localStorage.setItem('reelFeedback',JSON.stringify(preferences));update();after?.()
  },box);b.className=p[k]?'on':'';b.setAttribute('aria-pressed',!!p[k])
  }
  };update();box.refresh=update
@@ -133,11 +133,11 @@ function ask(items,step,answers){
  back()
 }
 function rank(x,who,base=affinity(x).score){
- let score=base+Math.random()*4+(mine.includes(x.s)?2:0);
+ let score=base+Math.random()*1.5+(mine.includes(x.s)?2:0);
  if(who==='Date night'&&has(x,/Romance|Comedy/))score+=2;
  if(who==='Friends'&&has(x,/Comedy|Action/))score+=2;
  for(const tag of new Set(x.tags)){
- let n=0;for(const p of Object.values(preferences))if(p.tags?.includes(tag))n+=p.like?1:p.no?-1:0;
+ const n=profile().genres.get(tag)||0;
  score+=Math.tanh(n/3)
  }
  return score+(preferences[x.id]?.like?1:0)
@@ -172,8 +172,8 @@ function choose(items,answers){
  next()
 }
 function startQuiz(){
- historySteps=[];const items=[...library.values()].filter(x=>!preferences[x.id]?.seen&&!preferences[x.id]?.no);
- if(!items.length){panel('All caught up','PICK FOR ME');node('p','Undo Watched or Dislike in your feedback to bring titles back.',quiz);return}
+ historySteps=[];const items=[...library.values()].filter(x=>allowed9(x)&&!preferences[x.id]?.seen&&!preferences[x.id]?.no);
+ if(!items.length){panel('No matches','PICK FOR ME');node('p','Check Filters or undo Watched or Dislike to bring titles back.',quiz);return}
  ask(items,0,[])
 }
 $('pick').onclick=()=>{quiz.showModal();startQuiz()};
@@ -247,7 +247,7 @@ function openTitle(x){
  details.showModal();details.scrollTop=0;
  get(api+'/meta/'+x.type+'/'+x.id+'.json').then(({meta:m})=>{
   credits[x.id]={cast:Array.isArray(m.cast)?m.cast:[],director:Array.isArray(m.director)?m.director:[]};
-  if(preferences[x.id]){preferences[x.id].people=credits[x.id];localStorage.setItem('reelFeedback',JSON.stringify(preferences))}
+  if(preferences[x.id]){preferences[x.id].people=credits[x.id];profile9=null;localStorage.setItem('reelFeedback',JSON.stringify(preferences))}
   const people=credits[x.id];if(!about.parentElement)return;if(people.cast.length)node('p','Cast · '+people.cast.slice(0,4).join(', '),about.parentElement);
   if(people.director.length)node('p','Directed by '+people.director.join(', '),about.parentElement);
   x.tags=m.genres||x.tags;info.textContent=[age[x.id],m.releaseInfo||m.year,m.runtime,...(m.genres||[]).slice(0,2)].filter(Boolean).join(' · ');
@@ -352,9 +352,33 @@ function tempo(x){
  if(x.tags?.some(g=>['Romance','Family','Documentary'].includes(g)))return 'Relaxed';
  return ''
 }
+let profile9=null;
+function profile(){
+ if(profile9)return profile9;
+ const genres=new Map(),byFeature=new Map();
+ for(const [id,p] of Object.entries(preferences)){
+ if(!p.like&&!p.no)continue;
+ const item=library.get(id)||p;
+ for(const g of new Set(item.tags||[]))genres.set(g,(genres.get(g)||0)+(p.no?-1:1));
+ for(const k of features9(item,id,p)){
+ if(!byFeature.has(k))byFeature.set(k,new Map());
+ byFeature.get(k).set(id,p)
+ }
+ }
+ return profile9={genres,byFeature}
+}
+function features9(x,id,p){
+ const c=credits[id]||p?.people||{};
+ return [...(c.cast||[]).map(n=>'a'+n),...(c.director||[]).map(n=>'d'+n),...(x.themes||[]).map(n=>'t'+n)]
+}
+function similar9(x){
+ const matches=new Map();
+ for(const k of features9(x,x.id))for(const [id,p] of profile().byFeature.get(k)||[])matches.set(id,p);
+ return matches
+}
 function affinity(x,seed){
  let score=0,best=0,why='';
- const candidates=seed?[[seed.id,seed]]:Object.entries(preferences);
+ const candidates=seed?[[seed.id,seed]]:similar9(x);
  const here=credits[x.id]||{};
  for(const [id,p] of candidates){
   if(id===x.id||(!seed&&!p.like&&!p.no))continue;
@@ -365,7 +389,7 @@ function affinity(x,seed){
   const ref=library.get(id)||p;
   const theme=x.themes?.find(v=>ref.themes?.includes(v));
   const pace=tempo(x)&&tempo(x)===tempo(ref);
-  const value=director?6:actor?5:theme?4:genre?1:0;
+  const value=(director?4:0)+(actor?2.5:0)+(theme?4:0)+(genre?1:0);
   if(pace&&genre)score+=(!seed&&p.no?-0.4:0.4);
   if(value>1)score+=(!seed&&p.no?-1:1)*value;
   if((seed||p.like)&&value>best){
@@ -394,10 +418,10 @@ function tabs(active){
 }
 function related(seed){
  const tags=seed?.tags||library.get(seed?.id)?.tags||[];
- return [...library.values()].filter(x=>x.id!==seed?.id&&!preferences[x.id]?.no&&!preferences[x.id]?.seen).map(x=>{
+ return [...library.values()].filter(x=>allowed9(x)&&x.id!==seed?.id&&!preferences[x.id]?.no&&!preferences[x.id]?.seen).map(x=>{
  const common=[...new Set(x.tags)].filter(g=>tags.includes(g)).length;
  const match=affinity(x,seed);
- const why=match.why||(mine.includes(x.s)?'From your selected services':preferences[x.id]?.like?'You liked this':'Explore · '+x.tags[0]);
+ const favorite=x.tags.find(t=>profile().genres.get(t)>0);const why=match.why||(!seed&&favorite?'You like '+favorite:'')||(mine.includes(x.s)?'From your selected services':preferences[x.id]?.like?'You liked this':'Explore · '+x.tags[0]);
  return {x:{...x,why},score:seed?match.score+common*4+(common&&seed.type===x.type?1:0)+Math.random():rank(x,'',match.score)};
  }).filter(v=>!seed||v.score>=4).sort((a,b)=>b.score-a.score).map(v=>v.x)
 }
@@ -433,7 +457,7 @@ async function discover(mode,seed){
  rows=rows.filter(visible);rows.sort((a,b)=>mode==='Trending'?a.index-b.index:b.date-a.date);
  panelInfo.textContent=(mode==='Trending'?'Popular on Cinemeta across all services.':'Premiered in the last 90 days among popular titles. ')+(feeds.some(f=>f.status==='rejected')?' Some feeds unavailable.':'')
  }
- if(!rows.length)node('p','No matches loaded. Try another title or browse Home.',panelInfo);
+ if(!rows.length)node('p','No matches loaded. Check Filters or try another title.',panelInfo);
  if(onlyPlans&&mine.length&&rows.length)return planPage(rows,token);
  function page(){
  rows.splice(0,20).forEach(x=>card(x));
@@ -489,3 +513,4 @@ function costs(token){
  inputs.forEach(el=>el.oninput=()=>out.replaceChildren())
 }
 render();if(!localStorage.getItem('reel'))$('services').click();
+

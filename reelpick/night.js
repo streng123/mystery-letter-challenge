@@ -14,20 +14,30 @@ function nightSetup(){
  nightRun++;stage('MOVIE NIGHT');node('h2','Who’s picking?',night);
  const mode=setting('Players',['Solo','Two · pass the phone']);
  const source=setting('Choose from',['Movies','Series','Both','Watchlist']);
+ const runtime=setting('Time limit',['Any length','30 min','60 min','90 min','120 min','150 min']);
+ const genre9=setting('Genre',['Any genre','Action','Adventure','Comedy','Crime','Drama','Family','Fantasy','Horror','Mystery','Romance','Sci-Fi','Thriller']);
  const plans=setting('Access',mine.length?['My subscriptions only','All services']:['All services']);
  if(!mine.length)node('p','Select My services first for subscription-only picks.',night);
  const pace=setting('Pace · estimated',['Any pace','Fast','Relaxed']);
  const f=node('details','',night);node('summary','Content limits',f);
  node('p','Editorial estimates only. Setting a limit excludes unknown titles. Review the parents’ guide before watching.',f);
  const filters=['Violence','Language','Nudity','Scares'].map(k=>{const el=setting(k,['Any','Mild or less','Moderate or less']);f.append(el.parentNode);return el});
- const msg=node('p','',night);
- action('Deal the cards',()=>{
+ const msg=node('p',excluded9.length?excluded9.length+' browsing exclusions active. Edit in Filters.':'',night);
+ function available(){
  const choices=(source.selectedIndex===3?Object.values(saves).map(x=>library.get(x.id)||{...x,tags:[]}):[...library.values()]).filter(x=>{
  const levels=limits[x.id.slice(2)];
- return !preferences[x.id]?.seen&&!preferences[x.id]?.no&&(source.selectedIndex>=2||x.type===['movie','series'][source.selectedIndex])&&(!pace.selectedIndex||pace.value===tempo(x))&&filters.every((el,i)=>!el.selectedIndex||levels&&Number(levels[i])<=el.selectedIndex)
+ return (!runtime.selectedIndex||x.min>0&&x.min<=parseInt(runtime.value))&&(!genre9.selectedIndex||x.tags.includes(genre9.value))&&allowed9(x)&&!preferences[x.id]?.seen&&!preferences[x.id]?.no&&(source.selectedIndex>=2||x.type===['movie','series'][source.selectedIndex])&&(!pace.selectedIndex||pace.value===tempo(x))&&filters.every((el,i)=>!el.selectedIndex||levels&&Number(levels[i])<=el.selectedIndex)
  });
+ return choices
+ }
+ const count=node('p','',night);
+ function updateCount(){count.textContent=available().length.toLocaleString()+' candidates before service checks'}
+ for(const el of [source,runtime,genre9,pace,...filters])el.onchange=updateCount;
+ updateCount();
+ action('Deal the cards',()=>{
+ const choices=available();
  if(!choices.length){msg.textContent='No matches. Try Both, a different pace or a larger list.';return}
- const queue=choices.map(x=>[rank(x,'')+Math.random()*7,x]).sort((a,b)=>b[0]-a[0]).map(v=>v[1]);
+ const queue=choices.map(x=>[rank(x,'')+Math.random()*1.5,x]).sort((a,b)=>b[0]-a[0]).map(v=>v[1]);
  deal(queue,mode.selectedIndex===1,plans.value==='My subscriptions only')
  },night).className='primary'
 }
@@ -79,3 +89,27 @@ function play(deck,two){
 }
 $('movieNight').onclick=()=>{night.showModal();nightSetup()};
 $('count7').textContent=library.size.toLocaleString()+' QUIZ TITLES'
+
+
+const options9=['Horror','Crime','Thriller','War','Romance','Animation','Documentary','Supernatural','Revenge','Outlaws','Heist','Conspiracy','Survival','Investigation','Coming of age','Competition'];
+let excluded9=JSON.parse(localStorage.getItem('reelSkip')||'[]');
+function allowed9(x){return !excluded9.some(tag=>x.tags?.includes(tag)||x.themes?.includes(tag))}
+function filterLabel(){ $('filters9').textContent='Filters'+(excluded9.length?' · '+excluded9.length:'') }
+filterLabel();
+$('filters9').onclick=()=>{
+ const d=$('options9'),draft=new Set(excluded9);
+ d.replaceChildren();node('h2','Skip these topics',d);
+ node('p','Applies to Pick for me, Movie Night, For you and More like this. Tags can miss individual scenes. Search still shows all results.',d);
+ const box=node('div','',d);box.className='tags9';
+ function draw(){
+ box.replaceChildren();
+ for(const t of options9){
+ const b=action((draft.has(t)?'✓ ':'')+t,()=>{if(draft.has(t))draft.delete(t);else draft.add(t);draw()},box);
+ b.className=draft.has(t)?'on':'';b.setAttribute('aria-pressed',draft.has(t))
+ }
+ }
+ draw();
+ const bar=node('div','',d);bar.className='row';
+ action('Reset',()=>{draft.clear();draw()},bar);action('Cancel',()=>d.close(),bar);
+ action('Apply',()=>{excluded9=[...draft];localStorage.setItem('reelSkip',JSON.stringify(excluded9));filterLabel();d.close();if($('heading').textContent==='For you')discover('For you');else if($('heading').textContent.startsWith('More like '))render()},bar).className='primary';d.showModal()
+};

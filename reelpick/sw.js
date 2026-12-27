@@ -1,4 +1,4 @@
-const version='reelpick-8.0.0',assets=['index.html','install.js','app.js','catalog.js','credits.js','night.js','transfer.js','manifest.webmanifest','icon.png','small.png'];
+const version='reelpick-9.0.0',assets=['index.html','install.js','app.js','catalog.js','credits.js','night.js','transfer.js','manifest.webmanifest','icon.png','small.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(version);
  await cache.addAll(assets.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})));
@@ -13,3 +13,4 @@ self.addEventListener('fetch',e=>{
  const file=e.request.url.slice(self.registration.scope.length).split('?')[0]||'index.html';
  if(assets.includes(file))e.respondWith(caches.open(version).then(async c=>await c.match(new URL(file,self.registration.scope).href)||fetch(e.request)))
 });
+
