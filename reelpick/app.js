@@ -61,12 +61,29 @@ async function planPage(rows,token){
  note.textContent=found+' subscription matches in this batch.'+(failed?' Some checks failed.':'');
  if(rows.length)action('Check more',e=>{e.target.remove();note.remove();planPage(rows,token)},grid)
 }
-function render(){tabs('Home');
+let currentView='Home',currentSeed;
+function refreshFilters(){
+ if(currentView==='Search')$('q').oninput();
+ else if(currentView==='Home')render();
+ else discover(currentView,currentSeed);
+}
+function render(){currentView='Home';tabs('Home');
 seq++;clearTimeout(timer);$('notice').replaceChildren();$('q').value='';$('list').replaceChildren();$('hero').hidden=false;$('reset').hidden=true;$('moods').hidden=false;$('moods').replaceChildren();
 $('services').textContent='My services'+(mine.length?' · '+mine.length:'');
 genres.forEach(g=>{let b=node('button',g,$('moods'));b.className=g===genre?'on':'';b.onclick=()=>{genre=g;render()}});
 $('heading').textContent=mine.length?'On your services':'Movies & shows';
-if(onlyPlans&&mine.length){planPage(data.filter(x=>visible(x)&&(genre==='All'||genre===x.g)).sort((a,b)=>Number(mine.includes(b.s))-Number(mine.includes(a.s))),seq);return}if(!pool().some(visible))$('notice').textContent='No unwatched titles here. Turn off Hide watched to see all.';pool().filter(visible).sort((a,b)=>genres.indexOf(a.g)-genres.indexOf(b.g)).forEach(x=>card(x));
+const filtered=filtersActive();
+let rows=filtered?[...library.values()].filter(x=>genre==='All'||x.tags.includes(genre)):(onlyPlans&&mine.length?data.filter(x=>genre==='All'||x.g===genre):pool());
+rows=rows.filter(visible);
+if(!rows.length){panelInfo.textContent='No matching titles. Try All or change your filters.';return}
+if((filtered||onlyPlans)&&mine.length){
+ rows.sort((a,b)=>Number(mine.includes(b.s))-Number(mine.includes(a.s)));
+ planPage(rows,seq);return
+}
+if(filtered)panelInfo.textContent=rows.length.toLocaleString()+' matching titles';
+else rows.sort((a,b)=>genres.indexOf(a.g)-genres.indexOf(b.g));
+function more(){rows.splice(0,filtered?20:80).forEach(x=>card(x));if(rows.length){const b=action('Show more',()=>{b.remove();more()},grid)}}
+more()
 }
 const quiz=$('quiz');
 let historySteps=[];
@@ -271,14 +288,14 @@ function openTitle(x){
  get('https://watchhub.strem.io/stream/'+x.type+'/'+x.id+(x.type==='series'?':1:1':'')+'.json').then(r=>offers(r.streams,box)).catch(()=>{box.textContent='Couldn’t reach WatchHub. Try JustWatch below.'})
 }
 $('q').oninput=()=>{
- tabs('');const t=$('q').value.trim(),id=++seq;clearTimeout(timer);if(!t)return render();
+ currentView='Search';tabs('');const t=$('q').value.trim(),id=++seq;clearTimeout(timer);if(!t)return render();
  $('hero').hidden=$('moods').hidden=true;$('reset').hidden=false;$('heading').textContent='Search results';
  const list=$('list'),notice=$('notice');list.replaceChildren();notice.textContent='Searching movies and series…';
- const local=data.filter(x=>x.t.toLowerCase().includes(t.toLowerCase()));local.forEach(x=>card(x));
+ const local=[...library.values()].filter(x=>x.t.toLowerCase().includes(t.toLowerCase())&&visible(x)).slice(0,40);local.forEach(x=>card(x));
  timer=setTimeout(async()=>{
  const results=await Promise.allSettled(['movie','series'].map(async type=>{
  const r=await get(api+'/catalog/'+type+'/top/search='+encodeURIComponent(t)+'.json');
- return r.metas.filter(m=>/^tt\d+$/.test(m.id)&&m.name).map(m=>({type,id:m.id,t:m.name,year:m.releaseInfo}))
+ return r.metas.filter(m=>/^tt\d+$/.test(m.id)&&m.name).map(m=>({type,id:m.id,t:m.name,year:m.releaseInfo,tags:m.genres||[],min:0}))
  }));
  if(seq!==id)return;
  const [a,b]=results.map(r=>r.value||[]),arr=[];
@@ -286,9 +303,9 @@ $('q').oninput=()=>{
  const seen=new Set();list.replaceChildren();
  const exact=x=>x.t.toLowerCase()===t.toLowerCase();
  for(const x of arr.concat(local).filter(Boolean).sort((x,y)=>exact(y)-exact(x))){
- if(seen.has(x.id))continue;seen.add(x.id);card(x)
+ if(!visible(x)||seen.has(x.id))continue;seen.add(x.id);card(x)
  }
- notice.textContent=results.some(r=>r.status==='rejected')?'Some catalog results are unavailable. ':seen.size?'All services · '+seen.size+' titles':'No titles found. ';
+ notice.textContent=results.some(r=>r.status==='rejected')?'Some catalog results are unavailable. ':seen.size?'All services · '+seen.size+' titles':'No matching titles. Check Filters. ';
  if(!seen.size||results.some(r=>r.status==='rejected'))link(t,notice)
  },350)
 };
@@ -358,7 +375,7 @@ details.addEventListener('close',()=>{
 });
 const panelInfo=$('notice'),grid=$('list');
 let hideSeen=localStorage.getItem('hideSeen')==='1';
-function visible(x){return !hideSeen||!preferences[x.id]?.seen}
+function visible(x){return (!hideSeen||!preferences[x.id]?.seen)&&allowed9(library.get(x.id)||x)}
 function tempo(x){
  if(x.tags?.some(g=>['Action','Thriller','Adventure'].includes(g)))return 'Fast';
  if(x.tags?.some(g=>['Romance','Family','Documentary'].includes(g)))return 'Relaxed';
@@ -437,7 +454,7 @@ function related(seed){
  return {x:{...x,why},score:seed?match.score+common*4+(common&&seed.type===x.type?1:0)+Math.random():rank(x,'',match.score)};
  }).filter(v=>!seed||v.score>=4).sort((a,b)=>b.score-a.score).map(v=>v.x)
 }
-async function discover(mode,seed){
+async function discover(mode,seed){currentView=mode;currentSeed=seed;
  const token=++seq;clearTimeout(timer);tabs(mode);$('q').value='';$('hero').hidden=true;$('reset').hidden=false;$('moods').hidden=true;
  $('heading').textContent=seed?'More like '+seed.t:mode;
  grid.replaceChildren();panelInfo.replaceChildren();$('discover').scrollIntoView({block:'start'});
@@ -528,6 +545,7 @@ function costs(token){
  },panelInfo);start.className='primary';const out=node('div','',panelInfo);
  inputs.forEach(el=>el.oninput=()=>out.replaceChildren())
 }
-render();if(!localStorage.getItem('reel'))$('services').click();
+
+
 
 

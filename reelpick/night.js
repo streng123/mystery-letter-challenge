@@ -100,7 +100,12 @@ function allowed9(x){
  if(min&&!(scores10[x.id]>=min))return false;
  if(era&&(!y||(era===1?y>=1980:Math.floor(y/10)*10!==1960+10*era)))return false;
  return !excluded9.some(tag=>x.tags?.includes(tag)||x.themes?.includes(tag))}
-function filterLabel(){const n=excluded9.length+limits10.filter(Boolean).length;$('filters9').textContent='Filters'+(n?' · '+n:'')}
+function filtersActive(){return !!(excluded9.length||limits10.some(Boolean))}
+function filterLabel(){
+ const [era,min]=limits10;
+ $('summary10').textContent=[era&&years10[era],min&&('IMDb '+min+'+'),excluded9.length&&('Skipping '+excluded9.join(', '))].filter(Boolean).join(' · ');
+ $('summary10').hidden=!filtersActive();
+ $('filters9').classList.toggle('on',filtersActive());const n=excluded9.length+limits10.filter(Boolean).length;$('filters9').textContent='Filters'+(n?' · '+n:'')}
 filterLabel();
 $('filters9').onclick=()=>{
  const d=$('options9'),draft=new Set(excluded9);
@@ -113,7 +118,7 @@ $('filters9').onclick=()=>{
  const year=select10('Release year',years10,limits10[0]),rating=select10('IMDb minimum',thresholds.map(n=>n?n+' +':'Any rating'),thresholds.indexOf(limits10[1]));
  node('p','IMDb scores are a catalog snapshot. A minimum skips unrated titles.',d);
  node('h3','Skip these topics',d);
- node('p','Applies to Pick for me, Movie Night, For you and More like this. Tags can miss individual scenes. Search still shows all results.',d);
+ node('p','Filters apply to browsing, search and recommendations. Saved lists stay intact. Tags can miss individual scenes.',d);
  const box=node('div','',d);box.className='tags9';
  function draw(){
  box.replaceChildren();
@@ -125,6 +130,9 @@ $('filters9').onclick=()=>{
  draw();
  const bar=node('div','',d);bar.className='row';
  action('Reset',()=>{draft.clear();year.selectedIndex=rating.selectedIndex=0;draw()},bar);action('Cancel',()=>d.close(),bar);
- action('Apply',()=>{limits10=[year.selectedIndex,thresholds[rating.selectedIndex]];localStorage.setItem("limits10",JSON.stringify(limits10));excluded9=[...draft];localStorage.setItem('reelSkip',JSON.stringify(excluded9));filterLabel();d.close();if($('heading').textContent==='For you')discover('For you');else if($('heading').textContent.startsWith('More like '))render()},bar).className='primary';d.showModal()
+ action('Apply',()=>{limits10=[year.selectedIndex,thresholds[rating.selectedIndex]];localStorage.setItem("limits10",JSON.stringify(limits10));excluded9=[...draft];localStorage.setItem('reelSkip',JSON.stringify(excluded9));filterLabel();d.close();refreshFilters()},bar).className='primary';d.showModal()
 };
 
+
+
+render();if(!localStorage.getItem('reel'))$('services').click();
