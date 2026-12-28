@@ -168,7 +168,7 @@ async function check(x){
  try{
  const r=await fetch('https://watchhub.strem.io/stream/'+x.type+'/'+x.id+(x.type==='series'?':1:1':'')+'.json',{signal:AbortSignal.timeout(5200)});
  if(!r.ok)return null;
- const rows=(await r.json()).streams;
+ const rows=(await r.json()).streams;observe15(x,rows);
  const value=rows.find(z=>included(z.title)&&mine.includes(serviceName(z.name)))?.name||'';
  cache.set(key,{time:Date.now(),value});return value
  }catch{return null}
@@ -241,7 +241,7 @@ $('pick').onclick=()=>{quiz.showModal();startQuiz()};
 $('reset').onclick=()=>render();
 $('services').onclick=()=>{$('choices').replaceChildren();services.forEach(s=>{let b=node('button',s,$('choices'));b.className=mine.includes(s)?'on':'';b.onclick=()=>b.classList.toggle('on')});$('setup').showModal()};
 $('cancel').onclick=()=>$('setup').close();
-$('save').onclick=()=>{cache.clear();mine=[...document.querySelectorAll('#choices .on')].map(b=>b.textContent);localStorage.setItem('reel',JSON.stringify(mine));$('setup').close();render()};
+$('save').onclick=()=>{cache.clear();mine=[...document.querySelectorAll('#choices .on')].map(b=>b.textContent);localStorage.setItem('reel',JSON.stringify(mine));$('setup').close();render();resume15()};
 const api='https://v3-cinemeta.strem.io',details=$('details');
 async function get(url){
  const r=await fetch(url,{signal:AbortSignal.timeout(11000),credentials:'omit'});
@@ -329,7 +329,7 @@ function openTitle(x){
   const id=m.trailers?.find(v=>v.type==='Trailer')?.source||m.trailerStreams?.[0]?.ytId;
   if(/^[\w-]{11}$/.test(id||'')){trailer.href='https://www.youtube.com/watch?v='+id;trailer.textContent='▶ Trailer'}
  }).catch(()=>{plot.textContent='Title information unavailable right now.';if(tracker)tracker14(tracker,x,null)});
- get('https://watchhub.strem.io/stream/'+x.type+'/'+x.id+(x.type==='series'?':1:1':'')+'.json').then(r=>offers(r.streams,box)).catch(()=>{box.textContent='Couldn’t reach WatchHub. Try JustWatch below.'})
+ get('https://watchhub.strem.io/stream/'+x.type+'/'+x.id+(x.type==='series'?':1:1':'')+'.json').then(r=>{offers(r.streams,box);observe15(x,r.streams)}).catch(()=>{box.textContent='Couldn’t reach WatchHub. Try JustWatch below.'})
 }
 $('q').oninput=()=>{
  currentView='Search';tabs('');const t=$('q').value.trim(),id=++seq;clearTimeout(timer);if(!t)return render();
@@ -370,7 +370,7 @@ function saveButtons(x,parent){
  const b=action((active?'✓ ':'＋ ')+label,()=>{
  const entry=saves[x.id]||={id:x.id,t:x.t,type:x.type,year:x.year};
  entry[key]=!active;if(!entry.me&&!entry.partner)delete saves[x.id];
- localStorage.setItem('reelLists',JSON.stringify(saves));draw()
+ localStorage.setItem('reelLists',JSON.stringify(saves));badge15();draw()
  },bar);b.className=active?'on':'';b.setAttribute('aria-pressed',active)
  }
  action('Share',()=>sendPicks([x]),bar)
@@ -580,6 +580,7 @@ async function discover(mode,seed){currentView=mode;currentSeed=seed;
  $('heading').textContent=mode==='Browse'?seed.name:seed?'More like '+seed.t:mode;
  grid.replaceChildren();panelInfo.replaceChildren();window.scrollTo(0,0);
  if(mode==='TV calendar')return calendar14(token);
+ if(mode==='Streaming'){scan15();return view15()}
  if(mode==='Compare costs')return costs(token);
  if(mode==='Coming soon'){
  node('p','Upcoming U.S. streaming premieres by date and provider.',panelInfo);
@@ -652,20 +653,20 @@ function costs(token){
  const label=node('label',s+' ($)',panelInfo);label.className='row';
  const input=node('input','',label);input.type='number';input.min=0;input.step='0.01';input.inputMode='decimal';input.placeholder='0.00';input.value=values[s]??'';return input
  });
- const start=action('Compare '+titles.length+' titles',async()=>{
+ const start=action('Compare '+titles.length+(titles.length===1?' title':' titles'),async()=>{
  const prices=inputs.map(el=>Math.round(Number(el.value)*100));
  if(inputs.some(el=>!el.value||!el.checkValidity())){out.textContent='Enter each price, including 0 for a free plan.';return}
  plans.forEach((s,i)=>values[s]=inputs[i].value);localStorage.setItem('reelCosts',JSON.stringify(values));
  start.disabled=true;inputs.forEach(el=>el.disabled=true);
- const masks=[],missing=[];let failures=0;
+ const masks=[],names=[],missing=[];let failures=0;
  for(let i=0;i<titles.length;i+=3){
  if(seq!==token)return;
  out.textContent='Checking '+(i+1)+' of '+titles.length+'…';
  await Promise.all(titles.slice(i,i+3).map(async x=>{
  try{
  const r=await get('https://watchhub.strem.io/stream/'+x.type+'/'+x.id+(x.type==='series'?':1:1':'')+'.json');
- const mask=r.streams.reduce((m,z)=>{const n=plans.indexOf(serviceName(z.name));return n>=0&&included(z.title)?m|(1<<n):m},0);
- if(mask)masks.push(mask);else missing.push(x.t)
+ observe15(x,r.streams);const mask=r.streams.reduce((m,z)=>{const n=plans.indexOf(serviceName(z.name));return n>=0&&included(z.title)?m|(1<<n):m},0);
+ if(mask){masks.push(mask);names.push(x.t)}else missing.push(x.t)
  }catch{failures++;missing.push(x.t)}
  }))
  }
@@ -674,8 +675,9 @@ function costs(token){
  if(masks.length){
  const bits=cheapest(prices,masks),keep=plans.filter((_,i)=>bits&(1<<i)),total=prices.reduce((s,p)=>s+p,0),cost=prices.reduce((s,p,i)=>s+(bits&(1<<i)?p:0),0);
  node('h3','$'+(cost/100).toFixed(2)+' / month',out);
- node('p',keep.join(' + ')+' covers '+masks.length+' of '+titles.length+' titles. Potential savings of $'+((total-cost)/100).toFixed(2)+' per month for confirmed titles only.',out)
+ node('p',keep.join(' + ')+' covers '+masks.length+' of '+titles.length+(titles.length===1?' title':' titles')+'. Potential savings of $'+((total-cost)/100).toFixed(2)+' per month for confirmed titles only.',out)
  }
+ if(masks.length)breakdown15(out,plans,prices,masks,cheapest(prices,masks),names);
  if(missing.length)node('p','Unconfirmed ('+failures+' failed checks) · '+missing.join(', '),out);
  node('p','Verify coverage and plan terms before changing services.',out)
  },panelInfo);start.className='primary';const out=node('div','',panelInfo);
@@ -690,7 +692,7 @@ function costs(token){
 $('home12').onclick=()=>{genre='All';render();window.scrollTo(0,0)};
 $('browse12').onclick=()=>$('menu12').showModal();
 $('more12').onclick=()=>$('tools12').showModal();
-for(const name of ['For you','Daily picks','TV calendar','Trending','New releases','Hidden gems','Recent picks','Taste','Coming soon','Leaving soon','Compare costs']){
+for(const name of ['For you','Daily picks','Streaming','TV calendar','Trending','New releases','Hidden gems','Recent picks','Taste','Coming soon','Leaving soon','Compare costs']){
  action(name,()=>{$('menu12').close();discover(name)},$('links12'))
 }
 $('tools12').addEventListener('click',e=>{if(e.target.closest('.menuGrid button'))$('tools12').close()},true);
