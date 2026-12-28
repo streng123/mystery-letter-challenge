@@ -1,4 +1,4 @@
-const keys8=['reel','reelLists','reelFeedback','reelCosts','onlyPlans','hideSeen','reelSkip','limits10'];
+const keys8=['reel','reelLists','reelFeedback','reelCosts','onlyPlans','hideSeen','reelSkip','limits10','skips13'];
 function snapshot8(){
  return Object.fromEntries(keys8.filter(k=>localStorage.getItem(k)!==null).map(k=>[k,JSON.parse(localStorage.getItem(k))]))
 }
@@ -18,6 +18,10 @@ function combine8(old,data){
  if(!map(v))throw Error();
  result[k]={...old[k]};
  for(const [id,x] of Object.entries(v)){
+ if(k==='skips13'){
+ if(!/^tt[0-9]+$/.test(id)||!Array.isArray(x)||x.length>4||!x.every(t=>Number.isSafeInteger(t)&&t>=0&&t<=Date.now()+86400000))throw Error();
+ result[k][id]=x;continue
+ }
  if(k==='reelCosts'){if(!services.includes(id)||!Number.isFinite(+x)||+x<0)throw Error();result[k][id]=x;continue}
  if(!/^tt\d+$/.test(id)||!map(x)||typeof x.t!=='string'||(x.type&&!['movie','series'].includes(x.type))||(x.tags&&!Array.isArray(x.tags)))throw Error();
  if(k==='reelLists'&&x.id!==id)throw Error();
@@ -55,5 +59,6 @@ $('file8').onchange=async e=>{
  action('Confirm import',()=>{try{commit8(combine8(snapshot8(),d));location.reload()}catch{report.textContent='Import failed. Check available storage.'}},report).className='primary'
  }catch{report.textContent='Choose a valid Reelpick JSON backup.'}
 };
+
 
 

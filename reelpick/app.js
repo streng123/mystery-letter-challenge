@@ -4,11 +4,34 @@ function remember10(x){
  recent10.unshift(x.id);recent10.length=Math.min(80,recent10.length);
  localStorage.setItem('recent10',JSON.stringify(recent10))
 }
+const skips13=JSON.parse(localStorage.getItem('skips13')||'{}');
+function logSkip(x,undo){
+ const dates=(skips13[x.id]||[]).filter(t=>Date.now()-t<14*86400000);
+ if(undo)dates.pop();else dates.push(Date.now());
+ if(dates.length)skips13[x.id]=dates.slice(-4);else delete skips13[x.id];
+ localStorage.setItem('skips13',JSON.stringify(skips13));profile9=null
+}
+function fit13(x,base){
+ const model=profile(x.type);
+ const tags=[...new Set(x.tags||[])];
+ let genre=0,soft=0;
+ for(const tag of tags){
+ genre+=Math.tanh((model.genres.get(tag)||0)/3);
+ soft+=model.skips.get(tag)||0
+ }
+ const count=Math.max(tags.length,1);
+ return base*.65+genre*3/count-Math.min(1,soft/count)-Math.min(2,model.skipped.get(x.id)||0)+(preferences[x.id]?.like?2:0)
+}
 function percent10(x){
  const item=library.get(x.id);
- if(!item||!profile().genres.size)return '';
- const score=affinity(item).score+[...new Set(item.tags||[])].reduce((a,t)=>a+Math.tanh((profile().genres.get(t)||0)/3),0)+(preferences[x.id]?.like?1:0);
- return Math.round(50+48*Math.tanh(score/6))+'% match'
+ if(!item)return '';
+ const n=profile(item.type).count;
+ if(!n)return '';
+ if(preferences[x.id]?.no)return 'Disliked';
+ if(preferences[x.id]?.like)return 'Liked';
+ const confidence=Math.sqrt(n/(n+5));
+ const score=fit13(item,affinity(item).score);
+ return Math.round(50+48*confidence*Math.tanh(score/4))+'% match'
 }
 const $=id=>document.getElementById(id), services=['Netflix','Hulu','Prime Video','Disney+','HBO Max','Apple TV','Peacock','Paramount+'], genres=['All','Mystery','Comedy','Adventure','Drama','Family'];
 const data=[
@@ -175,14 +198,10 @@ function ask(items,step,answers){
  back()
 }
 function rank(x,who,base=affinity(x).score){
- let score=base-(recent10.includes(x.id)?12:0)+Math.random()*1.5+(mine.includes(x.s)?2:0);
+ let score=fit13(x,base)-(recent10.includes(x.id)?12:0)+Math.random()*1.5+(mine.includes(x.s)?2:0);
  if(who==='Date night'&&has(x,/Romance|Comedy/))score+=2;
  if(who==='Friends'&&has(x,/Comedy|Action/))score+=2;
- for(const tag of new Set(x.tags)){
- const n=profile().genres.get(tag)||0;
- score+=Math.tanh(n/3)
- }
- return score+(preferences[x.id]?.like?1:0)
+ return score
 }
 function choose(items,answers){
  const queue=items.map(x=>[rank(x,answers[0]),x]).sort((a,b)=>b[0]-a[0]).map(pair=>pair[1]);
@@ -282,10 +301,15 @@ function openTitle(x){
  const body=node('div','',about);node('h2',x.t,body);
  const info=node('p',x.year||'',body),rating=node('p','',body);rating.className='rating';
  const trailer=external('Find trailer ↗','https://www.youtube.com/results?search_query='+encodeURIComponent(x.t+' '+(x.year||'')+' official trailer'),body);
- saveButtons(x,details);feedback(x,details);
+ const matchInfo=node('p','',body);
+ function explain(){
+ const item=library.get(x.id),pct=percent10(x);
+ matchInfo.textContent=pct&&item?[pct,pct.includes('%')?affinity(item).why:''].filter(Boolean).join(' · '):''
+ }
+ explain();saveButtons(x,details);feedback(x,details,explain);
  const pauseButton=action(paused(x)?'Undo tonight’s skip':'Not tonight',()=>{
  pause11(x);pauseButton.textContent=paused(x)?'Undo tonight’s skip':'Not tonight';
- if(['For you','Hidden gems','Similar','Recent picks'].includes(currentView))refreshFilters()
+ if(['For you','Daily picks','Hidden gems','Similar','Recent picks'].includes(currentView))refreshFilters()
  },details);
  action('More like this',()=>{details.close();quiz.close();shelf.close();$("night").close();discover('Similar',x)},details);external('Parents’ guide ↗','https://www.imdb.com/title/'+x.id+'/parentalguide/',details);
  const plot=node('p','Loading title information…',details);
@@ -404,19 +428,28 @@ function tempo(x){
  return ''
 }
 let profile9=null;
-function profile(){
- if(profile9)return profile9;
+function profile(type){
+ if(!profile9||Date.now()>profile9.until)profile9={until:Date.now()+600000};
+ if(profile9[type])return profile9[type];
+ let count=0;const skipped=new Map(),skips=new Map();
+ for(const [id,entries] of Object.entries(skips13)){
+ const x=library.get(id);
+ if(!x||x.type!==type||preferences[id]?.like||preferences[id]?.no)continue;
+ const n=entries.filter(t=>Date.now()-t<14*86400000).length;
+ if(n)skipped.set(id,n);
+ if(n>=2)for(const g of x.tags)skips.set(g,(skips.get(g)||0)+.25)
+ }
  const genres=new Map(),byFeature=new Map();
  for(const [id,p] of Object.entries(preferences)){
  if(!p.like&&!p.no)continue;
- const item=library.get(id)||p;
+ const item=library.get(id)||p;if(item.type!==type)continue;count++;
  for(const g of new Set(item.tags||[]))genres.set(g,(genres.get(g)||0)+(p.no?-1:1));
  for(const k of features9(item,id,p)){
  if(!byFeature.has(k))byFeature.set(k,new Map());
  byFeature.get(k).set(id,p)
  }
  }
- return profile9={genres,byFeature}
+ return profile9[type]={genres,byFeature,count,skips,skipped}
 }
 function features9(x,id,p){
  const c=credits[id]||p?.people||{};
@@ -424,7 +457,7 @@ function features9(x,id,p){
 }
 function similar9(x){
  const matches=new Map();
- for(const k of features9(x,x.id))for(const [id,p] of profile().byFeature.get(k)||[])matches.set(id,p);
+ for(const k of features9(x,x.id))for(const [id,p] of profile(x.type).byFeature.get(k)||[])matches.set(id,p);
  return matches
 }
 function affinity(x,seed){
@@ -454,7 +487,7 @@ function tabs(active){
  grid.classList.remove('rails');
  $('home12').setAttribute('aria-current',active==='Home'?'page':'false');
  $('browse12').setAttribute('aria-current',active==='Home'?'false':'page');
- if(['Home','Trending','New releases','For you','Hidden gems'].includes(active)){
+ if(['Home','Trending','New releases','For you','Hidden gems','Daily picks'].includes(active)){
  const redraw=()=>active==='Home'?render():discover(active);
  if(mine.length){
  const btn=action('My subscriptions only',()=>{onlyPlans=!onlyPlans;localStorage.setItem('onlyPlans',onlyPlans?'1':'0');redraw()},$('discover'));
@@ -483,8 +516,14 @@ function people11(t){
  }
  return [...names].sort((a,b)=>a.length-b.length).slice(0,6)
 }
-function stats11(){
- const liked=Object.entries(preferences).filter(([,p])=>p.like);
+function stats11(type='movie'){
+ panelInfo.replaceChildren();
+ const bar=node('div','',panelInfo);bar.className='tags9';
+ for(const [k,label] of [['movie','Movies'],['series','TV series']])action(label+' · '+profile(k).count,()=>stats11(k),bar).className=type===k?'on':'';
+ node('p',library.size.toLocaleString()+' titles in your recommendation catalog.',panelInfo);
+ node('p','Matches use ratings for this format only. Estimates stay closer to 50% while you’re getting started. Repeated training skips have a small effect for 14 days.',panelInfo);
+ action('Clear skip learning',e=>{for(const k of Object.keys(skips13))delete skips13[k];localStorage.removeItem('skips13');profile9=null;e.target.textContent='Skip history cleared'},panelInfo);
+ const liked=Object.entries(preferences).filter(([id,p])=>p.like&&(library.get(id)||p).type===type);
  node('p',liked.length+' liked titles · Counts reflect the credits available on this device.',panelInfo);
  if(!liked.length)action('Train my taste',()=>$('train').click(),panelInfo);
  for(const [key,label] of [['tags','Genres'],['cast','Actors'],['director','Directors']]){
@@ -508,12 +547,29 @@ $('instant').onclick=()=>{
  choose(movies,['Surprise me'])
 };
 
+function daily13(){
+ const today=new Date().toDateString();
+ const pools={movie:[],series:[]};
+ for(const x of library.values()){
+ if(!allowed9(x)||preferences[x.id]?.seen||preferences[x.id]?.no||paused(x))continue;
+ let h=1779033703;
+ for(const ch of today+x.id)h=Math.imul(h^ch.charCodeAt(0),16777619);
+ h=Math.imul(h^(h>>>16),2246822507);
+ const match=affinity(x),base=fit13(x,match.score);
+ const score=base+((h>>>0)/4294967296)*7+(scores10[x.id]||5)*.45+(mine.includes(x.s)?1.5:0);
+ pools[x.type].push({score,x,why:match.why||'Daily pick · '+x.tags[0]})
+ }
+ for(const list of Object.values(pools))list.sort((a,b)=>b.score-a.score);
+ const rows=[];
+ for(let i=0;i<30;i++)for(const list of Object.values(pools))if(list[i])rows.push({...list[i].x,why:list[i].why});
+ return rows.slice(0,onlyPlans&&mine.length?60:10)
+}
 function related(seed){
  const tags=seed?.tags||library.get(seed?.id)?.tags||[];
  return [...library.values()].filter(x=>allowed9(x)&&!paused(x)&&x.id!==seed?.id&&!preferences[x.id]?.no&&!preferences[x.id]?.seen).map(x=>{
  const common=[...new Set(x.tags)].filter(g=>tags.includes(g)).length;
  const match=affinity(x,seed);
- const favorite=x.tags.find(t=>profile().genres.get(t)>0);const why=match.why||(!seed&&favorite?'You like '+favorite:'')||(mine.includes(x.s)?'From your selected services':preferences[x.id]?.like?'You liked this':'Explore · '+x.tags[0]);
+ const favorite=x.tags.find(t=>profile(x.type).genres.get(t)>0);const why=match.why||(!seed&&favorite?'You like '+favorite:'')||(mine.includes(x.s)?'From your selected services':preferences[x.id]?.like?'You liked this':'Explore · '+x.tags[0]);
  return {x:{...x,why},score:seed?match.score+common*4+(common&&seed.type===x.type?1:0)+Math.random():rank(x,'',match.score)};
  }).filter(v=>!seed||v.score>=4).sort((a,b)=>b.score-a.score).map(v=>v.x)
 }
@@ -533,7 +589,10 @@ async function discover(mode,seed){currentView=mode;currentSeed=seed;
  }
  let rows=[];
  if(mode==='Taste')return stats11();
- if(mode==='Recent picks'){
+ if(mode==='Daily picks'){
+ rows=daily13();
+ panelInfo.textContent='A fresh movie and TV shortlist each morning · '+new Date().toLocaleDateString()+'. Ratings, filters and skips can change today’s list.';
+ }else if(mode==='Recent picks'){
  panelInfo.textContent='Last 80 suggestions, newest first. Not tonight pauses recommendations until 5 AM. Open a title to undo.';
  rows=recent10.map(id=>library.get(id)).filter(Boolean).map(x=>({...x,g:paused(x)?'Paused until 5 AM':x.g}))
  }else if(mode==='Browse'){
@@ -628,7 +687,16 @@ function costs(token){
 $('home12').onclick=()=>{genre='All';render();window.scrollTo(0,0)};
 $('browse12').onclick=()=>$('menu12').showModal();
 $('more12').onclick=()=>$('tools12').showModal();
-for(const name of ['For you','Trending','New releases','Hidden gems','Recent picks','Taste','Coming soon','Leaving soon','Compare costs']){
+for(const name of ['For you','Daily picks','Trending','New releases','Hidden gems','Recent picks','Taste','Coming soon','Leaving soon','Compare costs']){
  action(name,()=>{$('menu12').close();discover(name)},$('links12'))
 }
 $('tools12').addEventListener('click',e=>{if(e.target.closest('.menuGrid button'))$('tools12').close()},true);
+
+let lastDay13=new Date().toDateString();
+document.addEventListener('visibilitychange',()=>{
+ const day=new Date().toDateString();
+ if(!document.hidden&&day!==lastDay13){
+ lastDay13=day;
+ if(currentView==='Daily picks')discover('Daily picks')
+ }
+});
