@@ -1,4 +1,4 @@
-const version='reelpick-10.1.0',assets=['scores.js','taste.js','index.html','install.js','app.js','catalog.js','credits.js','night.js','transfer.js','manifest.webmanifest','icon.png','small.png'];
+const version='reelpick-10.1.1',assets=['scores.js','taste.js','index.html','install.js','app.js','catalog.js','credits.js','night.js','transfer.js','manifest.webmanifest','icon.png','small.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(version);
  await cache.addAll(assets.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})));

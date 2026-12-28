@@ -109,7 +109,7 @@ function filterLabel(){
 filterLabel();
 $('filters9').onclick=()=>{
  const d=$('options9'),draft=new Set(excluded9);
- d.replaceChildren();node('h2','Recommendation filters',d);
+ d.replaceChildren();const heading=node('h2','Recommendation filters',d);heading.tabIndex=-1;heading.setAttribute('autofocus','');
  function select10(label,values,index){
  const l=node('label',label,d),el=node('select','',l);
  values.forEach(v=>node('option',v,el));el.selectedIndex=index;return el
@@ -130,7 +130,7 @@ $('filters9').onclick=()=>{
  draw();
  const bar=node('div','',d);bar.className='row';
  action('Reset',()=>{draft.clear();year.selectedIndex=rating.selectedIndex=0;draw()},bar);action('Cancel',()=>d.close(),bar);
- action('Apply',()=>{limits10=[year.selectedIndex,thresholds[rating.selectedIndex]];localStorage.setItem("limits10",JSON.stringify(limits10));excluded9=[...draft];localStorage.setItem('reelSkip',JSON.stringify(excluded9));filterLabel();d.close();refreshFilters()},bar).className='primary';d.showModal()
+ action('Apply',()=>{limits10=[year.selectedIndex,thresholds[rating.selectedIndex]];localStorage.setItem("limits10",JSON.stringify(limits10));excluded9=[...draft];localStorage.setItem('reelSkip',JSON.stringify(excluded9));filterLabel();d.close();refreshFilters()},bar).className='primary';d.showModal();heading.focus({preventScroll:true});d.scrollTop=0
 };
 
 
