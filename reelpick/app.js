@@ -306,7 +306,7 @@ function openTitle(x){
  const item=library.get(x.id),pct=percent10(x);
  matchInfo.textContent=pct&&item?[pct,pct.includes('%')?affinity(item).why:''].filter(Boolean).join(' · '):''
  }
- explain();saveButtons(x,details);feedback(x,details,explain);
+ explain();const tracker=x.type==='series'?node('div','Loading episodes…',details):null;if(tracker)tracker.className='tracker14';saveButtons(x,details);feedback(x,details,explain);
  const pauseButton=action(paused(x)?'Undo tonight’s skip':'Not tonight',()=>{
  pause11(x);pauseButton.textContent=paused(x)?'Undo tonight’s skip':'Not tonight';
  if(['For you','Daily picks','Hidden gems','Similar','Recent picks'].includes(currentView))refreshFilters()
@@ -318,6 +318,7 @@ function openTitle(x){
  const box=node('div','Checking services…',details);node('p','',details);link(x.t,details);
  details.showModal();details.scrollTop=0;
  get(api+'/meta/'+x.type+'/'+x.id+'.json').then(({meta:m})=>{
+  if(tracker){cache14.delete(x.id);tracker14(tracker,x,m)}
   credits[x.id]={cast:Array.isArray(m.cast)?m.cast:[],director:Array.isArray(m.director)?m.director:[]};
   if(preferences[x.id]){preferences[x.id].people=credits[x.id];profile9=null;localStorage.setItem('reelFeedback',JSON.stringify(preferences))}
   const people=credits[x.id];if(!about.parentElement)return;if(people.cast.length)node('p','Cast · '+people.cast.slice(0,4).join(', '),about.parentElement);
@@ -327,7 +328,7 @@ function openTitle(x){
   plot.textContent=m.description||'No description supplied.';
   const id=m.trailers?.find(v=>v.type==='Trailer')?.source||m.trailerStreams?.[0]?.ytId;
   if(/^[\w-]{11}$/.test(id||'')){trailer.href='https://www.youtube.com/watch?v='+id;trailer.textContent='▶ Trailer'}
- }).catch(()=>plot.textContent='Title information unavailable right now.');
+ }).catch(()=>{plot.textContent='Title information unavailable right now.';if(tracker)tracker14(tracker,x,null)});
  get('https://watchhub.strem.io/stream/'+x.type+'/'+x.id+(x.type==='series'?':1:1':'')+'.json').then(r=>offers(r.streams,box)).catch(()=>{box.textContent='Couldn’t reach WatchHub. Try JustWatch below.'})
 }
 $('q').oninput=()=>{
@@ -396,7 +397,8 @@ function entries(){
 function displayShelf(){
  shelf.replaceChildren();action('Done',()=>shelf.close(),shelf);node('h2','My library',shelf);
  const nav=node('nav','',shelf);
- for(const label of ['Watchlist','Together','History','Feedback'])action(label,()=>{section=label;displayShelf();shelf.scrollTop=0},nav).className=section===label?'on':'';
+ for(const label of ['Watchlist','Series','Together','History','Feedback'])action(label,()=>{section=label;displayShelf();shelf.scrollTop=0},nav).className=section===label?'on':'';
+ if(section==='Series')return seriesShelf14();
  const items=entries();
  node('p',({Watchlist:'Open a title to add it to either list on this device. Both lists appear here.',Together:'Unwatched picks you both saved on this device. Disliked titles are skipped.',History:'Dates show when you marked a title watched. Tap Watched again to undo.',Feedback:'Your ratings on this device. Tap a selection to undo it.'})[section],shelf);
  if(!items.length)node('p',section==='Together'?'Add the same title to both lists to find a match.':'Nothing here yet.',shelf);
@@ -577,6 +579,7 @@ async function discover(mode,seed){currentView=mode;currentSeed=seed;
  const token=++seq;clearTimeout(timer);tabs(mode);$('q').value='';$('hero').hidden=true;$('reset').hidden=false;$('moods').hidden=true;
  $('heading').textContent=mode==='Browse'?seed.name:seed?'More like '+seed.t:mode;
  grid.replaceChildren();panelInfo.replaceChildren();window.scrollTo(0,0);
+ if(mode==='TV calendar')return calendar14(token);
  if(mode==='Compare costs')return costs(token);
  if(mode==='Coming soon'){
  node('p','Upcoming U.S. streaming premieres by date and provider.',panelInfo);
@@ -687,7 +690,7 @@ function costs(token){
 $('home12').onclick=()=>{genre='All';render();window.scrollTo(0,0)};
 $('browse12').onclick=()=>$('menu12').showModal();
 $('more12').onclick=()=>$('tools12').showModal();
-for(const name of ['For you','Daily picks','Trending','New releases','Hidden gems','Recent picks','Taste','Coming soon','Leaving soon','Compare costs']){
+for(const name of ['For you','Daily picks','TV calendar','Trending','New releases','Hidden gems','Recent picks','Taste','Coming soon','Leaving soon','Compare costs']){
  action(name,()=>{$('menu12').close();discover(name)},$('links12'))
 }
 $('tools12').addEventListener('click',e=>{if(e.target.closest('.menuGrid button'))$('tools12').close()},true);

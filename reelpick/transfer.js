@@ -1,4 +1,4 @@
-const keys8=['reel','reelLists','reelFeedback','reelCosts','onlyPlans','hideSeen','reelSkip','limits10','skips13'];
+const keys8=['reel','reelLists','reelFeedback','reelCosts','onlyPlans','hideSeen','reelSkip','limits10','skips13','series14'];
 function snapshot8(){
  return Object.fromEntries(keys8.filter(k=>localStorage.getItem(k)!==null).map(k=>[k,JSON.parse(localStorage.getItem(k))]))
 }
@@ -18,6 +18,10 @@ function combine8(old,data){
  if(!map(v))throw Error();
  result[k]={...old[k]};
  for(const [id,x] of Object.entries(v)){
+ if(k==='series14'){
+ if(!map(x)||!/^tt[0-9]+$/.test(id)||id!==x.id||x.type!=='series'||typeof x.t!=='string'||!states14.includes(x.state)||!Number.isFinite(x.updated)||!Array.isArray(x.seen)||x.seen.some(v=>typeof v!=='string'||!/^S[0-9]+E[0-9]+$/.test(v)))throw Error();
+ result[k][id]={...x,seen:[...new Set(x.seen)]};continue
+ }
  if(k==='skips13'){
  if(!/^tt[0-9]+$/.test(id)||!Array.isArray(x)||x.length>4||!x.every(t=>Number.isSafeInteger(t)&&t>=0&&t<=Date.now()+86400000))throw Error();
  result[k][id]=x;continue
@@ -55,7 +59,7 @@ $('file8').onchange=async e=>{
  const backup=JSON.parse(await file.text(),(k,v)=>['__proto__','constructor','prototype'].includes(k)?undefined:v);
  if(backup.reelpick!==1)throw Error();
  const d=backup.data;combine8(snapshot8(),d);
- node('p',(d.reel||[]).length+' services · '+Object.keys(d.reelLists||{}).length+' saved titles · '+Object.keys(d.reelFeedback||{}).length+' feedback records. Lists and services merge. Imported settings, prices and matching ratings take priority.',report);
+ node('p',(d.reel||[]).length+' services · '+Object.keys(d.reelLists||{}).length+' saved titles · '+Object.keys(d.reelFeedback||{}).length+' feedback records · '+Object.keys(d.series14||{}).length+' tracked shows. Imported series progress replaces matching shows. Lists and services merge. Imported settings, prices and matching ratings take priority.',report);
  action('Confirm import',()=>{try{commit8(combine8(snapshot8(),d));location.reload()}catch{report.textContent='Import failed. Check available storage.'}},report).className='primary'
  }catch{report.textContent='Choose a valid Reelpick JSON backup.'}
 };
