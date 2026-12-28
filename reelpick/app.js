@@ -40,7 +40,7 @@ let mine=JSON.parse(localStorage.getItem('reel')||'[]'),genre='All',last,timer,s
 function node(tag,label,parent){let e=document.createElement(tag);e.textContent=label;parent.append(e);return e}
 function link(t,parent){let a=node('a','Check JustWatch ↗',parent);a.href='https://www.justwatch.com/us/search?q='+encodeURIComponent(t);a.target='_blank';a.rel='noopener'}
 function poster(x,parent){
- const img=node('img','',parent);img.className='cover';img.alt='';img.loading='lazy';img.onerror=()=>{img.onerror=null;img.removeAttribute('src')};img.src='https://images.metahub.space/poster/small/'+x.id+'/img'
+ const img=node('img','',parent);img.className='cover';img.alt='';img.loading='lazy';img.onerror=()=>{img.onerror=null;const cover=document.createElement('span');cover.textContent=x.t;cover.className='cover noArt';cover.setAttribute('aria-hidden','true');cover.style.setProperty('--hue',String(+(x.id.slice(-3))%360));img.replaceWith(cover)};img.src='https://images.metahub.space/poster/small/'+x.id+'/img'
 }
 function card(x,parent=$('list')){
  const a=node('article','',parent);a.className='tile';poster(x,a);const body=node('div','',a);
@@ -68,11 +68,23 @@ function refreshFilters(){
  else if(currentView==='Home')render();
  else discover(currentView,currentSeed);
 }
+function rails12(rows){
+ grid.classList.add('rails');
+ const groups=genre==='All'?genres.slice(1).map(g=>[g,rows.filter(x=>x.g===g)]):[['Movies',rows.filter(x=>x.min)],['Series',rows.filter(x=>!x.min)]];
+ for(const [name,group] of groups){
+ if(!group.length)continue;
+ node('h3',name,grid);
+ const rail=node('div','',grid);rail.className='rail';rail.setAttribute('aria-label',name);
+ for(const x of group){
+ const b=action('',()=>openTitle(x),rail);poster(x,b);node('strong',x.t,b);node('span',[x.min?'Movie':'Series',x.s].join(' · '),b)
+ }
+ }
+}
 function render(){currentView='Home';tabs('Home');
 seq++;clearTimeout(timer);$('notice').replaceChildren();$('q').value='';$('list').replaceChildren();$('hero').hidden=false;$('reset').hidden=true;$('moods').hidden=false;$('moods').replaceChildren();
 $('services').textContent='My services'+(mine.length?' · '+mine.length:'');
 genres.forEach(g=>{let b=node('button',g,$('moods'));b.className=g===genre?'on':'';b.onclick=()=>{genre=g;render()}});
-$('heading').textContent=mine.length?'On your services':'Movies & shows';
+$('heading').textContent=mine.length?'Picks for your services':'Movies & shows';
 const filtered=filtersActive();
 let rows=filtered?[...library.values()].filter(x=>genre==='All'||x.tags.includes(genre)):(onlyPlans&&mine.length?data.filter(x=>genre==='All'||x.g===genre):pool());
 rows=rows.filter(visible);
@@ -82,7 +94,7 @@ if((filtered||onlyPlans)&&mine.length){
  planPage(rows,seq);return
 }
 if(filtered)panelInfo.textContent=rows.length.toLocaleString()+' matching titles';
-else rows.sort((a,b)=>genres.indexOf(a.g)-genres.indexOf(b.g));
+else return rails12(rows);
 function more(){rows.splice(0,filtered?20:80).forEach(x=>card(x));if(rows.length){const b=action('Show more',()=>{b.remove();more()},grid)}}
 more()
 }
@@ -263,6 +275,7 @@ function offers(rows,host){
  }
 }
 function openTitle(x){
+ details.style.setProperty('--art','url("https://images.metahub.space/background/medium/'+x.id+'/img")');
  details.replaceChildren();const top=node('div','',details);top.className='row';
  node('small',x.type==='movie'?'MOVIE':'SERIES',top);action('Done',()=>details.close(),top);
  const about=node('div','',details);about.className='about';poster(x,about);
@@ -438,10 +451,9 @@ function affinity(x,seed){
 }
 function tabs(active){
  $('discover').replaceChildren();
- for(const name of ['Home','Trending','New releases','For you','Hidden gems','Recent picks','Taste','Coming soon','Leaving soon','Compare costs']){
- const button=action(name,()=>name==='Home'?render():discover(name),$('discover'));
- button.className=name===active?'on':''
- }
+ grid.classList.remove('rails');
+ $('home12').setAttribute('aria-current',active==='Home'?'page':'false');
+ $('browse12').setAttribute('aria-current',active==='Home'?'false':'page');
  if(['Home','Trending','New releases','For you','Hidden gems'].includes(active)){
  const redraw=()=>active==='Home'?render():discover(active);
  if(mine.length){
@@ -508,7 +520,7 @@ function related(seed){
 async function discover(mode,seed){currentView=mode;currentSeed=seed;
  const token=++seq;clearTimeout(timer);tabs(mode);$('q').value='';$('hero').hidden=true;$('reset').hidden=false;$('moods').hidden=true;
  $('heading').textContent=mode==='Browse'?seed.name:seed?'More like '+seed.t:mode;
- grid.replaceChildren();panelInfo.replaceChildren();$('discover').scrollIntoView({block:'start'});
+ grid.replaceChildren();panelInfo.replaceChildren();window.scrollTo(0,0);
  if(mode==='Compare costs')return costs(token);
  if(mode==='Coming soon'){
  node('p','Upcoming U.S. streaming premieres by date and provider.',panelInfo);
@@ -612,3 +624,11 @@ function costs(token){
 
 
 
+
+$('home12').onclick=()=>{genre='All';render();window.scrollTo(0,0)};
+$('browse12').onclick=()=>$('menu12').showModal();
+$('more12').onclick=()=>$('tools12').showModal();
+for(const name of ['For you','Trending','New releases','Hidden gems','Recent picks','Taste','Coming soon','Leaving soon','Compare costs']){
+ action(name,()=>{$('menu12').close();discover(name)},$('links12'))
+}
+$('tools12').addEventListener('click',e=>{if(e.target.closest('.menuGrid button'))$('tools12').close()},true);
