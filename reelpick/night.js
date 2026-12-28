@@ -26,7 +26,7 @@ function nightSetup(){
  function available(){
  const choices=(source.selectedIndex===3?Object.values(saves).map(x=>library.get(x.id)||{...x,tags:[]}):[...library.values()]).filter(x=>{
  const levels=limits[x.id.slice(2)];
- return (!runtime.selectedIndex||x.min>0&&x.min<=parseInt(runtime.value))&&(!genre9.selectedIndex||x.tags.includes(genre9.value))&&allowed9(x)&&!preferences[x.id]?.seen&&!preferences[x.id]?.no&&(source.selectedIndex>=2||x.type===['movie','series'][source.selectedIndex])&&(!pace.selectedIndex||pace.value===tempo(x))&&filters.every((el,i)=>!el.selectedIndex||levels&&Number(levels[i])<=el.selectedIndex)
+ return (!runtime.selectedIndex||x.min>0&&x.min<=parseInt(runtime.value))&&(!genre9.selectedIndex||x.tags.includes(genre9.value))&&allowed9(x)&&!paused(x)&&!preferences[x.id]?.seen&&!preferences[x.id]?.no&&(source.selectedIndex>=2||x.type===['movie','series'][source.selectedIndex])&&(!pace.selectedIndex||pace.value===tempo(x))&&filters.every((el,i)=>!el.selectedIndex||levels&&Number(levels[i])<=el.selectedIndex)
  });
  return choices
  }
@@ -136,3 +136,4 @@ $('filters9').onclick=()=>{
 
 
 render();if(!localStorage.getItem('reel'))$('services').click();
+
