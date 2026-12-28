@@ -1,9 +1,9 @@
-const shows14=JSON.parse(localStorage.getItem('series14')||'{}');
+const shows14=JSON.parse(storage16.getItem('series14')||'{}');
 const states14=['Watching','Completed','Abandoned'];
 const cache14=new Map();
 function episodes14(m){
  const unique=new Map();
- for(const v of m.videos||[]){
+ for(const v of m?.videos||[]){
  const s=Number(v.season),e=Number(v.number??v.episode);
  if(!Number.isInteger(s)||!Number.isInteger(e)||s<1||e<1)continue;
  const key='S'+s+'E'+e;
@@ -21,7 +21,7 @@ function tracker14(host,x,m){
  const before=shows14[id];
  if(state)shows14[id]={id,t:x.t,type:'series',state,seen:[...seen],updated:Date.now()};
  else delete shows14[id];
- try{localStorage.setItem('series14',JSON.stringify(shows14))}
+ try{storage16.setItem('series14',JSON.stringify(shows14))}
  catch{if(before)shows14[id]=before;else delete shows14[id];node('p','Storage full. Your change could not be saved.',host);return}
  undo=before||false;draw()
  }

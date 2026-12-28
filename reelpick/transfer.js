@@ -1,13 +1,14 @@
 const keys8=['reel','reelLists','reelFeedback','reelCosts','onlyPlans','hideSeen','reelSkip','limits10','skips13','series14'];
 function snapshot8(){
- return Object.fromEntries(keys8.filter(k=>localStorage.getItem(k)!==null).map(k=>[k,JSON.parse(localStorage.getItem(k))]))
+ return Object.fromEntries(keys8.filter(k=>storage16.getItem(k)!==null).map(k=>[k,JSON.parse(storage16.getItem(k))]))
 }
 function combine8(old,data){
  const map=x=>x&&typeof x==='object'&&!Array.isArray(x);
+ if(viewer.level)for(const key of ['reelFeedback','reelLists','series14','skips13'])if(Object.keys(data[key]||{}).some(id=>!permits16(id)))throw Error();
  if(!map(data)||!Object.keys(data).some(k=>keys8.includes(k)))throw Error();
  const result={...old};
  for(const k of keys8){
- if(!(k in data))continue;
+ if(!(k in data)||viewer.level&&['reel','reelCosts'].includes(k))continue;
  const v=data[k];
  if(k==='limits10'){if(!Array.isArray(v)||v.length!==2||!years10[v[0]]||!Number.isInteger(v[0])||![0,5,6,6.5,7,7.5,8,8.5,9].includes(v[1]))throw Error();result[k]=v}else if(k==='reelSkip'){if(!Array.isArray(v)||v.some(t=>!options9.includes(t)))throw Error();result[k]=v}else if(k==='reel'){
  if(!Array.isArray(v)||v.some(s=>!services.includes(s)))throw Error();
@@ -39,8 +40,8 @@ function combine8(old,data){
 }
 function commit8(next){
  const prev=snapshot8();
- try{for(const k of keys8)if(k in next)localStorage.setItem(k,JSON.stringify(next[k]))}
- catch(e){for(const k of keys8)localStorage.removeItem(k);for(const [k,v] of Object.entries(prev))localStorage.setItem(k,JSON.stringify(v));throw e}
+ try{for(const k of keys8)if(k in next)storage16.setItem(k,JSON.stringify(next[k]))}
+ catch(e){for(const k of keys8)storage16.removeItem(k);for(const [k,v] of Object.entries(prev))storage16.setItem(k,JSON.stringify(v));throw e}
 }
 const transfer=$('transfer'),report=$('report8');
 function open8(){if($('setup').open)$('setup').close();transfer.showModal()}

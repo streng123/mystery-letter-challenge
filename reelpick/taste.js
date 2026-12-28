@@ -17,7 +17,7 @@ function training(type="both"){
  for(const [x] of sorted){if(deck.length>=10)break;if(!deck.includes(x))deck.push(x)}
  const stack=[];
  function persist(){
- profile9=null;localStorage.setItem('reelFeedback',JSON.stringify(preferences))
+ profile9=null;storage16.setItem('reelFeedback',JSON.stringify(preferences))
  }
  function draw(){
  taste.replaceChildren();taste.scrollTop=0;

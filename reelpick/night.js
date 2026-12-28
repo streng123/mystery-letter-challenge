@@ -92,10 +92,11 @@ $('count7').textContent=library.size.toLocaleString()+' QUIZ TITLES'
 
 
 const options9=['Horror','Crime','Thriller','War','Romance','Animation','Documentary','Supernatural','Revenge','Outlaws','Heist','Conspiracy','Survival','Investigation','Coming of age','Competition'];
-let excluded9=JSON.parse(localStorage.getItem('reelSkip')||'[]');
+let excluded9=JSON.parse(storage16.getItem('reelSkip')||'[]');
 const years10=['All years','Before 1980','1980s','1990s','2000s','2010s','2020s'];
-let limits10=JSON.parse(localStorage.getItem('limits10')||'[0,0]');
+let limits10=JSON.parse(storage16.getItem('limits10')||'[0,0]');
 function allowed9(x){
+ if(!x||!permits16(x.id))return false;
  const [era,min]=limits10,y=parseInt(x.year);
  if(min&&!(scores10[x.id]>=min))return false;
  if(era&&(!y||(era===1?y>=1980:Math.floor(y/10)*10!==1960+10*era)))return false;
@@ -130,10 +131,10 @@ $('filters9').onclick=()=>{
  draw();
  const bar=node('div','',d);bar.className='row';
  action('Reset',()=>{draft.clear();year.selectedIndex=rating.selectedIndex=0;draw()},bar);action('Cancel',()=>d.close(),bar);
- action('Apply',()=>{limits10=[year.selectedIndex,thresholds[rating.selectedIndex]];localStorage.setItem("limits10",JSON.stringify(limits10));excluded9=[...draft];localStorage.setItem('reelSkip',JSON.stringify(excluded9));filterLabel();d.close();refreshFilters()},bar).className='primary';d.showModal();heading.focus({preventScroll:true});d.scrollTop=0
+ action('Apply',()=>{limits10=[year.selectedIndex,thresholds[rating.selectedIndex]];storage16.setItem("limits10",JSON.stringify(limits10));excluded9=[...draft];storage16.setItem('reelSkip',JSON.stringify(excluded9));filterLabel();d.close();refreshFilters()},bar).className='primary';d.showModal();heading.focus({preventScroll:true});d.scrollTop=0
 };
 
 
 
-render();if(!localStorage.getItem('reel'))$('services').click();
+render();if(!viewer.level&&!storage16.getItem('reel'))$('services').click();
 

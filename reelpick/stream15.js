@@ -1,4 +1,4 @@
-const records15=JSON.parse(localStorage.getItem('streams15')||'{}');
+const records15=JSON.parse(storage16.getItem('streams15')||'{}');
 const errors15=new Set();
 let active15=null,tab15='Watchlist';
 const tracked15=()=>({...Object.fromEntries(Object.entries(shows14).filter(([,v])=>v.state==='Watching')), ...saves});
@@ -7,7 +7,7 @@ function save15(){
  const keep=new Set(Object.keys(tracked15()));
  const others=Object.keys(records15).filter(k=>!keep.has(k)).sort((a,b)=>records15[b].at-records15[a].at);
  for(const k of others.slice(300))delete records15[k];
- try{localStorage.setItem('streams15',JSON.stringify(records15))}catch{ $('alert15').textContent='Storage full · Checks saved for this session only';$('alert15').hidden=false;return }
+ try{storage16.setItem('streams15',JSON.stringify(records15))}catch{ $('alert15').textContent='Storage full · Checks saved for this session only';$('alert15').hidden=false;return }
  badge15()
 }
 function badge15(){
