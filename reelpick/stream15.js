@@ -17,7 +17,8 @@ function badge15(){
 }
 function observe15(x,rows){
  if(!Array.isArray(rows)||!x?.id||!x.t)return;
- const names=[...new Set(rows.filter(z=>z.name&&included(z.title)).map(z=>serviceName(z.name)).filter(n=>services.includes(n)))];
+ const names=[...new Set(rows.filter(z=>z.name&&subscription17(z)).map(z=>serviceName(z.name)).filter(n=>services.includes(n)))];
+ paint17(x.id,names);
  const old=records15[x.id],now=Date.now(),events=old?.events||[];
  if(old){
  for(const service of services){

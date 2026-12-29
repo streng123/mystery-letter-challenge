@@ -13,7 +13,7 @@ function logSkip(x,undo){
 }
 function fit13(x,base){
  const model=profile(x.type);
- const tags=[...new Set(x.tags||[])];
+ const tags=x.tags||[];
  let genre=0,soft=0;
  for(const tag of tags){
  genre+=Math.tanh((model.genres.get(tag)||0)/3);
@@ -63,13 +63,14 @@ let mine=JSON.parse(storage16.getItem('reel')||'[]'),genre='All',last,timer,seq=
 function node(tag,label,parent){let e=document.createElement(tag);e.textContent=label;parent.append(e);return e}
 function link(t,parent){let a=node('a','Check JustWatch ↗',parent);a.href='https://www.justwatch.com/us/search?q='+encodeURIComponent(t);a.target='_blank';a.rel='noopener'}
 function poster(x,parent){
+ if(!parent.classList.contains('swipe'))parent=wrap17(x,parent);
  const img=node('img','',parent);img.className='cover';img.alt='';img.loading='lazy';img.onerror=()=>{img.onerror=null;const cover=document.createElement('span');cover.textContent=x.t;cover.className='cover noArt';cover.setAttribute('aria-hidden','true');cover.style.setProperty('--hue',String(+(x.id.slice(-3))%360));img.replaceWith(cover)};img.src='https://images.metahub.space/poster/small/'+x.id+'/img'
 }
 function card(x,parent=$('list')){
  if(!permits16(x.id))return;
  const a=node('article','',parent);a.className='tile';poster(x,a);const body=node('div','',a);
  node('small',[x.type==='movie'?'MOVIE':'SERIES',parent===grid&&currentView==='Family picks'?'':percent10(x)].filter(Boolean).join(' · '),body);node('h3',x.t,body);
- node('p',[x.year,scores10[x.id]&&"★ "+scores10[x.id]+" IMDb",x.g,x.min&&x.min+' min',x.s&&(x.checked?'Listed · ':'Suggested · ')+x.s].filter(Boolean).join(' · '),body);
+ node('p',[x.year,scores10[x.id]&&"★ "+scores10[x.id]+" IMDb",x.g,x.min&&x.min+' min',x.checked&&x.s?'Included · '+x.s:''].filter(Boolean).join(' · '),body);
  if(x.why&&parent===$('list'))remember10(x);if(x.why)node('p',x.why,body).className='why';const b=node('button','Where to watch →',body);b.setAttribute('aria-label','Where to watch '+x.t);if(currentView==='Search'&&parent===$('list'))action('Find similar',e=>{e.stopPropagation();discover('Similar',x)},body);
  a.onclick=()=>openTitle(x)
 }
@@ -100,7 +101,7 @@ function rails12(rows){
  node('h3',name,grid);
  const rail=node('div','',grid);rail.className='rail';rail.setAttribute('aria-label',name);
  for(const x of group){
- const b=action('',()=>openTitle(x),rail);poster(x,b);node('strong',x.t,b);node('span',[x.min?'Movie':'Series',x.s].join(' · '),b)
+ const b=action('',()=>openTitle(x),rail);poster(x,b);node('strong',x.t,b);node('span',x.type==='movie'?'Movie':'Series',b)
  }
  }
 }
@@ -108,7 +109,7 @@ function render(){currentView='Home';tabs('Home');
 seq++;clearTimeout(timer);$('notice').replaceChildren();$('q').value='';$('list').replaceChildren();$('hero').hidden=false;$('reset').hidden=true;$('moods').hidden=false;$('moods').replaceChildren();
 $('services').textContent='My services'+(mine.length?' · '+mine.length:'');
 genres.forEach(g=>{let b=node('button',g,$('moods'));b.className=g===genre?'on':'';b.onclick=()=>{genre=g;render()}});
-$('heading').textContent=mine.length?'Picks for your services':'Movies & shows';
+$('heading').textContent=onlyPlans&&mine.length?'On your services':mine.length?'Suggested for your services':'Movies & shows';
 const filtered=viewer.level||filtersActive();
 let rows=filtered?[...library.values()].filter(x=>genre==='All'||x.tags.includes(genre)):(onlyPlans&&mine.length?data.filter(x=>genre==='All'||x.g===genre):pool());
 rows=rows.filter(visible);
@@ -136,7 +137,7 @@ for(const x of data){
  const existing=library.get(x.id);
  library.set(x.id,{...existing,...x,min:x.min||existing?.min||0,tags:[...new Set([x.g,...(existing?.tags||[])])]})
 }
-const age={};
+const age=family17;
 for(const [rating,ids] of Object.entries({
  'G':'0120917 0338348 0032138 0104940',
  'PG':'0099785 0319343 0170016 2709692 0111070 2990140 0107688 0113497 5097410 10187208 11540284 0304141 0093779 11057644 0083866 0477347 0102057 0245429 0089218 0085334 0110527 0241527 0363771 4729430 2404465 2948356 3521164 1490017 7214954 8115900 3794354',
@@ -145,7 +146,7 @@ for(const [rating,ids] of Object.entries({
 for(const x of library.values()){
  if(!permits16(x.id)){library.delete(x.id);continue}
  x.tags=x.tags||[x.g];x.g=x.tags.slice(0,3).join(' · ');x.age=age[x.id];
- if(x.age)x.tags.push('Family');
+ if(x.age&&!x.tags.includes('Family'))x.tags.push('Family');
 }
 function feedback(x,parent,after){
  const box=node('div','',parent);box.className='votes';
@@ -168,10 +169,8 @@ async function check(x){
  const key=mine.join('|')+x.id;const old=cache.get(key);
  if(old&&Date.now()-old.time<600000)return old.value;
  try{
- const r=await fetch('https://watchhub.strem.io/stream/'+x.type+'/'+x.id+(x.type==='series'?':1:1':'')+'.json',{signal:AbortSignal.timeout(5200)});
- if(!r.ok)return null;
- const rows=(await r.json()).streams;observe15(x,rows);
- const value=rows.find(z=>included(z.title)&&mine.includes(serviceName(z.name)))?.name||'';
+ const rows=(await lookup17(x)).streams;observe15(x,rows);
+ const value=rows.find(z=>subscription17(z)&&mine.includes(serviceName(z.name)))?.name||'';
  cache.set(key,{time:Date.now(),value});return value
  }catch{return null}
 }
@@ -254,18 +253,18 @@ function external(label,url,host){
 }
 function serviceName(name){
  const aliases={'amazon prime video':'Prime Video','amazon prime video with ads':'Prime Video','max':'HBO Max','apple tv+':'Apple TV','peacock premium':'Peacock','peacock premium plus':'Peacock','paramount plus':'Paramount+','netflix standard with ads':'Netflix'};
- return aliases[name.toLowerCase()]||name
+ name=String(name||'').trim();return aliases[name.toLowerCase()]||services.find(s=>s.toLowerCase()===name.toLowerCase())||name
 }
 function included(title){
- return /subscription|flat[ -]?rate/i.test(title||'')&&!/trial|extra fee|add[ -]?on|not included/i.test(title)
+ return /subscription|flat[ -]?rate/i.test(title||'')&&!/trial|extra fee|additional|add[ -]?on|not included|not available|\b(?:rent|buy|purchase)\b/i.test(title)
 }
 function offers(rows,host){
  const groups={'Your subscriptions':[],'Subscription':[],'Free or with ads':[],'Rent':[],'Buy':[],'Other options':[]};
  for(const row of rows){
   if(!row.name||!/^https:\/\//i.test(row.externalUrl))continue;
   const title=row.title||'',keys=[];
-  if(included(title))keys.push(mine.includes(serviceName(row.name))?'Your subscriptions':'Subscription');
-  if(/free|with ads/i.test(title))keys.push('Free or with ads');
+  if(subscription17(row))keys.push(mine.includes(serviceName(row.name))?'Your subscriptions':'Subscription');
+  if(!included(title)&&!/trial/i.test(title)&&/\bfree\b|with ads/i.test(title))keys.push('Free or with ads');
   if(/rent/i.test(title))keys.push('Rent');
   if(/buy|purchase/i.test(title))keys.push('Buy');
   if(!keys.length)keys.push('Other options');
@@ -332,7 +331,7 @@ function openTitle(x){
   const id=m.trailers?.find(v=>v.type==='Trailer')?.source||m.trailerStreams?.[0]?.ytId;
   if(/^[\w-]{11}$/.test(id||'')){trailer.href='https://www.youtube.com/watch?v='+id;trailer.textContent='▶ Trailer'}
  }).catch(()=>{plot.textContent='Title information unavailable right now.';if(tracker)tracker14(tracker,x,null)});
- get('https://watchhub.strem.io/stream/'+x.type+'/'+x.id+(x.type==='series'?':1:1':'')+'.json').then(r=>{offers(r.streams,box);observe15(x,r.streams)}).catch(()=>{box.textContent='Couldn’t reach WatchHub. Try JustWatch below.'})
+ lookup17(x).then(r=>{offers(r.streams,box);if(x.type==='series')node('p','Based on season 1, episode 1. Other episodes may vary.',box);observe15(x,r.streams)}).catch(()=>{box.textContent='Couldn’t reach WatchHub. Try JustWatch below.'})
 }
 $('q').oninput=()=>{
  currentView='Search';tabs('');const t=$('q').value.trim(),id=++seq;clearTimeout(timer);if(!t)return render();
@@ -341,7 +340,15 @@ $('q').oninput=()=>{
  const names=people11(t);
  function showPeople(){if(names.length){const box=node('div','',notice);box.className='tags9';for(const name of names)action(name,()=>discover('Browse',{name}),box)}}
  showPeople();
- const local=[...library.values()].filter(x=>x.t.toLowerCase().includes(t.toLowerCase())&&visible(x)).slice(0,40);local.forEach(x=>card(x));if(viewer.level){notice.textContent=local.length+' family titles';showPeople();return}
+ const term=t.toLowerCase(),exactLocal=[],partial=[];
+ for(const x of library.values()){
+ const title=x.t.toLowerCase();
+ if(title.includes(term)&&visible(x)){
+ if(title===term)exactLocal.push(x);
+ else if(partial.length<40)partial.push(x)
+ }
+ }
+ const local=exactLocal.concat(partial).slice(0,40);local.forEach(x=>card(x));if(viewer.level){notice.textContent=local.length+' family titles';showPeople();return}
  timer=setTimeout(async()=>{
  const results=await Promise.allSettled(['movie','series'].map(async type=>{
  const r=await get(api+'/catalog/'+type+'/top/search='+encodeURIComponent(t)+'.json');
@@ -444,16 +451,17 @@ function profile(type){
  if(n)skipped.set(id,n);
  if(n>=2)for(const g of x.tags)skips.set(g,(skips.get(g)||0)+.25)
  }
- const genres=new Map(),byFeature=new Map();
+ const exposure=new Map(),genres=new Map(),byFeature=new Map();
  for(const [id,p] of Object.entries(preferences)){
  if(!p.like&&!p.no)continue;
  const item=library.get(id)||p;if(item.type!==type)continue;count++;
- for(const g of new Set(item.tags||[]))genres.set(g,(genres.get(g)||0)+(p.no?-1:1));
+ for(const g of new Set(item.tags||[])){exposure.set(g,(exposure.get(g)||0)+1);genres.set(g,(genres.get(g)||0)+(p.no?-1:1))}
  for(const k of features9(item,id,p)){
  if(!byFeature.has(k))byFeature.set(k,new Map());
  byFeature.get(k).set(id,p)
  }
  }
+ for(const [g,n] of genres)genres.set(g,3*n/(exposure.get(g)+2));
  return profile9[type]={genres,byFeature,count,skips,skipped}
 }
 function features9(x,id,p){
@@ -466,7 +474,8 @@ function similar9(x){
  return matches
 }
 function affinity(x,seed){
- let score=0,best=0,why='';
+ if(!seed&&!profile(x.type).byFeature.size)return {score:0,why:''};
+ let signals=0,score=0,best=0,why='';
  const candidates=seed?[[seed.id,seed]]:similar9(x);
  const here=credits[x.id]||{};
  for(const [id,p] of candidates){
@@ -480,11 +489,13 @@ function affinity(x,seed){
   const pace=tempo(x)&&tempo(x)===tempo(ref);
   const value=(director?4:0)+(actor?2.5:0)+(theme?4:0)+(genre?1:0);
   if(pace&&genre)score+=(!seed&&p.no?-0.4:0.4);
+  if(value>1)signals++;
   if(value>1)score+=(!seed&&p.no?-1:1)*value;
   if((seed||p.like)&&value>best){
    best=value;why=(director?'Director · '+director:actor?'Cast · '+actor:theme||genre)+' · '+(seed?'Also in ':'You liked ')+p.t;
   }
  }
+ if(!seed&&signals>1)score/=Math.sqrt(signals);
  return {score:Math.max(-10,Math.min(10,score)),why}
 }
 function tabs(active){
@@ -562,9 +573,14 @@ function daily13(){
  h=Math.imul(h^(h>>>16),2246822507);
  const match=affinity(x),base=fit13(x,match.score);
  const score=base+((h>>>0)/4294967296)*7+(scores10[x.id]||5)*.45+(mine.includes(x.s)?1.5:0);
- pools[x.type].push({score,x,why:match.why||'Daily pick · '+x.tags[0]})
+ const list=pools[x.type];
+ if(list.length===30&&score<=list[29].score)continue;
+ let at=list.length;
+ while(at&&list[at-1].score<score)at--;
+ list.splice(at,0,{score,x,why:match.why||'Daily pick · '+x.tags[0]});
+ if(list.length>30)list.pop()
  }
- for(const list of Object.values(pools))list.sort((a,b)=>b.score-a.score);
+
  const rows=[];
  for(let i=0;i<30;i++)for(const list of Object.values(pools))if(list[i])rows.push({...list[i].x,why:list[i].why});
  return rows.slice(0,onlyPlans&&mine.length?60:10)
@@ -574,7 +590,7 @@ function related(seed){
  return [...library.values()].filter(x=>allowed9(x)&&!paused(x)&&x.id!==seed?.id&&!preferences[x.id]?.no&&!preferences[x.id]?.seen).map(x=>{
  const common=[...new Set(x.tags)].filter(g=>tags.includes(g)).length;
  const match=affinity(x,seed);
- const favorite=x.tags.find(t=>profile(x.type).genres.get(t)>0);const why=match.why||(!seed&&favorite?'You like '+favorite:'')||(mine.includes(x.s)?'From your selected services':preferences[x.id]?.like?'You liked this':'Explore · '+x.tags[0]);
+ const favorite=x.tags.find(t=>profile(x.type).genres.get(t)>0);const why=match.why||(!seed&&favorite?'You like '+favorite:'')||(preferences[x.id]?.like?'You liked this':'Explore · '+x.tags[0]);
  return {x:{...x,why},score:seed?match.score+common*4+(common&&seed.type===x.type?1:0)+Math.random():rank(x,'',match.score)};
  }).filter(v=>!seed||v.score>=4).sort((a,b)=>b.score-a.score).map(v=>v.x)
 }
@@ -668,8 +684,8 @@ function costs(token){
  out.textContent='Checking '+(i+1)+' of '+titles.length+'…';
  await Promise.all(titles.slice(i,i+3).map(async x=>{
  try{
- const r=await get('https://watchhub.strem.io/stream/'+x.type+'/'+x.id+(x.type==='series'?':1:1':'')+'.json');
- observe15(x,r.streams);const mask=r.streams.reduce((m,z)=>{const n=plans.indexOf(serviceName(z.name));return n>=0&&included(z.title)?m|(1<<n):m},0);
+ const r=await lookup17(x);
+ observe15(x,r.streams);const mask=r.streams.reduce((m,z)=>{const n=plans.indexOf(serviceName(z.name));return n>=0&&subscription17(z)?m|(1<<n):m},0);
  if(mask){masks.push(mask);names.push(x.t)}else missing.push(x.t)
  }catch{failures++;missing.push(x.t)}
  }))
