@@ -1,4 +1,4 @@
-const version='reelpick-17.0.0',assets=['add170.js','add171.js','add172.js','add173.js','add174.js','providers17.js','viewers.js','stream15.js','series.js','expand.js','more13.js','scores.js','taste.js','index.html','install.js','app.js','catalog.js','credits.js','night.js','transfer.js','manifest.webmanifest','icon.png','small.png'];
+const version='reelpick-18.0.0',assets=['home18.js','add170.js','add171.js','add172.js','add173.js','add174.js','providers17.js','viewers.js','stream15.js','series.js','expand.js','more13.js','scores.js','taste.js','index.html','install.js','app.js','catalog.js','credits.js','night.js','transfer.js','manifest.webmanifest','icon.png','small.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(version);
  await cache.addAll(assets.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})));

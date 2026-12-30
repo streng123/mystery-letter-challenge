@@ -109,19 +109,7 @@ function render(){currentView='Home';tabs('Home');
 seq++;clearTimeout(timer);$('notice').replaceChildren();$('q').value='';$('list').replaceChildren();$('hero').hidden=false;$('reset').hidden=true;$('moods').hidden=false;$('moods').replaceChildren();
 $('services').textContent='My services'+(mine.length?' · '+mine.length:'');
 genres.forEach(g=>{let b=node('button',g,$('moods'));b.className=g===genre?'on':'';b.onclick=()=>{genre=g;render()}});
-$('heading').textContent=onlyPlans&&mine.length?'On your services':mine.length?'Suggested for your services':'Movies & shows';
-const filtered=viewer.level||filtersActive();
-let rows=filtered?[...library.values()].filter(x=>genre==='All'||x.tags.includes(genre)):(onlyPlans&&mine.length?data.filter(x=>genre==='All'||x.g===genre):pool());
-rows=rows.filter(visible);
-if(!rows.length){panelInfo.textContent='No matching titles. Try All or change your filters.';return}
-if(((filtered&&!viewer.level)||onlyPlans)&&mine.length){
- rows.sort((a,b)=>Number(mine.includes(b.s))-Number(mine.includes(a.s)));
- planPage(rows,seq);return
-}
-if(filtered)panelInfo.textContent=rows.length.toLocaleString()+' matching titles';
-else return rails12(rows);
-function more(){rows.splice(0,filtered?20:80).forEach(x=>card(x));if(rows.length){const b=action('Show more',()=>{b.remove();more()},grid)}}
-more()
+home18(seq)
 }
 const quiz=$('quiz');
 let historySteps=[];
@@ -205,6 +193,7 @@ function rank(x,who,base=affinity(x).score){
  return score
 }
 function choose(items,answers){
+ if(answers[0]==='Surprise me'){const fresh=items.filter(x=>!recent10.includes(x.id)&&!preferences[x.id]?.like);if(fresh.length)items=fresh}
  const queue=items.map(x=>[rank(x,answers[0]),x]).sort((a,b)=>b[0]-a[0]).map(pair=>pair[1]);
  if(queue.length>1&&queue[0].id===last?.id)queue.push(queue.shift());
  const ready=[],unknown=[];
@@ -308,9 +297,11 @@ function openTitle(x){
  const item=library.get(x.id),pct=percent10(x);
  matchInfo.textContent=pct&&item?[pct,pct.includes('%')?affinity(item).why:''].filter(Boolean).join(' · '):''
  }
- explain();const tracker=x.type==='series'?node('div','Loading episodes…',details):null;if(tracker)tracker.className='tracker14';saveButtons(x,details);feedback(x,details,explain);
+ explain();const tracker=x.type==='series'?node('div','Loading episodes…',details):null;if(tracker)tracker.className='tracker14';saveButtons(x,details);let changed18=false;
+ feedback(x,details,()=>{changed18=true;explain()});
+ details.addEventListener('close',()=>{if(changed18&&currentView==='Home'&&!quiz.open&&!shelf.open)render()},{once:true});
  const pauseButton=action(paused(x)?'Undo tonight’s skip':'Not tonight',()=>{
- pause11(x);pauseButton.textContent=paused(x)?'Undo tonight’s skip':'Not tonight';
+ changed18=true;pause11(x);pauseButton.textContent=paused(x)?'Undo tonight’s skip':'Not tonight';
  if(['For you','Daily picks','Hidden gems','Similar','Recent picks'].includes(currentView))refreshFilters()
  },details);
  action('More like this',()=>{details.close();quiz.close();shelf.close();$("night").close();discover('Similar',x)},details);external('Parents’ guide ↗','https://www.imdb.com/title/'+x.id+'/parentalguide/',details);
@@ -329,7 +320,7 @@ function openTitle(x){
   rating.textContent=parseFloat(m.imdbRating)?'★ '+m.imdbRating+' / 10 · IMDb':'';
   plot.textContent=m.description||'No description supplied.';
   const id=m.trailers?.find(v=>v.type==='Trailer')?.source||m.trailerStreams?.[0]?.ytId;
-  if(/^[\w-]{11}$/.test(id||'')){trailer.href='https://www.youtube.com/watch?v='+id;trailer.textContent='▶ Trailer'}
+  if(/^[\w-]{11}$/.test(id||'')){trailer18(trailer,id,about)}
  }).catch(()=>{plot.textContent='Title information unavailable right now.';if(tracker)tracker14(tracker,x,null)});
  lookup17(x).then(r=>{offers(r.streams,box);if(x.type==='series')node('p','Based on season 1, episode 1. Other episodes may vary.',box);observe15(x,r.streams)}).catch(()=>{box.textContent='Couldn’t reach WatchHub. Try JustWatch below.'})
 }
@@ -556,7 +547,7 @@ function stats11(type='movie'){
  }
 }
 $('instant').onclick=()=>{
- if(!mine.length&&!viewer.level){$('services').click();return}
+ 
  historySteps=[];quiz.showModal();
  const movies=[...library.values()].filter(x=>x.type==='movie'&&allowed9(x)&&!paused(x)&&!preferences[x.id]?.no&&!preferences[x.id]?.seen);
  if(!movies.length){panel('No matching movies','SURPRISE ME');node('p','Try changing your filters.',quiz);return}

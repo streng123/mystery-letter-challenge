@@ -35,7 +35,7 @@ if('serviceWorker' in navigator&&location.protocol!=='file:'){
  })
  if(had)reload17()
  }
- if(!ready)status17.textContent='Reelpick 17.0 is up to date.'
+ if(!ready)status17.textContent='Reelpick 18.0 is up to date.'
  }catch{if(!ready)status17.textContent='Couldn’t check for updates. Try again when online.'}
  finally{update17.disabled=false}
  }
